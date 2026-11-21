@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-lego-arena",
  "sha256": "8a0581ee2f71ac0bc136d1d6df62a74570858f17da5cd8582b9e7671b0a391c7",

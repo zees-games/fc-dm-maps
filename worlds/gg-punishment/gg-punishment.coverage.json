@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-punishment",
  "sha256": "918827425e22782320abb3c23b8a6eb04101936b2170479198940f142002aea6",

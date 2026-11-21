@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "dm-morpheus",
  "sha256": "2d6a7e906d66fb2870a2f486ce74d27a7b866c7744227f4c401132bde6788aee",

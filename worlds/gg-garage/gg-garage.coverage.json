@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-garage",
  "sha256": "a8f6bad467ad601f623d404096247ca0536cea342446deaa930b68623fab5186",

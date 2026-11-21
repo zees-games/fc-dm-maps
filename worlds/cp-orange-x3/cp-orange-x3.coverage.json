@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "cp-orange-x3",
  "sha256": "cfe25f37dc9bb8cbc6727d6478e43c422194ba5d8d83e16c90a84389601c9554",

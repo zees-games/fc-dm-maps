@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-fy-snow",
  "sha256": "2a616412ee1c584f3848d07146ac7f26994a47657f80f6d8046c8ecdbf38ebdc",

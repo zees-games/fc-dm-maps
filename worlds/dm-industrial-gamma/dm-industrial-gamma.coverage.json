@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "dm-industrial-gamma",
  "sha256": "49b2af29e89c790e6da80e1af748e3b4ddd3677a02fd4ba125a423b0797c02f2",

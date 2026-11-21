@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "blackhawkdown",
  "sha256": "3f8d841944858d22199458f4fac257ef4c696f866c70e40fc0f83b01da8d369f",

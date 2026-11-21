@@ -19,13 +19,13 @@ Each map is its own signed pack, `gamemann/<map id>`. All of them are listed und
 
 ## Getting the maps
 
-The map files are not in git. `content.lock.json` pins each map's pack, so `../dot-bootstrap/bootstrap.sh` (or `./fetch-content.sh` here) fills `maps/`. Fatal Contact reads them through its `maps/imported_dm` link.
+The map files are not in git. `content.lock.json` pins each map's pack, so `../gs-bootstrap/bootstrap.sh` (or `./fetch-content.sh` here) fills `maps/`. Fatal Contact reads them through its `maps/imported_dm` link.
 
 To offer them on a server, name them in the server's `cfg/server/content/overrides.yml`, one line per map in `maps.json`. Ids use hyphens because the site refuses an underscore in the repository segment.
 
 ```yaml
 games:
-  game-arena:   # the Fatal Contact project directory
+  game-fatal-contact:   # the Fatal Contact project directory
     maps:
       add:
         - gamemann/aim-forts

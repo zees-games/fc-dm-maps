@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "dm-hot-cn-v1",
  "sha256": "37a26fbd95a21f10de326d76c7b2f61fba2624df3c260c399ecc0137735b4cce",

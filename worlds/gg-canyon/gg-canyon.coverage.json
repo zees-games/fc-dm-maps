@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-canyon",
  "sha256": "256af7b60c06a03b67eea7d04f9d5ce9bab84f2a79d174299b79758c9d427e7b",

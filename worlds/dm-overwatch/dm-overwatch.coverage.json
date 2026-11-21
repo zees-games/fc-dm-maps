@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "dm-overwatch",
  "sha256": "e62fdb022feece3842f46120aa2bb6304bc6194732c1359e2160808f1c94181d",

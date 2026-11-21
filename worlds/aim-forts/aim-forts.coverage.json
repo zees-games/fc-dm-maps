@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "aim-forts",
  "sha256": "0c02ec3b01b6c5c52adc9d658b5ddf0c183c359a053027fe9efbdeb93a204b70",

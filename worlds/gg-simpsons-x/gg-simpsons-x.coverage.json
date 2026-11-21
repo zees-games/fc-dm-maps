@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-simpsons-x",
  "sha256": "a4413eee90d25b1b2ec476c2bd64614a65a0828d1adf1af0b487406c12251cb9",

@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "welcometomexicov6",
  "sha256": "2e1ecd2f73386818062e4edc173a08988cf7192fd119af063a13db1dece7421b",

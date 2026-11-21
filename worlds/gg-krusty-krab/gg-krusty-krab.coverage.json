@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "gg-krusty-krab",
  "sha256": "b8f689ce93a62be6b1837bd47e101e62720ad985dd8da71844009a6f52af25bc",

@@ -1,5 +1,5 @@
 {
- "format": "dot-bsp-coverage",
+ "format": "gs-bsp-coverage",
  "version": 1,
  "map": "cs_crackhouse",
  "sha256": "a8af5cafdc7e8d64f024356b45e84793836638f4be4056a48fba15ec24d6d6d3",
