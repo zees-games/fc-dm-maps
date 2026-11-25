@@ -23,3 +23,5 @@ jobs:
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
             - run: python3 tools/test_check_packs.py
+            - run: python3 tools/check_credits.py
+            - run: python3 tools/test_check_credits.py
