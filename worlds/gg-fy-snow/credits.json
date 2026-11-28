@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_patterned_cobblestone_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
+   "url": "https://polyhaven.com/a/patterned_cobblestone_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4

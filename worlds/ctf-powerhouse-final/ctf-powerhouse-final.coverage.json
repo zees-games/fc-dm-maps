@@ -1,18 +1,18 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "ctf_powerhouse_final",
+ "map": "ctf-powerhouse-final",
  "sha256": "829e247f9e3a93eaa67d54f42b2f9f8fbbc26159c323c1104c7e27a5d3eb9e43",
  "textures": {
   "looked_up": 119,
-  "drawn": 122,
+  "drawn": 119,
   "by_tier": {
    "addon": 30,
    "default": 73,
    "fallback": 16
   },
   "free_by_tier": {
-   "addon": 108,
+   "addon": 105,
    "default": 14
   },
   "nearest_photo": [
@@ -94,9 +94,9 @@
  "models": {
   "looked_up": 99,
   "by_tier": {
-   "category": 16,
+   "category": 18,
    "default": 72,
-   "fallback": 7,
+   "fallback": 5,
    "skybox": 4
   }
  },
@@ -174,9 +174,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 6,
+   "approximated": 4,
    "ignored": 6,
-   "implemented": 35,
+   "implemented": 37,
    "unknown": 6
   }
  },
@@ -202,8 +202,6 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/hose001.mdl",
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/siren001.mdl",
    "props_spytech/time_card_machine.mdl",
@@ -274,7 +272,7 @@
  "counts": {
   "textures_unmapped": 16,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 5,
   "sounds_unmapped": 3,
   "classes_unmapped": 6,
   "keys_unmapped": 20,
@@ -284,9 +282,11 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "unmeasured": 380,
-  "rescaled": 37,
-  "boxed": 8,
-  "fits": 23
+  "rescaled": 172,
+  "rescaled_upright": 8,
+  "unmeasured": 247,
+  "boxed": 13,
+  "fits": 69,
+  "fitted_in": 2
  }
 }

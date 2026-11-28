@@ -7,19 +7,14 @@
   "looked_up": 15,
   "drawn": 15,
   "by_tier": {
-   "addon": 8,
-   "default": 7
+   "addon": 12,
+   "default": 3
   },
   "free_by_tier": {
    "addon": 15
   },
   "nearest_photo": [
-   "brick/offwlld",
-   "concrete/curba",
-   "concrete/curbreda",
-   "concrete/offceilinga",
-   "concrete/offceilingb",
-   "metal/stairsatp"
+   "concrete/curbreda"
   ]
  },
  "models": {
@@ -47,6 +42,14 @@
   "total": 0,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "ignored": 1,
+   "implemented": 9
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -71,12 +74,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "ignored": 1,
-   "implemented": 9
-  }
+ "prop_fit": {
+  "unmeasured": 76,
+  "fits": 96,
+  "rescaled": 113,
+  "boxed": 4,
+  "fitted_in": 2
  }
 }

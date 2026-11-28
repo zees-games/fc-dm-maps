@@ -7,15 +7,13 @@
   "looked_up": 4,
   "drawn": 3,
   "by_tier": {
-   "addon": 2,
-   "default": 2
+   "addon": 3,
+   "default": 1
   },
   "free_by_tier": {
    "addon": 3
   },
-  "nearest_photo": [
-   "cs_italy/boxsides_t01"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
@@ -39,6 +37,14 @@
  "links": {
   "total": 0,
   "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "ignored": 1,
+   "implemented": 5
+  }
  },
  "lists": {
   "textures_unmapped": [],
@@ -64,12 +70,5 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "ignored": 1,
-   "implemented": 5
-  }
- }
+ "prop_fit": {}
 }

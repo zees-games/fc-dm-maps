@@ -130,6 +130,14 @@
   "total": 10,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "ignored": 1,
+   "implemented": 23
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -154,13 +162,9 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "approximated": 1,
-   "ignored": 1,
-   "implemented": 22
-  }
+ "prop_fit": {
+  "unmeasured": 692,
+  "rescaled": 165,
+  "fits": 327
  }
 }

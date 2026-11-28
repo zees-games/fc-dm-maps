@@ -7,12 +7,12 @@
   "looked_up": 10,
   "drawn": 12,
   "by_tier": {
-   "addon": 2,
-   "default": 8
+   "addon": 3,
+   "default": 7
   },
   "free_by_tier": {
-   "addon": 9,
-   "default": 3
+   "addon": 10,
+   "default": 2
   },
   "nearest_photo": [
    "anb/canyon/blend_rocksandground",
@@ -49,6 +49,18 @@
   "total": 12,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 19
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -75,17 +87,12 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 1,
-   "implemented": 18
-  }
+ "prop_fit": {
+  "fits": 53,
+  "rescaled": 43,
+  "rescaled_upright": 2,
+  "boxed": 14,
+  "unmeasured": 26,
+  "fitted_in": 2
  }
 }

@@ -5,13 +5,13 @@
  "sha256": "65695f7b207bd23a74e16bb90490ac68c50e19e8b5117012155d07d5b4bc123b",
  "textures": {
   "looked_up": 87,
-  "drawn": 90,
+  "drawn": 89,
   "by_tier": {
    "addon": 11,
    "default": 76
   },
   "free_by_tier": {
-   "addon": 87,
+   "addon": 86,
    "default": 3
   },
   "nearest_photo": [
@@ -69,7 +69,6 @@
    "tile/floor_tile_007a",
    "tile/floor_tileblue01",
    "tile/tile_ceiling_001a",
-   "water/water_2fort_beneath.vmt",
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14b",
@@ -93,9 +92,9 @@
  "models": {
   "looked_up": 118,
   "by_tier": {
-   "category": 31,
+   "category": 33,
    "default": 69,
-   "fallback": 18
+   "fallback": 16
   }
  },
  "sounds": {
@@ -140,9 +139,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 22,
+   "implemented": 23,
    "unknown": 4
   }
  },
@@ -161,8 +160,6 @@
    "props_farm/building001.mdl",
    "props_farm/silo001.mdl",
    "props_farm/welding_machine01.mdl",
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_spytech/fire_bell02.mdl",
    "props_spytech/siren.mdl",
    "props_spytech/siren001.mdl",
@@ -202,7 +199,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 18,
+  "models_unmapped": 16,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 3,
@@ -212,8 +209,10 @@
   "gameplay_lost": 10
  },
  "prop_fit": {
-  "unmeasured": 297,
-  "rescaled": 10,
-  "fits": 11
+  "rescaled": 245,
+  "unmeasured": 85,
+  "boxed": 6,
+  "fitted_in": 20,
+  "fits": 135
  }
 }

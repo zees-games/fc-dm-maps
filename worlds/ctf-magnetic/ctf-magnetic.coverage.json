@@ -1,14 +1,14 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "ctf_magnetic",
+ "map": "ctf-magnetic",
  "sha256": "b4a37dc3c804f3ddfd147dd6271aabb40824c8413ba4daf521d17f7eef7a533c",
  "textures": {
   "looked_up": 49,
   "drawn": 49,
   "by_tier": {
-   "addon": 10,
-   "default": 35,
+   "addon": 8,
+   "default": 37,
    "fallback": 4
   },
   "free_by_tier": {
@@ -33,7 +33,9 @@
    "lights/white001",
    "lights/white007",
    "metal/floorplate01",
+   "metal/ibeam001",
    "metal/ibeam001b",
+   "metal/ibeam002",
    "metal/imetal001",
    "metal/imetal001b",
    "metal/imetal002",
@@ -98,7 +100,7 @@
   "findings": {
    "class_unknown": 4,
    "class_unsupported": 1,
-   "input_unimplemented": 5,
+   "input_unimplemented": 4,
    "target_dangling": 48,
    "volume_parented": 2
   },
@@ -110,8 +112,8 @@
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 5,
-   "implemented": 19,
+   "approximated": 2,
+   "implemented": 22,
    "unknown": 6
   }
  },
@@ -170,7 +172,6 @@
   ],
   "inputs_unimplemented": [
    "game_text_tf.Display",
-   "point_servercommand.Command",
    "point_spotlight.LightOff",
    "point_spotlight.LightOn",
    "team_round_timer.SetTime"
@@ -183,7 +184,6 @@
    "class_unknown:team_round_timer",
    "class_unsupported:item_teamflag (approximated)",
    "input_unimplemented:game_text_tf.Display",
-   "input_unimplemented:point_servercommand.Command",
    "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:point_spotlight.LightOn",
    "input_unimplemented:team_round_timer.SetTime",
@@ -199,11 +199,15 @@
   "classes_unmapped": 6,
   "keys_unmapped": 2,
   "links_unresolved": 23,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 11
  },
  "prop_fit": {
-  "unmeasured": 83
+  "rescaled": 69,
+  "boxed": 6,
+  "fitted_in": 9,
+  "fits": 41,
+  "unmeasured": 44
  }
 }

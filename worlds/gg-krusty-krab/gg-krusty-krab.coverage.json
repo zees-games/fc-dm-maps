@@ -5,16 +5,63 @@
  "sha256": "b8f689ce93a62be6b1837bd47e101e62720ad985dd8da71844009a6f52af25bc",
  "textures": {
   "looked_up": 29,
-  "drawn": 29,
+  "drawn": 77,
   "by_tier": {
    "addon": 25,
    "default": 4
   },
   "free_by_tier": {
-   "addon": 26,
+   "addon": 74,
    "default": 3
   },
   "nearest_photo": [
+   "models/firewavezzmodels/anker2/metal02",
+   "models/firewavezzmodels/ankerbig/metal02",
+   "models/firewavezzmodels/clock2/woodceiling01",
+   "models/firewavezzmodels/jellyfish2/qualle",
+   "models/firewavezzmodels/jellyfish2/quallenhaut",
+   "models/firewavezzmodels/krabboat/metalwall013d",
+   "models/firewavezzmodels/krabboat/woodwall029a",
+   "models/firewavezzmodels/metal_table_test/dkblue_drawer",
+   "models/firewavezzmodels/metal_table_test/dkblue_metal",
+   "models/firewavezzmodels/metaldoor1/dev_measurewall01d",
+   "models/firewavezzmodels/metaldoor1/metalwall101a",
+   "models/firewavezzmodels/metaldoor1/nukmetwallm",
+   "models/firewavezzmodels/metalwindow1/metalwall101a",
+   "models/firewavezzmodels/metalwindow1/nukmetwallm",
+   "models/firewavezzmodels/metalwindow2/combineglass001a",
+   "models/firewavezzmodels/metalwindow2/metalwall101a",
+   "models/firewavezzmodels/metalwindow2/nukmetwallm",
+   "models/firewavezzmodels/pattiescrate48/box",
+   "models/firewavezzmodels/pattiescrate48/box_patties",
+   "models/firewavezzmodels/pattiescrate48/wood_plank_7",
+   "models/firewavezzmodels/pattiescrate64/box",
+   "models/firewavezzmodels/pattiescrate64/box_patties",
+   "models/firewavezzmodels/pattiescrate64/wood_plank_7",
+   "models/firewavezzmodels/pattiescrate96/box",
+   "models/firewavezzmodels/pattiescrate96/box_patties",
+   "models/firewavezzmodels/pattiescrate96/wood_plank_7",
+   "models/firewavezzmodels/spongestatictoilet/building_trainstation_truss_template001h",
+   "models/firewavezzmodels/spongestatictoilet/dev_measuregeneric01",
+   "models/firewavezzmodels/spongestatictoilet/infintwllc",
+   "models/firewavezzmodels/spongestatictoilet/metalwall101a",
+   "models/firewavezzmodels/spongestatictoilet/pwood1",
+   "models/firewavezzmodels/spongestatictoilet/wood_1_03",
+   "models/firewavezzmodels/spongetoiletwall/building_trainstation_truss_template001h",
+   "models/firewavezzmodels/spongetoiletwall/dev_measuregeneric01",
+   "models/firewavezzmodels/spongetoiletwall/infintwllc",
+   "models/firewavezzmodels/spongetoiletwall/metalwall101a",
+   "models/firewavezzmodels/spongetoiletwall/pwood1",
+   "models/shiroko/frondout3",
+   "models/shiroko/ot_stump01",
+   "models/spongebob/bun",
+   "models/spongebob/bun2",
+   "models/spongebob/cheese",
+   "models/spongebob/green",
+   "models/spongebob/lettuce",
+   "models/spongebob/meat_side",
+   "models/spongebob/red",
+   "models/spongebob/yellow",
    "silkroad/ground/esteu_twilight_grass_06",
    "spongebob/krusty_krab/box_patties"
   ]
@@ -47,6 +94,18 @@
   "total": 4,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 17
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -73,17 +132,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 2,
-   "implemented": 16
-  }
+ "prop_fit": {
+  "rescaled": 61,
+  "fits": 96,
+  "boxed": 5,
+  "unmeasured": 8,
+  "fitted_in": 7
  }
 }

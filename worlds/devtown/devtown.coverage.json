@@ -5,18 +5,17 @@
  "sha256": "4f6d2348bfd7b77f4d1fe3363c45831a846a17b894e18792a4e11baa1449a5d5",
  "textures": {
   "looked_up": 7,
-  "drawn": 7,
+  "drawn": 6,
   "by_tier": {
    "addon": 4,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 6,
+   "addon": 5,
    "default": 1
   },
   "nearest_photo": [
    "dev/dev_blendmeasure2_wvt_patch",
-   "dev/dev_waterbeneath2",
    "sprites/store/trails/retroegg"
   ]
  },

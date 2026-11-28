@@ -5,14 +5,14 @@
  "sha256": "ad2352a700f73be8a956bd2ad0d5a796e53a3c5b1f8f048f28f08d1c66bfec35",
  "textures": {
   "looked_up": 56,
-  "drawn": 69,
+  "drawn": 62,
   "by_tier": {
    "addon": 4,
    "default": 28,
    "fallback": 24
   },
   "free_by_tier": {
-   "addon": 61,
+   "addon": 54,
    "default": 8
   },
   "nearest_photo": [
@@ -65,9 +65,9 @@
  "models": {
   "looked_up": 78,
   "by_tier": {
-   "category": 29,
+   "category": 30,
    "default": 43,
-   "fallback": 6
+   "fallback": 5
   }
  },
  "sounds": {
@@ -110,9 +110,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 2,
-   "implemented": 30,
+   "implemented": 31,
    "unknown": 5
   }
  },
@@ -148,7 +148,6 @@
    "props_gameplay/weight_scale.mdl",
    "props_hydro/cap_point_arrow.mdl",
    "props_hydro/cap_point_arrow_small.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_spytech/siren.mdl",
    "props_spytech/siren001.mdl"
   ],
@@ -189,7 +188,7 @@
  "counts": {
   "textures_unmapped": 24,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 5,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 1,
@@ -199,9 +198,10 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "unmeasured": 343,
-  "rescaled": 2,
-  "fitted_in": 2,
-  "fits": 110
+  "rescaled": 333,
+  "fitted_in": 4,
+  "boxed": 6,
+  "fits": 228,
+  "unmeasured": 480
  }
 }

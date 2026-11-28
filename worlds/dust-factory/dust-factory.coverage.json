@@ -5,23 +5,20 @@
  "sha256": "02c0ad8dace0a6cdadbf576b6ce8a05b71e4975d9fb28ce57f7b57ed4c626b70",
  "textures": {
   "looked_up": 60,
-  "drawn": 67,
+  "drawn": 59,
   "by_tier": {
    "addon": 53,
    "default": 7
   },
   "free_by_tier": {
-   "addon": 62,
+   "addon": 54,
    "default": 5
   },
   "nearest_photo": [
    "de_dust/groundsand_blend",
    "de_dust/groundsand_blend_wvt_patch",
    "de_prodigy/concrete01a",
-   "de_tides/blend_concrete_dirt",
-   "decals/decalposter004a",
-   "dev/dev_waterbeneath2",
-   "models/props_wasteland/rockcliff_standin"
+   "de_tides/blend_concrete_dirt"
   ]
  },
  "models": {
@@ -98,9 +95,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 279,
-  "fits": 236,
-  "rescaled": 254,
+  "unmeasured": 280,
+  "fits": 238,
+  "rescaled": 259,
   "fitted_in": 23,
   "boxed": 30,
   "rescaled_upright": 9

@@ -1,0 +1,7 @@
+# Suggested by the converter from commands in ctf-magnetic's entities.
+# Nothing here is applied. Uncomment a line to set it for this map; a key the game does
+# not whitelist is logged and ignored (docs/map-config.md).
+# sv_cheats: 0
+# tf_flag_caps_per_round: 11
+# skipped, never run: point_clientcommand: slot3;wait 20;+attack;wait;-attack;
+# skipped, never run: point_clientcommand: slot3;wait 20;+attack;wait;-attack;

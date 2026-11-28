@@ -5,14 +5,14 @@
  "sha256": "947cde19fa7d300879969bbcf770816394453a1dfa2824e61dbeb50fa8329f99",
  "textures": {
   "looked_up": 68,
-  "drawn": 69,
+  "drawn": 68,
   "by_tier": {
    "addon": 11,
    "default": 55,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 66,
+   "addon": 65,
    "default": 3
   },
   "nearest_photo": [
@@ -41,7 +41,6 @@
    "metal/metalchrome002",
    "metal/officedoor001",
    "metal/officedoor002",
-   "metal/standin_fence",
    "metal/steeldoor001",
    "metal/vent001",
    "metal/wall012",
@@ -75,9 +74,9 @@
  "models": {
   "looked_up": 92,
   "by_tier": {
-   "category": 23,
+   "category": 24,
    "default": 54,
-   "fallback": 7,
+   "fallback": 6,
    "skybox": 8
   }
  },
@@ -119,9 +118,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 20,
+   "implemented": 21,
    "unknown": 5
   }
  },
@@ -132,7 +131,6 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_hydro/construction_light.mdl",
    "props_hydro/wall_map.mdl",
    "props_spytech/fire_bell02.mdl",
    "props_spytech/siren001.mdl",
@@ -175,7 +173,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 6,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 1,
@@ -185,8 +183,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "unmeasured": 592,
-  "boxed": 6,
-  "fits": 14
+  "rescaled": 434,
+  "unmeasured": 266,
+  "boxed": 20,
+  "fitted_in": 104,
+  "fits": 167
  }
 }

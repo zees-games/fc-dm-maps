@@ -247,11 +247,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_rough_plaster",
-   "author": "Rob Tuytel",
+   "name": "pbr_Marble018",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_rough_plaster",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Marble018",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 7
   },
@@ -297,13 +297,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_brick_pattern",
-   "author": "Amal Kumar",
+   "name": "pbr_marble_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_brick_pattern",
+   "url": "https://polyhaven.com/a/marble_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 6
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -534,6 +534,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_plaster_brick_pattern",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_brick_pattern",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",

@@ -5,17 +5,16 @@
  "sha256": "1bf9d2dd2ea74561c7d4fe1b9f9362f3b5be5bb5685e56805e0c847b90551a2b",
  "textures": {
   "looked_up": 10,
-  "drawn": 11,
+  "drawn": 10,
   "by_tier": {
    "addon": 7,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 10,
+   "addon": 9,
    "default": 1
   },
   "nearest_photo": [
-   "dev/dev_waterbeneath2",
    "overloaded/woodfloor_1_hq",
    "pk02/pk02_rock01_ground01_blend"
   ]

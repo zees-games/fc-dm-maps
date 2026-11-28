@@ -7,16 +7,14 @@
   "looked_up": 33,
   "drawn": 32,
   "by_tier": {
-   "addon": 26,
-   "default": 7
+   "addon": 29,
+   "default": 4
   },
   "free_by_tier": {
    "addon": 31,
    "default": 1
   },
   "nearest_photo": [
-   "concrete/concretefloor034a",
-   "concrete/concretewall011b",
    "models/props/de_nuke/nukconcretewalla",
    "morpheus/base06"
   ]
@@ -47,6 +45,13 @@
   "total": 0,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "implemented": 13
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -71,11 +76,9 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "implemented": 13
-  }
+ "prop_fit": {
+  "unmeasured": 288,
+  "rescaled": 30,
+  "fits": 36
  }
 }

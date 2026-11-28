@@ -1,18 +1,18 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "ctf_pirate_ship",
+ "map": "ctf-pirate-ship",
  "sha256": "b68430e41ff43c7314c4c80dbff7ee45b50779236aa4660d9f49f872e3f8e676",
  "textures": {
   "looked_up": 49,
-  "drawn": 56,
+  "drawn": 54,
   "by_tier": {
    "addon": 10,
    "default": 29,
    "fallback": 10
   },
   "free_by_tier": {
-   "addon": 54,
+   "addon": 53,
    "default": 1
   },
   "nearest_photo": [
@@ -116,9 +116,7 @@
    "TEST/COLOR_BLUE",
    "TEST/COLOR_RED"
   ],
-  "textures_flat": [
-   "vgui/black"
-  ],
+  "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
    "props_granary/grain_sack.mdl"
@@ -154,7 +152,7 @@
  },
  "counts": {
   "textures_unmapped": 10,
-  "textures_flat": 1,
+  "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 1,
@@ -165,9 +163,9 @@
   "gameplay_lost": 16
  },
  "prop_fit": {
-  "unmeasured": 151,
-  "fits": 99,
-  "rescaled": 109,
-  "boxed": 9
+  "rescaled": 253,
+  "fits": 142,
+  "boxed": 10,
+  "unmeasured": 8
  }
 }

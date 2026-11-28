@@ -5,13 +5,13 @@
  "sha256": "9fa122b251de5d1c66c92fc9efbc86d0ec674d71c415b5f2e23f597fe0eefec9",
  "textures": {
   "looked_up": 42,
-  "drawn": 43,
+  "drawn": 42,
   "by_tier": {
    "addon": 30,
    "default": 12
   },
   "free_by_tier": {
-   "addon": 42,
+   "addon": 41,
    "default": 1
   },
   "nearest_photo": [
@@ -23,7 +23,6 @@
    "building_template/building_template022c",
    "building_template/building_template027b",
    "concrete/concretefloor020b",
-   "concrete/standin_block",
    "plaster/plasterwall023a",
    "plaster/plasterwall040a",
    "plaster/plasterwallpaper003a"

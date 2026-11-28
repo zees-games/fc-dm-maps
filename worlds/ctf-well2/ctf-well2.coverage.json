@@ -1,18 +1,18 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "ctf_well2",
+ "map": "ctf-well2",
  "sha256": "10fd38aefc4d5911c950804908c3bb63b10ab233b78616f75b6f509ad0c95bfb",
  "textures": {
   "looked_up": 62,
-  "drawn": 62,
+  "drawn": 61,
   "by_tier": {
    "addon": 4,
    "default": 57,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 59,
+   "addon": 58,
    "default": 3
   },
   "nearest_photo": [
@@ -63,7 +63,6 @@
    "tile/floor_tile_006a",
    "tile/floor_tileblue01",
    "tile/tile_ceiling_001a",
-   "water/water_2fort_beneath.vmt",
    "wood/grain_elevator_facade_08",
    "wood/grain_elevator_facade_09",
    "wood/wood_beam02",
@@ -78,9 +77,9 @@
  "models": {
   "looked_up": 106,
   "by_tier": {
-   "category": 25,
+   "category": 26,
    "default": 65,
-   "fallback": 16
+   "fallback": 15
   }
  },
  "sounds": {
@@ -136,9 +135,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 2,
-   "implemented": 20,
+   "implemented": 22,
    "unknown": 4
   }
  },
@@ -157,7 +156,6 @@
    "props_farm/sewer_cap001a.mdl",
    "props_farm/welding_machine01.mdl",
    "props_gameplay/tape_wrap.mdl",
-   "props_hydro/construction_light.mdl",
    "props_mining/crane003.mdl",
    "props_spytech/fire_bell02.mdl",
    "props_spytech/siren001.mdl",
@@ -208,7 +206,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 15,
   "sounds_unmapped": 3,
   "classes_unmapped": 4,
   "keys_unmapped": 9,
@@ -218,8 +216,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "unmeasured": 360,
-  "rescaled": 2,
-  "fits": 4
+  "rescaled": 312,
+  "boxed": 80,
+  "fits": 88,
+  "fitted_in": 7,
+  "unmeasured": 72
  }
 }

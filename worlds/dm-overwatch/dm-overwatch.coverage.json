@@ -7,8 +7,8 @@
   "looked_up": 77,
   "drawn": 77,
   "by_tier": {
-   "addon": 47,
-   "default": 30
+   "addon": 52,
+   "default": 25
   },
   "free_by_tier": {
    "addon": 76,
@@ -16,30 +16,21 @@
   },
   "nearest_photo": [
    "building_template/building_template002d",
-   "building_template/building_template002k",
-   "building_template/building_template002m",
-   "building_template/building_template003a",
-   "building_template/building_template003b",
    "building_template/building_template003c",
    "building_template/building_template003d",
-   "building_template/building_template003h",
-   "building_template/building_template003i",
    "building_template/building_template003j",
    "building_template/building_template003k",
    "building_template/building_template012g",
-   "building_template/building_template012i",
    "building_template/building_template013g",
    "building_template/building_template013n",
    "building_template/building_template015c",
    "building_template/building_template015f",
-   "building_template/building_template015g",
    "building_template/building_template015i",
    "building_template/building_template019c",
    "building_template/building_template019d",
    "building_template/building_template019h",
    "building_template/building_template024a",
    "metal/metalwall012b",
-   "plaster/plasterwall030a",
    "plaster/plasterwallpaper005a",
    "props/sign_hotel01a",
    "stone/stonefloor006f",
@@ -75,6 +66,20 @@
   "total": 4,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 25
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -85,12 +90,11 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ],
   "links_dangling": [
    "prop_physics.OnBreak->crate_10_grenade_maker"
-  ],
-  "gameplay_lost": [
-   "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:phys_ballsocket (approximated)"
   ]
  },
  "counts": {
@@ -103,22 +107,14 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "links_dangling": 1,
-  "gameplay_lost": 2
+  "gameplay_lost": 1,
+  "links_dangling": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2,
-   "target_dangling": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 2,
-   "ignored": 1,
-   "implemented": 23
-  }
+ "prop_fit": {
+  "unmeasured": 191,
+  "rescaled": 93,
+  "boxed": 2,
+  "fits": 133,
+  "fitted_in": 2
  }
 }
