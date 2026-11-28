@@ -221,7 +221,7 @@
    "class_unknown": 4,
    "class_unsupported": 5,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 10,
+   "input_unimplemented": 9,
    "player_input": 2,
    "volume_follows": 2,
    "volume_unrecorded": 3
@@ -236,9 +236,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 7,
+   "approximated": 5,
    "ignored": 3,
-   "implemented": 31,
+   "implemented": 33,
    "unknown": 6
   }
  },
@@ -415,7 +415,6 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "func_rot_button.Press",
    "momentary_rot_button.Lock",
    "momentary_rot_button.SetPosition",
    "momentary_rot_button.SetPositionImmediately",
@@ -440,7 +439,6 @@
    "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:func_rot_button.Press",
    "input_unimplemented:momentary_rot_button.Lock",
    "input_unimplemented:momentary_rot_button.SetPosition",
    "input_unimplemented:momentary_rot_button.SetPositionImmediately",
@@ -465,11 +463,13 @@
   "classes_unmapped": 6,
   "keys_unmapped": 8,
   "links_unresolved": 0,
-  "inputs_unimplemented": 10,
+  "inputs_unimplemented": 9,
   "surfaces_opaque": 1,
-  "gameplay_lost": 25
+  "gameplay_lost": 24
  },
  "prop_fit": {
-  "unmeasured": 8
+  "rescaled": 3,
+  "unmeasured": 5,
+  "fits": 3
  }
 }

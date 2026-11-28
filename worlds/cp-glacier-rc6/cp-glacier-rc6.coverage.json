@@ -5,14 +5,14 @@
  "sha256": "ad8ac80a6829f109a39ca80e453d601f978028878af7dbd7c0e96a3ac816e1dc",
  "textures": {
   "looked_up": 127,
-  "drawn": 140,
+  "drawn": 137,
   "by_tier": {
    "addon": 9,
    "default": 106,
    "fallback": 12
   },
   "free_by_tier": {
-   "addon": 133,
+   "addon": 131,
    "default": 6
   },
   "nearest_photo": [
@@ -71,7 +71,6 @@
    "metal/metaltrack001",
    "metal/officedoor001b",
    "metal/officedoor002",
-   "metal/standin_fence",
    "metal/steeldoor001",
    "metal/wall011g",
    "metal/wall019",
@@ -143,9 +142,9 @@
  "models": {
   "looked_up": 223,
   "by_tier": {
-   "category": 69,
+   "category": 70,
    "default": 136,
-   "fallback": 15,
+   "fallback": 14,
    "skybox": 3
   }
  },
@@ -208,9 +207,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 8,
+   "approximated": 4,
    "ignored": 5,
-   "implemented": 39,
+   "implemented": 43,
    "unknown": 7
   }
  },
@@ -229,9 +228,7 @@
    "WINTER/WALL031",
    "WINTER/WALL031A"
   ],
-  "textures_flat": [
-   "vgui/black"
-  ],
+  "textures_flat": [],
   "models_unmapped": [
    "props_2fort/pick001.mdl",
    "props_farm/welding_machine01.mdl",
@@ -240,7 +237,6 @@
    "props_forest/wood_patch1_small.mdl",
    "props_forest/wood_platform2.mdl",
    "props_gameplay/tape_wrap.mdl",
-   "props_hydro/construction_light.mdl",
    "props_spytech/fire_bell02.mdl",
    "props_spytech/outlet.mdl",
    "props_spytech/watercooler.mdl",
@@ -322,8 +318,8 @@
  },
  "counts": {
   "textures_unmapped": 12,
-  "textures_flat": 1,
-  "models_unmapped": 15,
+  "textures_flat": 0,
+  "models_unmapped": 14,
   "sounds_unmapped": 8,
   "classes_unmapped": 7,
   "keys_unmapped": 11,
@@ -333,10 +329,11 @@
   "gameplay_lost": 24
  },
  "prop_fit": {
-  "unmeasured": 668,
-  "rescaled": 66,
-  "fitted_in": 27,
-  "rescaled_upright": 1,
-  "fits": 47
+  "rescaled": 678,
+  "fitted_in": 48,
+  "fits": 261,
+  "boxed": 72,
+  "rescaled_upright": 9,
+  "unmeasured": 82
  }
 }

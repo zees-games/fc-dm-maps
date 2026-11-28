@@ -5,14 +5,14 @@
  "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
  "textures": {
   "looked_up": 82,
-  "drawn": 178,
+  "drawn": 163,
   "by_tier": {
    "addon": 4,
    "default": 69,
    "fallback": 9
   },
   "free_by_tier": {
-   "addon": 174,
+   "addon": 159,
    "default": 4
   },
   "nearest_photo": [
@@ -54,7 +54,6 @@
    "metal/imetal001b",
    "metal/metalstair001a",
    "metal/metaltrack001",
-   "metal/standin_fence",
    "metal/wall011d",
    "metal/wall012",
    "metal/wall015g",
@@ -69,10 +68,7 @@
    "metal/wall027b",
    "metal/wall028",
    "metal/wall030",
-   "models/props_foliage/deadtree01",
    "models/props_forest/huge_cliff_01",
-   "models/props_forest/rock_waterfall",
-   "models/props_forest/wood_pile_indoor",
    "models/props_halloween/couch_01",
    "models/props_halloween/couch_01a",
    "models/props_halloween/curtains_01",
@@ -81,8 +77,6 @@
    "models/props_halloween/doorframe_01_door_01",
    "models/props_halloween/front_doors_01",
    "models/props_halloween/oak_leaf_sheet_01",
-   "models/props_halloween/oak_leaf_sheet_02",
-   "models/props_halloween/oak_leaf_sheet_03",
    "models/props_halloween/ornate_rug_01",
    "models/props_halloween/ornate_rug_01a",
    "models/props_halloween/painting_sheet_01",
@@ -121,9 +115,9 @@
  "models": {
   "looked_up": 254,
   "by_tier": {
-   "category": 73,
+   "category": 74,
    "default": 146,
-   "fallback": 29,
+   "fallback": 28,
    "skybox": 6
   }
  },
@@ -183,9 +177,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 2,
    "ignored": 4,
-   "implemented": 35,
+   "implemented": 38,
    "unknown": 5
   }
  },
@@ -229,7 +223,6 @@
    "props_halloween/spooky_eyes_01.mdl",
    "props_halloween/tarp_01.mdl",
    "props_halloween/waterfall001.mdl",
-   "props_lights/hangingbulb.mdl",
    "props_mining/crane001.mdl",
    "props_mining/crane001_small.mdl"
   ],
@@ -284,7 +277,7 @@
  "counts": {
   "textures_unmapped": 9,
   "textures_flat": 0,
-  "models_unmapped": 29,
+  "models_unmapped": 28,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 7,
@@ -294,10 +287,10 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "unmeasured": 384,
-  "rescaled": 224,
-  "boxed": 51,
-  "fitted_in": 19,
-  "fits": 269
+  "rescaled": 566,
+  "boxed": 97,
+  "fits": 505,
+  "fitted_in": 27,
+  "unmeasured": 49
  }
 }

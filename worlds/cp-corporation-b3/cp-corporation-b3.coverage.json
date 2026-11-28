@@ -5,14 +5,14 @@
  "sha256": "de3a8e96a194afd58512e590501c714b04f581285b3883399ed62cc4639c1ddb",
  "textures": {
   "looked_up": 144,
-  "drawn": 144,
+  "drawn": 143,
   "by_tier": {
    "addon": 10,
    "default": 113,
    "fallback": 21
   },
   "free_by_tier": {
-   "addon": 135,
+   "addon": 134,
    "default": 9
   },
   "nearest_photo": [
@@ -128,7 +128,6 @@
    "tile/floor_tile_007a",
    "tile/tile_ceiling_001a",
    "vaseplant/vaseplant",
-   "water/water_2fort_beneath.vmt",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_04",
    "wood/grain_elevator_facade_09",
@@ -147,9 +146,9 @@
  "models": {
   "looked_up": 152,
   "by_tier": {
-   "category": 29,
+   "category": 30,
    "default": 101,
-   "fallback": 11,
+   "fallback": 10,
    "skybox": 11
   }
  },
@@ -202,9 +201,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 7,
+   "approximated": 5,
    "ignored": 3,
-   "implemented": 28,
+   "implemented": 30,
    "unknown": 6
   }
  },
@@ -238,7 +237,6 @@
    "props_2fort/lunchbag.mdl",
    "props_2fort/thermos.mdl",
    "props_farm/welding_machine01.mdl",
-   "props_hydro/construction_light.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/outlet01.mdl",
    "props_spytech/time_card_machine.mdl",
@@ -299,7 +297,7 @@
  "counts": {
   "textures_unmapped": 21,
   "textures_flat": 0,
-  "models_unmapped": 11,
+  "models_unmapped": 10,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 3,
@@ -309,8 +307,10 @@
   "gameplay_lost": 20
  },
  "prop_fit": {
-  "unmeasured": 658,
-  "rescaled": 42,
-  "fits": 48
+  "rescaled": 625,
+  "fits": 308,
+  "boxed": 118,
+  "fitted_in": 25,
+  "unmeasured": 65
  }
 }

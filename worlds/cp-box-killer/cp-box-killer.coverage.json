@@ -66,9 +66,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 1,
-   "implemented": 16
+   "implemented": 18
   }
  },
  "lists": {
@@ -115,6 +115,9 @@
   "links_dangling": 2
  },
  "prop_fit": {
-  "unmeasured": 33
+  "rescaled": 28,
+  "boxed": 6,
+  "fits": 4,
+  "unmeasured": 5
  }
 }

@@ -7,8 +7,8 @@
   "looked_up": 81,
   "drawn": 81,
   "by_tier": {
-   "addon": 43,
-   "default": 38
+   "addon": 50,
+   "default": 31
   },
   "free_by_tier": {
    "addon": 79,
@@ -18,14 +18,10 @@
    "brick/brickwall014a",
    "brick/brickwall022a",
    "brick/brickwall040b",
-   "brick/brickwall040c",
-   "brick/infdrd",
    "brick/infwllb",
-   "brick/infwlle",
    "brick/infwndwb_off",
    "building_template/building_template012f",
    "building_template/building_template012i",
-   "building_template/building_template012j",
    "building_template/building_template012k",
    "building_template/building_template012l",
    "building_template/building_template020c",
@@ -33,6 +29,8 @@
    "building_template/building_template021h",
    "building_template/courtyard_template005c",
    "building_template/courtyard_template006b",
+   "building_template/courtyard_template006e",
+   "building_template/courtyard_template006h",
    "composite/buildingset041a",
    "concrete/concretewall042b",
    "cs_havana/bldc",
@@ -44,11 +42,9 @@
    "cs_italy/cxcrptb",
    "cs_italy/tileroof01trim",
    "de_chateau/brickfbrkn01",
-   "de_chateau/cnstrcttarpb",
-   "de_dust/tilefloor01",
    "nature/blendproddirtgrass",
    "plaster/plasterwall045d",
-   "wood/infceilinga"
+   "wood/milflr004"
   ]
  },
  "models": {
@@ -80,6 +76,21 @@
   "total": 2,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "volume_follows": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "volume_follows": "handled"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 25
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -93,8 +104,7 @@
   "gameplay_lost": [
    "class_unsupported:func_bomb_target (ignored)",
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:path_track (approximated)",
-   "volume_parented:trigger_hurt#259 -> blackhawk"
+   "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
@@ -107,21 +117,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "volume_parented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 2,
-   "ignored": 3,
-   "implemented": 23
-  }
+ "prop_fit": {
+  "rescaled": 130,
+  "unmeasured": 109,
+  "fits": 164,
+  "fitted_in": 3,
+  "boxed": 2
  }
 }

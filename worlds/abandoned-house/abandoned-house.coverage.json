@@ -5,20 +5,19 @@
  "sha256": "8a2e5a1040b7f7a0f0c6f24cc647f606d526a8616e66dfb76d04e163b244efcf",
  "textures": {
   "looked_up": 40,
-  "drawn": 41,
+  "drawn": 40,
   "by_tier": {
    "addon": 29,
    "default": 10,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 37,
+   "addon": 36,
    "default": 4
   },
   "nearest_photo": [
    "cs_italy/door_sn01",
    "metal/metalwall063a",
-   "metal/standin_car",
    "perftest/dirtfloor006a",
    "perftest/rockcliff02b",
    "simianbanner",
@@ -95,8 +94,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 139,
-  "unmeasured": 41,
+  "rescaled": 143,
+  "unmeasured": 37,
   "fits": 131,
   "boxed": 1,
   "fitted_in": 3,

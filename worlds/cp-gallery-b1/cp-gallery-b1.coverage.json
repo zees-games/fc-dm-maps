@@ -5,13 +5,13 @@
  "sha256": "88be970ef1e5d8f81306fc74b4d5a07a30118c4916c330638248b7022d0fb533",
  "textures": {
   "looked_up": 35,
-  "drawn": 105,
+  "drawn": 69,
   "by_tier": {
    "addon": 5,
    "default": 30
   },
   "free_by_tier": {
-   "addon": 103,
+   "addon": 67,
    "default": 2
   },
   "nearest_photo": [
@@ -41,52 +41,22 @@
    "models/cp_gallery/crate",
    "models/cp_gallery/crate_big",
    "models/cp_gallery/light1_ceiling_tex",
-   "models/cp_gallery/light1_ceiling_tex2",
    "models/cp_gallery/light4_ceiling",
    "models/cp_gallery/painting_a01",
-   "models/cp_gallery/painting_a02",
-   "models/cp_gallery/painting_a03",
-   "models/cp_gallery/painting_a04",
-   "models/cp_gallery/painting_a05",
-   "models/cp_gallery/painting_a06",
-   "models/cp_gallery/painting_a07",
-   "models/cp_gallery/painting_a08",
-   "models/cp_gallery/painting_a09",
-   "models/cp_gallery/painting_a10",
-   "models/cp_gallery/painting_a11",
    "models/cp_gallery/painting_b01",
    "models/cp_gallery/painting_blong01",
-   "models/cp_gallery/painting_blong02",
-   "models/cp_gallery/painting_blong03",
-   "models/cp_gallery/painting_blong04",
-   "models/cp_gallery/painting_blong05",
    "models/cp_gallery/painting_c01",
-   "models/cp_gallery/painting_c02",
-   "models/cp_gallery/painting_c03",
-   "models/cp_gallery/painting_c04",
    "models/cp_gallery/painting_covered",
-   "models/cp_gallery/painting_covered2",
    "models/cp_gallery/painting_d01",
-   "models/cp_gallery/painting_d02",
    "models/cp_gallery/painting_dondriana",
-   "models/cp_gallery/painting_dondrianb",
    "models/cp_gallery/painting_frame01",
-   "models/cp_gallery/painting_frame02",
-   "models/cp_gallery/painting_frame03",
-   "models/cp_gallery/painting_frame04",
-   "models/cp_gallery/painting_frame05",
-   "models/cp_gallery/painting_frame06",
    "models/cp_gallery/painting_kicassoa",
-   "models/cp_gallery/painting_kicassob",
    "models/cp_gallery/railing_wood",
-   "models/cp_gallery/railing_wood_blue",
    "models/cp_gallery/rocket_tube",
    "models/cp_gallery/round_door_tex",
    "models/cp_gallery/sliding_door_glass_tex",
    "models/cp_gallery/sliding_door_tex",
-   "models/cp_gallery/steel_beam_blue",
    "models/cp_gallery/steel_beam_red",
-   "models/cp_gallery/steel_beam_sml_blue",
    "models/cp_gallery/steel_beam_sml_red",
    "models/cp_gallery/wood_stairs",
    "nature/blendrockground001_wvt_patch",
@@ -99,9 +69,9 @@
  "models": {
   "looked_up": 127,
   "by_tier": {
-   "category": 29,
+   "category": 30,
    "default": 71,
-   "fallback": 12,
+   "fallback": 11,
    "skybox": 15
   }
  },
@@ -143,9 +113,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 8,
+   "approximated": 5,
    "ignored": 2,
-   "implemented": 25,
+   "implemented": 28,
    "unknown": 5
   }
  },
@@ -155,7 +125,6 @@
   "models_unmapped": [
    "cp_gallery/arrow_art.mdl",
    "cp_gallery/australium.mdl",
-   "cp_gallery/caplight.mdl",
    "cp_gallery/cubes_art.mdl",
    "cp_gallery/flyingwing.mdl",
    "cp_gallery/saxton_stand.mdl",
@@ -211,7 +180,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 12,
+  "models_unmapped": 11,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 0,
@@ -221,10 +190,11 @@
   "gameplay_lost": 21
  },
  "prop_fit": {
-  "unmeasured": 209,
-  "fits": 92,
-  "rescaled": 194,
-  "boxed": 76,
-  "fitted_in": 6
+  "rescaled": 364,
+  "fits": 252,
+  "boxed": 87,
+  "rescaled_upright": 4,
+  "unmeasured": 109,
+  "fitted_in": 17
  }
 }

@@ -1,18 +1,18 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "cp_haarp",
+ "map": "cp-haarp",
  "sha256": "ef1679918beb2289e1ea8017c2f184534fd7fe9a313a9e8db85ef3e678e7fd0c",
  "textures": {
   "looked_up": 125,
-  "drawn": 184,
+  "drawn": 175,
   "by_tier": {
    "addon": 10,
    "default": 104,
    "fallback": 11
   },
   "free_by_tier": {
-   "addon": 178,
+   "addon": 169,
    "default": 6
   },
   "nearest_photo": [
@@ -104,7 +104,6 @@
    "models/props/haarp/screen_cabinet",
    "models/props/haarp/wall010",
    "models/props/haarp/wall011",
-   "models/props_foliage/tree_pine01_snow",
    "models/props_forest/rock001",
    "models/props_forest/rock002",
    "models/props_forest/rock005",
@@ -148,9 +147,9 @@
  "models": {
   "looked_up": 299,
   "by_tier": {
-   "category": 73,
+   "category": 76,
    "default": 189,
-   "fallback": 26,
+   "fallback": 23,
    "skybox": 11
   }
  },
@@ -207,9 +206,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 10,
+   "approximated": 7,
    "ignored": 3,
-   "implemented": 33,
+   "implemented": 36,
    "unknown": 12
   }
  },
@@ -239,9 +238,6 @@
    "props_farm/welding_machine01.mdl",
    "props_gameplay/intel_point_base.mdl",
    "props_gameplay/sewer_entrance01.mdl",
-   "props_hydro/construction_light.mdl",
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_hydro/observatory_dome.mdl",
    "props_hydro/wall_map.mdl",
    "props_mining/conveyor_belt.mdl",
@@ -354,7 +350,7 @@
  "counts": {
   "textures_unmapped": 11,
   "textures_flat": 0,
-  "models_unmapped": 26,
+  "models_unmapped": 23,
   "sounds_unmapped": 2,
   "classes_unmapped": 12,
   "keys_unmapped": 3,
@@ -364,10 +360,11 @@
   "gameplay_lost": 43
  },
  "prop_fit": {
-  "unmeasured": 1520,
-  "rescaled": 135,
-  "fitted_in": 16,
+  "rescaled": 1494,
+  "boxed": 395,
+  "fitted_in": 72,
+  "fits": 385,
   "rescaled_upright": 5,
-  "fits": 92
+  "unmeasured": 209
  }
 }

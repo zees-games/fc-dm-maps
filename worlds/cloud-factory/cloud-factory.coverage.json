@@ -5,13 +5,13 @@
  "sha256": "7d88fafa2ac7287e8ac8afe36a36cef71f2187b165ffdab42a51efb933effae5",
  "textures": {
   "looked_up": 144,
-  "drawn": 144,
+  "drawn": 142,
   "by_tier": {
    "addon": 114,
    "default": 30
   },
   "free_by_tier": {
-   "addon": 134,
+   "addon": 132,
    "default": 10
   },
   "nearest_photo": [
@@ -28,7 +28,6 @@
    "metal/metalwall058a_cheap",
    "metal/metalwall061h",
    "metal/metalwall068a",
-   "metal/standin_fence",
    "plaster/plasterwall042c_c17",
    "wood/infflra"
   ]

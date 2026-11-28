@@ -5,14 +5,14 @@
  "sha256": "156ab2eeac2741d8dc0fb56f7e8f9f4c89866e72d6c36ded32bc0336b177d198",
  "textures": {
   "looked_up": 32,
-  "drawn": 36,
+  "drawn": 35,
   "by_tier": {
    "addon": 6,
    "default": 24,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 33,
+   "addon": 32,
    "default": 2
   },
   "nearest_photo": [
@@ -43,9 +43,9 @@
  "models": {
   "looked_up": 95,
   "by_tier": {
-   "category": 38,
+   "category": 40,
    "default": 39,
-   "fallback": 15,
+   "fallback": 13,
    "skybox": 3
   }
  },
@@ -97,9 +97,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 8,
+   "approximated": 4,
    "ignored": 2,
-   "implemented": 20,
+   "implemented": 24,
    "unknown": 5
   }
  },
@@ -123,8 +123,6 @@
    "props_medieval/medieval_resupply.mdl",
    "props_medieval/minerette/minerette.mdl",
    "props_medieval/pendant_flag/pendant_flag.mdl",
-   "props_medieval/portcullis.mdl",
-   "props_medieval/portcullis_small.mdl",
    "props_medieval/target/target.mdl",
    "props_medieval/training_dummy.mdl"
   ],
@@ -181,7 +179,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 1,
-  "models_unmapped": 15,
+  "models_unmapped": 13,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 4,
@@ -191,10 +189,10 @@
   "gameplay_lost": 19
  },
  "prop_fit": {
-  "unmeasured": 152,
-  "rescaled": 85,
-  "fits": 105,
-  "fitted_in": 10,
-  "rescaled_upright": 15
+  "rescaled": 227,
+  "rescaled_upright": 24,
+  "fits": 201,
+  "fitted_in": 32,
+  "unmeasured": 7
  }
 }

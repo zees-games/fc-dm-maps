@@ -5,13 +5,13 @@
  "sha256": "a731d4f609aede03db00d33ceb8fb87519840db5a549a1d80e5286e7b291b706",
  "textures": {
   "looked_up": 45,
-  "drawn": 51,
+  "drawn": 49,
   "by_tier": {
    "addon": 30,
    "default": 15
   },
   "free_by_tier": {
-   "addon": 46,
+   "addon": 44,
    "default": 5
   },
   "nearest_photo": [
@@ -21,13 +21,11 @@
    "cs_italy/rv_brnbrick",
    "de_chateau/brickfbrkn01",
    "de_chateau/floor01",
-   "metal/standin_pole",
    "nature/blendmilground008_2_plants",
    "nature/blendmilground011_2",
    "nature/blendmilground019_rock002",
    "nature/blendproddirtgrass",
    "nature/blendsandrock004c",
-   "nature/water_canals_city_beneath",
    "stone/blendstonefloor003asphalt",
    "wood/woodwall045b"
   ]

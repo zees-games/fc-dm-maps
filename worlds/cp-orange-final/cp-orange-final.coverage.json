@@ -5,14 +5,14 @@
  "sha256": "abc3c0d2745a410a9f0f12f0fdcfbadd003a4e766cc7f57f8aa54069d4bc59b5",
  "textures": {
   "looked_up": 46,
-  "drawn": 51,
+  "drawn": 49,
   "by_tier": {
    "addon": 8,
    "default": 35,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 49,
+   "addon": 47,
    "default": 2
   },
   "nearest_photo": [
@@ -57,9 +57,9 @@
  "models": {
   "looked_up": 156,
   "by_tier": {
-   "category": 31,
+   "category": 32,
    "default": 93,
-   "fallback": 24,
+   "fallback": 23,
    "skybox": 8
   }
  },
@@ -99,9 +99,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 1,
-   "implemented": 20,
+   "implemented": 22,
    "unknown": 4
   }
  },
@@ -132,7 +132,6 @@
    "props_spytech/siren.mdl",
    "props_spytech/siren001.mdl",
    "props_spytech/time_card_machine.mdl",
-   "props_trainyard/cap_light.mdl",
    "props_trainyard/loading_tower.mdl",
    "props_well/brewing_vat.mdl",
    "props_well/distillery_still.mdl",
@@ -171,7 +170,7 @@
  "counts": {
   "textures_unmapped": 3,
   "textures_flat": 0,
-  "models_unmapped": 24,
+  "models_unmapped": 23,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 0,
@@ -181,8 +180,11 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "unmeasured": 443,
-  "fits": 26,
-  "rescaled": 2
+  "rescaled": 368,
+  "fits": 177,
+  "boxed": 29,
+  "fitted_in": 48,
+  "unmeasured": 41,
+  "rescaled_upright": 1
  }
 }

@@ -5,14 +5,14 @@
  "sha256": "5bbc44991d86b6bef7d82bbe8ace0c22cfddb94541df78cc15fda983ffde2fa0",
  "textures": {
   "looked_up": 48,
-  "drawn": 49,
+  "drawn": 43,
   "by_tier": {
    "addon": 29,
    "default": 15,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 38,
    "default": 4
   },
   "nearest_photo": [
@@ -27,13 +27,7 @@
    "models/props_junk/trashdumpster01a",
    "models/props_pipes/pipemetal004b",
    "nature/blendgrassgrass001a",
-   "nature/blendgrassgravel003a",
-   "vgui/logos/1suicidal_dx",
-   "vgui/logos/chris",
-   "vgui/logos/dude",
-   "vgui/logos/fred",
-   "vgui/logos/jamie",
-   "vgui/logos/suicidal_dx"
+   "nature/blendgrassgravel003a"
   ]
  },
  "models": {

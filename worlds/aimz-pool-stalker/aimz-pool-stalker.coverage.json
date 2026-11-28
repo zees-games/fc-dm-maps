@@ -5,14 +5,14 @@
  "sha256": "c089d7b42c389af7df66a1bc14fd3e1dc6d2ca22966faa6467e52354eeea9e3f",
  "textures": {
   "looked_up": 32,
-  "drawn": 63,
+  "drawn": 61,
   "by_tier": {
    "addon": 1,
    "default": 29,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 59,
+   "addon": 57,
    "default": 4
   },
   "nearest_photo": [
@@ -35,7 +35,6 @@
    "models/z-o-m-b-i-e/stalker/prop/prop_kucha",
    "models/z-o-m-b-i-e/stalker/prop/prop_lampa_g",
    "models/z-o-m-b-i-e/stalker/prop/prop_lampa_galogen",
-   "models/z-o-m-b-i-e/stalker/prop/prop_lampa_galogen_alpha",
    "models/z-o-m-b-i-e/stalker/prop/prop_mebel",
    "models/z-o-m-b-i-e/stalker/prop/prop_umivalnik_01",
    "models/z-o-m-b-i-e/stalker/prop/prop_unitaz_old",
@@ -47,7 +46,6 @@
    "models/z-o-m-b-i-e/stalker/wood/wood_plank6",
    "models/z-o-m-b-i-e/stalker/wood/wood_stolb",
    "models/z-o-m-b-i-e/stalker/wood/wood_table_01",
-   "nature/water_canals03_beneath",
    "z-o-m-b-i-e/stalker/briks/briks_br2",
    "z-o-m-b-i-e/stalker/briks/briks_dirt_01",
    "z-o-m-b-i-e/stalker/crete/crete_beton_4",
@@ -172,8 +170,8 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 38,
-  "fits": 36,
+  "rescaled": 48,
+  "fits": 41,
   "boxed": 8,
   "fitted_in": 2,
   "unmeasured": 1

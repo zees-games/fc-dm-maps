@@ -5,14 +5,14 @@
  "sha256": "d32c6e733d782027bfadb9a461d3eb8f56710389e2ad8eb87ea01b80e9837d72",
  "textures": {
   "looked_up": 51,
-  "drawn": 54,
+  "drawn": 52,
   "by_tier": {
    "addon": 8,
    "default": 40,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 50,
+   "addon": 48,
    "default": 4
   },
   "nearest_photo": [
@@ -46,11 +46,9 @@
    "nature/rockground009",
    "nature/rockwall012",
    "nature/rockwall013",
-   "nature/water_coast01_beneath",
    "props/metaldoor01_192",
    "swamp/nature/blenddirtswampgrass001",
    "swamp/nature/blenddirtswampgrass001_wvt_patch",
-   "swamp/water/water_murky_beneath.vmt",
    "test/color003",
    "tile/floor_tile_001a",
    "tools/toolsinvisibledisplacement"
@@ -115,9 +113,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 2,
-   "implemented": 34,
+   "implemented": 36,
    "unknown": 7
   }
  },
@@ -224,7 +222,11 @@
   "gameplay_lost": 21
  },
  "prop_fit": {
-  "unmeasured": 501,
-  "fits": 2
+  "rescaled": 391,
+  "fits": 114,
+  "unmeasured": 131,
+  "boxed": 106,
+  "fitted_in": 9,
+  "rescaled_upright": 3
  }
 }

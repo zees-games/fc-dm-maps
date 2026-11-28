@@ -5,13 +5,13 @@
  "sha256": "90d7cf161fc0ef7c51bae133b1e847e0577dda3b49d3c5e55383573c6cd0e983",
  "textures": {
   "looked_up": 53,
-  "drawn": 55,
+  "drawn": 54,
   "by_tier": {
    "addon": 19,
    "default": 34
   },
   "free_by_tier": {
-   "addon": 53,
+   "addon": 52,
    "default": 2
   },
   "nearest_photo": [
@@ -40,7 +40,6 @@
    "nature/dirtground005",
    "nature/grass_03",
    "nature/rockwall001",
-   "nature/water_coast01_beneath",
    "props/hazardstrip001a",
    "props/woodcrate005a",
    "tile/floor_tile_002a",
@@ -103,9 +102,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 4,
    "ignored": 2,
-   "implemented": 19,
+   "implemented": 20,
    "unknown": 4
   }
  },
@@ -169,8 +168,10 @@
   "gameplay_lost": 16
  },
  "prop_fit": {
-  "unmeasured": 146,
-  "rescaled": 4,
-  "fits": 6
+  "rescaled": 135,
+  "fits": 33,
+  "boxed": 29,
+  "fitted_in": 5,
+  "unmeasured": 14
  }
 }

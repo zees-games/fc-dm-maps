@@ -5,14 +5,14 @@
  "sha256": "ea422ac5847316d92f55dc991e6167a42fc804b4b0ce3d4a2da16bcbbd0a9b03",
  "textures": {
   "looked_up": 58,
-  "drawn": 63,
+  "drawn": 61,
   "by_tier": {
    "addon": 8,
    "default": 47,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 59,
+   "addon": 58,
    "default": 3
   },
   "nearest_photo": [
@@ -67,9 +67,9 @@
  "models": {
   "looked_up": 80,
   "by_tier": {
-   "category": 7,
+   "category": 8,
    "default": 47,
-   "fallback": 10,
+   "fallback": 9,
    "skybox": 16
   }
  },
@@ -121,9 +121,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 8,
+   "approximated": 3,
    "ignored": 3,
-   "implemented": 31,
+   "implemented": 36,
    "unknown": 8
   }
  },
@@ -133,11 +133,8 @@
    "TEST/COLOR_BLUE",
    "TEST/COLOR_RED"
   ],
-  "textures_flat": [
-   "vgui/black"
-  ],
+  "textures_flat": [],
   "models_unmapped": [
-   "buildables/teleporter_light.mdl",
    "props_2fort/bullskull001.mdl",
    "props_2fort/chimney001.mdl",
    "props_2fort/frog.mdl",
@@ -197,8 +194,8 @@
  },
  "counts": {
   "textures_unmapped": 3,
-  "textures_flat": 1,
-  "models_unmapped": 10,
+  "textures_flat": 0,
+  "models_unmapped": 9,
   "sounds_unmapped": 0,
   "classes_unmapped": 8,
   "keys_unmapped": 3,
@@ -208,9 +205,11 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "unmeasured": 215,
-  "rescaled": 11,
-  "rescaled_upright": 5,
-  "fits": 31
+  "rescaled": 189,
+  "boxed": 25,
+  "rescaled_upright": 6,
+  "fits": 115,
+  "unmeasured": 28,
+  "fitted_in": 23
  }
 }

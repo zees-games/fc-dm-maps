@@ -137,13 +137,13 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
+   "name": "ceiling_light",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 10
+   "uses": 6
   },
   {
    "kind": "model",
@@ -164,6 +164,16 @@
    "source": "TMC generated model",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_metal_cabinet_low_poly_105372",
+   "author": "Berk Gedik",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
   }
  ]
 }

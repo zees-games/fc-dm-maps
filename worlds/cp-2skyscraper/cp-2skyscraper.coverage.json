@@ -5,14 +5,14 @@
  "sha256": "40295413191da32e273847ab3ebbebaf791dce03ed05bd0f6c9fce517dec5852",
  "textures": {
   "looked_up": 89,
-  "drawn": 89,
+  "drawn": 88,
   "by_tier": {
    "addon": 6,
    "default": 61,
    "fallback": 22
   },
   "free_by_tier": {
-   "addon": 86,
+   "addon": 85,
    "default": 3
   },
   "nearest_photo": [
@@ -87,7 +87,6 @@
    "tile/floor_tile_001a",
    "tile/floor_tileblue01",
    "tile/tile_ceiling_001a",
-   "water/water_2fort_beneath.vmt",
    "wood/grain_elevator_facade_01",
    "wood/grain_elevator_facade_03",
    "wood/grain_elevator_silo_07",
@@ -148,9 +147,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 7,
+   "approximated": 5,
    "ignored": 2,
-   "implemented": 20,
+   "implemented": 22,
    "unknown": 5
   }
  },
@@ -242,6 +241,10 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "unmeasured": 458
+  "rescaled": 302,
+  "unmeasured": 130,
+  "boxed": 150,
+  "fits": 69,
+  "fitted_in": 5
  }
 }
