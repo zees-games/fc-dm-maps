@@ -5,13 +5,13 @@
  "sha256": "22182789a1e92fdebd20dc0a7367a06e096548eb84053daa2892f6e36c3a79f9",
  "textures": {
   "looked_up": 107,
-  "drawn": 98,
+  "drawn": 106,
   "by_tier": {
-   "addon": 5,
-   "default": 102
+   "addon": 17,
+   "default": 90
   },
   "free_by_tier": {
-   "addon": 88,
+   "addon": 96,
    "default": 10
   },
   "nearest_photo": [
@@ -125,6 +125,23 @@
   "total": 199,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "volume_follows": 44,
+   "volume_parented": 6
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "volume_follows": "handled",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 4,
+   "implemented": 46
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -144,51 +161,7 @@
    "volume_parented:trigger_hurt#436 -> vuvu3",
    "volume_parented:trigger_hurt#437 -> vuvu4",
    "volume_parented:trigger_hurt#438 -> vuvu5",
-   "volume_parented:trigger_hurt#439 -> vuvu6",
-   "volume_parented:trigger_hurt#482 -> laevatein",
-   "volume_parented:trigger_hurt#945 -> rotstaticY",
-   "volume_parented:trigger_hurt#946 -> rotstaticY",
-   "volume_parented:trigger_hurt#947 -> rotstaticY",
-   "volume_parented:trigger_hurt#948 -> rotstaticY",
-   "volume_parented:trigger_hurt#949 -> rotstaticY",
-   "volume_parented:trigger_hurt#950 -> rotstaticY",
-   "volume_parented:trigger_hurt#951 -> rotstaticY",
-   "volume_parented:trigger_hurt#952 -> rotstaticY",
-   "volume_parented:trigger_hurt#953 -> rotstaticY",
-   "volume_parented:trigger_hurt#954 -> rotstaticY",
-   "volume_parented:trigger_hurt#955 -> rotstaticY",
-   "volume_parented:trigger_hurt#956 -> rotstaticY",
-   "volume_parented:trigger_hurt#957 -> rotstaticY",
-   "volume_parented:trigger_hurt#958 -> rotstaticY",
-   "volume_parented:trigger_hurt#959 -> rotstaticY",
-   "volume_parented:trigger_hurt#960 -> rotstaticY",
-   "volume_parented:trigger_hurt#961 -> rotstaticY",
-   "volume_parented:trigger_hurt#962 -> rotstaticY",
-   "volume_parented:trigger_hurt#963 -> rotstaticY",
-   "volume_parented:trigger_hurt#964 -> rotstaticY",
-   "volume_parented:trigger_hurt#965 -> rotstaticY",
-   "volume_parented:trigger_hurt#966 -> rotstaticY",
-   "volume_parented:trigger_hurt#967 -> rotstaticY",
-   "volume_parented:trigger_hurt#968 -> rotstaticX",
-   "volume_parented:trigger_hurt#969 -> rotstaticX",
-   "volume_parented:trigger_hurt#970 -> rotstaticX",
-   "volume_parented:trigger_hurt#971 -> rotstaticX",
-   "volume_parented:trigger_hurt#972 -> rotstaticX",
-   "volume_parented:trigger_hurt#973 -> rotstaticX",
-   "volume_parented:trigger_hurt#974 -> rotstaticX",
-   "volume_parented:trigger_hurt#975 -> rotstaticX",
-   "volume_parented:trigger_hurt#976 -> rotstaticX",
-   "volume_parented:trigger_hurt#977 -> rotstaticX",
-   "volume_parented:trigger_hurt#978 -> rotstaticX",
-   "volume_parented:trigger_hurt#979 -> rotstaticX",
-   "volume_parented:trigger_hurt#980 -> rotstaticX",
-   "volume_parented:trigger_hurt#981 -> rotstaticX",
-   "volume_parented:trigger_hurt#982 -> rotstaticX",
-   "volume_parented:trigger_hurt#983 -> rotstaticX",
-   "volume_parented:trigger_hurt#984 -> rotstaticX",
-   "volume_parented:trigger_hurt#985 -> rotstaticX",
-   "volume_parented:trigger_hurt#986 -> rotstaticX",
-   "volume_parented:trigger_hurt#987 -> rotstaticX"
+   "volume_parented:trigger_hurt#439 -> vuvu6"
   ]
  },
  "counts": {
@@ -201,21 +174,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 53
+  "gameplay_lost": 9
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "volume_parented": 50
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 8,
-   "ignored": 4,
-   "implemented": 41
-  }
+ "prop_fit": {
+  "rescaled": 136,
+  "fits": 602,
+  "rescaled_upright": 42,
+  "fitted_in": 2,
+  "unmeasured": 326
  }
 }
