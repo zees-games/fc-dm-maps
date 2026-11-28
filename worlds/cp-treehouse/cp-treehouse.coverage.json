@@ -1,0 +1,198 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-treehouse",
+ "sha256": "a941f6a6ac70c4cb7d7fa1ab400e47523a4fc9095108f2bb44b18a73fc47c7f4",
+ "textures": {
+  "looked_up": 18,
+  "drawn": 22,
+  "by_tier": {
+   "addon": 4,
+   "default": 14
+  },
+  "free_by_tier": {
+   "addon": 21,
+   "default": 1
+  },
+  "nearest_photo": [
+   "concrete/computerwall007",
+   "concrete/concretefloor007b",
+   "metal/ibeam001b",
+   "models/props_swamp/railing",
+   "railing",
+   "tile/floor_tile_003a",
+   "wood/wall007b",
+   "wood/wood_bridge001",
+   "woodtextures/bark_v3",
+   "woodtextures/blendtreebarktoleaf002",
+   "woodtextures/decking",
+   "woodtextures/decking_v2",
+   "woodtextures/glulam",
+   "woodtextures/handrails",
+   "woodtextures/posts"
+  ]
+ },
+ "models": {
+  "looked_up": 124,
+  "by_tier": {
+   "category": 23,
+   "default": 67,
+   "fallback": 29,
+   "skybox": 5
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 40,
+  "entities": 2199,
+  "by_tier": {
+   "default": 35,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "game_round_win": [
+    "force_map_reset",
+    "switch_teams"
+   ],
+   "team_control_point": [
+    "team_overlay_2",
+    "team_overlay_3"
+   ]
+  }
+ },
+ "links": {
+  "total": 41,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 3,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 6,
+   "volume_parented": 2,
+   "volume_unrecorded": 6
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_parented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 3,
+   "implemented": 28,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/chimney007.mdl",
+   "props_2fort/chimney008.mdl",
+   "props_2fort/cow001_reference.mdl",
+   "props_2fort/hose001.mdl",
+   "props_2fort/pick001.mdl",
+   "props_2fort/waterpump001.mdl",
+   "props_farm/rafter_caps001b.mdl",
+   "props_gameplay/sewer_entrance01.mdl",
+   "props_gameplay/sewer_entrance02.mdl",
+   "props_gameplay/weight_scale.mdl",
+   "props_granary/conveyer_belt2.mdl",
+   "props_granary/conveyer_belt3.mdl",
+   "props_granary/grain_machinery_set1.mdl",
+   "props_granary/grain_machinery_set2.mdl",
+   "props_granary/grain_machinery_set3.mdl",
+   "props_granary/grain_sack.mdl",
+   "props_hydro/water_machinery3.mdl",
+   "props_hydro/water_machinery4.mdl",
+   "props_mining/crane001.mdl",
+   "props_nucleus/mp_energy.mdl",
+   "props_nucleus/mp_larm.mdl",
+   "props_nucleus/mp_rarm.mdl",
+   "props_nucleus/mp_reactor.mdl",
+   "props_spytech/siren001.mdl",
+   "props_spytech/time_card_machine.mdl",
+   "props_trainyard/crane_platform001.mdl",
+   "props_well/brewing_vat.mdl",
+   "props_well/distillery_still.mdl",
+   "props_well/overhead_crane.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_round_win",
+   "team_round_timer",
+   "tf_gamerules"
+  ],
+  "keys_unmapped": [
+   "game_round_win.force_map_reset",
+   "game_round_win.switch_teams",
+   "team_control_point.team_overlay_2",
+   "team_control_point.team_overlay_3"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime",
+   "tf_gamerules.SetBlueTeamGoalString",
+   "tf_gamerules.SetBlueTeamRole",
+   "tf_gamerules.SetRedTeamGoalString",
+   "tf_gamerules.SetRedTeamRole"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unknown:tf_gamerules",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetBlueTeamRole",
+   "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetRedTeamRole",
+   "volume_parented:trigger_hurt#585 -> Big_tree_1",
+   "volume_parented:trigger_hurt#586 -> Big_tree_2",
+   "volume_unrecorded:func_regenerate#179 ",
+   "volume_unrecorded:func_regenerate#181 ",
+   "volume_unrecorded:func_regenerate#183 ",
+   "volume_unrecorded:func_regenerate#67 ",
+   "volume_unrecorded:func_regenerate#69 ",
+   "volume_unrecorded:func_regenerate#71 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 29,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 5,
+  "keys_unmapped": 4,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 6,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 23
+ },
+ "prop_fit": {
+  "unmeasured": 647,
+  "fits": 800,
+  "rescaled": 144
+ }
+}

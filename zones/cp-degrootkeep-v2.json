@@ -1,0 +1,40 @@
+{
+ "id": "cp-degrootkeep-v2",
+ "author": "JBEZORG (GameBanana 69446)",
+ "attribution": {
+  "author": "JBEZORG",
+  "source": "https://gamebanana.com/mods/69446",
+  "archive": "cp_degrootkeep_v2.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    -64.0005,
+    1160.0,
+    -55.0
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    1088.0,
+    1984.0,
+    -55.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

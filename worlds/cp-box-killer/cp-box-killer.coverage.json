@@ -1,0 +1,120 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-box-killer",
+ "sha256": "b427a9a3ff35daa2fda7967eb16c710cabb548c94dd4640d06eb0595771db04d",
+ "textures": {
+  "looked_up": 17,
+  "drawn": 16,
+  "by_tier": {
+   "addon": 7,
+   "default": 10
+  },
+  "free_by_tier": {
+   "addon": 16
+  },
+  "nearest_photo": [
+   "brick/brickwall002c",
+   "brick/brickwall004",
+   "brick/brickwall004d",
+   "concrete/computerwall005",
+   "concrete/concretefloor003",
+   "metal/metaldoor001",
+   "metal/wall027",
+   "nature/ground_01",
+   "props/hazardstrip001a"
+  ]
+ },
+ "models": {
+  "looked_up": 6,
+  "by_tier": {
+   "category": 2,
+   "default": 3,
+   "fallback": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 22,
+  "entities": 105,
+  "by_tier": {
+   "default": 22
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 16,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 4,
+   "filter_class_unsupported": 1,
+   "target_dangling": 3,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 1,
+   "implemented": 16
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/chimney005.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->ventz"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "volume_unrecorded:func_regenerate#17 ",
+   "volume_unrecorded:func_regenerate#19 ",
+   "volume_unrecorded:func_regenerate#21 ",
+   "volume_unrecorded:func_regenerate#23 "
+  ],
+  "links_dangling": [
+   "team_control_point_master.OnWonByTeam1->counter_red_win",
+   "team_control_point_master.OnWonByTeam2->counter_blu_win"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 1,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 9,
+  "links_dangling": 2
+ },
+ "prop_fit": {
+  "unmeasured": 33
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "cp-train",
+ "author": "UndeadSpectre (GameBanana 69230)",
+ "attribution": {
+  "author": "UndeadSpectre",
+  "source": "https://gamebanana.com/mods/69230",
+  "archive": "cp_2train.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    -5228.0,
+    -8.0,
+    56.0
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    4916.0,
+    -288.0,
+    56.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

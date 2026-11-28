@@ -1,0 +1,200 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-degrootkeep-v2",
+ "sha256": "156ab2eeac2741d8dc0fb56f7e8f9f4c89866e72d6c36ded32bc0336b177d198",
+ "textures": {
+  "looked_up": 32,
+  "drawn": 36,
+  "by_tier": {
+   "addon": 6,
+   "default": 24,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 33,
+   "default": 2
+  },
+  "nearest_photo": [
+   "brick/brickwall002b",
+   "brick/brickwall002c",
+   "concrete/concretefloor003",
+   "medieval/cobblestone001_trim",
+   "medieval/stonetrim001a",
+   "medieval/stonewall001a",
+   "medieval/wood_shingles02",
+   "medieval/woodbeamwall001a",
+   "medieval/woodbeamwall001b",
+   "medieval/woodbeamwall002a",
+   "medieval/woodbeamwall002b",
+   "medieval/woodtrim001",
+   "metal/metaltrack001",
+   "nature/blendgroundtocobble001",
+   "nature/blendgroundtocobble001_wvt_patch",
+   "nature/blendgroundtograss008",
+   "nature/blendgroundtograss008_nodetail",
+   "nature/blendrockgroundwallforest",
+   "nature/blendrockgroundwallforest003",
+   "wood/wood_beam03",
+   "wood/wood_bridge001",
+   "wood/wood_wall001"
+  ]
+ },
+ "models": {
+  "looked_up": 95,
+  "by_tier": {
+   "category": 38,
+   "default": 39,
+   "fallback": 15,
+   "skybox": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 4,
+  "by_tier": {
+   "default": 3,
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 36,
+  "entities": 717,
+  "by_tier": {
+   "default": 31,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "item_healthkit_medium": [
+    "powerup_model"
+   ],
+   "team_control_point": [
+    "team_overlay_0",
+    "team_overlay_2",
+    "team_overlay_3"
+   ]
+  }
+ },
+ "links": {
+  "total": 33,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 6,
+   "input_unimplemented": 6,
+   "volume_follows": 1,
+   "volume_unrecorded": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_follows": "handled",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 8,
+   "ignored": 2,
+   "implemented": 20,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CUSTOMDEV/DEV_MEASUREWALL01RED",
+   "OVERLAYS/BLACK_GRADIENT"
+  ],
+  "textures_flat": [
+   "overlays/black_gradient"
+  ],
+  "models_unmapped": [
+   "props_2fort/bullskull001.mdl",
+   "props_forest/waterfall001.mdl",
+   "props_forest/wood_patch2_small.mdl",
+   "props_medieval/blacksmith_tongs.mdl",
+   "props_medieval/brazier.mdl",
+   "props_medieval/capflag/bannerflag.mdl",
+   "props_medieval/capflag/capflag.mdl",
+   "props_medieval/fort_wall_short.mdl",
+   "props_medieval/medieval_resupply.mdl",
+   "props_medieval/minerette/minerette.mdl",
+   "props_medieval/pendant_flag/pendant_flag.mdl",
+   "props_medieval/portcullis.mdl",
+   "props_medieval/portcullis_small.mdl",
+   "props_medieval/target/target.mdl",
+   "props_medieval/training_dummy.mdl"
+  ],
+  "sounds_unmapped": [
+   "medieval.brazier"
+  ],
+  "classes_unmapped": [
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "team_round_timer",
+   "tf_gamerules",
+   "tf_logic_cp_timer"
+  ],
+  "keys_unmapped": [
+   "item_healthkit_medium.powerup_model",
+   "team_control_point.team_overlay_0",
+   "team_control_point.team_overlay_2",
+   "team_control_point.team_overlay_3"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "team_control_point.SetOwner",
+   "team_control_point_master.SetWinner",
+   "tf_gamerules.SetBlueTeamGoalString",
+   "tf_gamerules.SetBlueTeamRespawnWaveTime",
+   "tf_gamerules.SetRedTeamGoalString",
+   "tf_gamerules.SetRedTeamRespawnWaveTime"
+  ],
+  "surfaces_opaque": [
+   "overlays/black_gradient"
+  ],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:team_round_timer",
+   "class_unknown:tf_gamerules",
+   "class_unknown:tf_logic_cp_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "class_unsupported:trigger_ignite_arrows (ignored)",
+   "input_unimplemented:team_control_point.SetOwner",
+   "input_unimplemented:team_control_point_master.SetWinner",
+   "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
+   "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetRedTeamRespawnWaveTime",
+   "volume_unrecorded:func_regenerate#34 ",
+   "volume_unrecorded:func_regenerate#45 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 1,
+  "models_unmapped": 15,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 5,
+  "keys_unmapped": 4,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 6,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 19
+ },
+ "prop_fit": {
+  "unmeasured": 152,
+  "rescaled": 85,
+  "fits": 105,
+  "fitted_in": 10,
+  "rescaled_upright": 15
+ }
+}

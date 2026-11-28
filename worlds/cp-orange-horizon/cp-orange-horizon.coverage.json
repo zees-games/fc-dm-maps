@@ -1,0 +1,230 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-orange-horizon",
+ "sha256": "d32c6e733d782027bfadb9a461d3eb8f56710389e2ad8eb87ea01b80e9837d72",
+ "textures": {
+  "looked_up": 51,
+  "drawn": 54,
+  "by_tier": {
+   "addon": 8,
+   "default": 40,
+   "fallback": 3
+  },
+  "free_by_tier": {
+   "addon": 50,
+   "default": 4
+  },
+  "nearest_photo": [
+   "coalmines/rockwall012",
+   "concrete/computerwall003a",
+   "concrete/computerwall003c",
+   "concrete/computerwall004",
+   "concrete/computerwall005",
+   "concrete/computerwall005a",
+   "concrete/computerwall005c",
+   "concrete/computerwall007",
+   "concrete/computerwall009",
+   "concrete/computerwall010",
+   "concrete/computerwall_blue_stained",
+   "concrete/computerwall_red_stained",
+   "concrete/concrete_track001",
+   "concrete/concretefloor007",
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red",
+   "egypt/sand_floor_blend_03",
+   "egypt/sand_floor_blend_03_wvt_patch",
+   "egypt/sand_grass_blend_01",
+   "metal/floorplate01",
+   "metal/ibeam001b",
+   "metal/ibeam003b",
+   "metal/officedoor001",
+   "metal/officedoor002",
+   "metal/steeldoor001",
+   "nature/blendrockgroundwallforest",
+   "nature/blendrockgroundwallforest002",
+   "nature/rockground009",
+   "nature/rockwall012",
+   "nature/rockwall013",
+   "nature/water_coast01_beneath",
+   "props/metaldoor01_192",
+   "swamp/nature/blenddirtswampgrass001",
+   "swamp/nature/blenddirtswampgrass001_wvt_patch",
+   "swamp/water/water_murky_beneath.vmt",
+   "test/color003",
+   "tile/floor_tile_001a",
+   "tools/toolsinvisibledisplacement"
+  ]
+ },
+ "models": {
+  "looked_up": 136,
+  "by_tier": {
+   "category": 27,
+   "default": 88,
+   "fallback": 9,
+   "skybox": 12
+  }
+ },
+ "sounds": {
+  "looked_up": 1,
+  "by_tier": {
+   "default": 1
+  }
+ },
+ "classes": {
+  "distinct": 49,
+  "entities": 1299,
+  "by_tier": {
+   "default": 42,
+   "fallback": 7
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ],
+   "game_round_win": [
+    "force_map_reset"
+   ],
+   "obj_sentrygun": [
+    "defaultupgrade"
+   ]
+  }
+ },
+ "links": {
+  "total": 72,
+  "unresolved": 25
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 4,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 3,
+   "target_dangling": 45,
+   "volume_unrecorded": 8
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 2,
+   "implemented": 34,
+   "unknown": 7
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
+   "CUSTOMDEV/DEV_MEASUREGENERIC01RED",
+   "TEST/COLOR003"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/bullskull001.mdl",
+   "props_2fort/lunchbag.mdl",
+   "props_2fort/thermos.mdl",
+   "props_farm/sewer_cap001a.mdl",
+   "props_farm/welding_machine01.mdl",
+   "props_spytech/fire_bell01.mdl",
+   "props_spytech/outlet.mdl",
+   "props_spytech/safe.mdl",
+   "props_spytech/siren001.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_end",
+   "game_round_win",
+   "obj_sentrygun",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum",
+   "game_round_win.force_map_reset",
+   "obj_sentrygun.defaultupgrade"
+  ],
+  "links_unresolved": [
+   "logic_case.OnCase01->blue_vista1_heavy1_case",
+   "logic_case.OnCase01->blue_vista1_pyro1_case",
+   "logic_case.OnCase01->blue_vista1_sniper1_case",
+   "logic_case.OnCase01->blue_vista1_soldier1_case",
+   "logic_case.OnCase01->blue_vista1_spy1_case",
+   "logic_case.OnCase02->blue_vista1_heavy1_case",
+   "logic_case.OnCase02->blue_vista1_pyro1_case",
+   "logic_case.OnCase02->blue_vista1_sniper1_case",
+   "logic_case.OnCase02->blue_vista1_soldier1_case",
+   "logic_case.OnCase02->blue_vista1_spy1_case",
+   "logic_case.OnCase03->blue_vista1_heavy1_case",
+   "logic_case.OnCase03->blue_vista1_pyro1_case",
+   "logic_case.OnCase03->blue_vista1_sniper1_case",
+   "logic_case.OnCase03->blue_vista1_soldier1_case",
+   "logic_case.OnCase03->blue_vista1_spy1_case",
+   "logic_case.OnCase04->blue_vista1_heavy1_case",
+   "logic_case.OnCase04->blue_vista1_pyro1_case",
+   "logic_case.OnCase04->blue_vista1_sniper1_case",
+   "logic_case.OnCase04->blue_vista1_soldier1_case",
+   "logic_case.OnCase04->blue_vista1_spy1_case",
+   "logic_relay.OnTrigger->blue_vista1_heavy1",
+   "logic_relay.OnTrigger->blue_vista1_pyro1",
+   "logic_relay.OnTrigger->blue_vista1_sniper1",
+   "logic_relay.OnTrigger->blue_vista1_soldier1",
+   "logic_relay.OnTrigger->blue_vista1_spy1"
+  ],
+  "inputs_unimplemented": [
+   "game_end.EndGame",
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_end",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_end.EndGame",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "volume_unrecorded:func_regenerate#188 ",
+   "volume_unrecorded:func_regenerate#189 ",
+   "volume_unrecorded:func_regenerate#192 ",
+   "volume_unrecorded:func_regenerate#194 ",
+   "volume_unrecorded:func_regenerate#204 ",
+   "volume_unrecorded:func_regenerate#209 ",
+   "volume_unrecorded:func_regenerate#216 ",
+   "volume_unrecorded:func_regenerate#218 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 3,
+  "textures_flat": 0,
+  "models_unmapped": 9,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 7,
+  "keys_unmapped": 3,
+  "links_unresolved": 25,
+  "inputs_unimplemented": 3,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 21
+ },
+ "prop_fit": {
+  "unmeasured": 501,
+  "fits": 2
+ }
+}

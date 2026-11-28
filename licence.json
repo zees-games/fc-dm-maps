@@ -295,5 +295,335 @@
     "author": "Noggin",
     "source_url": "https://gamebanana.com/mods/70907",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-z7"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_z7",
+    "author": "xDarkBirdx",
+    "source_url": "https://gamebanana.com/mods/69907",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-final"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_final",
+    "author": "temion",
+    "source_url": "https://gamebanana.com/mods/69835",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-vertical"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_vertical",
+    "author": "Ztride",
+    "source_url": "https://gamebanana.com/mods/69879",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-glacier-rc6"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_glacier_rc6",
+    "author": "Acegikmo",
+    "source_url": "https://gamebanana.com/mods/69577",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-redfort-b3"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_redfort_b3",
+    "author": "mrmof",
+    "source_url": "https://gamebanana.com/mods/69979",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-wolf"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_wolf",
+    "author": "ts2do",
+    "source_url": "https://gamebanana.com/mods/70223",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-warpath2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_warpath2",
+    "author": "sacrifist",
+    "source_url": "https://gamebanana.com/mods/70200",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-process"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_process",
+    "author": "Deadman",
+    "source_url": "https://gamebanana.com/mods/69953",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-science2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_science2",
+    "author": "Shmitz",
+    "source_url": "https://gamebanana.com/mods/70027",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-toystore"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "toystore",
+    "author": "Kev_Boy",
+    "source_url": "https://gamebanana.com/mods/70353",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-balloon-race"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "balloon_race_v2b",
+    "author": "Chuckstar",
+    "source_url": "https://gamebanana.com/mods/69142",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-2skyscraper"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_2skyscraper",
+    "author": "Termaximus",
+    "source_url": "https://gamebanana.com/mods/69226",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-shock"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp shock",
+    "author": "Snipergen",
+    "source_url": "https://gamebanana.com/mods/69195",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-train"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_2train",
+    "author": "UndeadSpectre",
+    "source_url": "https://gamebanana.com/mods/69230",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-beach-invasion"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_beach_invasion",
+    "author": "Boneyard",
+    "source_url": "https://gamebanana.com/mods/69294",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-artpass-ym"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "artpass_ym",
+    "author": "Youme",
+    "source_url": "https://gamebanana.com/mods/69135",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-box-killer"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_box_killer_v1",
+    "author": "ts2do",
+    "source_url": "https://gamebanana.com/mods/69325",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-station"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_station",
+    "author": "Youme",
+    "source_url": "https://gamebanana.com/mods/70085",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-overflow-v4"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_overflow_b4",
+    "author": "Predulus",
+    "source_url": "https://gamebanana.com/mods/69921",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-gallery-b1"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_gallery_b1",
+    "author": "Brainsample",
+    "source_url": "https://gamebanana.com/mods/69570",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-degrootkeep-v2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_degrootkeep_v2",
+    "author": "JBEZORG",
+    "source_url": "https://gamebanana.com/mods/69446",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-towerbridge"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_towerbridge",
+    "author": "dertend2000",
+    "source_url": "https://gamebanana.com/mods/70130",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-corporation-b3"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_corporation_b3",
+    "author": "TheHawk",
+    "source_url": "https://gamebanana.com/mods/69410",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-gold-rush"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Gold Rush (CP)",
+    "author": "Tehk",
+    "source_url": "https://gamebanana.com/mods/70272",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-whitebase-v1"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_whitebase_v1",
+    "author": "dertend2000",
+    "source_url": "https://gamebanana.com/mods/70213",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-treehouse"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_treehouse",
+    "author": "Gonfin",
+    "source_url": "https://gamebanana.com/mods/70154",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-lost"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_lost",
+    "author": "delrio",
+    "source_url": "https://gamebanana.com/mods/69720",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-superfort-tbr"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_superfort_tbr",
+    "author": "OranjeHazelnoot",
+    "source_url": "https://gamebanana.com/mods/69864",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-frantic-factory"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_frantic_factory",
+    "author": "DevBat",
+    "source_url": "https://gamebanana.com/mods/69556",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-horizon"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_horizon",
+    "author": "Ztride",
+    "source_url": "https://gamebanana.com/mods/69843",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]

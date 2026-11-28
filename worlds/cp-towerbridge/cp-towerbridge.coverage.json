@@ -1,0 +1,174 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-towerbridge",
+ "sha256": "33b480b69337b8c15aa483641d58d6a7035586af774333fb819584a858fa2263",
+ "textures": {
+  "looked_up": 46,
+  "drawn": 46,
+  "by_tier": {
+   "addon": 10,
+   "default": 28,
+   "fallback": 8
+  },
+  "free_by_tier": {
+   "addon": 43,
+   "default": 3
+  },
+  "nearest_photo": [
+   "building_template/building_template021e",
+   "concrete/computerwall003a",
+   "concrete/computerwall003c",
+   "concrete/computerwall004",
+   "concrete/concretefloor003",
+   "concrete/concretefloor007",
+   "concrete/concretefloor007b",
+   "concrete/concretefloor008",
+   "concrete/concretewall003",
+   "concrete/concretewall011",
+   "concrete/concretewall011a",
+   "concrete/concretewall013b",
+   "metal/chicken_wire001",
+   "metal/floorplate01",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/ibeam003b",
+   "metal/imetal001b",
+   "metal/imetal005",
+   "metal/metalchrome002",
+   "metal/metalshutters001a",
+   "metal/wall025",
+   "props/computer_panel_001b",
+   "props/computer_panel_004b",
+   "signs/hazard_yellow001",
+   "skybox/cloud001c",
+   "skybox/cloud001d",
+   "tb/tb1",
+   "tb/tb3",
+   "tb/tb4",
+   "tb/tb5",
+   "tile/floor_tile_001a"
+  ]
+ },
+ "models": {
+  "looked_up": 27,
+  "by_tier": {
+   "category": 2,
+   "default": 19,
+   "fallback": 4,
+   "skybox": 2
+  }
+ },
+ "sounds": {
+  "looked_up": 3,
+  "by_tier": {
+   "default": 1,
+   "fallback": 2
+  }
+ },
+ "classes": {
+  "distinct": 32,
+  "entities": 250,
+  "by_tier": {
+   "default": 29,
+   "fallback": 3
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 64,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 3,
+   "class_unsupported": 3,
+   "input_unimplemented": 1,
+   "target_dangling": 2,
+   "volume_follows": 8
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source",
+   "volume_follows": "handled"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 3,
+   "implemented": 20,
+   "unknown": 3
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "PROPS/COMPUTER_PANEL_001B",
+   "PROPS/COMPUTER_PANEL_004B",
+   "SIGNS/HAZARD_YELLOW001",
+   "TB/TB1",
+   "TB/TB2",
+   "TB/TB3",
+   "TB/TB4",
+   "TB/TB5"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_hydro/metal_barrier01.mdl",
+   "props_hydro/metal_barrier02.mdl",
+   "props_mining/minehead.mdl",
+   "props_trainyard/crane_platform001.mdl"
+  ],
+  "sounds_unmapped": [
+   "building_sentrygun.alert",
+   "captureflag.teamcaptured"
+  ],
+  "classes_unmapped": [
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [
+   "team_round_timer.OnRoundStart->tf_gamerules"
+  ],
+  "inputs_unimplemented": [
+   "path_track.EnablePath"
+  ],
+  "surfaces_opaque": [
+   "tb/tb1",
+   "tb/tb2",
+   "tb/tb3",
+   "tb/tb4",
+   "tb/tb5"
+  ],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:path_track (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "input_unimplemented:path_track.EnablePath"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 8,
+  "textures_flat": 0,
+  "models_unmapped": 4,
+  "sounds_unmapped": 2,
+  "classes_unmapped": 3,
+  "keys_unmapped": 0,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 5,
+  "gameplay_lost": 7
+ },
+ "prop_fit": {
+  "unmeasured": 85,
+  "fits": 2
+ }
+}

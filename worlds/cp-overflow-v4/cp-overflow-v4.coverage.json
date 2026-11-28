@@ -1,0 +1,280 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-overflow-v4",
+ "sha256": "e1563a4f607327cb9e5dd7180d214237b2512e2265ae367202ce1f14f63679ee",
+ "textures": {
+  "looked_up": 87,
+  "drawn": 91,
+  "by_tier": {
+   "addon": 13,
+   "default": 60,
+   "fallback": 14
+  },
+  "free_by_tier": {
+   "addon": 85,
+   "default": 6
+  },
+  "nearest_photo": [
+   "concrete/computerwall001",
+   "concrete/computerwall002",
+   "concrete/computerwall003a",
+   "concrete/computerwall003e",
+   "concrete/computerwall004",
+   "concrete/computerwall005",
+   "concrete/computerwall007",
+   "concrete/computerwall011",
+   "concrete/concretefloor003",
+   "concrete/concretefloor007",
+   "concrete/concretewall001b",
+   "concrete/concretewall001c",
+   "concrete/concretewall001d",
+   "concrete/concretewall011",
+   "concrete/concretewall011a",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "concrete/prodwlla",
+   "concrete/wall025",
+   "cp_floodway_b1/bsod",
+   "cp_floodway_b1/camera1",
+   "cp_floodway_b1/camera3",
+   "cp_floodway_b1/camera4",
+   "cp_floodway_b1/tvimages",
+   "cp_overflow/overflow_credits2048",
+   "cp_overflow/overflow_sealcredits1",
+   "de_prodigy/prodmapd",
+   "dev/valuesand80",
+   "metal/ibeam001",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/imetal001",
+   "metal/imetal002",
+   "metal/imetal004",
+   "metal/imetal005",
+   "metal/metaldoor001",
+   "metal/metaltrim01",
+   "metal/officedoor002",
+   "metal/standin_pole",
+   "metal/wall011d",
+   "metal/wall026",
+   "models/props_lab/cornerunit_cloud",
+   "models/props_skybox/metaldoor001",
+   "nature/blendgrassground001",
+   "nature/blendgrassground002",
+   "nature/blendgrassground002_wvt_patch",
+   "nature/blendground_canyon_wvt_patch",
+   "nature/blendgroundtogravel001",
+   "nature/blendgroundtogravel001_wvt_patch",
+   "nature/blendrockground005",
+   "nature/cliff_terrain03",
+   "nature/dirtground001",
+   "nature/dirtground003",
+   "nature/gravelground001",
+   "nature/rockwall001",
+   "nature/rockwall005",
+   "props/metaldoor01_96_noentry",
+   "shadertest/translucentspecularsphericalenvmapwithmaskedbase",
+   "signs/hazard_yellow001",
+   "signs/world_map001a",
+   "skybox/card001",
+   "skybox/foliage_card01",
+   "tools/toolsblack",
+   "water/water_well_beneath.vmt",
+   "wood/grain_elevator_facade_03",
+   "wood/grain_elevator_facade_14a",
+   "wood/offdesktop",
+   "wood/wall004",
+   "wood/wood_beam02",
+   "wood/wood_beam03",
+   "wood/wood_bridge001",
+   "wood/wood_wall002",
+   "wood/wood_wall002b"
+  ]
+ },
+ "models": {
+  "looked_up": 111,
+  "by_tier": {
+   "category": 18,
+   "default": 75,
+   "fallback": 12,
+   "skybox": 6
+  }
+ },
+ "sounds": {
+  "looked_up": 5,
+  "by_tier": {
+   "default": 4,
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 49,
+  "entities": 1504,
+  "by_tier": {
+   "default": 43,
+   "fallback": 6
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ],
+   "game_intro_viewpoint": [
+    "event_data_int",
+    "event_delay",
+    "event_to_fire",
+    "hint_message",
+    "step_number",
+    "time_delay"
+   ],
+   "game_round_win": [
+    "force_map_reset",
+    "switch_teams"
+   ],
+   "prop_dynamic": [
+    "disableselfshadowing",
+    "disablevertexlighting",
+    "screenspacefade"
+   ]
+  }
+ },
+ "links": {
+  "total": 89,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 5,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 4,
+   "volume_unrecorded": 6
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 7,
+   "ignored": 3,
+   "implemented": 32,
+   "unknown": 6
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CP_FLOODWAY_B1/BSOD",
+   "CP_FLOODWAY_B1/CAMERA1",
+   "CP_FLOODWAY_B1/CAMERA3",
+   "CP_FLOODWAY_B1/CAMERA4",
+   "CP_FLOODWAY_B1/TVIMAGES",
+   "CP_OVERFLOW/OVERFLOW_CREDITS2048",
+   "CP_OVERFLOW/OVERFLOW_SEALCREDITS1",
+   "CP_OVERFLOW/RIVER01",
+   "CP_OVERFLOW/RIVER02",
+   "DE_PRODIGY/PRODMAPD",
+   "MODELS/PROPS_LAB/CORNERUNIT_CLOUD",
+   "SHADERTEST/TRANSLUCENTSPECULARSPHERICALENVMAPWITHMASKEDBASE",
+   "SIGNS/HAZARD_YELLOW001",
+   "SIGNS/WORLD_MAP001A"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/chimney007.mdl",
+   "props_2fort/cow001_reference.mdl",
+   "props_2fort/hose001.mdl",
+   "props_2fort/pick001.mdl",
+   "props_farm/sewer_cap001a.mdl",
+   "props_farm/wood_shack001.mdl",
+   "props_hydro/construction_light.mdl",
+   "props_hydro/metal_barrier02.mdl",
+   "props_hydro/metal_barrier03.mdl",
+   "props_hydro/wall_map.mdl",
+   "props_spytech/siren001.mdl",
+   "props_spytech/watercooler.mdl"
+  ],
+  "sounds_unmapped": [
+   "announcer.capturecontrolpoints"
+  ],
+  "classes_unmapped": [
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_intro_viewpoint",
+   "game_round_win",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum",
+   "game_intro_viewpoint.event_data_int",
+   "game_intro_viewpoint.event_delay",
+   "game_intro_viewpoint.event_to_fire",
+   "game_intro_viewpoint.hint_message",
+   "game_intro_viewpoint.step_number",
+   "game_intro_viewpoint.time_delay",
+   "game_round_win.force_map_reset",
+   "game_round_win.switch_teams",
+   "prop_dynamic.disableselfshadowing",
+   "prop_dynamic.disablevertexlighting",
+   "prop_dynamic.screenspacefade"
+  ],
+  "links_unresolved": [
+   "trigger_multiple.OnStartTouch->"
+  ],
+  "inputs_unimplemented": [
+   "env_beam.StrikeOnce",
+   "team_control_point_master.SetWinner",
+   "team_round_timer.AddTime",
+   "team_round_timer.Pause"
+  ],
+  "surfaces_opaque": [
+   "shadertest/translucentspecularsphericalenvmapwithmaskedbase"
+  ],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_intro_viewpoint",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (ignored)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:env_beam.StrikeOnce",
+   "input_unimplemented:team_control_point_master.SetWinner",
+   "input_unimplemented:team_round_timer.AddTime",
+   "input_unimplemented:team_round_timer.Pause",
+   "volume_unrecorded:func_regenerate#470 ",
+   "volume_unrecorded:func_regenerate#471 ",
+   "volume_unrecorded:func_regenerate#534 ",
+   "volume_unrecorded:func_regenerate#535 ",
+   "volume_unrecorded:func_regenerate#605 ",
+   "volume_unrecorded:func_regenerate#764 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 14,
+  "textures_flat": 0,
+  "models_unmapped": 12,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 6,
+  "keys_unmapped": 12,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 4,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 21
+ },
+ "prop_fit": {
+  "rescaled": 177,
+  "unmeasured": 770,
+  "fitted_in": 22,
+  "fits": 89
+ }
+}

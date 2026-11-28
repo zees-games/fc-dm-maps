@@ -1,0 +1,188 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-orange-final",
+ "sha256": "abc3c0d2745a410a9f0f12f0fdcfbadd003a4e766cc7f57f8aa54069d4bc59b5",
+ "textures": {
+  "looked_up": 46,
+  "drawn": 51,
+  "by_tier": {
+   "addon": 8,
+   "default": 35,
+   "fallback": 3
+  },
+  "free_by_tier": {
+   "addon": 49,
+   "default": 2
+  },
+  "nearest_photo": [
+   "brick/brickwall002",
+   "brick/brickwall003",
+   "concrete/computerwall003a",
+   "concrete/computerwall003b",
+   "concrete/computerwall005a",
+   "concrete/concretefloor004",
+   "concrete/concretefloor005",
+   "concrete/concretefloor008",
+   "concrete/concretewall001e",
+   "concrete/concretewall002",
+   "concrete/concretewall002d",
+   "concrete/concretewall002e",
+   "concrete/concretewall003",
+   "concrete/concretewall004",
+   "concrete/concretewall005",
+   "concretefloor_blu",
+   "concretefloor_red",
+   "concretewall_orange2",
+   "cp_bloodstained/metal_door_01",
+   "cp_bloodstained/officedoor_03",
+   "cp_bloodstained/officedoor_04",
+   "metal/metalchrome001",
+   "metal/officedoor001",
+   "metal/officedoor001b",
+   "metal/officedoor002",
+   "metal/steeldoor001",
+   "nature/blenddirtmud003a",
+   "props/metaldoor01_192",
+   "props/metaldoor01_96_noentry",
+   "test/color012",
+   "test/color_blue",
+   "test/color_red",
+   "winter/blendgrasstograss002",
+   "wood/fake_wood001",
+   "wood/wood_floor001",
+   "wood/wood_wall005a"
+  ]
+ },
+ "models": {
+  "looked_up": 156,
+  "by_tier": {
+   "category": 31,
+   "default": 93,
+   "fallback": 24,
+   "skybox": 8
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 31,
+  "entities": 824,
+  "by_tier": {
+   "default": 27,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 20,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 4,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 2,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 1,
+   "implemented": 20,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "TEST/COLOR012",
+   "TEST/COLOR_BLUE",
+   "TEST/COLOR_RED"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/frog.mdl",
+   "props_2fort/lunchbag.mdl",
+   "props_2fort/thermos.mdl",
+   "props_forest/chimney08.mdl",
+   "props_forest/train_tunnel_01.mdl",
+   "props_forest/wood_patch1_small.mdl",
+   "props_hydro/gorge_set3.mdl",
+   "props_hydro/water_machinery1.mdl",
+   "props_hydro/water_machinery2.mdl",
+   "props_hydro/water_machinery3.mdl",
+   "props_hydro/water_machinery4.mdl",
+   "props_mining/smoke_stack001.mdl",
+   "props_mining/watertower002.mdl",
+   "props_nucleus/mp_base.mdl",
+   "props_spytech/outlet.mdl",
+   "props_spytech/safe.mdl",
+   "props_spytech/siren.mdl",
+   "props_spytech/siren001.mdl",
+   "props_spytech/time_card_machine.mdl",
+   "props_trainyard/cap_light.mdl",
+   "props_trainyard/loading_tower.mdl",
+   "props_well/brewing_vat.mdl",
+   "props_well/distillery_still.mdl",
+   "props_well/overhead_crane.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "entity_spawn_manager",
+   "entity_spawn_point",
+   "func_respawnroom",
+   "func_respawnroomvisualizer"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "func_brush.DisableCollision",
+   "trigger_hurt.DisableCollision"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:func_brush.DisableCollision",
+   "input_unimplemented:trigger_hurt.DisableCollision",
+   "volume_unrecorded:func_regenerate#10 ",
+   "volume_unrecorded:func_regenerate#44 ",
+   "volume_unrecorded:func_regenerate#46 ",
+   "volume_unrecorded:func_regenerate#8 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 3,
+  "textures_flat": 0,
+  "models_unmapped": 24,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 13
+ },
+ "prop_fit": {
+  "unmeasured": 443,
+  "fits": 26,
+  "rescaled": 2
+ }
+}

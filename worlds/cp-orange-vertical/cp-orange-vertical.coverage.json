@@ -1,0 +1,163 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-orange-vertical",
+ "sha256": "a00bf9fb8869ca926042038796ec5d59a264c1ca115ba608def263206dd9252d",
+ "textures": {
+  "looked_up": 26,
+  "drawn": 28,
+  "by_tier": {
+   "addon": 4,
+   "default": 20,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 25,
+   "default": 3
+  },
+  "nearest_photo": [
+   "concrete/computerwall003a",
+   "concrete/computerwall003c",
+   "concrete/computerwall004",
+   "concrete/computerwall005",
+   "concrete/wall025",
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red",
+   "egypt/sand_floor_blend_03_wvt_patch",
+   "nature/blendrockground007",
+   "nature/blendrockground007_wvt_patch",
+   "nature/rockground006",
+   "nature/rockwall004",
+   "nature/rockwall006",
+   "nature/rockwall012",
+   "nature/rockwall013",
+   "nature/water_coast01_beneath",
+   "swamp/nature/blenddirtswampgrass001",
+   "swamp/nature/blenddirtswampgrass001_wvt_patch",
+   "swamp/water/water_murky_beneath.vmt"
+  ]
+ },
+ "models": {
+  "looked_up": 40,
+  "by_tier": {
+   "category": 5,
+   "default": 30,
+   "fallback": 3,
+   "skybox": 2
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 38,
+  "entities": 568,
+  "by_tier": {
+   "default": 33,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "game_round_win": [
+    "force_map_reset"
+   ]
+  }
+ },
+ "links": {
+  "total": 23,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 4,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 3,
+   "volume_unrecorded": 8
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 2,
+   "implemented": 25,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
+   "CUSTOMDEV/DEV_MEASUREGENERIC01RED"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_farm/sewer_cap001a.mdl",
+   "props_spytech/safe.mdl",
+   "props_spytech/siren001.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_end",
+   "game_round_win",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "game_round_win.force_map_reset"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "game_end.EndGame",
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_end",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_end.EndGame",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "volume_unrecorded:func_regenerate#255 ",
+   "volume_unrecorded:func_regenerate#256 ",
+   "volume_unrecorded:func_regenerate#259 ",
+   "volume_unrecorded:func_regenerate#261 ",
+   "volume_unrecorded:func_regenerate#277 ",
+   "volume_unrecorded:func_regenerate#282 ",
+   "volume_unrecorded:func_regenerate#305 ",
+   "volume_unrecorded:func_regenerate#307 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 3,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 5,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 3,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 21
+ },
+ "prop_fit": {
+  "unmeasured": 194
+ }
+}

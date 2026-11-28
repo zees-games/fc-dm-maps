@@ -106,6 +106,7 @@ class StagePacks(unittest.TestCase):
             shutil.copy(os.path.join(HERE, "stage_packs.sh"), os.path.join(repo, "tools"))
             shutil.copy(os.path.join(HERE, "check_packs.py"), os.path.join(repo, "tools"))
             shutil.copy(os.path.join(HERE, "pack_licence.py"), os.path.join(repo, "tools"))
+            shutil.copy(os.path.join(HERE, "check_credits.py"), os.path.join(repo, "tools"))
             for rel in ("m1.json", "m1.bin", "m1_lightmap.png", "provides.json"):
                 put(os.path.join(repo, "maps", "m1", rel))
             put(os.path.join(repo, "maps", "m1", "licence.json"), json.dumps([{"paths": ["m1"], "licence": "none stated"}]))

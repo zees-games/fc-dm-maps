@@ -1,0 +1,19 @@
+{
+ "id": "cp-beach-invasion",
+ "author": "Boneyard (GameBanana 69294)",
+ "attribution": {
+  "author": "Boneyard",
+  "source": "https://gamebanana.com/mods/69294",
+  "archive": "cp_beach_invasion.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp"
+ ]
+}

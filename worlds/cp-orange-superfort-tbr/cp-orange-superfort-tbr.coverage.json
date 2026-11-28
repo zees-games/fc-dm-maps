@@ -1,0 +1,142 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-orange-superfort-tbr",
+ "sha256": "a8261883ab5647894e4b56281bc023bb324a8619bb8fb038ec43c19123962c9d",
+ "textures": {
+  "looked_up": 10,
+  "drawn": 10,
+  "by_tier": {
+   "addon": 6,
+   "default": 2,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 9,
+   "default": 1
+  },
+  "nearest_photo": [
+   "oj/dev_measuregeneric01blu",
+   "oj/dev_measuregeneric01red",
+   "props/hazardstrip001a"
+  ]
+ },
+ "models": {
+  "looked_up": 24,
+  "by_tier": {
+   "category": 6,
+   "default": 15,
+   "fallback": 2,
+   "skybox": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 29,
+  "entities": 335,
+  "by_tier": {
+   "default": 25,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ]
+  }
+ },
+ "links": {
+  "total": 44,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 3,
+   "class_unsupported": 3,
+   "filter_class_unsupported": 1,
+   "filter_dangling": 4,
+   "input_unimplemented": 5,
+   "volume_unrecorded": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "filter_dangling": "source",
+   "input_unimplemented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 3,
+   "implemented": 16,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "OJ/DEV_MEASUREGENERIC01BLU",
+   "OJ/DEV_MEASUREGENERIC01RED"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/cow001_reference.mdl",
+   "props_gameplay/weight_scale.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "tf_gamerules"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "tf_gamerules.SetBlueTeamGoalString",
+   "tf_gamerules.SetRedTeamGoalString",
+   "tf_gamerules.SetStalemateOnTimelimit",
+   "tf_gamerules.setblueteamrespawnwavetime",
+   "tf_gamerules.setredteamrespawnwavetime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:tf_gamerules",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
+   "input_unimplemented:tf_gamerules.setblueteamrespawnwavetime",
+   "input_unimplemented:tf_gamerules.setredteamrespawnwavetime",
+   "volume_unrecorded:func_regenerate#60 ",
+   "volume_unrecorded:func_regenerate#82 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 2,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 5,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 14
+ },
+ "prop_fit": {
+  "unmeasured": 150
+ }
+}
