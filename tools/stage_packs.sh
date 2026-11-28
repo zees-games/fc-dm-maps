@@ -6,11 +6,13 @@
 # decode of the textures in the SOURCE map's pakfile (third-party or Valve art, no mapping) and is NEVER copied into a pack.
 # The pack draws from worlds/<id>/textures (fb_ = the CC0 PBR fallback tree, gen_ = generated), the baked .bin and our own
 # lightmap. tools/check_packs.py then verifies every staged pack and the script fails if it finds a source texture.
+# MODEL_STORE: the model store (default GS_ART_LIBRARY/models, else ~/art-library/models), as in fc-surf-dm-maps.
 # GS_PY overrides the interpreter of the converter (default: python3 -I).
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="${1:?usage: stage_packs.sh OUT [id...]}"; shift
 CONVERT="${GS_MAP_CONVERT:-$HERE/../gs-map-convert}"
+STORE="${MODEL_STORE:-${GS_ART_LIBRARY:-$HOME/art-library}/models}"
 IDS=("$@"); [ ${#IDS[@]} -gt 0 ] || mapfile -t IDS < <(cd "$HERE/worlds" && ls)
 STAGED=()
 for id in "${IDS[@]}"; do
@@ -19,7 +21,7 @@ for id in "${IDS[@]}"; do
     [ -d "$HERE/maps/$id" ] && (cd "$HERE/maps/$id" && tar cf - --exclude=./textures .) | tar xf - -C "$OUT/$id"
     # The derived licence.json can say "none stated"; the repo's licence.json is the approved credit.
     python3 -I "$HERE/tools/pack_licence.py" "$OUT/$id" "$id" "$HERE"
-    ${GS_PY:-python3 -I} "$CONVERT/bsp.py" bundle "$HERE/worlds/$id" --out "$OUT/$id/worlds" --strict
+    ${GS_PY:-python3 -I} "$CONVERT/bsp.py" bundle "$HERE/worlds/$id" --out "$OUT/$id/worlds" --store "$STORE" --strict
     # An `.import` marker names the importing project's .godot cache, absent from a delivered pack: its texture would load null.
     find "$OUT/$id" -name '*.import' -delete
     STAGED+=("$id")
