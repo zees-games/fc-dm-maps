@@ -53,9 +53,9 @@
  "models": {
   "looked_up": 27,
   "by_tier": {
-   "category": 2,
+   "category": 4,
    "default": 19,
-   "fallback": 4,
+   "fallback": 2,
    "skybox": 2
   }
  },
@@ -98,9 +98,9 @@
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 2,
    "ignored": 3,
-   "implemented": 20,
+   "implemented": 23,
    "unknown": 3
   }
  },
@@ -117,8 +117,6 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_mining/minehead.mdl",
    "props_trainyard/crane_platform001.mdl"
   ],
@@ -158,7 +156,7 @@
  "counts": {
   "textures_unmapped": 8,
   "textures_flat": 0,
-  "models_unmapped": 4,
+  "models_unmapped": 2,
   "sounds_unmapped": 2,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -168,7 +166,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "unmeasured": 85,
-  "fits": 2
+  "rescaled": 88,
+  "fitted_in": 4,
+  "boxed": 28,
+  "unmeasured": 11,
+  "fits": 30
  }
 }

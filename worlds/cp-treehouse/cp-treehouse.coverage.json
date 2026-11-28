@@ -5,20 +5,19 @@
  "sha256": "a941f6a6ac70c4cb7d7fa1ab400e47523a4fc9095108f2bb44b18a73fc47c7f4",
  "textures": {
   "looked_up": 18,
-  "drawn": 22,
+  "drawn": 20,
   "by_tier": {
    "addon": 4,
    "default": 14
   },
   "free_by_tier": {
-   "addon": 21,
+   "addon": 19,
    "default": 1
   },
   "nearest_photo": [
    "concrete/computerwall007",
    "concrete/concretefloor007b",
    "metal/ibeam001b",
-   "models/props_swamp/railing",
    "railing",
    "tile/floor_tile_003a",
    "wood/wall007b",
@@ -88,9 +87,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 3,
+   "approximated": 2,
    "ignored": 3,
-   "implemented": 28,
+   "implemented": 29,
    "unknown": 5
   }
  },
@@ -191,8 +190,10 @@
   "gameplay_lost": 23
  },
  "prop_fit": {
-  "unmeasured": 647,
-  "fits": 800,
-  "rescaled": 144
+  "rescaled": 779,
+  "boxed": 50,
+  "fitted_in": 65,
+  "fits": 930,
+  "unmeasured": 5
  }
 }

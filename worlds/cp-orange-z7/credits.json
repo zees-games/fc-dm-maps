@@ -683,7 +683,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 85
+   "uses": 64
   },
   {
    "kind": "model",
@@ -703,7 +703,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 88
+   "uses": 70
   },
   {
    "kind": "model",
@@ -714,6 +714,16 @@
    "source": "Kenney Graveyard Kit",
    "attribution": false,
    "uses": 38
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_lightdisc",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 26
   },
   {
    "kind": "model",
@@ -744,6 +754,76 @@
    "source": "TMC generated model",
    "attribution": false,
    "uses": 23
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_CoffeeTable_01",
+   "author": "Fernando Quinn",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/CoffeeTable_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_chinese_commode",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_commode",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_02",
+   "author": "Greg Zaal, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_cliff_01",
+   "author": "Jenelle van Heerden, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_portable_searchlight",
+   "author": "Elijah Cragg",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_searchlight",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 100
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_security_camera_01",
+   "author": "Alexander Otterbeck, Yann Kervran",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/security_camera_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_metal_cabinet_low_poly_105372",
+   "author": "Berk Gedik",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 10
   },
   {
    "kind": "sound",

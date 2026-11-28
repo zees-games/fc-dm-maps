@@ -1,7 +1,7 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "cs_crackhouse",
+ "map": "crackhouse",
  "sha256": "a8af5cafdc7e8d64f024356b45e84793836638f4be4056a48fba15ec24d6d6d3",
  "textures": {
   "looked_up": 31,
@@ -49,6 +49,18 @@
   "total": 0,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 11
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -76,16 +88,10 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "ignored": 3,
-   "implemented": 11
-  }
+ "prop_fit": {
+  "rescaled": 33,
+  "unmeasured": 38,
+  "fits": 33,
+  "fitted_in": 2
  }
 }

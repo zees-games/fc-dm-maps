@@ -5,14 +5,14 @@
  "sha256": "8c1f76bcaea8e1378bd079c45c4b0f958e6c58f4c7e8645fb986d4959cb5374d",
  "textures": {
   "looked_up": 134,
-  "drawn": 147,
+  "drawn": 144,
   "by_tier": {
    "addon": 11,
    "default": 93,
    "fallback": 30
   },
   "free_by_tier": {
-   "addon": 137,
+   "addon": 134,
    "default": 10
   },
   "nearest_photo": [
@@ -134,9 +134,9 @@
  "models": {
   "looked_up": 130,
   "by_tier": {
-   "category": 24,
+   "category": 27,
    "default": 82,
-   "fallback": 17,
+   "fallback": 14,
    "skybox": 7
   }
  },
@@ -231,9 +231,6 @@
    "props_farm/sewer_cap001a.mdl",
    "props_gameplay/weight_scale.mdl",
    "props_hydro/cap_point_arrow_small.mdl",
-   "props_hydro/construction_light.mdl",
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier03.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/watercooler.mdl"
   ],
@@ -268,7 +265,7 @@
  "counts": {
   "textures_unmapped": 30,
   "textures_flat": 0,
-  "models_unmapped": 17,
+  "models_unmapped": 14,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 1,
@@ -278,9 +275,10 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "unmeasured": 639,
-  "fits": 78,
-  "rescaled": 12,
-  "boxed": 1
+  "rescaled": 613,
+  "boxed": 123,
+  "fits": 289,
+  "fitted_in": 37,
+  "unmeasured": 51
  }
 }

@@ -697,6 +697,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal019",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal019",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -716,16 +726,6 @@
    "uses": 2
   },
   {
-   "kind": "texture",
-   "name": "pbr_Metal019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
    "kind": "model",
    "name": "bin",
    "author": "Kenney",
@@ -733,7 +733,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 244
+   "uses": 201
   },
   {
    "kind": "model",
@@ -743,7 +743,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 48
+   "uses": 30
   },
   {
    "kind": "model",
@@ -763,7 +763,27 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 51
+   "uses": 49
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_cooling_tank",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/cooling_tank.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_wood_crate_cube",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/wood_crate.py",
+   "source": "dot-map Blender remodel",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "model",
@@ -807,6 +827,46 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_02",
+   "author": "Greg Zaal, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_plastic_jerrycan",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plastic_jerrycan",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_portable_searchlight",
+   "author": "Elijah Cragg",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_searchlight",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 31
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rock_moss_set_02",
+   "author": "Kless Gyzen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_moss_set_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -817,13 +877,43 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_crate_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_metal_cabinet_low_poly_105372",
+   "author": "Berk Gedik",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_office_chair_modern_675f34",
+   "author": "thethieme",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-675f34f7304e4d92812a41e9750539aa",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 31
+  },
+  {
+   "kind": "model",
    "name": "vehicles/sedan",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 10
+   "uses": 7
   },
   {
    "kind": "sound",

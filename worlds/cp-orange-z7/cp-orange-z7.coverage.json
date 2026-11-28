@@ -5,14 +5,14 @@
  "sha256": "935255d264c28654d9757396e807295835fa7a0b7d97065111be8d42e24b771a",
  "textures": {
   "looked_up": 98,
-  "drawn": 98,
+  "drawn": 95,
   "by_tier": {
    "addon": 31,
    "default": 47,
    "fallback": 20
   },
   "free_by_tier": {
-   "addon": 89,
+   "addon": 86,
    "default": 9
   },
   "nearest_photo": [
@@ -38,10 +38,8 @@
    "customdev/dev_measuregeneric01red",
    "customdev/dev_measurewall01blu",
    "customdev/dev_measurewall01red",
-   "decals/decalsigndanger002a",
    "dev/dev_prisontvoverlay001",
    "dev/dev_prisontvoverlay003",
-   "dev/dev_waterbeneath2",
    "egypt/noflat_wall_02",
    "lights/blue001",
    "medieval/woodtrim001",
@@ -73,7 +71,6 @@
    "test/color_red",
    "tile/tile_ceiling_001a",
    "tools/toolsblack",
-   "water/water_well_beneath.vmt",
    "wood/redwood_badlands_01",
    "wood/wall003"
   ]
@@ -81,9 +78,9 @@
  "models": {
   "looked_up": 43,
   "by_tier": {
-   "category": 11,
+   "category": 12,
    "default": 20,
-   "fallback": 3,
+   "fallback": 2,
    "skybox": 9
   }
  },
@@ -132,7 +129,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 5,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
    "input_unimplemented": 2,
    "player_input": 1,
@@ -149,9 +146,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 11,
+   "approximated": 3,
    "ignored": 5,
-   "implemented": 37,
+   "implemented": 45,
    "unknown": 3
   }
  },
@@ -181,7 +178,6 @@
   "textures_flat": [],
   "models_unmapped": [
    "buildables/teleporter.mdl",
-   "props_combine/breenlight.mdl",
    "props_manor/portrait_01.mdl"
   ],
   "sounds_unmapped": [
@@ -214,10 +210,8 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:env_laser (approximated)",
    "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
-   "class_unsupported:point_tesla (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:point_spotlight.LightOff",
@@ -238,17 +232,20 @@
  "counts": {
   "textures_unmapped": 20,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 2,
   "sounds_unmapped": 2,
   "classes_unmapped": 3,
   "keys_unmapped": 6,
   "links_unresolved": 1,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 21
+  "gameplay_lost": 19
  },
  "prop_fit": {
-  "unmeasured": 242,
-  "fits": 16
+  "rescaled": 233,
+  "boxed": 37,
+  "fitted_in": 38,
+  "unmeasured": 151,
+  "fits": 39
  }
 }

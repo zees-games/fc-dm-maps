@@ -5,14 +5,14 @@
  "sha256": "b9095f21b50ba689f5a8085fb1d2b9425949af23da9fb9535572662109740497",
  "textures": {
   "looked_up": 81,
-  "drawn": 80,
+  "drawn": 79,
   "by_tier": {
    "addon": 12,
    "default": 67,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 75,
+   "addon": 74,
    "default": 5
   },
   "nearest_photo": [
@@ -72,7 +72,6 @@
    "props/plasticwall003a",
    "props/plasticwall003b",
    "tile/floor_tile_007a",
-   "water/water_well_beneath.vmt",
    "wood/wall020",
    "wood/wood_beam02",
    "wood/wood_beam03",
@@ -132,9 +131,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 1,
-   "implemented": 23,
+   "implemented": 25,
    "unknown": 2
   }
  },
@@ -197,7 +196,10 @@
   "gameplay_lost": 14
  },
  "prop_fit": {
-  "unmeasured": 213,
-  "fits": 4
+  "rescaled": 199,
+  "boxed": 25,
+  "fitted_in": 22,
+  "fits": 92,
+  "unmeasured": 19
  }
 }

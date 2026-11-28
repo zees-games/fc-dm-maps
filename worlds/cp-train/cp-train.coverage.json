@@ -27,9 +27,9 @@
  "models": {
   "looked_up": 66,
   "by_tier": {
-   "category": 25,
+   "category": 26,
    "default": 38,
-   "fallback": 3
+   "fallback": 2
   }
  },
  "sounds": {
@@ -74,9 +74,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 3,
-   "implemented": 20,
+   "implemented": 22,
    "unknown": 3
   }
  },
@@ -88,7 +88,6 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_farm/welding_machine01.mdl",
-   "props_hydro/metal_barrier01.mdl",
    "props_trainyard/train_loader001.mdl"
   ],
   "sounds_unmapped": [],
@@ -119,7 +118,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -129,8 +128,10 @@
   "gameplay_lost": 10
  },
  "prop_fit": {
-  "unmeasured": 177,
-  "rescaled": 8,
-  "fits": 8
+  "rescaled": 178,
+  "fitted_in": 33,
+  "boxed": 2,
+  "fits": 89,
+  "unmeasured": 39
  }
 }

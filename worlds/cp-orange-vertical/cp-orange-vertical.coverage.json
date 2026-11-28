@@ -5,14 +5,14 @@
  "sha256": "a00bf9fb8869ca926042038796ec5d59a264c1ca115ba608def263206dd9252d",
  "textures": {
   "looked_up": 26,
-  "drawn": 28,
+  "drawn": 26,
   "by_tier": {
    "addon": 4,
    "default": 20,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 25,
+   "addon": 23,
    "default": 3
   },
   "nearest_photo": [
@@ -31,10 +31,8 @@
    "nature/rockwall006",
    "nature/rockwall012",
    "nature/rockwall013",
-   "nature/water_coast01_beneath",
    "swamp/nature/blenddirtswampgrass001",
-   "swamp/nature/blenddirtswampgrass001_wvt_patch",
-   "swamp/water/water_murky_beneath.vmt"
+   "swamp/nature/blenddirtswampgrass001_wvt_patch"
   ]
  },
  "models": {
@@ -86,9 +84,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 2,
-   "implemented": 25,
+   "implemented": 27,
    "unknown": 5
   }
  },
@@ -158,6 +156,10 @@
   "gameplay_lost": 21
  },
  "prop_fit": {
-  "unmeasured": 194
+  "rescaled": 182,
+  "unmeasured": 29,
+  "fitted_in": 4,
+  "boxed": 18,
+  "fits": 15
  }
 }

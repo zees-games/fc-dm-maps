@@ -5,14 +5,14 @@
  "sha256": "5759a96aece4d755914f22aea32e292e241ddcce4d50c637a69fdf58ca186e01",
  "textures": {
   "looked_up": 79,
-  "drawn": 81,
+  "drawn": 79,
   "by_tier": {
    "addon": 8,
    "default": 70,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 79,
+   "addon": 77,
    "default": 2
   },
   "nearest_photo": [
@@ -89,9 +89,9 @@
  "models": {
   "looked_up": 141,
   "by_tier": {
-   "category": 34,
+   "category": 35,
    "default": 81,
-   "fallback": 18,
+   "fallback": 17,
    "skybox": 8
   }
  },
@@ -129,9 +129,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 5,
-   "implemented": 34,
+   "implemented": 35,
    "unknown": 3
   }
  },
@@ -154,7 +154,6 @@
    "props_farm/welding_machine01.mdl",
    "props_farm/wood_shack001.mdl",
    "props_granary/grain_sack.mdl",
-   "props_hydro/construction_light.mdl",
    "props_mining/crane002.mdl",
    "props_mining/mining_shack001a.mdl",
    "props_mining/wooden_rail01.mdl",
@@ -183,7 +182,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 18,
+  "models_unmapped": 17,
   "sounds_unmapped": 0,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -193,8 +192,11 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "unmeasured": 482,
-  "rescaled": 12,
-  "fits": 12
+  "rescaled": 425,
+  "fits": 180,
+  "boxed": 84,
+  "rescaled_upright": 4,
+  "fitted_in": 6,
+  "unmeasured": 77
  }
 }

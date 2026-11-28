@@ -96,9 +96,9 @@
  "models": {
   "looked_up": 144,
   "by_tier": {
-   "category": 23,
+   "category": 24,
    "default": 95,
-   "fallback": 11,
+   "fallback": 10,
    "skybox": 15
   }
  },
@@ -139,9 +139,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 2,
-   "implemented": 26,
+   "implemented": 27,
    "unknown": 3
   }
  },
@@ -162,7 +162,6 @@
    "props_gameplay/tape_wrap.mdl",
    "props_gameplay/weight_scale.mdl",
    "props_granary/grain_sack.mdl",
-   "props_hydro/construction_light.mdl",
    "props_spytech/watercooler.mdl",
    "props_trainyard/crane_platform001.mdl"
   ],
@@ -195,7 +194,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 11,
+  "models_unmapped": 10,
   "sounds_unmapped": 2,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -205,7 +204,10 @@
   "gameplay_lost": 10
  },
  "prop_fit": {
-  "unmeasured": 618,
-  "fits": 4
+  "rescaled": 509,
+  "fits": 222,
+  "unmeasured": 62,
+  "boxed": 83,
+  "fitted_in": 34
  }
 }

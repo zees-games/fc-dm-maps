@@ -5,14 +5,14 @@
  "sha256": "71f94d3131eec9b257b6c71a354884beaa327763ce8976a6dbcd19038c2abf51",
  "textures": {
   "looked_up": 70,
-  "drawn": 80,
+  "drawn": 75,
   "by_tier": {
    "addon": 6,
    "default": 57,
    "fallback": 7
   },
   "free_by_tier": {
-   "addon": 77,
+   "addon": 72,
    "default": 3
   },
   "nearest_photo": [
@@ -111,7 +111,7 @@
    "class_unknown": 4,
    "class_unsupported": 4,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 8,
+   "input_unimplemented": 7,
    "parent_dangling": 4,
    "target_dangling": 4,
    "volume_follows": 2,
@@ -128,9 +128,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 3,
    "ignored": 1,
-   "implemented": 32,
+   "implemented": 34,
    "unknown": 5
   }
  },
@@ -168,7 +168,6 @@
   "inputs_unimplemented": [
    "func_tracktrain.SetSpeedDir",
    "func_tracktrain.SetSpeedDirAccel",
-   "point_servercommand.Command",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetBlueTeamRespawnWaveTime",
    "tf_gamerules.SetRedTeamGoalString",
@@ -188,7 +187,6 @@
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:func_tracktrain.SetSpeedDir",
    "input_unimplemented:func_tracktrain.SetSpeedDirAccel",
-   "input_unimplemented:point_servercommand.Command",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
@@ -206,14 +204,15 @@
   "classes_unmapped": 5,
   "keys_unmapped": 0,
   "links_unresolved": 4,
-  "inputs_unimplemented": 8,
+  "inputs_unimplemented": 7,
   "surfaces_opaque": 0,
-  "gameplay_lost": 19
+  "gameplay_lost": 18
  },
  "prop_fit": {
-  "unmeasured": 400,
-  "fits": 52,
-  "rescaled": 15,
-  "fitted_in": 2
+  "rescaled": 352,
+  "fits": 157,
+  "boxed": 95,
+  "fitted_in": 10,
+  "unmeasured": 72
  }
 }

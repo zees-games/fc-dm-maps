@@ -5,14 +5,14 @@
  "sha256": "7abd0bc4ec44a143d08e72e2d499ae7c4be1db85b6416396ce59c46abaa7a743",
  "textures": {
   "looked_up": 71,
-  "drawn": 196,
+  "drawn": 184,
   "by_tier": {
    "addon": 2,
    "default": 52,
    "fallback": 17
   },
   "free_by_tier": {
-   "addon": 192,
+   "addon": 180,
    "default": 4
   },
   "nearest_photo": [
@@ -76,18 +76,10 @@
    "toystore_materials/models/cash_register_uvw",
    "toystore_materials/models/ceiling_fan_light_uvw",
    "toystore_materials/models/christian_cross_uvw",
-   "toystore_materials/models/christian_emblem_adameve_uvw",
-   "toystore_materials/models/christian_emblem_jesus_uvw",
    "toystore_materials/models/christian_emblem_mary_uvw",
-   "toystore_materials/models/christian_emblem_moses_uvw",
    "toystore_materials/models/christian_p_uvw",
    "toystore_materials/models/christmas_ball_blue_uvw",
    "toystore_materials/models/christmas_card_heavy_uvw",
-   "toystore_materials/models/christmas_card_joe_uvw",
-   "toystore_materials/models/christmas_card_outerlight_uvw",
-   "toystore_materials/models/christmas_card_santa_uvw",
-   "toystore_materials/models/christmas_card_tf2_uvw",
-   "toystore_materials/models/christmas_card_tree_uvw",
    "toystore_materials/models/christmas_fringe_living_uvw",
    "toystore_materials/models/christmas_leaves_hall_arch_uvw",
    "toystore_materials/models/christmas_lights_bedroom_uvw",
@@ -163,7 +155,6 @@
    "toystore_materials/models/papyrus_scroll_uvw",
    "toystore_materials/models/phone_uvw",
    "toystore_materials/models/picture_frame_vertical_mr_hill_uvw",
-   "toystore_materials/models/picture_frame_vertical_mrs_hill_uvw",
    "toystore_materials/models/plate_uvw",
    "toystore_materials/models/radiator_uvw",
    "toystore_materials/models/radio_uvw",
@@ -178,8 +169,6 @@
    "toystore_materials/models/temperature_box_uvw",
    "toystore_materials/models/vent_jack_uvw",
    "toystore_materials/models/vent_pipe_brace_uvw",
-   "toystore_materials/models/vent_pipe_guard_aluminum_uvw",
-   "toystore_materials/models/vent_pipe_guard_copper_uvw",
    "toystore_materials/models/vent_pipe_guard_steel_uvw",
    "toystore_materials/models/vent_pipe_uvw",
    "toystore_materials/models/volumetric_light_uvw",
@@ -198,7 +187,6 @@
    "toystore_materials/shawfloors_living_carpet",
    "toystore_materials/snow",
    "toystore_materials/upstairs_doormat",
-   "water/water_2fort_beneath.vmt",
    "wood/grain_elevator_facade_03",
    "wood/grain_elevator_facade_14a",
    "wood/wall001",
@@ -212,9 +200,9 @@
  "models": {
   "looked_up": 187,
   "by_tier": {
-   "category": 34,
+   "category": 35,
    "default": 99,
-   "fallback": 39,
+   "fallback": 38,
    "skybox": 15
   }
  },
@@ -265,9 +253,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 14,
-   "ignored": 4,
-   "implemented": 25,
+   "approximated": 8,
+   "ignored": 3,
+   "implemented": 32,
    "unknown": 4
   }
  },
@@ -330,8 +318,7 @@
    "toystore_models/outlet.mdl",
    "toystore_models/papyrus_scroll.mdl",
    "toystore_models/stocking.mdl",
-   "toystore_models/volumetric_light.mdl",
-   "toystore_models/wall_piping.mdl"
+   "toystore_models/volumetric_light.mdl"
   ],
   "sounds_unmapped": [
    "toystore_sounds/chucky.wav",
@@ -397,7 +384,7 @@
  "counts": {
   "textures_unmapped": 17,
   "textures_flat": 0,
-  "models_unmapped": 39,
+  "models_unmapped": 38,
   "sounds_unmapped": 13,
   "classes_unmapped": 4,
   "keys_unmapped": 3,
@@ -407,10 +394,10 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "unmeasured": 104,
-  "rescaled": 224,
-  "fits": 64,
-  "fitted_in": 27,
-  "boxed": 41
+  "rescaled": 325,
+  "fits": 99,
+  "fitted_in": 28,
+  "boxed": 71,
+  "unmeasured": 41
  }
 }

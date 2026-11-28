@@ -1,7 +1,7 @@
 {
  "map": {
   "author": "unknown",
-  "page": "https://github.com/zees-games/fc-dm-maps/tree/main/maps/crackhouse",
+  "page": "https://github.com/zees-games/arena-dm-maps/tree/main/maps/crackhouse",
   "licence": "none stated"
  },
  "works": [
@@ -267,10 +267,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
+   "name": "pbr_aerial_ground_rock",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9

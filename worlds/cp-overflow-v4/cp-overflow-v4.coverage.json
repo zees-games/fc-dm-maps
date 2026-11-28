@@ -5,14 +5,14 @@
  "sha256": "e1563a4f607327cb9e5dd7180d214237b2512e2265ae367202ce1f14f63679ee",
  "textures": {
   "looked_up": 87,
-  "drawn": 91,
+  "drawn": 89,
   "by_tier": {
    "addon": 13,
    "default": 60,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 85,
+   "addon": 83,
    "default": 6
   },
   "nearest_photo": [
@@ -54,7 +54,6 @@
    "metal/metaldoor001",
    "metal/metaltrim01",
    "metal/officedoor002",
-   "metal/standin_pole",
    "metal/wall011d",
    "metal/wall026",
    "models/props_lab/cornerunit_cloud",
@@ -79,7 +78,6 @@
    "skybox/card001",
    "skybox/foliage_card01",
    "tools/toolsblack",
-   "water/water_well_beneath.vmt",
    "wood/grain_elevator_facade_03",
    "wood/grain_elevator_facade_14a",
    "wood/offdesktop",
@@ -94,9 +92,9 @@
  "models": {
   "looked_up": 111,
   "by_tier": {
-   "category": 18,
+   "category": 21,
    "default": 75,
-   "fallback": 12,
+   "fallback": 9,
    "skybox": 6
   }
  },
@@ -160,9 +158,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 7,
+   "approximated": 3,
    "ignored": 3,
-   "implemented": 32,
+   "implemented": 36,
    "unknown": 6
   }
  },
@@ -191,9 +189,6 @@
    "props_2fort/pick001.mdl",
    "props_farm/sewer_cap001a.mdl",
    "props_farm/wood_shack001.mdl",
-   "props_hydro/construction_light.mdl",
-   "props_hydro/metal_barrier02.mdl",
-   "props_hydro/metal_barrier03.mdl",
    "props_hydro/wall_map.mdl",
    "props_spytech/siren001.mdl",
    "props_spytech/watercooler.mdl"
@@ -262,7 +257,7 @@
  "counts": {
   "textures_unmapped": 14,
   "textures_flat": 0,
-  "models_unmapped": 12,
+  "models_unmapped": 9,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 12,
@@ -272,9 +267,11 @@
   "gameplay_lost": 21
  },
  "prop_fit": {
-  "rescaled": 177,
-  "unmeasured": 770,
-  "fitted_in": 22,
-  "fits": 89
+  "rescaled": 453,
+  "unmeasured": 499,
+  "fitted_in": 36,
+  "fits": 318,
+  "boxed": 27,
+  "rescaled_upright": 6
  }
 }

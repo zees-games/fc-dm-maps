@@ -5,14 +5,14 @@
  "sha256": "86d16a9c02438333b36721caf3e23de3a5ba6a1f65a7adb3d0178b0796651941",
  "textures": {
   "looked_up": 113,
-  "drawn": 120,
+  "drawn": 116,
   "by_tier": {
    "addon": 20,
    "default": 87,
    "fallback": 6
   },
   "free_by_tier": {
-   "addon": 112,
+   "addon": 108,
    "default": 8
   },
   "nearest_photo": [
@@ -105,9 +105,9 @@
  "models": {
   "looked_up": 158,
   "by_tier": {
-   "category": 28,
+   "category": 29,
    "default": 111,
-   "fallback": 13,
+   "fallback": 12,
    "skybox": 6
   }
  },
@@ -170,9 +170,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 10,
+   "approximated": 5,
    "ignored": 3,
-   "implemented": 32,
+   "implemented": 37,
    "unknown": 6
   }
  },
@@ -195,7 +195,6 @@
    "props_granary/grain_machinery_set2.mdl",
    "props_hydro/cap_point_arrow.mdl",
    "props_hydro/cap_point_arrow_small.mdl",
-   "props_hydro/construction_light.mdl",
    "props_spytech/siren.mdl",
    "props_spytech/siren001.mdl",
    "props_well/brewing_vat.mdl",
@@ -269,7 +268,7 @@
  "counts": {
   "textures_unmapped": 6,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 12,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 7,
@@ -279,9 +278,10 @@
   "gameplay_lost": 27
  },
  "prop_fit": {
-  "unmeasured": 656,
-  "rescaled": 58,
-  "boxed": 19,
-  "fits": 29
+  "rescaled": 522,
+  "fitted_in": 48,
+  "unmeasured": 198,
+  "boxed": 101,
+  "fits": 173
  }
 }

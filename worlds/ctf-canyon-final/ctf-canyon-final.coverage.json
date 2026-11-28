@@ -89,9 +89,9 @@
  "models": {
   "looked_up": 95,
   "by_tier": {
-   "category": 21,
+   "category": 23,
    "default": 62,
-   "fallback": 12
+   "fallback": 10
   }
  },
  "sounds": {
@@ -151,8 +151,6 @@
    "props_2fort/frog.mdl",
    "props_farm/sewer_cap001a.mdl",
    "props_gameplay/weight_scale.mdl",
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_hydro/wall_map.mdl",
    "props_spytech/fire_bell02.mdl",
    "props_spytech/siren.mdl",
@@ -193,7 +191,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 12,
+  "models_unmapped": 10,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 5,
@@ -203,8 +201,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "unmeasured": 409,
-  "rescaled": 4,
-  "fits": 34
+  "rescaled": 287,
+  "fits": 190,
+  "boxed": 34,
+  "fitted_in": 12,
+  "unmeasured": 142
  }
 }

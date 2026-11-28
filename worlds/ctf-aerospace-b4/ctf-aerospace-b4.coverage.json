@@ -1,18 +1,18 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "ctf_aerospace_b4",
+ "map": "ctf-aerospace-b4",
  "sha256": "034b78c57e172ac4d7b9302fc40f023444d8a21eee1b8fdb56f609e3175eef72",
  "textures": {
   "looked_up": 92,
-  "drawn": 117,
+  "drawn": 111,
   "by_tier": {
    "addon": 13,
    "default": 72,
    "fallback": 7
   },
   "free_by_tier": {
-   "addon": 106,
+   "addon": 100,
    "default": 11
   },
   "nearest_photo": [
@@ -63,7 +63,6 @@
    "metal/wall027b",
    "metal/wall028",
    "models/aerospace/cavecrystal/cavecrystal",
-   "models/aerospace/cavecrystal/cavecrystalred",
    "models/aerospace/hangarceiling/ceilingpart1shadowsmap",
    "nature/blendgroundtograss007_wvt_patch",
    "rockwall/blendrockgroundwallforest01",
@@ -96,9 +95,9 @@
  "models": {
   "looked_up": 173,
   "by_tier": {
-   "category": 42,
+   "category": 45,
    "default": 88,
-   "fallback": 27,
+   "fallback": 24,
    "skybox": 16
   }
  },
@@ -144,9 +143,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 4,
+   "approximated": 3,
    "ignored": 4,
-   "implemented": 33,
+   "implemented": 34,
    "unknown": 4
   }
  },
@@ -169,7 +168,6 @@
    "aerospace/cavecrystalcluster.mdl",
    "aerospace/crumpled.mdl",
    "aerospace/holder.mdl",
-   "aerospace/lightstick.mdl",
    "aerospace/redbaron.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/hubcap.mdl",
@@ -180,8 +178,6 @@
    "props_farm/wood_shack001.mdl",
    "props_gameplay/tape_wrap.mdl",
    "props_gameplay/weight_scale.mdl",
-   "props_hydro/metal_barrier01.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/outlet01.mdl",
    "props_spytech/radar001.mdl",
@@ -223,7 +219,7 @@
  "counts": {
   "textures_unmapped": 7,
   "textures_flat": 0,
-  "models_unmapped": 27,
+  "models_unmapped": 24,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 1,
@@ -233,11 +229,11 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "unmeasured": 689,
-  "rescaled": 54,
-  "boxed": 21,
-  "fitted_in": 12,
-  "fits": 100,
-  "rescaled_upright": 10
+  "rescaled": 650,
+  "boxed": 177,
+  "fits": 398,
+  "fitted_in": 20,
+  "unmeasured": 124,
+  "rescaled_upright": 34
  }
 }

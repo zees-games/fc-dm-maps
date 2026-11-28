@@ -141,9 +141,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 6,
+   "approximated": 2,
    "ignored": 2,
-   "implemented": 30,
+   "implemented": 34,
    "unknown": 7
   }
  },
@@ -251,7 +251,10 @@
   "gameplay_lost": 16
  },
  "prop_fit": {
-  "unmeasured": 500,
-  "fits": 67
+  "rescaled": 415,
+  "boxed": 64,
+  "fitted_in": 47,
+  "fits": 153,
+  "unmeasured": 104
  }
 }

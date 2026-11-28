@@ -5,13 +5,13 @@
  "sha256": "a826d5b76fce20d266db12e25c08ff031b55daab9b1543dfc88674a53a1e90d2",
  "textures": {
   "looked_up": 105,
-  "drawn": 107,
+  "drawn": 105,
   "by_tier": {
    "addon": 11,
    "default": 94
   },
   "free_by_tier": {
-   "addon": 104,
+   "addon": 102,
    "default": 3
   },
   "nearest_photo": [
@@ -75,7 +75,6 @@
    "props/metaldoor01_96_noentry",
    "tile/floor_tile_002a",
    "tile/floor_tile_004a",
-   "water/water_well_beneath.vmt",
    "wood/grain_elevator_facade_08",
    "wood/grain_elevator_facade_11",
    "wood/grain_elevator_facade_13",
@@ -110,9 +109,9 @@
  "models": {
   "looked_up": 106,
   "by_tier": {
-   "category": 16,
+   "category": 18,
    "default": 77,
-   "fallback": 11,
+   "fallback": 9,
    "skybox": 2
   }
  },
@@ -166,9 +165,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 9,
+   "approximated": 4,
    "ignored": 2,
-   "implemented": 33,
+   "implemented": 38,
    "unknown": 5
   }
  },
@@ -183,8 +182,6 @@
    "props_farm/welding_machine01.mdl",
    "props_farm/wood_shack001.mdl",
    "props_granary/grain_sack.mdl",
-   "props_hydro/construction_light.mdl",
-   "props_hydro/metal_barrier02.mdl",
    "props_mining/watertower.mdl",
    "props_well/brewing_vat.mdl"
   ],
@@ -232,7 +229,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 11,
+  "models_unmapped": 9,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 3,
@@ -242,8 +239,10 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "unmeasured": 413,
-  "rescaled": 4,
-  "fits": 4
+  "rescaled": 400,
+  "boxed": 51,
+  "fitted_in": 22,
+  "fits": 113,
+  "unmeasured": 124
  }
 }

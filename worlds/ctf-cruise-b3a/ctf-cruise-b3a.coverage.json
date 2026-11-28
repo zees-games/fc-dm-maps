@@ -5,14 +5,14 @@
  "sha256": "39d7e33694788fb4f630d4964e36ed3068771ffc73448a578a2cc56401a1845d",
  "textures": {
   "looked_up": 64,
-  "drawn": 65,
+  "drawn": 63,
   "by_tier": {
    "addon": 7,
    "default": 56,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 60,
+   "addon": 58,
    "default": 5
   },
   "nearest_photo": [
@@ -59,8 +59,6 @@
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
    "tile/tile_ceiling_001a",
-   "water/water_caribbean01_beneath",
-   "water/water_caribbean01_scrolling_beneath",
    "wood/grain_elevator_facade_07",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_silo_09",
@@ -76,9 +74,9 @@
  "models": {
   "looked_up": 70,
   "by_tier": {
-   "category": 13,
+   "category": 15,
    "default": 49,
-   "fallback": 8
+   "fallback": 6
   }
  },
  "sounds": {
@@ -122,9 +120,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 4,
+   "approximated": 2,
    "ignored": 2,
-   "implemented": 28,
+   "implemented": 30,
    "unknown": 6
   }
  },
@@ -139,8 +137,6 @@
    "props_2fort/lunchbag.mdl",
    "props_2fort/thermos.mdl",
    "props_farm/welding_machine01.mdl",
-   "props_hydro/construction_light.mdl",
-   "props_hydro/metal_barrier01.mdl",
    "props_spytech/siren001.mdl"
   ],
   "sounds_unmapped": [],
@@ -180,7 +176,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 8,
+  "models_unmapped": 6,
   "sounds_unmapped": 0,
   "classes_unmapped": 6,
   "keys_unmapped": 2,
@@ -190,9 +186,10 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "unmeasured": 304,
-  "rescaled": 112,
-  "fitted_in": 4,
-  "fits": 72
+  "rescaled": 376,
+  "unmeasured": 92,
+  "fitted_in": 12,
+  "fits": 201,
+  "boxed": 6
  }
 }
