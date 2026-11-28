@@ -50,6 +50,12 @@ class CheckPacks(unittest.TestCase):
     def test_clean_pack_passes(self):
         self.assertEqual(check_packs.check_pack(self.root, "m1"), [])
 
+    def test_missing_or_empty_packs_dir_is_skipped(self):
+        self.assertEqual(check_packs.main([os.path.join(self.tmp, "nope")]), 0)
+        empty = os.path.join(self.tmp, "empty")
+        os.makedirs(empty)
+        self.assertEqual(check_packs.main([empty]), 0)
+
     def test_legacy_textures_tree_fails(self):
         put(os.path.join(self.root, "textures", "sky_up.png"))
         self.assertTrue(any("legacy textures/" in b for b in check_packs.check_pack(self.root, "m1")))

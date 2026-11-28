@@ -20,6 +20,7 @@ party or Valve art with no mapping, so it must never be published. The rules, al
      a shared PBR store is not mounted for a delivered pack and that file is all the surface has; a key with no such file
      draws as a flat colour.
 
+A missing or empty PACKS_DIR is skipped with a message (exit 0): there is nothing to check until stage_packs.sh has run.
 Exit 1 with one line per offence. Standard library only.
 """
 import json
@@ -123,7 +124,13 @@ def main(argv):
         print(__doc__)
         return 2
     out = argv[0]
+    if not os.path.isdir(out):
+        print("check_packs: SKIPPED, %s does not exist; build the packs first with tools/stage_packs.sh %s" % (out, out), file=sys.stderr)
+        return 0
     ids = argv[1:] or sorted(n for n in os.listdir(out) if os.path.isdir(os.path.join(out, n)))
+    if not ids:
+        print("check_packs: SKIPPED, %s holds no staged pack; build them with tools/stage_packs.sh %s" % (out, out), file=sys.stderr)
+        return 0
     bad = []
     for pid in ids:
         bad += check_pack(os.path.join(out, pid), pid)
