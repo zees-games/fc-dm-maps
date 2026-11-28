@@ -10,5 +10,10 @@
   "archive": "cs_crackhouse.zip",
   "recorded": "2026-10-30"
  },
- "notes": "Deathmatch map for game-fatal-contact. Author unconfirmed, so NOT published until a credit and source page are found."
+ "notes": "Deathmatch map for game-fatal-contact. Author unconfirmed, so NOT published until a credit and source page are found.",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame"
+ ]
 }

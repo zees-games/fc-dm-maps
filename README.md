@@ -35,85 +35,21 @@ games:
 
 ## Which maps host which modes
 
-A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Without a list a map hosts free-for-all and gun game, since team modes need tagged spawns and imported maps have no objectives.
+A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Every map hosts free-for-all, team deathmatch and gun game: the importer adds the three to every map and cuts a map's spawns into two teams, spread by distance, when the mapper did not tag any (a control point or flag map keeps its own team spawns). `tools/check_modes.py` fails when a map lacks one of the three or cannot give two teams of 4 spawns, and writes this table from the zones files (`--write`).
 
-| Map | Modes |
+<!-- modes:start -->
+<!-- written by tools/check_modes.py --write; edit zones/<id>.json instead -->
+
+| Maps | Modes |
 | --- | --- |
+| every other map (55) | free-for-all, gun game, team deathmatch |
+| `cp-balloon-race`, `cp-beach-invasion`, `cp-gold-rush`, `cp-lost`, `cp-orange-horizon`, `cp-orange-vertical`, `cp-redfort-b3`, `cp-science2`, `cp-toystore`, `cp-whitebase-v1`, `wn71` | free-for-all, gun game, team deathmatch, control points |
+| `cp-towerbridge`, `ctf-100-yards`, `ctf-atrophy`, `ctf-bank-job`, `ctf-barn`, `ctf-canyon-final`, `ctf-cruise-b3a`, `ctf-dark-tower`, `ctf-freezers-v2`, `ctf-hall-of-death`, `ctf-installation-v2`, `ctf-operative`, `ctf-royal-b3`, `ctf-skating-rink` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-aerospace-b4`, `ctf-bball2`, `ctf-magnetic`, `ctf-pirate-ship`, `ctf-powerhouse-final`, `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `adanti`, `anvil`, `caen-b07`, `cherbourg`, `churchyard`, `coire-rc3`, `cp-2skyscraper`, `cp-artpass-ym`, `cp-box-killer`, `cp-corporation-b3`, `cp-degrootkeep-v2`, `cp-frantic-factory`, `cp-gallery-b1`, `cp-glacier-rc6`, `cp-orange-final`, `cp-orange-superfort-tbr`, `cp-orange-z7`, `cp-overflow-v4`, `cp-process`, `cp-shock`, `cp-station`, `cp-train`, `cp-treehouse`, `cp-warpath2`, `cp-wolf`, `daybreak`, `dijon`, `farmers`, `goodwood`, `harrington`, `hill-classic`, `kolsch`, `lennon`, `marseilles`, `omaha-v2`, `pacific-b1`, `salerno`, `snowbridge-explode`, `strand`, `sturm`, `stuttgart`, `tunisia`, `vigilance` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, control points, capture the flag |
-| `ctf-bball2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-magnetic` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-pirate-ship` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-hall-of-death` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-royal-b3` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-bank-job` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-dark-tower` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-skating-rink` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-barn` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-operative` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-atrophy` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-100-yards` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-freezers-v2` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-installation-v2` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-canyon-final` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-cruise-b3a` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-aerospace-b4` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-powerhouse-final` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `cp-orange-z7` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-orange-final` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-orange-vertical` | free-for-all, gun game, team deathmatch, control points |
-| `cp-glacier-rc6` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-redfort-b3` | free-for-all, gun game, team deathmatch, control points |
-| `cp-wolf` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-warpath2` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-process` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-science2` | free-for-all, gun game, team deathmatch, control points |
-| `cp-toystore` | free-for-all, gun game, team deathmatch, control points |
-| `cp-balloon-race` | free-for-all, gun game, team deathmatch, control points |
-| `cp-2skyscraper` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-shock` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-train` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-beach-invasion` | free-for-all, gun game, team deathmatch, control points |
-| `cp-artpass-ym` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-box-killer` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-station` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-overflow-v4` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-gallery-b1` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-degrootkeep-v2` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-corporation-b3` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-gold-rush` | free-for-all, gun game, team deathmatch, control points |
-| `cp-whitebase-v1` | free-for-all, gun game, team deathmatch, control points |
-| `cp-treehouse` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-lost` | free-for-all, gun game, team deathmatch, control points |
-| `cp-orange-superfort-tbr` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-frantic-factory` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cp-orange-horizon` | free-for-all, gun game, team deathmatch, control points |
-| `kolsch` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `strand` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `salerno` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `wn71` | free-for-all, gun game, team deathmatch, control points |
-| `stuttgart` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `coire-rc3` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `lennon` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `marseilles` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `caen-b07` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `sturm` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `adanti` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `cherbourg` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `snowbridge-explode` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `goodwood` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `churchyard` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `dijon` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `vigilance` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `pacific-b1` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `harrington` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `anvil` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `hill-classic` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `tunisia` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `farmers` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `daybreak` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| `omaha-v2` | free-for-all, gun game, team deathmatch, control points, capture the flag |
-| every other map | free-for-all and gun game |
+
+<!-- modes:end -->
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). `cp-orange-x3` and the converted GameBanana CTF maps (see docs/conversion-status.md) are large enough.
 

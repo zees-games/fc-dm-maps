@@ -1,0 +1,4 @@
+{
+ "cp-gold-rush": "the world manifest has no spawns at all (the team spawns of the source map were not converted); regenerate its world with spawns before it can host team deathmatch",
+ "cp-train": "the world manifest keeps 2 spawns (1 per side); the map needs more spawns converted before each team has 4"
+}
