@@ -1164,5 +1164,280 @@
     "author": "Jackettie",
     "source_url": "https://gamebanana.com/mods/117306",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/anvil"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_anvil",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/63848",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/hill-classic"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_hill_classic",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64229",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/tunisia"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_tunisia",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64783",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/farmers"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_farmers",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64136",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/daybreak"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_daybreak",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/64057",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/omaha-v2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_omaha_v2",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/64382",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/kolsch"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_kolsch",
+    "author": "Klink",
+    "source_url": "https://gamebanana.com/mods/64306",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/strand"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_strand",
+    "author": "DustinDiamond",
+    "source_url": "https://gamebanana.com/mods/64707",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/salerno"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_salerno",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64625",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/wn71"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "DoD_WN71",
+    "author": "charlestonn",
+    "source_url": "https://gamebanana.com/mods/64835",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/stuttgart"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_stuttgart",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64717",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/coire-rc3"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_coire_rc3",
+    "author": "dartspants",
+    "source_url": "https://gamebanana.com/mods/64029",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/lennon"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_lennon",
+    "author": "MiStErMT",
+    "source_url": "https://gamebanana.com/mods/64323",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/marseilles"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_marseilles",
+    "author": "Spas 12",
+    "source_url": "https://gamebanana.com/mods/64347",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/caen-b07"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_caen_b07",
+    "author": "MiStErMT",
+    "source_url": "https://gamebanana.com/mods/64974",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/sturm"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_sturm",
+    "author": "Hptm.Franz",
+    "source_url": "https://gamebanana.com/mods/64716",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/adanti"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_adanti",
+    "author": "Steaky",
+    "source_url": "https://gamebanana.com/mods/63826",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cherbourg"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_cherbourg",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64005",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/snowbridge-explode"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "snow bridge explode",
+    "author": "psychocoder",
+    "source_url": "https://gamebanana.com/mods/64898",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/goodwood"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_goodwood",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64199",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/churchyard"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_churchyard",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/64012",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/dijon"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_dijon",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/64073",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/vigilance"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_vigilance",
+    "author": "SGT_kick_ur_ass",
+    "source_url": "https://gamebanana.com/mods/64811",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/pacific-b1"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_pacific_b1",
+    "author": "cheese-sarnie",
+    "source_url": "https://gamebanana.com/mods/64539",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/harrington"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_harrington",
+    "author": "the_kyom",
+    "source_url": "https://gamebanana.com/mods/64215",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]

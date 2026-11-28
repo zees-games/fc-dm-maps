@@ -1,0 +1,40 @@
+{
+ "id": "lennon",
+ "author": "MiStErMT (GameBanana 64323)",
+ "attribution": {
+  "author": "MiStErMT",
+  "source": "https://gamebanana.com/mods/64323",
+  "archive": "dod_lennon.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    -640.0,
+    352.0,
+    29.7665
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    280.0,
+    2856.0,
+    125.767
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

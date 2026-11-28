@@ -1,0 +1,289 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "harrington",
+ "sha256": "9ef1a278b33f044533d4062830dd495c293d2fd85cfab69d6b664dc2d8ba42c9",
+ "textures": {
+  "looked_up": 153,
+  "drawn": 159,
+  "by_tier": {
+   "addon": 50,
+   "default": 102,
+   "fallback": 1
+  },
+  "free_by_tier": {
+   "addon": 151,
+   "default": 8
+  },
+  "nearest_photo": [
+   "bauer/bauer_ground_blend",
+   "bauer/bauer_rockwall001",
+   "brick/brickwall007a",
+   "brick/brickwall056b",
+   "concrete/concretefloor008b",
+   "concrete/concretewall001",
+   "concrete/concretewall043a",
+   "concrete/concretewall056c",
+   "concrete/standin_block",
+   "ground/flash_ground_skyboxtrees",
+   "ground/pi_ground_blend",
+   "metal/ironmetal01",
+   "metal/metalbox001",
+   "models/props_wasteland/rockcliff_standin",
+   "nature/nature_dirt_flash001",
+   "plaster/it_marketwall03",
+   "plaster/it_marketwall03b",
+   "plaster/marketwall01e",
+   "plaster/marketwall05",
+   "plaster/marketwall06c",
+   "plaster/plasterceiling008a_c17",
+   "plaster/plasterwall003d",
+   "plaster/plasterwall006c",
+   "plaster/plasterwall007",
+   "plaster/plasterwall008",
+   "plaster/plasterwall008b",
+   "plaster/plasterwall010",
+   "plaster/plasterwall010a",
+   "plaster/plasterwall010b",
+   "plaster/plasterwall011b",
+   "plaster/plasterwall021a",
+   "plaster/plasterwall11b",
+   "plaster/wallpaper002",
+   "plaster/wallpaper004",
+   "plaster/wallpaper006",
+   "props/woodcrate005a",
+   "rubble/ava_edge1",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "spineroyal/wallpaper/wallpaper17_spi",
+   "stone/blendcobbledirt001a_argentan",
+   "stone/blendcobbledirt001a_avalanche",
+   "stone/castle01",
+   "stone/castle01a",
+   "stone/castle01d",
+   "stone/castle01e",
+   "stone/cobble_donner001",
+   "stone/pi_htrim32",
+   "stone/pi_intrimt1",
+   "stone/stairoutdoor02",
+   "stone/stone_trimv",
+   "stone/stonefloor001",
+   "stone/stonefloor002",
+   "stone/stonefloor002b",
+   "stone/stonetrim002",
+   "stone/stonewall005",
+   "stone/stonewall005a",
+   "stone/stonewall005b",
+   "stone/stonewall010",
+   "stone/stonewall010b",
+   "stone/stonewall013",
+   "stone/stonewall014",
+   "stone/stonewall017",
+   "stone/stonewall017a",
+   "stone/stonewall036",
+   "stone/stonewall053a",
+   "stone/stonewall055a",
+   "stone/stonewall_kalt01",
+   "stone/stonewall_kalt02",
+   "tile/marblefloor01",
+   "tile/walltrim01",
+   "wood/pi_wood3",
+   "wood/pwtrim2",
+   "wood/shingles001",
+   "wood/shingles001a",
+   "wood/shingles003",
+   "wood/shingles003a",
+   "wood/shingles004",
+   "wood/shingles004a",
+   "wood/shingles005",
+   "wood/shingles005a",
+   "wood/wallpaper02",
+   "wood/wood_fence001a",
+   "wood/wood_halftimber001",
+   "wood/wood_halftimber002",
+   "wood/wood_halftimber003",
+   "wood/wood_halftimber004",
+   "wood/wood_halftimber005",
+   "wood/woodbeam001",
+   "wood/wooddoor003a",
+   "wood/wooddoor026a",
+   "wood/woodfloor002",
+   "wood/woodfloor03",
+   "wood/woodhalftimber007a",
+   "wood/woodhalftimber007b",
+   "wood/woodhalftimber007c",
+   "wood/woodhalftimber007d",
+   "wood/woodhalftimber007e",
+   "wood/woodstair002a_cheap",
+   "wood/woodstair02",
+   "wood/woodtrim001",
+   "wood/woodwall004b"
+  ]
+ },
+ "models": {
+  "looked_up": 195,
+  "by_tier": {
+   "category": 29,
+   "default": 149,
+   "fallback": 16,
+   "skybox": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 1,
+  "by_tier": {
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 33,
+  "entities": 1316,
+  "by_tier": {
+   "default": 29,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_capture_area": [
+    "StartDisabled",
+    "area_allies_cancap",
+    "area_allies_numcap",
+    "area_axis_cancap",
+    "area_axis_numcap",
+    "area_cap_point",
+    "area_time_to_cap"
+   ],
+   "dod_control_point": [
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_capsound",
+    "point_axis_model",
+    "point_default_owner",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_bombed",
+    "point_hud_icon_neutral",
+    "point_hud_icon_timercap",
+    "point_index",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis"
+   ],
+   "dod_control_point_master": [
+    "cpm_timer_length"
+   ],
+   "func_team_wall": [
+    "blockteam",
+    "warn"
+   ]
+  }
+ },
+ "links": {
+  "total": 3,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 26,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "RUBBLE/AVA_EDGE1"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_exteriors/blc_med.mdl",
+   "props_exteriors/blc_small.mdl",
+   "props_exteriors/chimney1.mdl",
+   "props_exteriors/chimney3.mdl",
+   "props_exteriors/chimney4.mdl",
+   "props_exteriors/chimney5.mdl",
+   "props_exteriors/chimneytop_64by24.mdl",
+   "props_exteriors/dormer1b.mdl",
+   "props_exteriors/dormer3.mdl",
+   "props_fortifications/dragonsteeth_small.mdl",
+   "props_furniture/church_pew.mdl",
+   "props_italian/anzio_church_pulpit.mdl",
+   "props_italian/ava_church_tower.mdl",
+   "props_misc/pepper_grinder-2.mdl",
+   "props_misc/well-1.mdl",
+   "props_urban/donner_wall_160.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient.flag"
+  ],
+  "classes_unmapped": [
+   "dod_capture_area",
+   "dod_control_point",
+   "dod_control_point_master",
+   "func_team_wall"
+  ],
+  "keys_unmapped": [
+   "dod_capture_area.StartDisabled",
+   "dod_capture_area.area_allies_cancap",
+   "dod_capture_area.area_allies_numcap",
+   "dod_capture_area.area_axis_cancap",
+   "dod_capture_area.area_axis_numcap",
+   "dod_capture_area.area_cap_point",
+   "dod_capture_area.area_time_to_cap",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_capsound",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_bombed",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_hud_icon_timercap",
+   "dod_control_point.point_index",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point_master.cpm_timer_length",
+   "func_team_wall.blockteam",
+   "func_team_wall.warn"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 16,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 4,
+  "keys_unmapped": 27,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "unmeasured": 632,
+  "fits": 145,
+  "rescaled": 120,
+  "boxed": 4,
+  "fitted_in": 30
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "vigilance",
+ "sha256": "5d9132522874691ab4c2280488943102c7df9b255db71f990e562a047a00280c",
+ "textures": {
+  "looked_up": 135,
+  "drawn": 155,
+  "by_tier": {
+   "addon": 55,
+   "default": 69,
+   "fallback": 11
+  },
+  "free_by_tier": {
+   "addon": 151,
+   "default": 4
+  },
+  "nearest_photo": [
+   "brick/brickwall007a",
+   "concrete/standin_block",
+   "custom/vigilance/blendbrickdestruction",
+   "custom/vigilance/blendbrickdestruction2",
+   "custom/vigilance/blendcobblesnow01",
+   "custom/vigilance/blendicetunnel",
+   "custom/vigilance/blendsnowgrass01",
+   "custom/vigilance/skyboxblend_snow",
+   "custom/watchtower/wt_tudor",
+   "custom/watchtower/wt_tudor2",
+   "custom/watchtower/wt_tudor3",
+   "custom/watchtower/wt_tudor4",
+   "custom/watchtower/wt_tudor6",
+   "effects/sun_clouds",
+   "ground/blendicesnow01",
+   "kalt/mountain001",
+   "kalt/snowy_treeline001",
+   "mapdesc/credits",
+   "matsys_regressiontest/background",
+   "nature/argentan_blendrubbledirt",
+   "nature/blendsandweed005a",
+   "plaster/marketwall06a",
+   "plaster/plasterwall010b",
+   "plaster/plasterwall011a",
+   "plaster/plasterwall011b",
+   "plaster/plasterwall012b",
+   "plaster/plasterwall018d",
+   "plaster/stuccowall01",
+   "plaster/wallpaper001",
+   "plaster/wallpaper002",
+   "plaster/wallpaper004",
+   "plaster/wallpaper005a",
+   "plaster/wallpaper006",
+   "ranson/flak18a_snow",
+   "ranson/flak18b_snow",
+   "ranson/flak18c_snow",
+   "rubble/ava_edge1",
+   "rubble/ava_edge4",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "rubble/donner_rubble1",
+   "stone/cobble_donner001",
+   "stone/pi_intrimt1",
+   "stone/stairoutdoor02",
+   "stone/stonetrim002",
+   "stone/stonewall002a_snow",
+   "stone/stonewall005",
+   "stone/stonewall005a",
+   "stone/stonewall005b",
+   "stone/stonewall006",
+   "stone/stonewall008",
+   "stone/stonewall010",
+   "stone/stonewall013_snow",
+   "stone/stonewall017",
+   "stone/stonewall051a",
+   "stone/stonewall055a",
+   "tile/marblefloor11",
+   "tile/tilefloor002b",
+   "tile/walltrim01",
+   "wood/blend_shingles001_snow",
+   "wood/blend_shingles003_snow",
+   "wood/blend_shingles004_snow",
+   "wood/pwtrim2",
+   "wood/shingles001",
+   "wood/shingles001a",
+   "wood/shingles003",
+   "wood/shingles003a",
+   "wood/shingles004a",
+   "wood/wallpaper02",
+   "wood/wood_fence001a",
+   "wood/wood_halftimber001",
+   "wood/wood_halftimber002",
+   "wood/wood_halftimber004",
+   "wood/wood_halftimber006",
+   "wood/wood_halftimber006b",
+   "wood/wood_halftimber006d",
+   "wood/woodbeam001",
+   "wood/woodfloor002",
+   "wood/woodhalftimber007a",
+   "wood/woodhalftimber007c",
+   "wood/woodhalftimber007d",
+   "wood/woodhalftimber007e",
+   "wood/woodshelf008a",
+   "wood/woodstair02",
+   "wood/woodwall004b"
+  ]
+ },
+ "models": {
+  "looked_up": 190,
+  "by_tier": {
+   "category": 25,
+   "default": 152,
+   "fallback": 11,
+   "skybox": 2
+  }
+ },
+ "sounds": {
+  "looked_up": 4,
+  "by_tier": {
+   "default": 3,
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 46,
+  "entities": 1564,
+  "by_tier": {
+   "default": 39,
+   "fallback": 7
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_capture_area": [
+    "StartDisabled",
+    "area_allies_cancap",
+    "area_allies_numcap",
+    "area_axis_cancap",
+    "area_axis_numcap",
+    "area_cap_point",
+    "area_time_to_cap"
+   ],
+   "dod_control_point": [
+    "StartDisabled",
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_capsound",
+    "point_axis_model",
+    "point_axis_model_bodygroup",
+    "point_default_owner",
+    "point_group",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_bombed",
+    "point_hud_icon_neutral",
+    "point_hud_icon_timercap",
+    "point_index",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis",
+    "spawnflags"
+   ],
+   "dod_control_point_master": [
+    "StartDisabled",
+    "cpm_timer_length",
+    "cpm_timer_team",
+    "cpm_use_timer"
+   ],
+   "dod_location": [
+    "location_name"
+   ],
+   "func_team_wall": [
+    "blockteam",
+    "warn"
+   ],
+   "info_doddetect": [
+    "StartDisabled",
+    "detect_allies_respawnfactor",
+    "detect_allies_startroundvoice",
+    "detect_axis_respawnfactor",
+    "detect_axis_startroundvoice"
+   ]
+  }
+ },
+ "links": {
+  "total": 3,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 1,
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 35,
+   "unknown": 7
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CUSTOM/VIGILANCE/BLENDICETUNNEL",
+   "CUSTOM/WATCHTOWER/WT_TUDOR",
+   "CUSTOM/WATCHTOWER/WT_TUDOR2",
+   "CUSTOM/WATCHTOWER/WT_TUDOR3",
+   "CUSTOM/WATCHTOWER/WT_TUDOR4",
+   "CUSTOM/WATCHTOWER/WT_TUDOR6",
+   "KALT/MOUNTAIN001",
+   "MAPDESC/CREDITS",
+   "RUBBLE/AVA_EDGE1",
+   "RUBBLE/AVA_EDGE4",
+   "RUBBLE/DONNER_RUBBLE1"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_exteriors/blc_med.mdl",
+   "props_exteriors/chimney2.mdl",
+   "props_exteriors/chimney4.mdl",
+   "props_furniture/cafe_bar1.mdl",
+   "props_furniture/church_pew.mdl",
+   "props_misc/barn_crane.mdl",
+   "props_misc/scale.mdl",
+   "props_misc/well-1.mdl",
+   "ranson/ranson_flak18_static.mdl",
+   "ranson/ranson_flakbox.mdl",
+   "surgeon/citroen.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient.flag"
+  ],
+  "classes_unmapped": [
+   "dod_capture_area",
+   "dod_control_point",
+   "dod_control_point_master",
+   "dod_location",
+   "func_team_wall",
+   "game_ragdoll_manager",
+   "info_doddetect"
+  ],
+  "keys_unmapped": [
+   "dod_capture_area.StartDisabled",
+   "dod_capture_area.area_allies_cancap",
+   "dod_capture_area.area_allies_numcap",
+   "dod_capture_area.area_axis_cancap",
+   "dod_capture_area.area_axis_numcap",
+   "dod_capture_area.area_cap_point",
+   "dod_capture_area.area_time_to_cap",
+   "dod_control_point.StartDisabled",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_capsound",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_axis_model_bodygroup",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_group",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_bombed",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_hud_icon_timercap",
+   "dod_control_point.point_index",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point.spawnflags",
+   "dod_control_point_master.StartDisabled",
+   "dod_control_point_master.cpm_timer_length",
+   "dod_control_point_master.cpm_timer_team",
+   "dod_control_point_master.cpm_use_timer",
+   "dod_location.location_name",
+   "func_team_wall.blockteam",
+   "func_team_wall.warn",
+   "info_doddetect.StartDisabled",
+   "info_doddetect.detect_allies_respawnfactor",
+   "info_doddetect.detect_allies_startroundvoice",
+   "info_doddetect.detect_axis_respawnfactor",
+   "info_doddetect.detect_axis_startroundvoice"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [
+   "kalt/mountain001"
+  ],
+  "gameplay_lost": [
+   "class_unknown:game_ragdoll_manager",
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 11,
+  "textures_flat": 0,
+  "models_unmapped": 11,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 7,
+  "keys_unmapped": 40,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "unmeasured": 718,
+  "rescaled": 133,
+  "fits": 117,
+  "boxed": 21,
+  "fitted_in": 4
+ }
+}
