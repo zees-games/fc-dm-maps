@@ -1,0 +1,115 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cartersville-highschool",
+ "sha256": "5bbc44991d86b6bef7d82bbe8ace0c22cfddb94541df78cc15fda983ffde2fa0",
+ "textures": {
+  "looked_up": 48,
+  "drawn": 49,
+  "by_tier": {
+   "addon": 29,
+   "default": 15,
+   "fallback": 4
+  },
+  "free_by_tier": {
+   "addon": 44,
+   "default": 4
+  },
+  "nearest_photo": [
+   "brick/brickwall056a",
+   "concrete/concretewall039a",
+   "cs_havana/elev1",
+   "cs_italy/castflt",
+   "cs_italy/marketwall01e",
+   "cs_italy/wallpaper03",
+   "de_chateau/groundh",
+   "halflife/c3a2a_telred1d",
+   "models/props_junk/trashdumpster01a",
+   "models/props_pipes/pipemetal004b",
+   "nature/blendgrassgrass001a",
+   "nature/blendgrassgravel003a",
+   "vgui/logos/1suicidal_dx",
+   "vgui/logos/chris",
+   "vgui/logos/dude",
+   "vgui/logos/fred",
+   "vgui/logos/jamie",
+   "vgui/logos/suicidal_dx"
+  ]
+ },
+ "models": {
+  "looked_up": 23,
+  "by_tier": {
+   "default": 23
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 7,
+  "entities": 152,
+  "by_tier": {
+   "default": 7
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 6
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CS_HAVANA/ELEV1",
+   "CS_ITALY/CASTFLT",
+   "MODELS/PROPS_JUNK/TRASHDUMPSTER01A",
+   "MODELS/WEAPONS/RIFLE_SHELL/BLACK"
+  ],
+  "textures_flat": [
+   "models/weapons/rifle_shell/black"
+  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 4,
+  "textures_flat": 1,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "rescaled": 67,
+  "boxed": 16,
+  "unmeasured": 30,
+  "fits": 137
+ }
+}

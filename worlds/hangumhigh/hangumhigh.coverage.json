@@ -1,0 +1,107 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "hangumhigh",
+ "sha256": "b173e6ffe0f30c9e0e97f0511309d9033ed6d8fc7df75a0a3ed5885c1100d325",
+ "textures": {
+  "looked_up": 14,
+  "drawn": 14,
+  "by_tier": {
+   "addon": 12,
+   "default": 2
+  },
+  "free_by_tier": {
+   "addon": 13,
+   "default": 1
+  },
+  "nearest_photo": [
+   "cs_italy/concrete1_1"
+  ]
+ },
+ "models": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "sounds": {
+  "looked_up": 6,
+  "by_tier": {
+   "default": 6
+  }
+ },
+ "classes": {
+  "distinct": 36,
+  "entities": 358,
+  "by_tier": {
+   "default": 36
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "ammo_50AE": [
+    "renderamt",
+    "rendercolor"
+   ],
+   "game_player_equip": [
+    "item_assaultsuit",
+    "weapon_deagle",
+    "weapon_knife"
+   ]
+  }
+ },
+ "links": {
+  "total": 9,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 34
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [
+   "ammo_50AE.renderamt",
+   "ammo_50AE.rendercolor",
+   "game_player_equip.item_assaultsuit",
+   "game_player_equip.weapon_deagle",
+   "game_player_equip.weapon_knife"
+  ],
+  "links_unresolved": [
+   "weapon_m3.OnPlayerPickup->time1"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:point_viewcontrol (ignored)",
+   "class_unsupported:weapon_m3 (approximated)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 5,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {}
+}

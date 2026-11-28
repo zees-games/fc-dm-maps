@@ -1,0 +1,128 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "steamlab-fix",
+ "sha256": "4e4cfe4e244ec344a27738dd2a4e7d6698a24132609648e49b276c0a5078825f",
+ "textures": {
+  "looked_up": 78,
+  "drawn": 81,
+  "by_tier": {
+   "addon": 62,
+   "default": 16
+  },
+  "free_by_tier": {
+   "addon": 74,
+   "default": 7
+  },
+  "nearest_photo": [
+   "cable/cable",
+   "concrete/concretewall029a",
+   "metal/metaldoor018a",
+   "metal/metalwall058a",
+   "models/props_pipes/pipeset_metal",
+   "nature/blendrockdirt006a",
+   "props/papermap002a",
+   "props/papermap003a",
+   "props/woodcrate005a",
+   "tile/tilebreak001c"
+  ]
+ },
+ "models": {
+  "looked_up": 164,
+  "by_tier": {
+   "category": 8,
+   "default": 154,
+   "fallback": 2
+  }
+ },
+ "sounds": {
+  "looked_up": 15,
+  "by_tier": {
+   "default": 13,
+   "fallback": 2
+  }
+ },
+ "classes": {
+  "distinct": 37,
+  "entities": 1934,
+  "by_tier": {
+   "default": 37
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "worldspawn": [
+    "worldtype"
+   ]
+  }
+ },
+ "links": {
+  "total": 49,
+  "unresolved": 3
+ },
+ "gameplay": {
+  "findings": {
+   "input_unimplemented": 1,
+   "parent_dangling": 4,
+   "target_dangling": 3
+  },
+  "severity": {
+   "input_unimplemented": "unsupported",
+   "parent_dangling": "source",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 34
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [
+   "lamarr.mdl",
+   "props_lab/teleportring.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient/gas/cannister_loop.wav",
+   "weapons/stunstick/alyx_stunner1.wav"
+  ],
+  "classes_unmapped": [],
+  "keys_unmapped": [
+   "worldspawn.worldtype"
+  ],
+  "links_unresolved": [
+   "env_fire.OnIgnited->bullet_mic",
+   "func_door_rotating.OnClose->bullet_mic",
+   "func_door_rotating.OnOpen->bullet_mic"
+  ],
+  "inputs_unimplemented": [
+   "light_spot.SetPattern"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "input_unimplemented:light_spot.SetPattern"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 2,
+  "sounds_unmapped": 2,
+  "classes_unmapped": 0,
+  "keys_unmapped": 1,
+  "links_unresolved": 3,
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "unmeasured": 1271,
+  "rescaled": 446,
+  "fits": 434,
+  "boxed": 63,
+  "fitted_in": 13
+ }
+}

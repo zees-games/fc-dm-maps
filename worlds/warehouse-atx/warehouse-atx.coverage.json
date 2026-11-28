@@ -1,0 +1,185 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "warehouse-atx",
+ "sha256": "343aa65d6e268a483ce7773aac2e5da03e5f3fa64534a75bf6f514a03235fdf6",
+ "textures": {
+  "looked_up": 65,
+  "drawn": 65,
+  "by_tier": {
+   "addon": 10,
+   "default": 16,
+   "fallback": 39
+  },
+  "free_by_tier": {
+   "addon": 60,
+   "default": 5
+  },
+  "nearest_photo": [
+   "ama/my",
+   "ama/nasta",
+   "ama/shot",
+   "ama/starcraft2_1",
+   "ama/sud_atk",
+   "de_chateau/booksa",
+   "hostel/concrete/wall01",
+   "hostel/concrete/wall05",
+   "ware_house/3map_step_wall",
+   "ware_house/air_road",
+   "ware_house/air_road_top",
+   "ware_house/background_building",
+   "ware_house/barbwire",
+   "ware_house/block",
+   "ware_house/box",
+   "ware_house/container",
+   "ware_house/container_door",
+   "ware_house/container_inner",
+   "ware_house/container_s",
+   "ware_house/exit",
+   "ware_house/exit_1",
+   "ware_house/gane",
+   "ware_house/gdo",
+   "ware_house/ground",
+   "ware_house/harbor_f",
+   "ware_house/inner_door",
+   "ware_house/inner_door_mt",
+   "ware_house/iron bone",
+   "ware_house/iron_door",
+   "ware_house/new_top_wall",
+   "ware_house/new_wall",
+   "ware_house/new_wallout",
+   "ware_house/new_wallouta",
+   "ware_house/office_celling",
+   "ware_house/office_wall_block",
+   "ware_house/office_wall_pole",
+   "ware_house/out_building",
+   "ware_house/out_light",
+   "ware_house/paper_box",
+   "ware_house/paper_box_t",
+   "ware_house/rdc",
+   "ware_house/rdo",
+   "ware_house/rdot",
+   "ware_house/roof",
+   "ware_house/shotter",
+   "ware_house/skne",
+   "ware_house/walf",
+   "ware_house/wall",
+   "ware_house/walld",
+   "ware_house/wger",
+   "ware_house/win"
+  ]
+ },
+ "models": {
+  "looked_up": 7,
+  "by_tier": {
+   "default": 6,
+   "skybox": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 25,
+  "entities": 175,
+  "by_tier": {
+   "default": 25
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 3,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "parent_dangling": 29
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "parent_dangling": "source"
+  },
+  "classes": {
+   "ignored": 4,
+   "implemented": 20
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "AMA/MY",
+   "AMA/NASTA",
+   "AMA/SHOT",
+   "AMA/STARCRAFT2_1",
+   "AMA/SUD_ATK",
+   "DE_CHATEAU/BOOKSA",
+   "WARE_HOUSE/3MAP_STEP_WALL",
+   "WARE_HOUSE/BARBWIRE",
+   "WARE_HOUSE/BLOCK",
+   "WARE_HOUSE/BOX",
+   "WARE_HOUSE/CONTAINER",
+   "WARE_HOUSE/CONTAINER_INNER",
+   "WARE_HOUSE/CONTAINER_S",
+   "WARE_HOUSE/EXIT",
+   "WARE_HOUSE/EXIT_1",
+   "WARE_HOUSE/GANE",
+   "WARE_HOUSE/GDO",
+   "WARE_HOUSE/HARBOR_F",
+   "WARE_HOUSE/NEW_TOP_WALL",
+   "WARE_HOUSE/NEW_WALL",
+   "WARE_HOUSE/NEW_WALLOUT",
+   "WARE_HOUSE/NEW_WALLOUTA",
+   "WARE_HOUSE/OFFICE_CELLING",
+   "WARE_HOUSE/OFFICE_WALL_BLOCK",
+   "WARE_HOUSE/OFFICE_WALL_POLE",
+   "WARE_HOUSE/OUT_BUILDING",
+   "WARE_HOUSE/OUT_LIGHT",
+   "WARE_HOUSE/PAPER_BOX",
+   "WARE_HOUSE/PAPER_BOX_T",
+   "WARE_HOUSE/RDC",
+   "WARE_HOUSE/RDO",
+   "WARE_HOUSE/RDOT",
+   "WARE_HOUSE/SHOTTER",
+   "WARE_HOUSE/SKNE",
+   "WARE_HOUSE/WALF",
+   "WARE_HOUSE/WALL",
+   "WARE_HOUSE/WALLD",
+   "WARE_HOUSE/WGER",
+   "WARE_HOUSE/WIN"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 39,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "rescaled": 26,
+  "unmeasured": 26,
+  "boxed": 2,
+  "fits": 4
+ }
+}

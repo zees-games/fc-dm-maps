@@ -1,0 +1,69 @@
+{
+ "map": {
+  "author": "jigen (GameBanana 117008)",
+  "page": "https://gamebanana.com/mods/117008",
+  "licence": "none stated"
+ },
+ "works": [
+  {
+   "kind": "texture",
+   "name": "pbr_pebble_embedded_concrete_02",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/pebble_embedded_concrete_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 183
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 153
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedWood008A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedWood008A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 80
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_nature-kit_cliff_topDiagonal_rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
+   "author": "Wersaus33",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_pine_tree_d45218",
+   "author": "evolveduk",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 31
+  }
+ ]
+}

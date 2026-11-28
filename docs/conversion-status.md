@@ -71,3 +71,52 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | --- | --- |
 | Convoy v2 (70635) | the BSP's entity lump is all zero bytes: no spawns, no flags, nothing to play; ask the author for an unprotected build |
 | Outset (70883) | the BSP carries no `classname` in its entity lump: no spawns; same |
+
+## Deathmatch / GunGame maps (branch `maps-dm-1`)
+
+| Map id | GameBanana id | Modes | Gameplay lost | Look | Notes |
+| --- | --- | --- | --- | --- | --- |
+| `3houses` | 117132 | ffa gungame tdm | 3 | not viewed yet | no flags or capture points in the BSP |
+| `operation-925` | 117899 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `hangumhigh` | 117405 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `tropic-wars` | 117671 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `cloud-factory` | 117013 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `seine-crossing` | 117934 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `cartersville-highschool` | 116911 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `dawnville` | 117289 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `hangar` | 117117 | ffa gungame tdm | 10 | not viewed yet | no flags or capture points in the BSP |
+| `wild-west` | 117985 | ffa gungame tdm | 0 | not viewed yet | spawn warning: 1 spawn too high |
+| `aimz-pool-stalker` | 116969 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `modern-shootout` | 117882 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `nature-survival` | 117498 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `factory-secrets` | 117348 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `alley` | 117149 | ffa gungame tdm | 1 | not viewed yet | spawn warning: few spawns |
+| `radiactivno` | 117553 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `ware` | 117115 | ffa gungame tdm | 1 | not viewed yet | spawn warning: 12 spawns too high |
+| `backyard` | 117174 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `frostfire` | 117373 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `tunnel-rats` | 117832 | ffa gungame tdm | 0 | not viewed yet | spawn warning: 1 spawn too high |
+| `dust-factory` | 117334 | ffa gungame tdm | 1 | not viewed yet | spawn warning: 5 spawns set too high |
+| `whitehouse` | 117736 | ffa gungame tdm | 3 | not viewed yet | no flags or capture points in the BSP |
+| `mansion` | 117058 | ffa gungame tdm | 0 | not viewed yet | no flags or capture points in the BSP |
+| `oxe-battleground` | 117902 | ffa gungame tdm | 7 | not viewed yet | no flags or capture points in the BSP |
+| `texture-crazy-run` | 117644 | ffa gungame tdm | 1 | not viewed yet | spawn warning: 1 spawn faces a wall |
+| `chupong-mountain` | 117008 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `industrial-beta` | 117425 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `militia-anticover` | 117059 | ffa gungame tdm | 1 | not viewed yet | spawn warning: 3 spawns too high |
+| `poolhouse` | 117545 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `mendrion` | 117476 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `steamlab-fix` | 117613 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `tension` | 117639 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `devtown` | 117045 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `deserted` | 117302 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `karnak` | 117438 | ffa gungame tdm | 0 | not viewed yet | no flags or capture points in the BSP |
+| `abandoned-house` | 116922 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `warehouse-atx` | 117980 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `destruction` | 117306 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+
+### Not converted
+
+| Map | Reason |
+| --- | --- |
+| dm_moron (117485) | the BSP's entity lump is empty: no spawns, nothing to play; ask the author for an unprotected build |

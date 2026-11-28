@@ -1,0 +1,181 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "aimz-pool-stalker",
+ "sha256": "c089d7b42c389af7df66a1bc14fd3e1dc6d2ca22966faa6467e52354eeea9e3f",
+ "textures": {
+  "looked_up": 32,
+  "drawn": 63,
+  "by_tier": {
+   "addon": 1,
+   "default": 29,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 59,
+   "default": 4
+  },
+  "nearest_photo": [
+   "models/z-o-m-b-i-e/metro_2033/wood/wood_pol",
+   "models/z-o-m-b-i-e/stalker/crete/crete_beton_lom",
+   "models/z-o-m-b-i-e/stalker/crete/crete_plitka1",
+   "models/z-o-m-b-i-e/stalker/crete/crete_plitka_iov_01",
+   "models/z-o-m-b-i-e/stalker/crete/crete_walls_02",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_arm_1",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_arm_2",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_big_konteyneri",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_bochka_01",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_luk_ch_01",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_rja_01",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_rust_dark_iov",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_shkaf",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_stena_ch_04",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_truba_pod_02",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_walls10",
+   "models/z-o-m-b-i-e/stalker/prop/prop_kucha",
+   "models/z-o-m-b-i-e/stalker/prop/prop_lampa_g",
+   "models/z-o-m-b-i-e/stalker/prop/prop_lampa_galogen",
+   "models/z-o-m-b-i-e/stalker/prop/prop_lampa_galogen_alpha",
+   "models/z-o-m-b-i-e/stalker/prop/prop_mebel",
+   "models/z-o-m-b-i-e/stalker/prop/prop_umivalnik_01",
+   "models/z-o-m-b-i-e/stalker/prop/prop_unitaz_old",
+   "models/z-o-m-b-i-e/stalker/prop/prop_vent",
+   "models/z-o-m-b-i-e/stalker/ston/ston_beton_iov_dirt_01",
+   "models/z-o-m-b-i-e/stalker/wood/wood_collect",
+   "models/z-o-m-b-i-e/stalker/wood/wood_doski2",
+   "models/z-o-m-b-i-e/stalker/wood/wood_fence_01",
+   "models/z-o-m-b-i-e/stalker/wood/wood_plank6",
+   "models/z-o-m-b-i-e/stalker/wood/wood_stolb",
+   "models/z-o-m-b-i-e/stalker/wood/wood_table_01",
+   "nature/water_canals03_beneath",
+   "z-o-m-b-i-e/stalker/briks/briks_br2",
+   "z-o-m-b-i-e/stalker/briks/briks_dirt_01",
+   "z-o-m-b-i-e/stalker/crete/crete_beton_4",
+   "z-o-m-b-i-e/stalker/crete/crete_beton_6",
+   "z-o-m-b-i-e/stalker/crete/crete_walls_01",
+   "z-o-m-b-i-e/stalker/crete_podval",
+   "z-o-m-b-i-e/stalker/door/door_kotelna",
+   "z-o-m-b-i-e/stalker/door/door_metal_02",
+   "z-o-m-b-i-e/stalker/floor/floor_tile_02",
+   "z-o-m-b-i-e/stalker/grnd/grnd_zemlya2_iov",
+   "z-o-m-b-i-e/stalker/mtl/mtl_barrel_big_rust",
+   "z-o-m-b-i-e/stalker/mtl/mtl_green_rja_iov",
+   "z-o-m-b-i-e/stalker/mtl/mtl_rja_01",
+   "z-o-m-b-i-e/stalker/mtl/mtl_walls9a",
+   "z-o-m-b-i-e/stalker/prop/prop_bayda_wall2",
+   "z-o-m-b-i-e/stalker/ston/ston_brickinside_iov",
+   "z-o-m-b-i-e/stalker/ston/ston_stena_pod_02",
+   "z-o-m-b-i-e/stalker/ston/ston_stucco_old_iov",
+   "z-o-m-b-i-e/stalker/tile/tile_plitka_y_02",
+   "z-o-m-b-i-e/stalker/tile/tile_walls_green_01",
+   "z-o-m-b-i-e/stalker/tile/tile_walls_green_01_br",
+   "z-o-m-b-i-e/stalker/tile/tile_walls_pink_01",
+   "z-o-m-b-i-e/stalker/tile/tile_walls_pink_01_br",
+   "z-o-m-b-i-e/stalker/tile/tile_walls_white_01",
+   "z-o-m-b-i-e/stalker/tile/tile_white_01",
+   "z-o-m-b-i-e/stalker/tile/tile_white_blasted_01",
+   "z-o-m-b-i-e/stalker/wood/wood_jasik2"
+  ]
+ },
+ "models": {
+  "looked_up": 54,
+  "by_tier": {
+   "category": 12,
+   "default": 22,
+   "fallback": 20
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 17,
+  "entities": 275,
+  "by_tier": {
+   "default": 17
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 5,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "input_unimplemented": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 13
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "Z-O-M-B-I-E/STALKER/CRETE_PODVAL",
+   "Z-O-M-B-I-E/STALKER/PROP/PROP_BAYDA_WALL2"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "z-o-m-b-i-e/metro_2033/wood_nastil/m33_wood_nastil_02.mdl",
+   "z-o-m-b-i-e/metro_2033/wood_nastil/m33_wood_nastil_03.mdl",
+   "z-o-m-b-i-e/metro_2033/wood_nastil/m33_wood_nastil_04.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_betoncilindr_celka_01.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_01_1.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_01_2.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_03_1.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_03_2.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_04_1.mdl",
+   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_04_2.mdl",
+   "z-o-m-b-i-e/st/nastil/st_nastil_wood_proper_01.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_kucha_01.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_umivalnik_01.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_umivalnik_02.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_umivalnik_03_2.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_unitaz_01.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_unitaz_02.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_unitaz_03.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_unitaz_04.mdl",
+   "z-o-m-b-i-e/st/santechnika/st_vannoe_zerkalo_01.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "env_tonemap_controller.SetTonemapRate"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)",
+   "input_unimplemented:env_tonemap_controller.SetTonemapRate"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 20,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "rescaled": 38,
+  "fits": 36,
+  "boxed": 8,
+  "fitted_in": 2,
+  "unmeasured": 1
+ }
+}

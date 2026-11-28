@@ -1,0 +1,18 @@
+{
+ "id": "aimz-pool-stalker",
+ "author": "Z-O-M-B-I-E (GameBanana 116969)",
+ "attribution": {
+  "author": "Z-O-M-B-I-E",
+  "source": "https://gamebanana.com/mods/116969",
+  "archive": "aim_z_pool_stalker.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame"
+ ]
+}

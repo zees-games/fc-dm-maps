@@ -1,0 +1,106 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ware",
+ "sha256": "2495bc7c3a5df86613185021240b572466603587fc763ec13038258b2221b8f2",
+ "textures": {
+  "looked_up": 84,
+  "drawn": 87,
+  "by_tier": {
+   "addon": 71,
+   "default": 13
+  },
+  "free_by_tier": {
+   "addon": 85,
+   "default": 2
+  },
+  "nearest_photo": [
+   "brick/brickwall055a",
+   "brick/brickwall056a",
+   "concrete/concretefloor031a",
+   "concrete/prodflrb",
+   "cs_havana/curb04",
+   "cs_havana/offroofa",
+   "de_tides/blend_concrete_dirt",
+   "de_train/train_cement_step_04",
+   "metal/metalpipe006a",
+   "metal/metalpipe007a",
+   "metal/metaltruss027b",
+   "metal/metalwall034a",
+   "metal/offroofa",
+   "metal/stairsafrnt"
+  ]
+ },
+ "models": {
+  "looked_up": 96,
+  "by_tier": {
+   "category": 3,
+   "default": 90,
+   "parts": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 21,
+  "entities": 385,
+  "by_tier": {
+   "default": 21
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 3,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 18
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "rescaled": 182,
+  "unmeasured": 83,
+  "fitted_in": 2,
+  "fits": 172,
+  "boxed": 23
+ }
+}

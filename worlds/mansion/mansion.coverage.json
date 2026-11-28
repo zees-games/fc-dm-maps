@@ -1,0 +1,99 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "mansion",
+ "sha256": "d573c39c2a76f59ced0d46ec5af7d5507341a2d8230ef7407a52a4a93dc184bc",
+ "textures": {
+  "looked_up": 46,
+  "drawn": 47,
+  "by_tier": {
+   "addon": 25,
+   "default": 21
+  },
+  "free_by_tier": {
+   "addon": 40,
+   "default": 7
+  },
+  "nearest_photo": [
+   "building_template/building_template002o",
+   "de_chateau/stairmarble01",
+   "de_piranesi/castle02a",
+   "de_piranesi/castle02d",
+   "liquids/militiawater_dx70_beneath",
+   "nature/infblendgrassdirt001a",
+   "nature/water_dx70_beneath",
+   "road/road02",
+   "road/road04",
+   "source_studios/floortile01",
+   "source_studios/wall_stone01",
+   "source_studios/wallplaster01a",
+   "source_studios/wallplaster01b",
+   "source_studios/wallplaster01c",
+   "source_studios/wallplaster01d"
+  ]
+ },
+ "models": {
+  "looked_up": 17,
+  "by_tier": {
+   "default": 17
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 14,
+  "entities": 269,
+  "by_tier": {
+   "default": 14
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "ignored": 1,
+   "implemented": 12
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": []
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 0
+ },
+ "prop_fit": {
+  "rescaled": 42,
+  "unmeasured": 23,
+  "boxed": 5,
+  "fitted_in": 4,
+  "fits": 44
+ }
+}

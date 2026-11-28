@@ -1,0 +1,118 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "industrial-beta",
+ "sha256": "5b09d70b94e494a0d3b450f4ea5bbe551f0b99297faf8c51d473beabd2763306",
+ "textures": {
+  "looked_up": 120,
+  "drawn": 125,
+  "by_tier": {
+   "addon": 84,
+   "default": 35,
+   "fallback": 1
+  },
+  "free_by_tier": {
+   "addon": 110,
+   "default": 15
+  },
+  "nearest_photo": [
+   "black_hawk_maps/dwarf",
+   "brick/offwllb",
+   "brick/offwllc",
+   "concrete/concretewall021b",
+   "concrete/concretewall041b",
+   "concrete/concretewall041d",
+   "concrete/offwlla",
+   "de_train/train_blinds_01",
+   "de_train/train_metal_door_01",
+   "de_train/train_metal_door_02",
+   "de_train/train_metalceiling_02",
+   "ground/blendsnow_conc",
+   "metal/metalcombine001",
+   "metal/metaldoor028b",
+   "metal/metalroof008a_cheap",
+   "metal/metaltruss003a",
+   "metal/metaltruss017a",
+   "metal/metalwall045a_nobump",
+   "metal/prodibeama",
+   "metal/prodventb",
+   "plaster/offwllf",
+   "props/metalcrate002b",
+   "props/metalcrate002c"
+  ]
+ },
+ "models": {
+  "looked_up": 153,
+  "by_tier": {
+   "category": 17,
+   "default": 136
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 25,
+  "entities": 999,
+  "by_tier": {
+   "default": 25
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 7,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 4,
+   "implemented": 20
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "BLACK_HAWK_MAPS/DWARF"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "rescaled": 354,
+  "boxed": 45,
+  "fits": 316,
+  "unmeasured": 245,
+  "fitted_in": 14
+ }
+}

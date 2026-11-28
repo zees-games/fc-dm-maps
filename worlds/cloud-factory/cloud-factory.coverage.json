@@ -1,0 +1,115 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cloud-factory",
+ "sha256": "7d88fafa2ac7287e8ac8afe36a36cef71f2187b165ffdab42a51efb933effae5",
+ "textures": {
+  "looked_up": 144,
+  "drawn": 144,
+  "by_tier": {
+   "addon": 114,
+   "default": 30
+  },
+  "free_by_tier": {
+   "addon": 134,
+   "default": 10
+  },
+  "nearest_photo": [
+   "building_template/building_trainstation_template002b",
+   "building_template/building_trainstation_template002c",
+   "building_template/building_trainstation_template002p",
+   "building_template/building_trainstation_template003b",
+   "concrete/concretewall013d",
+   "concrete/prodflrb",
+   "cs_italy/marketwall01e",
+   "de_chateau/rockf_blend",
+   "de_chateau/rockf_blend_wvt_patch",
+   "de_train/blendgraveldirt001a",
+   "metal/metalwall058a_cheap",
+   "metal/metalwall061h",
+   "metal/metalwall068a",
+   "metal/standin_fence",
+   "plaster/plasterwall042c_c17",
+   "wood/infflra"
+  ]
+ },
+ "models": {
+  "looked_up": 18,
+  "by_tier": {
+   "category": 6,
+   "default": 11,
+   "parts": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 28,
+  "entities": 267,
+  "by_tier": {
+   "default": 28
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 13,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 25
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [
+   "trigger_multiple.OnUser1->smoke"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [
+   "building_template/building_trainstation_template003b",
+   "wood/woodwall019a"
+  ],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 2,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "boxed": 6,
+  "unmeasured": 63,
+  "rescaled": 1,
+  "fitted_in": 1,
+  "fits": 9
+ }
+}

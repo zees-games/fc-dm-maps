@@ -1,0 +1,18 @@
+{
+ "id": "seine-crossing",
+ "author": "Kojin1 (GameBanana 117934)",
+ "attribution": {
+  "author": "Kojin1",
+  "source": "https://gamebanana.com/mods/117934",
+  "archive": "dm_seine_crossing.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "oxe-battleground",
+ "author": "nanosuit434 (GameBanana 117902)",
+ "attribution": {
+  "author": "nanosuit434",
+  "source": "https://gamebanana.com/mods/117902",
+  "archive": "oxe_battleground_test.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame"
+ ]
+}

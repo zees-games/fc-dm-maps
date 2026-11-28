@@ -1,0 +1,9 @@
+{
+ "alley": {"fails": {"few": 1}, "reason": "the map has 12 deathmatch spawns, fewer than the minimum; original design"},
+ "dust-factory": {"fails": {"high": 5}, "reason": "5 spawns sit high above the floor under them (drop in, as in the original)"},
+ "militia-anticover": {"fails": {"high": 3}, "reason": "3 spawns on a ledge about 100 units up"},
+ "texture-crazy-run": {"fails": {"facing_wall": 1}, "reason": "one spawn faces a wall in the original"},
+ "tunnel-rats": {"fails": {"high": 1}, "reason": "one spawn 284 units up"},
+ "ware": {"fails": {"high": 12}, "reason": "12 spawns on a 130 unit drop"},
+ "wild-west": {"fails": {"high": 1}, "reason": "one spawn 213 units up"}
+}

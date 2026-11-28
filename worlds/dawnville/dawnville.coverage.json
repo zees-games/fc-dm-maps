@@ -1,0 +1,101 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "dawnville",
+ "sha256": "9fa122b251de5d1c66c92fc9efbc86d0ec674d71c415b5f2e23f597fe0eefec9",
+ "textures": {
+  "looked_up": 42,
+  "drawn": 43,
+  "by_tier": {
+   "addon": 30,
+   "default": 12
+  },
+  "free_by_tier": {
+   "addon": 42,
+   "default": 1
+  },
+  "nearest_photo": [
+   "building_template/building_template012g",
+   "building_template/building_template012l",
+   "building_template/building_template014a",
+   "building_template/building_template014n",
+   "building_template/building_template022a",
+   "building_template/building_template022c",
+   "building_template/building_template027b",
+   "concrete/concretefloor020b",
+   "concrete/standin_block",
+   "plaster/plasterwall023a",
+   "plaster/plasterwall040a",
+   "plaster/plasterwallpaper003a"
+  ]
+ },
+ "models": {
+  "looked_up": 35,
+  "by_tier": {
+   "default": 26,
+   "skybox": 9
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 16,
+  "entities": 325,
+  "by_tier": {
+   "default": 16
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 14
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "unmeasured": 142,
+  "rescaled": 19,
+  "fits": 21
+ }
+}

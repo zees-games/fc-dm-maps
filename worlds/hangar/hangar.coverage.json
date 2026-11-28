@@ -1,0 +1,182 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "hangar",
+ "sha256": "82e17083fe53cc256075248afefe2747b8dbb4be423774028cc73993594eca6f",
+ "textures": {
+  "looked_up": 196,
+  "drawn": 235,
+  "by_tier": {
+   "addon": 132,
+   "default": 62,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 222,
+   "default": 13
+  },
+  "nearest_photo": [
+   "concrete/concretefloor031a",
+   "concrete/concretewall013f",
+   "concrete/concretewall032c",
+   "concrete/concretewall065a",
+   "concrete/curbredafire",
+   "concrete/curbredaparking",
+   "concrete/milflr001",
+   "concrete/standin_block",
+   "cs_assault/metalwall001a",
+   "custom/adsmap/bus_slides01",
+   "custom/concrete/blend_blacktop01",
+   "custom/concrete/blend_blacktop01_wvt_patch",
+   "custom/concrete/blend_blacktop05_wvt_patch",
+   "custom/concrete/concretefloor_sidewalk01",
+   "custom/concrete/concretefloor_sidewalk02a",
+   "custom/concrete/concretewall_fenceblock001a",
+   "custom/concrete/highway02a",
+   "custom/concrete/highway02b",
+   "custom/concrete/highway02c",
+   "custom/metal/metaldoor002",
+   "custom/nature/blendgravelgrass001",
+   "de_nuke/nukibeama",
+   "de_nuke/nukmetwalla",
+   "de_nuke/nukmetwalli",
+   "de_nuke/nukmetwallk",
+   "de_nuke/nukwindowa",
+   "de_train/blendgraveldirt001a",
+   "de_train/train_blinds_02",
+   "de_train/train_brick_wall_trim",
+   "de_train/train_metal_door_01",
+   "de_train/train_oldbrick_05",
+   "de_train/train_roofgreebles_02",
+   "de_train/train_roofgreebles_03",
+   "de_train/train_roofgreebles_04",
+   "de_train/train_window_blinds_03",
+   "mapspeciality/cs_seizure/cargo_silhouette",
+   "metal/metaldoor035a",
+   "metal/metaldoor066a",
+   "metal/metalwall004e",
+   "metal/metalwall018a",
+   "metal/metalwall018f",
+   "metal/metalwall065b",
+   "metal/metalwall070a",
+   "metal/prodibeama",
+   "models/cscgroupe/foliage/bush_wall64a",
+   "models/cscgroupe/injustrial/concretepipes_pile",
+   "models/props_foliage/foliage1",
+   "models/props_foliage/vines01",
+   "nature/blendmuddirt001a",
+   "nature/dirtfloor013a",
+   "nature/gravelfloor002a",
+   "props/metalcrate001a",
+   "props/metalcrate001b",
+   "props/metalcrate001d"
+  ]
+ },
+ "models": {
+  "looked_up": 311,
+  "by_tier": {
+   "category": 38,
+   "default": 264,
+   "fallback": 5,
+   "skybox": 4
+  }
+ },
+ "sounds": {
+  "looked_up": 10,
+  "by_tier": {
+   "default": 9,
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 55,
+  "entities": 1647,
+  "by_tier": {
+   "default": 55
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 163,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 6,
+   "input_unimplemented": 4
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 6,
+   "ignored": 6,
+   "implemented": 42
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CUSTOM/ADSMAP/BUS_SLIDES01",
+   "MAPSPECIALITY/CS_SEIZURE/CARGO_SILHOUETTE"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "cscgroupe/misc_outside/barrier_city01.mdl",
+   "props/cs_assault/stoplight.mdl",
+   "props/de_train/diesel.mdl",
+   "props/de_train/flatcar.mdl",
+   "props_wasteland/tugtop001.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient/gas/cannister_loop.wav"
+  ],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "env_sprite_oriented.HideSprite",
+   "env_sprite_oriented.ShowSprite",
+   "env_tonemap_controller.SetTonemapRate",
+   "prop_physics_multiplayer.Wake"
+  ],
+  "surfaces_opaque": [
+   "de_nuke/nukskylighta"
+  ],
+  "gameplay_lost": [
+   "class_unsupported:env_microphone (approximated)",
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:keyframe_rope (approximated)",
+   "class_unsupported:move_rope (approximated)",
+   "class_unsupported:path_track (approximated)",
+   "class_unsupported:point_viewcontrol (ignored)",
+   "input_unimplemented:env_sprite_oriented.HideSprite",
+   "input_unimplemented:env_sprite_oriented.ShowSprite",
+   "input_unimplemented:env_tonemap_controller.SetTonemapRate",
+   "input_unimplemented:prop_physics_multiplayer.Wake"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 5,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 4,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 10
+ },
+ "prop_fit": {
+  "unmeasured": 434,
+  "rescaled": 542,
+  "boxed": 51,
+  "fits": 617,
+  "fitted_in": 29,
+  "rescaled_upright": 1
+ }
+}

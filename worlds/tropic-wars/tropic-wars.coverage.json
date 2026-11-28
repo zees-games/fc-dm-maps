@@ -1,0 +1,139 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "tropic-wars",
+ "sha256": "12ba8570a205647d559886a05182f77bda0ec0605c99dd868e28c1fdbb98d3dd",
+ "textures": {
+  "looked_up": 36,
+  "drawn": 69,
+  "by_tier": {
+   "addon": 27,
+   "default": 8,
+   "fallback": 1
+  },
+  "free_by_tier": {
+   "addon": 67,
+   "default": 2
+  },
+  "nearest_photo": [
+   "concrete/standin_block",
+   "cs_havana/offroofa",
+   "de_nuke/nukmetwallc",
+   "de_nuke/nukmetwalld",
+   "de_prodigy/concrete02",
+   "de_prodigy/floor05",
+   "ground/grass2cliff2",
+   "ground/grass2sand",
+   "metal/standin_fence",
+   "models/de_dust2_remake/palm_tree_leaf",
+   "models/foliage/palm_top",
+   "models/foliage/palmtrunk",
+   "models/jtwoods/sandbags_forest",
+   "models/props_wasteland/rockcliff_standin",
+   "nature/blendcliffdirt001a",
+   "shiroko3/models/nm_leaf10",
+   "shiroko3/models/nm_leaf12",
+   "shiroko3/models/nm_leaf13",
+   "shiroko3/models/nm_leaf14",
+   "shiroko3/models/nm_leaf15",
+   "shiroko3/models/nm_leaf16",
+   "shiroko3/models/nm_leaf17",
+   "wood/milroof001"
+  ]
+ },
+ "models": {
+  "looked_up": 54,
+  "by_tier": {
+   "category": 1,
+   "default": 46,
+   "fallback": 5,
+   "parts": 1,
+   "skybox": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 11,
+  "by_tier": {
+   "default": 7,
+   "fallback": 4
+  }
+ },
+ "classes": {
+  "distinct": 30,
+  "entities": 1195,
+  "by_tier": {
+   "default": 30
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "env_wind": [
+    "gustsound"
+   ]
+  }
+ },
+ "links": {
+  "total": 11,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 28
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "DE_PRODIGY/FLOOR05"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_docks/canal_dock01a.mdl",
+   "shiroko3/nm2_branch02.mdl",
+   "shiroko3/nm2_branch03.mdl",
+   "shiroko3/nm2_hummer.mdl",
+   "shiroko3/nm2_tower01.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient/levels/canals/swamp_bird1.wav",
+   "ambient/levels/canals/swamp_bird3.wav",
+   "ambient/levels/canals/swamp_bird4.wav",
+   "ambient/levels/coast/coastbird1.wav"
+  ],
+  "classes_unmapped": [],
+  "keys_unmapped": [
+   "env_wind.gustsound"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 5,
+  "sounds_unmapped": 4,
+  "classes_unmapped": 0,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "unmeasured": 344,
+  "rescaled": 96,
+  "boxed": 5,
+  "fits": 815
+ }
+}

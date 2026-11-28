@@ -1,0 +1,92 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "tunnel-rats",
+ "sha256": "647cc1a93e19de6620d3231a00e0193fa926be11ff4878fd59569b23bfea6738",
+ "textures": {
+  "looked_up": 38,
+  "drawn": 38,
+  "by_tier": {
+   "addon": 28,
+   "default": 10
+  },
+  "free_by_tier": {
+   "addon": 36,
+   "default": 2
+  },
+  "nearest_photo": [
+   "concrete/concreteceiling003a",
+   "concrete/concretewall013d",
+   "concrete/concretewall013m",
+   "cs_assault/assault_vent_decal01",
+   "de_prodigy/tunnelplaster01",
+   "de_prodigy/tunnelplaster01b",
+   "de_prodigy/tunnelplaster02f",
+   "liquids/militiawater_dx70_beneath",
+   "stone/stonestair001a"
+  ]
+ },
+ "models": {
+  "looked_up": 13,
+  "by_tier": {
+   "default": 13
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 13,
+  "entities": 159,
+  "by_tier": {
+   "default": 13
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "ignored": 1,
+   "implemented": 11
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": []
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 0
+ },
+ "prop_fit": {
+  "rescaled": 29,
+  "boxed": 4,
+  "fits": 35,
+  "unmeasured": 2
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "oxe-battleground",
+ "sha256": "a6b215f71786028f6988b8b8e517bc70dd0c9a71e36653be2d770ea3b36279bc",
+ "textures": {
+  "looked_up": 22,
+  "drawn": 24,
+  "by_tier": {
+   "addon": 18,
+   "default": 4
+  },
+  "free_by_tier": {
+   "addon": 18,
+   "default": 6
+  },
+  "nearest_photo": [
+   "de_chateau/groundd_blend",
+   "de_chateau/rockf_blend",
+   "nature/blendgrassgravel003a"
+  ]
+ },
+ "models": {
+  "looked_up": 5,
+  "by_tier": {
+   "category": 2,
+   "default": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 3,
+  "by_tier": {
+   "default": 3
+  }
+ },
+ "classes": {
+  "distinct": 35,
+  "entities": 121,
+  "by_tier": {
+   "default": 34,
+   "fallback": 1
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 13,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 1,
+   "class_unsupported": 4,
+   "input_unimplemented": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 4,
+   "implemented": 26,
+   "unknown": 1
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "game_ragdoll_manager"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "env_entity_maker.ForceSpawn",
+   "env_shooter.Shoot"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:game_ragdoll_manager",
+   "class_unsupported:env_entity_maker (approximated)",
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:path_track (approximated)",
+   "class_unsupported:point_viewcontrol (ignored)",
+   "input_unimplemented:env_entity_maker.ForceSpawn",
+   "input_unimplemented:env_shooter.Shoot"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 1,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 7
+ },
+ "prop_fit": {
+  "fits": 13,
+  "rescaled": 20,
+  "unmeasured": 1
+ }
+}
