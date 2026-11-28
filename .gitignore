@@ -9,3 +9,10 @@ __pycache__/
 /model-library/
 /sources/
 /.stores/
+
+# Heavy world bins live on the CDN only (content.lock.json pins the packs); tools/fetch_worlds.sh brings them back,
+# tools/regen_worlds.sh rebuilds them from sources/. Never commit them.
+/worlds/*/*.bin
+/.stores
+/pbr-library
+/model-library
