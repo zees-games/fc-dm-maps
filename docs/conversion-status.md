@@ -51,19 +51,19 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | `ctf-pirate-ship` | 70899 | ffa gungame snipers tdm ctf | 16 | ok: two ships on water | 10 textures unmapped |
 | `ctf-aerospace-b4` | 70511 | ffa gungame snipers tdm ctf | 11 | 2026-11-28: ok interior; overview grey is the map's own fog (end 64 m) seen from the far overview camera, not a missing shell | 27 models unmapped; red 16 / blue 12 spawns |
 | `ctf-powerhouse-final` | 70907 | ffa gungame snipers tdm ctf | 13 | 2026-11-28: ok interior; overview grey is the map's own fog (start 40, end 65 m) from the far camera, not an unlit shell; only 3 sky3d surfaces, all textured | |
-| `ctf-hall-of-death` | 70768 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-royal-b3` | 70961 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-bank-job` | 70536 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-dark-tower` | 70396 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-skating-rink` | 71051 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-barn` | 70539 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-operative` | 70871 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-atrophy` | 70400 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-100-yards` | 70448 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-freezers-v2` | 70737 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-installation-v2` | 70794 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-canyon-final` | 70596 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
-| `ctf-cruise-b3a` | 70649 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
+| `ctf-hall-of-death` | 70768 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured interior, windows and carpet fine (overview small, no sky shell issue) | 2 flags from the BSP |
+| `ctf-royal-b3` | 70961 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured timber hall, dark but lit; red patch in one spawn view is a team marker prop | 2 flags from the BSP |
+| `ctf-bank-job` | 70536 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured offices, carpet, ceiling tiles, props | 2 flags from the BSP |
+| `ctf-dark-tower` | 70396 | ffa gungame tdm ctf | not counted | 2026-11-28: dark by design: the map's own black/white dev materials (`blacknwhite/black` is a flat black, night sky); outlines and windows read, nothing missing | 2 flags from the BSP |
+| `ctf-skating-rink` | 71051 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured tiles, walls, banners; teal floor glow is lightmap colour | 2 flags from the BSP |
+| `ctf-barn` | 70539 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: overview and spawn views textured | 2 flags from the BSP |
+| `ctf-operative` | 70871 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured, bright lightmapped interior (overexposed but nothing untextured) | 2 flags from the BSP |
+| `ctf-atrophy` | 70400 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured desert base and interior, sky fine | 2 flags from the BSP |
+| `ctf-100-yards` | 70448 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured; main hall floor renders near black (dim lightmap under the skylight), not a missing texture | 2 flags from the BSP |
+| `ctf-freezers-v2` | 70737 | ffa gungame tdm ctf | not counted | 2026-11-28: ok in spawn views (brick, plaster, stone floor textured); the overview render crashed twice in the GPU compute pass, not re-shot | 2 flags from the BSP |
+| `ctf-installation-v2` | 70794 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured desert base, rusty walls and floors, sky fine | 2 flags from the BSP |
+| `ctf-canyon-final` | 70596 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured concrete rooms, tiles and ceilings (overview render crashed in the GPU compute pass, not re-shot) | 2 flags from the BSP |
+| `ctf-cruise-b3a` | 70649 | ffa gungame tdm ctf | not counted | 2026-11-28: ok overview only (no BSP spawns to shoot from): textured ship on water | 2 flags from the BSP |
 
 ### Not converted
 
