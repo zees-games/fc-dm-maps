@@ -159,6 +159,101 @@
         "gungame",
         "cp"
       ]
+    },
+    {
+      "id": "cp-glacier-rc6",
+      "author": "Acegikmo (GameBanana 69577)",
+      "source": "https://gamebanana.com/mods/69577",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "cp-redfort-b3",
+      "author": "mrmof (GameBanana 69979)",
+      "source": "https://gamebanana.com/mods/69979",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp"
+      ]
+    },
+    {
+      "id": "cp-wolf",
+      "author": "ts2do (GameBanana 70223)",
+      "source": "https://gamebanana.com/mods/70223",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "cp-warpath2",
+      "author": "sacrifist (GameBanana 70200)",
+      "source": "https://gamebanana.com/mods/70200",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "cp-process",
+      "author": "Deadman (GameBanana 69953)",
+      "source": "https://gamebanana.com/mods/69953",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "cp-science2",
+      "author": "Shmitz (GameBanana 70027)",
+      "source": "https://gamebanana.com/mods/70027",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp"
+      ]
+    },
+    {
+      "id": "cp-toystore",
+      "author": "Kev_Boy (GameBanana 70353)",
+      "source": "https://gamebanana.com/mods/70353",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp"
+      ]
     }
   ]
 }

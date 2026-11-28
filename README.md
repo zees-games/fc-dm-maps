@@ -43,6 +43,13 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `cp-orange-z7` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-orange-final` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-orange-vertical` | free-for-all, gun game, team deathmatch, control points |
+| `cp-glacier-rc6` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-redfort-b3` | free-for-all, gun game, team deathmatch, control points |
+| `cp-wolf` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-warpath2` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-process` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-science2` | free-for-all, gun game, team deathmatch, control points |
+| `cp-toystore` | free-for-all, gun game, team deathmatch, control points |
 | every other map | free-for-all and gun game |
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). Only `cp-orange-x3` is large enough.
@@ -80,5 +87,12 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `cp-orange-z7` | xDarkBirdx | https://gamebanana.com/mods/69907 | CC BY-NC-ND 4.0 |
 | `cp-orange-final` | temion | https://gamebanana.com/mods/69835 | CC BY-NC-ND 4.0 |
 | `cp-orange-vertical` | Ztride | https://gamebanana.com/mods/69879 | CC BY-NC-ND 4.0 |
+| `cp-glacier-rc6` | Acegikmo | https://gamebanana.com/mods/69577 | CC BY-NC-ND 4.0 |
+| `cp-redfort-b3` | mrmof | https://gamebanana.com/mods/69979 | CC BY-NC-ND 4.0 |
+| `cp-wolf` | ts2do | https://gamebanana.com/mods/70223 | CC BY-NC-ND 4.0 |
+| `cp-warpath2` | sacrifist | https://gamebanana.com/mods/70200 | CC BY-NC-ND 4.0 |
+| `cp-process` | Deadman | https://gamebanana.com/mods/69953 | CC BY-NC-ND 4.0 |
+| `cp-science2` | Shmitz | https://gamebanana.com/mods/70027 | CC BY-NC-ND 4.0 |
+| `cp-toystore` | Kev_Boy | https://gamebanana.com/mods/70353 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

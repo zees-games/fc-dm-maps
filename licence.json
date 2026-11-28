@@ -229,5 +229,82 @@
     "author": "Ztride",
     "source_url": "https://gamebanana.com/mods/69879",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-glacier-rc6"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_glacier_rc6",
+    "author": "Acegikmo",
+    "source_url": "https://gamebanana.com/mods/69577",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-redfort-b3"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_redfort_b3",
+    "author": "mrmof",
+    "source_url": "https://gamebanana.com/mods/69979",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-wolf"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_wolf",
+    "author": "ts2do",
+    "source_url": "https://gamebanana.com/mods/70223",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-warpath2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_warpath2",
+    "author": "sacrifist",
+    "source_url": "https://gamebanana.com/mods/70200",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-process"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_process",
+    "author": "Deadman",
+    "source_url": "https://gamebanana.com/mods/69953",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-science2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_science2",
+    "author": "Shmitz",
+    "source_url": "https://gamebanana.com/mods/70027",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-toystore"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "toystore",
+    "author": "Kev_Boy",
+    "source_url": "https://gamebanana.com/mods/70353",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]
