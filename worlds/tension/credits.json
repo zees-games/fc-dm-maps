@@ -217,16 +217,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal042B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -404,6 +394,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 0
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_MetalPlates009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",

@@ -237,16 +237,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "texture",
    "name": "pbr_clay_roof_tiles_03",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -1003,7 +993,7 @@
    "url": "https://ambientcg.com/view?id=MetalPlates009",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 15
   },
   {
    "kind": "texture",

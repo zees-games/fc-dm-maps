@@ -74,7 +74,7 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 
 ## Deathmatch / GunGame maps (branch `maps-dm-1`)
 
-27 of 38 judged from contact sheets (face at spawn, far, mid, overview). Not viewed yet: chupong-mountain, mendrion, radiactivno, tension, texture-crazy-run, tropic-wars, tunnel-rats, warehouse-atx, ware, whitehouse, wild-west. Spawn yaws were turned toward open space with gs-map-convert `tools/face_world_spawns.py` (24 of 38 worlds changed).
+27 of 38 judged from contact sheets (face at spawn, far, mid, overview). Not viewed yet: chupong-mountain, mendrion, radiactivno, tension, texture-crazy-run, tropic-wars, tunnel-rats, warehouse-atx, ware, whitehouse, wild-west. Spawn yaws were turned toward open space with gs-map-convert `tools/face_world_spawns.py` (24 of 38 worlds changed). The tool now counts solid props as walls; dawnville and wild-west were re-faced with it, the other worlds not yet.
 
 | Map id | GameBanana id | Modes | Gameplay lost | Look | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -85,15 +85,15 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | `cloud-factory` | 117013 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; extreme blue ambient (0.04,0.2,0.47), authentic; candidate for chroma limit |
 | `seine-crossing` | 117934 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; heavy fog, flat stand-in trees |
 | `cartersville-highschool` | 116911 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; flat stand-in props; spawns turned |
-| `dawnville` | 117289 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; spawns turned (21 of 34); some face-on-wall views remain |
-| `hangar` | 117117 | ffa gungame tdm | 10 | judged 2026-11-28 | no flags or capture points in the BSP; DANGER decals mirrored (V flip), overview fog-washed |
-| `wild-west` | 117985 | ffa gungame tdm | 0 | judged 2026-11-28 | spawn warning: 1 spawn too high; town reads; sand terrain shows a perforated stand-in texture; first spawn faces a wall |
+| `dawnville` | 117289 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; spawns turned (21 of 34); re-faced 2026-11-28 with solid props as walls (9 more of 34 turned); not re-judged |
+| `hangar` | 117117 | ffa gungame tdm | 10 | judged 2026-11-28 | no flags or capture points in the BSP; the mirrored DANGER sign was the PaintedMetal017 stand-in (a photo of a sign, shown flipped by the mapper's texinfo), now MetalPlates009; overlay UVs verified correct; fog is now Source's linear depth fog (gs-map); not re-judged |
+| `wild-west` | 117985 | ffa gungame tdm | 0 | judged 2026-11-28 | spawn warning: 1 spawn too high; town reads; sand terrain now sand_01 (was the MetalWalkway014 stand-in); 2 spawns re-faced with props as walls; not re-judged |
 | `aimz-pool-stalker` | 116969 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; desk/bench are flat stand-ins; spawns turned off walls |
 | `modern-shootout` | 117882 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; terrazzo/pier ok, flat stand-in trees |
 | `nature-survival` | 117498 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; authentic white fog (end 38 m); whiteout reduced by ambient scaling, overview still fog-washed |
 | `factory-secrets` | 117348 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; flat stand-in props |
 | `alley` | 117149 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: few spawns; ok |
-| `radiactivno` | 117553 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; heavy fog wash: interiors and overview nearly grey |
+| `radiactivno` | 117553 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; heavy fog wash came from exponential fog; gs-map now draws Source's linear fog (start to end, sky clear); not re-judged |
 | `ware` | 117115 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: 12 spawns too high; blue cast softened with a 1.2 ambient chroma limit; still dark and foggy from above |
 | `backyard` | 117174 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; strong blue sky-ambient cast (authentic); ambient chroma limit 1.2 (rules/<id>/environment.json) |
 | `frostfire` | 117373 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; dark interiors, flat stand-ins |
@@ -109,12 +109,12 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | `poolhouse` | 117545 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast, ok |
 | `mendrion` | 117476 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; corridors, crates and pool read well |
 | `steamlab-fix` | 117613 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; dark, yellow floor oversaturated |
-| `tension` | 117639 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; strong orange wash (fog/ambient); DANGER decals mirrored; overview washed |
+| `tension` | 117639 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; orange wash came from exponential fog, now Source's linear fog (gs-map); the DANGER sign was the PaintedMetal017 stand-in, now MetalPlates009; not re-judged |
 | `devtown` | 117045 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok |
 | `deserted` | 117302 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok, fog-washed overview |
 | `karnak` | 117438 | ffa gungame tdm | 0 | judged 2026-11-28 | no flags or capture points in the BSP; dark blue cast, water ok |
 | `abandoned-house` | 116922 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; plausible |
-| `warehouse-atx` | 117980 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; pale blue wash over the whole map; props and roof read |
+| `warehouse-atx` | 117980 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; blue wash came from exponential fog, now Source's linear fog (gs-map); props and roof read; not re-judged |
 | `destruction` | 117306 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok |
 
 ### Not converted
