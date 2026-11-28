@@ -1,108 +1,237 @@
 {
- "adanti": [
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:point_spotlight.LightOff",
-  "input_unimplemented:point_spotlight.LightOn"
- ],
- "caen-b07": [
-  "class_unknown:dod_bomb_target",
-  "class_unsupported:env_firesource",
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:env_shooter.Shoot",
-  "input_unimplemented:prop_dynamic.Break"
- ],
- "cherbourg": [
-  "class_unsupported:point_viewcontrol"
- ],
- "churchyard": [
-  "class_unsupported:env_firesource"
- ],
- "coire-rc3": [
-  "class_unsupported:point_viewcontrol"
- ],
- "dijon": [
-  "class_unsupported:env_firesource",
-  "class_unsupported:func_clip_vphysics",
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol"
- ],
- "goodwood": [
-  "class_unknown:dod_bomb_target",
-  "class_unsupported:point_viewcontrol"
- ],
- "harrington": [
-  "class_unsupported:point_viewcontrol"
- ],
- "kolsch": [
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol"
- ],
- "lennon": [
-  "class_unsupported:point_viewcontrol"
- ],
- "marseilles": [
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:env_physexplosion.Explode"
- ],
- "pacific-b1": [
-  "class_unsupported:env_firesource",
-  "class_unsupported:point_viewcontrol"
- ],
- "salerno": [
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:path_track.DisableAlternatePath",
-  "input_unimplemented:path_track.EnableAlternatePath"
- ],
- "snowbridge-explode": [
-  "class_unknown:dod_bomb_target",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:env_dustpuff.SpawnDust",
-  "input_unimplemented:env_physexplosion.Explode"
- ],
- "strand": [
-  "class_unknown:dod_bomb_target",
-  "class_unknown:dod_control_point",
-  "class_unknown:dod_scoring",
-  "class_unsupported:func_dustcloud",
-  "class_unsupported:keyframe_rope",
-  "class_unsupported:move_rope",
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol",
-  "class_unsupported:trigger_remove",
-  "input_unimplemented:dod_control_point.HideModel",
-  "input_unimplemented:dod_scoring.GiveTickPoints",
-  "input_unimplemented:env_dustpuff.SpawnDust",
-  "input_unimplemented:env_physexplosion.Explode",
-  "input_unimplemented:env_shooter.Shoot",
-  "input_unimplemented:light.SetPattern",
-  "input_unimplemented:light_spot.SetPattern"
- ],
- "sturm": [
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol"
- ],
- "stuttgart": [
-  "class_unknown:dod_bomb_target",
-  "class_unsupported:path_track",
-  "input_unimplemented:prop_dynamic.Break"
- ],
- "vigilance": [
-  "class_unknown:game_ragdoll_manager",
-  "class_unsupported:point_viewcontrol"
- ],
- "wn71": [
-  "class_unknown:dod_bomb_target",
-  "class_unknown:dod_control_point",
-  "class_unknown:dod_control_point_master",
-  "class_unknown:func_teamblocker",
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:dod_control_point_master.AddTimerSeconds",
-  "input_unimplemented:env_physexplosion.Explode",
-  "input_unimplemented:prop_dynamic.DisableCollision",
-  "volume_parented:trigger_once"
- ]
+  "3houses": [
+    "class_unsupported:func_bomb_target",
+    "class_unsupported:func_buyzone",
+    "class_unsupported:path_track"
+  ],
+  "abandoned-house": [
+    "class_unsupported:func_buyzone"
+  ],
+  "adanti": [
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:point_spotlight.LightOff",
+    "input_unimplemented:point_spotlight.LightOn"
+  ],
+  "aimz-pool-stalker": [
+    "class_unsupported:func_buyzone",
+    "input_unimplemented:env_tonemap_controller.SetTonemapRate"
+  ],
+  "alley": [
+    "class_unsupported:func_buyzone"
+  ],
+  "backyard": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "caen-b07": [
+    "class_unknown:dod_bomb_target",
+    "class_unsupported:env_firesource",
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:env_shooter.Shoot",
+    "input_unimplemented:prop_dynamic.Break"
+  ],
+  "cartersville-highschool": [
+    "class_unsupported:func_buyzone"
+  ],
+  "cherbourg": [
+    "class_unsupported:point_viewcontrol"
+  ],
+  "chupong-mountain": [
+    "class_unsupported:func_buyzone"
+  ],
+  "churchyard": [
+    "class_unsupported:env_firesource"
+  ],
+  "cloud-factory": [
+    "class_unsupported:func_buyzone"
+  ],
+  "coire-rc3": [
+    "class_unsupported:point_viewcontrol"
+  ],
+  "dawnville": [
+    "class_unsupported:func_buyzone"
+  ],
+  "deserted": [
+    "class_unsupported:func_buyzone"
+  ],
+  "destruction": [
+    "class_unsupported:func_buyzone"
+  ],
+  "devtown": [
+    "class_unsupported:func_buyzone"
+  ],
+  "dijon": [
+    "class_unsupported:env_firesource",
+    "class_unsupported:func_clip_vphysics",
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "dust-factory": [
+    "class_unsupported:func_bomb_target"
+  ],
+  "factory-secrets": [
+    "class_unsupported:point_viewcontrol"
+  ],
+  "frostfire": [
+    "class_unsupported:func_buyzone"
+  ],
+  "goodwood": [
+    "class_unknown:dod_bomb_target",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "hangar": [
+    "class_unsupported:env_microphone",
+    "class_unsupported:func_buyzone",
+    "class_unsupported:keyframe_rope",
+    "class_unsupported:move_rope",
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:env_sprite_oriented.HideSprite",
+    "input_unimplemented:env_sprite_oriented.ShowSprite",
+    "input_unimplemented:env_tonemap_controller.SetTonemapRate",
+    "input_unimplemented:prop_physics_multiplayer.Wake"
+  ],
+  "hangumhigh": [
+    "class_unsupported:point_viewcontrol",
+    "class_unsupported:weapon_m3"
+  ],
+  "harrington": [
+    "class_unsupported:point_viewcontrol"
+  ],
+  "industrial-beta": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "kolsch": [
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "lennon": [
+    "class_unsupported:point_viewcontrol"
+  ],
+  "marseilles": [
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:env_physexplosion.Explode"
+  ],
+  "mendrion": [
+    "class_unsupported:func_buyzone"
+  ],
+  "militia-anticover": [
+    "class_unsupported:func_buyzone"
+  ],
+  "modern-shootout": [
+    "class_unsupported:func_buyzone"
+  ],
+  "nature-survival": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "operation-925": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "oxe-battleground": [
+    "class_unknown:game_ragdoll_manager",
+    "class_unsupported:env_entity_maker",
+    "class_unsupported:func_buyzone",
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:env_entity_maker.ForceSpawn",
+    "input_unimplemented:env_shooter.Shoot"
+  ],
+  "pacific-b1": [
+    "class_unsupported:env_firesource",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "poolhouse": [
+    "class_unsupported:func_buyzone"
+  ],
+  "radiactivno": [
+    "class_unsupported:func_buyzone"
+  ],
+  "salerno": [
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:path_track.DisableAlternatePath",
+    "input_unimplemented:path_track.EnableAlternatePath"
+  ],
+  "seine-crossing": [
+    "class_unsupported:func_buyzone"
+  ],
+  "snowbridge-explode": [
+    "class_unknown:dod_bomb_target",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:env_dustpuff.SpawnDust",
+    "input_unimplemented:env_physexplosion.Explode"
+  ],
+  "steamlab-fix": [
+    "input_unimplemented:light_spot.SetPattern"
+  ],
+  "strand": [
+    "class_unknown:dod_bomb_target",
+    "class_unknown:dod_control_point",
+    "class_unknown:dod_scoring",
+    "class_unsupported:func_dustcloud",
+    "class_unsupported:keyframe_rope",
+    "class_unsupported:move_rope",
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "class_unsupported:trigger_remove",
+    "input_unimplemented:dod_control_point.HideModel",
+    "input_unimplemented:dod_scoring.GiveTickPoints",
+    "input_unimplemented:env_dustpuff.SpawnDust",
+    "input_unimplemented:env_physexplosion.Explode",
+    "input_unimplemented:env_shooter.Shoot",
+    "input_unimplemented:light.SetPattern",
+    "input_unimplemented:light_spot.SetPattern"
+  ],
+  "sturm": [
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "stuttgart": [
+    "class_unknown:dod_bomb_target",
+    "class_unsupported:path_track",
+    "input_unimplemented:prop_dynamic.Break"
+  ],
+  "tension": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "texture-crazy-run": [
+    "class_unsupported:func_buyzone"
+  ],
+  "tropic-wars": [
+    "class_unsupported:func_buyzone"
+  ],
+  "vigilance": [
+    "class_unknown:game_ragdoll_manager",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "ware": [
+    "class_unsupported:func_buyzone"
+  ],
+  "warehouse-atx": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:point_viewcontrol"
+  ],
+  "whitehouse": [
+    "class_unsupported:func_buyzone",
+    "class_unsupported:keyframe_rope",
+    "input_unimplemented:keyframe_rope.Break"
+  ],
+  "wn71": [
+    "class_unknown:dod_bomb_target",
+    "class_unknown:dod_control_point",
+    "class_unknown:dod_control_point_master",
+    "class_unknown:func_teamblocker",
+    "class_unsupported:path_track",
+    "class_unsupported:point_viewcontrol",
+    "input_unimplemented:dod_control_point_master.AddTimerSeconds",
+    "input_unimplemented:env_physexplosion.Explode",
+    "input_unimplemented:prop_dynamic.DisableCollision",
+    "volume_parented:trigger_once"
+  ]
 }

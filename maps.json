@@ -1150,6 +1150,462 @@
         "cp",
         "ctf"
       ]
+    },
+    {
+      "id": "3houses",
+      "author": "JohnSmith (GameBanana 117132)",
+      "source": "https://gamebanana.com/mods/117132",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "operation-925",
+      "author": "DIAV333L (GameBanana 117899)",
+      "source": "https://gamebanana.com/mods/117899",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "hangumhigh",
+      "author": "BigDog (GameBanana 117405)",
+      "source": "https://gamebanana.com/mods/117405",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "tropic-wars",
+      "author": "Aynekko (GameBanana 117671)",
+      "source": "https://gamebanana.com/mods/117671",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "cloud-factory",
+      "author": "doodle550 (GameBanana 117013)",
+      "source": "https://gamebanana.com/mods/117013",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "seine-crossing",
+      "author": "Kojin1 (GameBanana 117934)",
+      "source": "https://gamebanana.com/mods/117934",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "cartersville-highschool",
+      "author": "Guest (GameBanana 116911)",
+      "source": "https://gamebanana.com/mods/116911",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "dawnville",
+      "author": "Trepiggsvine (GameBanana 117289)",
+      "source": "https://gamebanana.com/mods/117289",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "hangar",
+      "author": "Joheskiller (GameBanana 117117)",
+      "source": "https://gamebanana.com/mods/117117",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "wild-west",
+      "author": "munnibhai (GameBanana 117985)",
+      "source": "https://gamebanana.com/mods/117985",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "aimz-pool-stalker",
+      "author": "Z-O-M-B-I-E (GameBanana 116969)",
+      "source": "https://gamebanana.com/mods/116969",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "modern-shootout",
+      "author": "Shreddly599 (GameBanana 117882)",
+      "source": "https://gamebanana.com/mods/117882",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "nature-survival",
+      "author": "xxxslayerxxx (GameBanana 117498)",
+      "source": "https://gamebanana.com/mods/117498",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "factory-secrets",
+      "author": "Minerr (GameBanana 117348)",
+      "source": "https://gamebanana.com/mods/117348",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "alley",
+      "author": "Guest (GameBanana 117149)",
+      "source": "https://gamebanana.com/mods/117149",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "radiactivno",
+      "author": "Stene (GameBanana 117553)",
+      "source": "https://gamebanana.com/mods/117553",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "ware",
+      "author": "Zafus (GameBanana 117115)",
+      "source": "https://gamebanana.com/mods/117115",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "backyard",
+      "author": "stopper (GameBanana 117174)",
+      "source": "https://gamebanana.com/mods/117174",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "frostfire",
+      "author": "Guest (GameBanana 117373)",
+      "source": "https://gamebanana.com/mods/117373",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "tunnel-rats",
+      "author": "munnibhai (GameBanana 117832)",
+      "source": "https://gamebanana.com/mods/117832",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "dust-factory",
+      "author": "Adr1an (GameBanana 117334)",
+      "source": "https://gamebanana.com/mods/117334",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "whitehouse",
+      "author": "MadHod (GameBanana 117736)",
+      "source": "https://gamebanana.com/mods/117736",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "mansion",
+      "author": "munnibhai (GameBanana 117058)",
+      "source": "https://gamebanana.com/mods/117058",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "oxe-battleground",
+      "author": "nanosuit434 (GameBanana 117902)",
+      "source": "https://gamebanana.com/mods/117902",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "texture-crazy-run",
+      "author": ".:.BeCool.:. (GameBanana 117644)",
+      "source": "https://gamebanana.com/mods/117644",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "chupong-mountain",
+      "author": "jigen (GameBanana 117008)",
+      "source": "https://gamebanana.com/mods/117008",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "industrial-beta",
+      "author": "warhawk3407 (GameBanana 117425)",
+      "source": "https://gamebanana.com/mods/117425",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "militia-anticover",
+      "author": "Scarthman (GameBanana 117059)",
+      "source": "https://gamebanana.com/mods/117059",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "poolhouse",
+      "author": "RubiX (GameBanana 117545)",
+      "source": "https://gamebanana.com/mods/117545",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "mendrion",
+      "author": "xXNandinhoXx (GameBanana 117476)",
+      "source": "https://gamebanana.com/mods/117476",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "steamlab-fix",
+      "author": "Mr.Who (GameBanana 117613)",
+      "source": "https://gamebanana.com/mods/117613",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "tension",
+      "author": "Vasez (GameBanana 117639)",
+      "source": "https://gamebanana.com/mods/117639",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "devtown",
+      "author": "Turdsack (GameBanana 117045)",
+      "source": "https://gamebanana.com/mods/117045",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "deserted",
+      "author": "Plum/Moofinz (GameBanana 117302)",
+      "source": "https://gamebanana.com/mods/117302",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "karnak",
+      "author": "Kimchi (GameBanana 117438)",
+      "source": "https://gamebanana.com/mods/117438",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "abandoned-house",
+      "author": "anyproblems123 (GameBanana 116922)",
+      "source": "https://gamebanana.com/mods/116922",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "warehouse-atx",
+      "author": "ReapFreak (GameBanana 117980)",
+      "source": "https://gamebanana.com/mods/117980",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
+    },
+    {
+      "id": "destruction",
+      "author": "Jackettie (GameBanana 117306)",
+      "source": "https://gamebanana.com/mods/117306",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
     }
   ]
 }

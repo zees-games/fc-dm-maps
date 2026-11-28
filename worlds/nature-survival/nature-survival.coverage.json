@@ -1,0 +1,118 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "nature-survival",
+ "sha256": "d1d9162d92028068b962c8647c5b57d05a8604ca45ed4f01fc2f45ad3a28d14e",
+ "textures": {
+  "looked_up": 16,
+  "drawn": 28,
+  "by_tier": {
+   "addon": 8,
+   "default": 7,
+   "fallback": 1
+  },
+  "free_by_tier": {
+   "addon": 22,
+   "default": 6
+  },
+  "nearest_photo": [
+   "concrete/standin_block",
+   "gm_forest/3dm_rockbig_001",
+   "gm_forest/3dm_rockbig_002",
+   "gm_forest/3dm_rockriver_001",
+   "gm_forest/3dm_wood_001",
+   "gm_forest/oak_brk",
+   "less/strawbrown",
+   "metal/standin_car",
+   "nature/blendrockdirt008d",
+   "woods_bush"
+  ]
+ },
+ "models": {
+  "looked_up": 29,
+  "by_tier": {
+   "default": 22,
+   "fallback": 7
+  }
+ },
+ "sounds": {
+  "looked_up": 5,
+  "by_tier": {
+   "default": 3,
+   "fallback": 2
+  }
+ },
+ "classes": {
+  "distinct": 20,
+  "entities": 286,
+  "by_tier": {
+   "default": 20
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 2,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 16
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "LESS/STRAWBROWN"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "gm_forest/growth_a.mdl",
+   "gm_forest/growth_b.mdl",
+   "gm_forest/growth_c.mdl",
+   "gm_forest/wood_a.mdl",
+   "gm_forest/wood_b.mdl",
+   "gm_forest/wood_c.mdl",
+   "lduke/chicken/chicken3.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient/animal/bird10.wav",
+   "ambient/animal/bird2.wav"
+  ],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 7,
+  "sounds_unmapped": 2,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "fits": 203,
+  "fitted_in": 104,
+  "unmeasured": 11,
+  "rescaled": 90
+ }
+}

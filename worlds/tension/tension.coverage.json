@@ -1,0 +1,100 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "tension",
+ "sha256": "791595593d29a3e6aa9b9ad062333477d5601669b5db0ebb26a31465a7617b25",
+ "textures": {
+  "looked_up": 48,
+  "drawn": 52,
+  "by_tier": {
+   "addon": 37,
+   "default": 11
+  },
+  "free_by_tier": {
+   "addon": 47,
+   "default": 5
+  },
+  "nearest_photo": [
+   "cs_havana/tunnelplaster01a",
+   "de_prodigy/concrete01a",
+   "de_prodigy/concrete02",
+   "metal/metalwall018a",
+   "models/props_wasteland/rockcliff_standin",
+   "nature/dirtfloor008a"
+  ]
+ },
+ "models": {
+  "looked_up": 98,
+  "by_tier": {
+   "category": 10,
+   "default": 88
+  }
+ },
+ "sounds": {
+  "looked_up": 4,
+  "by_tier": {
+   "default": 4
+  }
+ },
+ "classes": {
+  "distinct": 27,
+  "entities": 513,
+  "by_tier": {
+   "default": 27
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 3,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 24
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "rescaled": 162,
+  "fits": 153,
+  "unmeasured": 167,
+  "boxed": 30,
+  "fitted_in": 10
+ }
+}

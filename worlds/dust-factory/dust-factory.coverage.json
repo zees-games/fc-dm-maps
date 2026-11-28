@@ -1,0 +1,108 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "dust-factory",
+ "sha256": "02c0ad8dace0a6cdadbf576b6ce8a05b71e4975d9fb28ce57f7b57ed4c626b70",
+ "textures": {
+  "looked_up": 60,
+  "drawn": 67,
+  "by_tier": {
+   "addon": 53,
+   "default": 7
+  },
+  "free_by_tier": {
+   "addon": 62,
+   "default": 5
+  },
+  "nearest_photo": [
+   "de_dust/groundsand_blend",
+   "de_dust/groundsand_blend_wvt_patch",
+   "de_prodigy/concrete01a",
+   "de_tides/blend_concrete_dirt",
+   "decals/decalposter004a",
+   "dev/dev_waterbeneath2",
+   "models/props_wasteland/rockcliff_standin"
+  ]
+ },
+ "models": {
+  "looked_up": 162,
+  "by_tier": {
+   "category": 16,
+   "default": 135,
+   "fallback": 3,
+   "parts": 2,
+   "skybox": 6
+  }
+ },
+ "sounds": {
+  "looked_up": 8,
+  "by_tier": {
+   "default": 8
+  }
+ },
+ "classes": {
+  "distinct": 25,
+  "entities": 612,
+  "by_tier": {
+   "default": 25
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 4,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 23
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props/cs_assault/water_tower.mdl",
+   "props/de_nuke/warehouse_structure1.mdl",
+   "props_animated_breakable/smokestack.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_bomb_target (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 3,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "unmeasured": 279,
+  "fits": 236,
+  "rescaled": 254,
+  "fitted_in": 23,
+  "boxed": 30,
+  "rescaled_upright": 9
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "warehouse-atx",
+ "author": "ReapFreak (GameBanana 117980)",
+ "attribution": {
+  "author": "ReapFreak",
+  "source": "https://gamebanana.com/mods/117980",
+  "archive": "ware_house_ATX.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame"
+ ]
+}

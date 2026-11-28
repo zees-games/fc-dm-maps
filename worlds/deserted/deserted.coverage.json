@@ -1,0 +1,91 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "deserted",
+ "sha256": "1bf9d2dd2ea74561c7d4fe1b9f9362f3b5be5bb5685e56805e0c847b90551a2b",
+ "textures": {
+  "looked_up": 10,
+  "drawn": 11,
+  "by_tier": {
+   "addon": 7,
+   "default": 3
+  },
+  "free_by_tier": {
+   "addon": 10,
+   "default": 1
+  },
+  "nearest_photo": [
+   "dev/dev_waterbeneath2",
+   "overloaded/woodfloor_1_hq",
+   "pk02/pk02_rock01_ground01_blend"
+  ]
+ },
+ "models": {
+  "looked_up": 6,
+  "by_tier": {
+   "default": 6
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 13,
+  "entities": 79,
+  "by_tier": {
+   "default": 13
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 11
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "rescaled": 15,
+  "unmeasured": 6,
+  "fits": 13
+ }
+}

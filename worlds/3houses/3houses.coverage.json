@@ -1,0 +1,113 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "3houses",
+ "sha256": "068d0753fda42a157d93a14dda48b77764b8ddfdabf70e6a7f90cfd168d6dd3c",
+ "textures": {
+  "looked_up": 22,
+  "drawn": 24,
+  "by_tier": {
+   "addon": 16,
+   "default": 4,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 23,
+   "default": 1
+  },
+  "nearest_photo": [
+   "3houses/easter",
+   "de_piranesi/woodceiling01",
+   "nature/blendgrassgrass001a",
+   "nature/blendgrassgravel001a",
+   "nature/blendrockgrass004a",
+   "nature/milmountains003",
+   "stone/infwllj",
+   "wood/wooddoor021a"
+  ]
+ },
+ "models": {
+  "looked_up": 12,
+  "by_tier": {
+   "category": 1,
+   "default": 11
+  }
+ },
+ "sounds": {
+  "looked_up": 5,
+  "by_tier": {
+   "fallback": 5
+  }
+ },
+ "classes": {
+  "distinct": 20,
+  "entities": 188,
+  "by_tier": {
+   "default": 20
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 5,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 16
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "3HOUSES/EASTER",
+   "NATURE/MILMOUNTAINS003"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [
+   "ambient/animal/bird1.wav",
+   "ambient/animal/bird10.wav",
+   "ambient/animal/bird20.wav",
+   "ambient/animal/bird6.wav",
+   "ambient/animal/crow_1.wav"
+  ],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_bomb_target (ignored)",
+   "class_unsupported:func_buyzone (ignored)",
+   "class_unsupported:path_track (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 5,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 3
+ },
+ "prop_fit": {
+  "rescaled": 23,
+  "rescaled_upright": 7,
+  "fits": 56,
+  "unmeasured": 5,
+  "boxed": 2
+ }
+}

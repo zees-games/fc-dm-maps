@@ -1,0 +1,107 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "seine-crossing",
+ "sha256": "7936027e1107d54a0ff5bc9cb56f88403937d609e6e295b4851be9daee7ff7a0",
+ "textures": {
+  "looked_up": 45,
+  "drawn": 48,
+  "by_tier": {
+   "addon": 38,
+   "default": 7
+  },
+  "free_by_tier": {
+   "addon": 46,
+   "default": 2
+  },
+  "nearest_photo": [
+   "concrete/standin_block",
+   "cs_italy/plasterwall04b",
+   "metal/metalroof008a_cheap",
+   "metal/metalwall018a",
+   "metal/standin_car",
+   "metal/standin_container",
+   "nature/water_canals03_beneath",
+   "props/metalcrate004d"
+  ]
+ },
+ "models": {
+  "looked_up": 93,
+  "by_tier": {
+   "category": 7,
+   "default": 81,
+   "fallback": 4,
+   "parts": 1
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 24,
+  "entities": 2258,
+  "by_tier": {
+   "default": 24
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 21
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props/cs_assault/stoplight.mdl",
+   "props/cs_italy/it_blc_med.mdl",
+   "props_wasteland/tugtop001.mdl",
+   "props_wasteland/tugtop002.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_buyzone (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 4,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "unmeasured": 1163,
+  "rescaled": 184,
+  "fits": 586,
+  "boxed": 10,
+  "rescaled_upright": 35,
+  "fitted_in": 18
+ }
+}

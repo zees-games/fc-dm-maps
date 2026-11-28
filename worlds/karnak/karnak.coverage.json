@@ -1,0 +1,86 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "karnak",
+ "sha256": "62e4e6afbf288f3a44229e04f05373d7d412516c7f88c96e806c151249cd10fa",
+ "textures": {
+  "looked_up": 13,
+  "drawn": 14,
+  "by_tier": {
+   "addon": 9,
+   "default": 4
+  },
+  "free_by_tier": {
+   "addon": 13,
+   "default": 1
+  },
+  "nearest_photo": [
+   "dev/valuesand60",
+   "models/props_wasteland/rockcliff02a",
+   "models/props_wasteland/rockcliff_standin",
+   "nippertextures/westwood/nmcf_wall1"
+  ]
+ },
+ "models": {
+  "looked_up": 7,
+  "by_tier": {
+   "default": 7
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 11,
+  "entities": 160,
+  "by_tier": {
+   "default": 11
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 0,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "implemented": 10
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": []
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 0,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 0
+ },
+ "prop_fit": {
+  "rescaled": 55,
+  "unmeasured": 46,
+  "fitted_in": 31,
+  "fits": 27
+ }
+}
