@@ -653,7 +653,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 115
+   "uses": 116
   },
   {
    "kind": "model",
@@ -1054,16 +1054,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_vintage_telephone_wall_clock",
-   "author": "Adrian C",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/vintage_telephone_wall_clock",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",

@@ -1253,7 +1253,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 35
+   "uses": 37
   },
   {
    "kind": "model",
@@ -2031,16 +2031,6 @@
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/utility_box_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_vintage_telephone_wall_clock",
-   "author": "Adrian C",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/vintage_telephone_wall_clock",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
