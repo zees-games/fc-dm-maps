@@ -5,14 +5,14 @@
  "sha256": "6848244e22a1129f3f9db2e1257a034a28d1137ec744a53e5bd22e23372329cf",
  "textures": {
   "looked_up": 162,
-  "drawn": 169,
+  "drawn": 164,
   "by_tier": {
    "addon": 123,
    "default": 37,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 159,
+   "addon": 154,
    "default": 10
   },
   "nearest_photo": [
@@ -20,7 +20,6 @@
    "buildings/gen12",
    "concrete/concretetrim001a",
    "concrete/curbredaparking",
-   "concrete/standin_block",
    "cs_assault/assault_brick2c",
    "cs_havana/offtrima",
    "cs_italy/cobble04",

@@ -5,18 +5,16 @@
  "sha256": "1d9f08d8b8c0c7b9a875ebaca915c4d96ab61274e37641dcd906048a9ad70301",
  "textures": {
   "looked_up": 14,
-  "drawn": 14,
+  "drawn": 13,
   "by_tier": {
    "addon": 12,
    "default": 2
   },
   "free_by_tier": {
-   "addon": 12,
+   "addon": 11,
    "default": 2
   },
-  "nearest_photo": [
-   "dev/dev_waterbeneath2"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 9,
@@ -84,6 +82,7 @@
  },
  "prop_fit": {
   "rescaled": 84,
-  "fits": 70
+  "fits": 70,
+  "unmeasured": 1
  }
 }

@@ -217,6 +217,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_MetalPlates009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal042B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -386,34 +396,14 @@
    "uses": 1
   },
   {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
    "kind": "model",
-   "name": "cabinet",
+   "name": "cardboard_box",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 2
   },
   {
    "kind": "model",
@@ -684,6 +674,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_korean_fire_extinguisher_01",
+   "author": "UM JOORIN",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",

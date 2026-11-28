@@ -5,17 +5,16 @@
  "sha256": "31e7b2c30bb1d1c169955caca0895429b2e161b0d749a7ef466d0bf2745f5a83",
  "textures": {
   "looked_up": 7,
-  "drawn": 7,
+  "drawn": 6,
   "by_tier": {
    "addon": 4,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 5,
+   "addon": 4,
    "default": 2
   },
   "nearest_photo": [
-   "dev/dev_waterbeneath2",
    "dev/reflectivity_90"
   ]
  },

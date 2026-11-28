@@ -5,14 +5,14 @@
  "sha256": "f04feadb3a87a57397a16a094f7a76d090a29be48ad366b0dc3aa20bb138e414",
  "textures": {
   "looked_up": 89,
-  "drawn": 227,
+  "drawn": 203,
   "by_tier": {
    "addon": 21,
    "default": 60,
    "fallback": 8
   },
   "free_by_tier": {
-   "addon": 218,
+   "addon": 194,
    "default": 9
   },
   "nearest_photo": [
@@ -22,33 +22,12 @@
    "concrete/concretewall_handling01b_blue",
    "cs_italy/hpe_plaster_trim_light",
    "cs_office/cs_whiteboard_01",
-   "decals/bombsite_a",
-   "decals/bombsite_b",
-   "decals/bombsite_x",
-   "decals/decalmetalmanhole004a",
-   "decals/decalpapers03",
-   "decals/handyparking_n",
-   "decals/hpe_plaster_decal_decay_03",
-   "decals/milleaves",
-   "decals/offcertificatea",
-   "decals/offcorkboarda",
-   "decals/offpaintinga",
-   "decals/offpaintingd",
-   "decals/offpaintingf",
-   "decals/offpaintingh",
-   "decals/offpaintingj",
-   "decals/offpapers01",
-   "decals/offpapers02",
-   "decals/parkinge",
-   "decals/portgravel001",
-   "decals/tides_redcarpet",
    "models/cs_italy/market_dolly01",
    "models/props/crates/wcrate_32x64_side",
    "models/props/crates/wcrate_32x64_up",
    "models/props/cs_assault/barrelwarning",
    "models/props/cs_assault/camera",
    "models/props/cs_assault/floodlight03",
-   "models/props/cs_assault/floodlight03_on",
    "models/props/cs_assault/washer_box",
    "models/props/cs_italy/paint_roller",
    "models/props/cs_militia/food_stack",
@@ -99,7 +78,6 @@
    "models/props/de_nuke/cinderblock",
    "models/props/de_nuke/clock",
    "models/props/de_nuke/floodlight",
-   "models/props/de_nuke/floodlight_on",
    "models/props/de_nuke/light_wall",
    "models/props/de_nuke/truck_nuke",
    "models/props/de_prodigy/ammo_can_01",
@@ -149,7 +127,6 @@
    "models/props_interiors/paper_tray",
    "models/props_interiors/printer",
    "models/props_interiors/sconce02a",
-   "models/props_interiors/sconce02a_on",
    "models/props_interiors/trashcan01",
    "models/props_interiors/water_cooler",
    "models/props_junk/food_used",
@@ -157,7 +134,6 @@
    "models/props_junk/trashdumpster01a",
    "models/props_junk/wheelbarrowo1a",
    "models/props_lighting/light_shop",
-   "models/props_lighting/light_shop_off",
    "models/props_mill/mill_railing",
    "models/props_mill/pipeset08d_128_001a",
    "models/props_office/desks_01",
@@ -217,9 +193,9 @@
  "models": {
   "looked_up": 129,
   "by_tier": {
-   "category": 9,
+   "category": 10,
    "default": 113,
-   "fallback": 7
+   "fallback": 6
   }
  },
  "sounds": {
@@ -270,7 +246,6 @@
   "textures_flat": [],
   "models_unmapped": [
    "props/cs_italy/paint_roller.mdl",
-   "props/de_house/swat_van_generic.mdl",
    "props/de_vertigo/cementmixer.mdl",
    "props/de_vertigo/construction_stack_plywood_01.mdl",
    "props_fortifications/traffic_barrier001.mdl",
@@ -295,7 +270,7 @@
  "counts": {
   "textures_unmapped": 8,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 6,
   "sounds_unmapped": 3,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -305,10 +280,10 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "fits": 754,
-  "rescaled": 374,
+  "fits": 825,
+  "rescaled": 390,
   "fitted_in": 35,
-  "boxed": 19,
+  "boxed": 22,
   "unmeasured": 2
  }
 }

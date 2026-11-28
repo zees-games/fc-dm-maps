@@ -5,19 +5,18 @@
  "sha256": "62e4e6afbf288f3a44229e04f05373d7d412516c7f88c96e806c151249cd10fa",
  "textures": {
   "looked_up": 13,
-  "drawn": 14,
+  "drawn": 12,
   "by_tier": {
    "addon": 9,
    "default": 4
   },
   "free_by_tier": {
-   "addon": 13,
+   "addon": 11,
    "default": 1
   },
   "nearest_photo": [
    "dev/valuesand60",
    "models/props_wasteland/rockcliff02a",
-   "models/props_wasteland/rockcliff_standin",
    "nippertextures/westwood/nmcf_wall1"
   ]
  },
@@ -79,7 +78,7 @@
  },
  "prop_fit": {
   "rescaled": 55,
-  "unmeasured": 46,
+  "unmeasured": 54,
   "fitted_in": 31,
   "fits": 27
  }

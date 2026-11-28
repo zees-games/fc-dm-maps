@@ -5,13 +5,13 @@
  "sha256": "2495bc7c3a5df86613185021240b572466603587fc763ec13038258b2221b8f2",
  "textures": {
   "looked_up": 84,
-  "drawn": 87,
+  "drawn": 85,
   "by_tier": {
    "addon": 71,
    "default": 13
   },
   "free_by_tier": {
-   "addon": 85,
+   "addon": 83,
    "default": 2
   },
   "nearest_photo": [
@@ -25,10 +25,12 @@
    "de_train/train_cement_step_04",
    "metal/metalpipe006a",
    "metal/metalpipe007a",
+   "metal/metalpipe008a",
    "metal/metaltruss027b",
    "metal/metalwall034a",
    "metal/offroofa",
-   "metal/stairsafrnt"
+   "metal/stairsafrnt",
+   "props/metallockers004a"
   ]
  },
  "models": {
@@ -97,8 +99,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 182,
-  "unmeasured": 83,
+  "rescaled": 190,
+  "unmeasured": 75,
   "fitted_in": 2,
   "fits": 172,
   "boxed": 23

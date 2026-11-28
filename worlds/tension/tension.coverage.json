@@ -5,13 +5,13 @@
  "sha256": "791595593d29a3e6aa9b9ad062333477d5601669b5db0ebb26a31465a7617b25",
  "textures": {
   "looked_up": 48,
-  "drawn": 52,
+  "drawn": 46,
   "by_tier": {
    "addon": 37,
    "default": 11
   },
   "free_by_tier": {
-   "addon": 47,
+   "addon": 41,
    "default": 5
   },
   "nearest_photo": [
@@ -19,7 +19,6 @@
    "de_prodigy/concrete01a",
    "de_prodigy/concrete02",
    "metal/metalwall018a",
-   "models/props_wasteland/rockcliff_standin",
    "nature/dirtfloor008a"
   ]
  },
@@ -93,7 +92,7 @@
  "prop_fit": {
   "rescaled": 162,
   "fits": 153,
-  "unmeasured": 167,
+  "unmeasured": 168,
   "boxed": 30,
   "fitted_in": 10
  }

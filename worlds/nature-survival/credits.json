@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock046L",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -142,16 +132,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/patterned_brick_floor",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },

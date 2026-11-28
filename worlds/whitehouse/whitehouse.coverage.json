@@ -5,22 +5,20 @@
  "sha256": "11bb104b5c7a9bb6c9db83f943227c2051e3b7ba3d6e173316c476d041a8a120",
  "textures": {
   "looked_up": 51,
-  "drawn": 54,
+  "drawn": 52,
   "by_tier": {
    "addon": 44,
    "default": 5,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 52,
+   "addon": 50,
    "default": 2
   },
   "nearest_photo": [
    "cs_italy/marketwall04",
    "de_chateau/floor01",
    "de_prodigy/floor05",
-   "metal/standin_car",
-   "metal/standin_truck",
    "models/props/de_train/barrel0008",
    "nature/blendgrassgravel001a",
    "nature/grassfloor002a",
@@ -110,9 +108,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "unmeasured": 292,
+  "unmeasured": 290,
   "fits": 155,
-  "rescaled": 54,
+  "rescaled": 56,
   "boxed": 6,
   "fitted_in": 2
  }

@@ -257,6 +257,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_MetalPlates009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal037",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -317,26 +327,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
    "name": "pbr_leaf_scattered_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -364,36 +354,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -427,6 +387,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_panelvan",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_rubbish_pile",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -453,7 +423,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 92
+   "uses": 14
   },
   {
    "kind": "model",
@@ -487,13 +457,33 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_compost_bag_02",
+   "author": "Satyaki Mandal",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/compost_bag_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_fern_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fern_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 116
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_island_tree_01",
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/island_tree_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 90
+   "uses": 93
   },
   {
    "kind": "model",
@@ -587,6 +577,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tree_small_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tree_small_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_vintage_day_bed",
    "author": "Aron \u0141yczek",
    "licence": "CC0-1.0",
@@ -623,7 +623,7 @@
    "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 58
+   "uses": 123
   },
   {
    "kind": "model",
@@ -653,7 +653,7 @@
    "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 15
+   "uses": 19
   },
   {
    "kind": "model",
@@ -673,7 +673,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 120
+   "uses": 4
   },
   {
    "kind": "sound",

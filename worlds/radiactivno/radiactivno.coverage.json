@@ -5,19 +5,18 @@
  "sha256": "8c8f5bdb1fc2725cf3ae4555034453e3142e28a85ca62059f80151f0dbdaf086",
  "textures": {
   "looked_up": 14,
-  "drawn": 56,
+  "drawn": 55,
   "by_tier": {
    "addon": 2,
    "default": 7,
    "fallback": 5
   },
   "free_by_tier": {
-   "addon": 54,
+   "addon": 53,
    "default": 2
   },
   "nearest_photo": [
    "dev/dev_stonewall001a",
-   "metal/standin_car",
    "models/convertpwr3d/zver",
    "models/enemy/bus",
    "models/enemy/nogapka",
@@ -73,9 +72,9 @@
  "models": {
   "looked_up": 31,
   "by_tier": {
-   "category": 1,
+   "category": 2,
    "default": 16,
-   "fallback": 14
+   "fallback": 13
   }
  },
  "sounds": {
@@ -132,7 +131,6 @@
    "razor/buldozer.mdl",
    "razor/ecscovater.mdl",
    "razor/kahuctpa.mdl",
-   "razor/kamaz.mdl",
    "razor/mycopka01.mdl",
    "razor/mycopka02.mdl"
   ],
@@ -149,7 +147,7 @@
  "counts": {
   "textures_unmapped": 5,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 13,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -159,10 +157,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 23,
+  "rescaled": 24,
   "fitted_in": 1,
   "unmeasured": 60,
-  "fits": 85,
+  "fits": 95,
   "boxed": 1
  }
 }

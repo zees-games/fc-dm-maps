@@ -5,18 +5,17 @@
  "sha256": "12ba8570a205647d559886a05182f77bda0ec0605c99dd868e28c1fdbb98d3dd",
  "textures": {
   "looked_up": 36,
-  "drawn": 69,
+  "drawn": 65,
   "by_tier": {
    "addon": 27,
    "default": 8,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 67,
+   "addon": 63,
    "default": 2
   },
   "nearest_photo": [
-   "concrete/standin_block",
    "cs_havana/offroofa",
    "de_nuke/nukmetwallc",
    "de_nuke/nukmetwalld",
@@ -24,12 +23,10 @@
    "de_prodigy/floor05",
    "ground/grass2cliff2",
    "ground/grass2sand",
-   "metal/standin_fence",
    "models/de_dust2_remake/palm_tree_leaf",
    "models/foliage/palm_top",
    "models/foliage/palmtrunk",
    "models/jtwoods/sandbags_forest",
-   "models/props_wasteland/rockcliff_standin",
    "nature/blendcliffdirt001a",
    "shiroko3/models/nm_leaf10",
    "shiroko3/models/nm_leaf12",
@@ -44,9 +41,9 @@
  "models": {
   "looked_up": 54,
   "by_tier": {
-   "category": 1,
+   "category": 2,
    "default": 46,
-   "fallback": 5,
+   "fallback": 4,
    "parts": 1,
    "skybox": 1
   }
@@ -98,7 +95,6 @@
    "props_docks/canal_dock01a.mdl",
    "shiroko3/nm2_branch02.mdl",
    "shiroko3/nm2_branch03.mdl",
-   "shiroko3/nm2_hummer.mdl",
    "shiroko3/nm2_tower01.mdl"
   ],
   "sounds_unmapped": [
@@ -121,7 +117,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 5,
+  "models_unmapped": 4,
   "sounds_unmapped": 4,
   "classes_unmapped": 0,
   "keys_unmapped": 1,
@@ -131,9 +127,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 344,
-  "rescaled": 96,
+  "unmeasured": 343,
+  "rescaled": 194,
   "boxed": 5,
-  "fits": 815
+  "fits": 919
  }
 }

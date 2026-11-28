@@ -116,16 +116,6 @@
    "uses": 4
   },
   {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "lib/dm_gravestonetall",
    "author": "Gamespice (modelled for map)",
@@ -153,7 +143,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 19
+   "uses": 11
   },
   {
    "kind": "model",
@@ -163,7 +153,7 @@
    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 8
+   "uses": 16
   }
  ]
 }

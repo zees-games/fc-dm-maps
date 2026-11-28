@@ -5,13 +5,13 @@
  "sha256": "d573c39c2a76f59ced0d46ec5af7d5507341a2d8230ef7407a52a4a93dc184bc",
  "textures": {
   "looked_up": 46,
-  "drawn": 47,
+  "drawn": 45,
   "by_tier": {
    "addon": 25,
    "default": 21
   },
   "free_by_tier": {
-   "addon": 40,
+   "addon": 38,
    "default": 7
   },
   "nearest_photo": [
@@ -19,9 +19,7 @@
    "de_chateau/stairmarble01",
    "de_piranesi/castle02a",
    "de_piranesi/castle02d",
-   "liquids/militiawater_dx70_beneath",
    "nature/infblendgrassdirt001a",
-   "nature/water_dx70_beneath",
    "road/road02",
    "road/road04",
    "source_studios/floortile01",

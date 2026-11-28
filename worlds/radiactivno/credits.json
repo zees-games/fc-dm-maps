@@ -117,20 +117,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
+   "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
+   "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
+   "name": "pbr_Metal039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
+   "url": "https://ambientcg.com/view?id=Metal039",
    "source": "ambientCG",
    "attribution": false,
    "uses": 0
@@ -172,6 +172,16 @@
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_boxtruck",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
    "attribution": false,
    "uses": 3
   },
@@ -223,7 +233,7 @@
    "url": "https://polyhaven.com/a/island_tree_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 13
+   "uses": 21
   },
   {
    "kind": "model",
@@ -274,16 +284,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "tree",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "sound",

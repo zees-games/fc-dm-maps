@@ -5,14 +5,14 @@
  "sha256": "4a37d5c8b2aa0101c87ce41a967951ce0a36e92b5e9c7a7acba0e063c9b3b0d0",
  "textures": {
   "looked_up": 45,
-  "drawn": 54,
+  "drawn": 53,
   "by_tier": {
    "addon": 24,
    "default": 19,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 52,
+   "addon": 51,
    "default": 2
   },
   "nearest_photo": [
@@ -20,7 +20,6 @@
    "concrete/milwall005",
    "concrete/milwall008",
    "metal/milwall006",
-   "models/props_wasteland/rockcliff_standin",
    "nature/blendmilground004_12",
    "nature/blendmilground004_2",
    "nature/blendmilground004_rock2",
@@ -115,9 +114,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 58,
+  "rescaled": 62,
   "fitted_in": 18,
-  "unmeasured": 2,
-  "fits": 20
+  "fits": 20,
+  "unmeasured": 2
  }
 }

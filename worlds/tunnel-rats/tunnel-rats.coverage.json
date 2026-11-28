@@ -5,13 +5,13 @@
  "sha256": "647cc1a93e19de6620d3231a00e0193fa926be11ff4878fd59569b23bfea6738",
  "textures": {
   "looked_up": 38,
-  "drawn": 38,
+  "drawn": 37,
   "by_tier": {
    "addon": 28,
    "default": 10
   },
   "free_by_tier": {
-   "addon": 36,
+   "addon": 35,
    "default": 2
   },
   "nearest_photo": [
@@ -22,7 +22,6 @@
    "de_prodigy/tunnelplaster01",
    "de_prodigy/tunnelplaster01b",
    "de_prodigy/tunnelplaster02f",
-   "liquids/militiawater_dx70_beneath",
    "stone/stonestair001a"
   ]
  },

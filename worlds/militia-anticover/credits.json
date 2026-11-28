@@ -246,16 +246,6 @@
    "uses": 2
   },
   {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "lib/dm_armouredcarrier",
    "author": "Gamespice (modelled for map)",
@@ -307,11 +297,21 @@
   },
   {
    "kind": "model",
-   "name": "rock",
-   "author": "Kenney",
+   "name": "lib/ph_concrete_road_barrier",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://polyhaven.com/a/concrete_road_barrier",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
    "attribution": false,
    "uses": 2
   }

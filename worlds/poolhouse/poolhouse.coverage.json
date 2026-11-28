@@ -5,19 +5,16 @@
  "sha256": "ceb55a9339e36e85e5a02be345520ff8c9355473495e508ab87bcb5a85aba359",
  "textures": {
   "looked_up": 24,
-  "drawn": 25,
+  "drawn": 23,
   "by_tier": {
    "addon": 21,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 22,
+   "addon": 20,
    "default": 3
   },
-  "nearest_photo": [
-   "metal/standin_car",
-   "nature/sewer_water001_bottom"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 18,
@@ -83,8 +80,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 32,
-  "unmeasured": 100,
-  "rescaled": 12
+  "fits": 164,
+  "unmeasured": 44,
+  "rescaled": 16
  }
 }

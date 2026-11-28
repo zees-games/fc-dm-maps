@@ -5,19 +5,21 @@
  "sha256": "49b7d54b554fe58087618d2891ad391ce939ef263b675c914ecd43a89390facd",
  "textures": {
   "looked_up": 7,
-  "drawn": 7,
+  "drawn": 9,
   "by_tier": {
-   "addon": 2,
-   "default": 5
+   "addon": 3,
+   "default": 4
   },
   "free_by_tier": {
-   "addon": 5,
+   "addon": 7,
    "default": 2
   },
   "nearest_photo": [
    "fy_woods/blendmildg",
+   "models/_outdoor/pflanzen/baum01d",
    "nature/blendmilground005_2",
-   "nature/blendmilground008_2_plants"
+   "nature/blendmilground008_2_plants",
+   "tree_deciduous_01a_trunk"
   ]
  },
  "models": {
@@ -49,6 +51,19 @@
   "total": 25,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 5,
+   "implemented": 20
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -77,17 +92,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 5,
-   "ignored": 5,
-   "implemented": 17
-  }
+ "prop_fit": {
+  "rescaled": 74,
+  "fitted_in": 7,
+  "unmeasured": 51,
+  "fits": 147,
+  "rescaled_upright": 5
  }
 }

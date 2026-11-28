@@ -5,14 +5,14 @@
  "sha256": "82e17083fe53cc256075248afefe2747b8dbb4be423774028cc73993594eca6f",
  "textures": {
   "looked_up": 196,
-  "drawn": 235,
+  "drawn": 220,
   "by_tier": {
    "addon": 132,
    "default": 62,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 222,
+   "addon": 207,
    "default": 13
   },
   "nearest_photo": [
@@ -23,7 +23,6 @@
    "concrete/curbredafire",
    "concrete/curbredaparking",
    "concrete/milflr001",
-   "concrete/standin_block",
    "cs_assault/metalwall001a",
    "custom/adsmap/bus_slides01",
    "custom/concrete/blend_blacktop01",
@@ -75,9 +74,9 @@
  "models": {
   "looked_up": 311,
   "by_tier": {
-   "category": 38,
+   "category": 40,
    "default": 264,
-   "fallback": 5,
+   "fallback": 3,
    "skybox": 4
   }
  },
@@ -127,8 +126,6 @@
   "models_unmapped": [
    "cscgroupe/misc_outside/barrier_city01.mdl",
    "props/cs_assault/stoplight.mdl",
-   "props/de_train/diesel.mdl",
-   "props/de_train/flatcar.mdl",
    "props_wasteland/tugtop001.mdl"
   ],
   "sounds_unmapped": [
@@ -162,7 +159,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 5,
+  "models_unmapped": 3,
   "sounds_unmapped": 1,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -172,10 +169,10 @@
   "gameplay_lost": 10
  },
  "prop_fit": {
-  "unmeasured": 434,
-  "rescaled": 540,
+  "unmeasured": 438,
+  "rescaled": 556,
   "boxed": 51,
-  "fits": 617,
+  "fits": 640,
   "fitted_in": 29,
   "rescaled_upright": 1
  }

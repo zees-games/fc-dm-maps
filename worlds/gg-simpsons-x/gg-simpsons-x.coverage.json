@@ -131,6 +131,18 @@
   "total": 10,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "implemented": 15
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -157,16 +169,5 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "implemented": 15
-  }
- }
+ "prop_fit": {}
 }

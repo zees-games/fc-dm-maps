@@ -7,8 +7,8 @@
   "looked_up": 7,
   "drawn": 7,
   "by_tier": {
-   "addon": 2,
-   "default": 5
+   "addon": 4,
+   "default": 3
   },
   "free_by_tier": {
    "addon": 6,
@@ -16,9 +16,7 @@
   },
   "nearest_photo": [
    "customs/schwarz_1",
-   "customs/texweiss_1",
-   "dev/reflectivity_10b",
-   "dev/reflectivity_20b"
+   "customs/texweiss_1"
   ]
  },
  "models": {
@@ -48,6 +46,18 @@
   "total": 3,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 13
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -75,17 +85,7 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 3,
-   "implemented": 12
-  }
+ "prop_fit": {
+  "fits": 32
  }
 }

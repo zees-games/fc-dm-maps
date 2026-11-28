@@ -5,23 +5,19 @@
  "sha256": "7936027e1107d54a0ff5bc9cb56f88403937d609e6e295b4851be9daee7ff7a0",
  "textures": {
   "looked_up": 45,
-  "drawn": 48,
+  "drawn": 44,
   "by_tier": {
    "addon": 38,
    "default": 7
   },
   "free_by_tier": {
-   "addon": 46,
+   "addon": 42,
    "default": 2
   },
   "nearest_photo": [
-   "concrete/standin_block",
    "cs_italy/plasterwall04b",
    "metal/metalroof008a_cheap",
    "metal/metalwall018a",
-   "metal/standin_car",
-   "metal/standin_container",
-   "nature/water_canals03_beneath",
    "props/metalcrate004d"
   ]
  },
@@ -97,9 +93,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 1163,
-  "rescaled": 184,
-  "fits": 586,
+  "unmeasured": 1148,
+  "rescaled": 204,
+  "fits": 597,
   "boxed": 10,
   "rescaled_upright": 35,
   "fitted_in": 18

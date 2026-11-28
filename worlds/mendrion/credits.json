@@ -116,16 +116,6 @@
    "uses": 6
   },
   {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "lib/dm_appliancebox",
    "author": "Gamespice (modelled for map)",
@@ -174,6 +164,16 @@
    "source": "Gamespice map Blender remodel",
    "attribution": false,
    "uses": 16
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_20x250x100_2a4a7a",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
