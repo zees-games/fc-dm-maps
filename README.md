@@ -39,7 +39,7 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 
 | Map | Modes |
 | --- | --- |
-| `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, control points, capture the flag |
 | `ctf-bball2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-magnetic` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
