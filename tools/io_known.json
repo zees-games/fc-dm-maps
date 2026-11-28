@@ -50,6 +50,42 @@
  "coire-rc3": [
   "class_unsupported:point_viewcontrol"
  ],
+ "ctf-convoy": [
+  "class_unknown:func_capturezone",
+  "class_unknown:func_respawnroom",
+  "class_unknown:func_respawnroomvisualizer",
+  "class_unknown:game_round_win",
+  "class_unknown:team_round_timer",
+  "class_unsupported:filter_activator_tfteam",
+  "class_unsupported:func_regenerate",
+  "class_unsupported:path_track",
+  "filter_class_unsupported:filter_activator_tfteam",
+  "input_unimplemented:game_round_win.RoundWin",
+  "input_unimplemented:team_round_timer.AddTime",
+  "volume_unrecorded:func_regenerate"
+ ],
+ "ctf-convoy-v2": [
+  "class_unknown:func_capturezone",
+  "class_unknown:func_respawnroom",
+  "class_unknown:func_respawnroomvisualizer",
+  "class_unknown:game_round_win",
+  "class_unknown:team_round_timer",
+  "class_unsupported:filter_activator_tfteam",
+  "class_unsupported:func_regenerate",
+  "class_unsupported:path_track",
+  "filter_class_unsupported:filter_activator_tfteam",
+  "input_unimplemented:game_round_win.RoundWin",
+  "input_unimplemented:team_round_timer.AddTime",
+  "volume_unrecorded:func_regenerate"
+ ],
+ "ctf-outset": [
+  "class_unknown:func_respawnroom",
+  "class_unknown:func_respawnroomvisualizer",
+  "class_unsupported:filter_activator_tfteam",
+  "class_unsupported:func_regenerate",
+  "filter_class_unsupported:filter_activator_tfteam",
+  "volume_unrecorded:func_regenerate"
+ ],
  "dawnville": [
   "class_unsupported:func_buyzone"
  ],

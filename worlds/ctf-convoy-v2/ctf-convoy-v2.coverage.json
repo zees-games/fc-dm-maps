@@ -1,0 +1,163 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-convoy-v2",
+ "sha256": "32c6f75d67d5958c684209d4b1d862c460ddfc0c07aac80fd12e10f97944f265",
+ "textures": {
+  "looked_up": 19,
+  "drawn": 19,
+  "by_tier": {
+   "addon": 4,
+   "default": 14,
+   "fallback": 1
+  },
+  "free_by_tier": {
+   "addon": 16,
+   "default": 3
+  },
+  "nearest_photo": [
+   "metal/ibeam001b",
+   "metal/imetal001",
+   "metal/imetal001b",
+   "metal/imetal002",
+   "metal/imetal005",
+   "metal/wall011b",
+   "metal/wall014d",
+   "metal/wall015g",
+   "metal/wall016d",
+   "rockgroundmoving",
+   "rockwallmoving",
+   "tire_convoy"
+  ]
+ },
+ "models": {
+  "looked_up": 58,
+  "by_tier": {
+   "category": 12,
+   "default": 43,
+   "fallback": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 1,
+  "by_tier": {
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 35,
+  "entities": 1468,
+  "by_tier": {
+   "default": 29,
+   "fallback": 6
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ],
+   "game_round_win": [
+    "force_map_reset"
+   ]
+  }
+ },
+ "links": {
+  "total": 59,
+  "unresolved": 4
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 3,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 2,
+   "target_dangling": 7,
+   "volume_unrecorded": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 25,
+   "unknown": 6
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "/TIRE_CONVOY"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_hydro/construction_light.mdl",
+   "props_hydro/metal_barrier01.mdl",
+   "props_hydro/metal_barrier02.mdl"
+  ],
+  "sounds_unmapped": [
+   "convoy1.wav"
+  ],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_round_win",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum",
+   "game_round_win.force_map_reset"
+  ],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->tf_gamerules",
+   "logic_auto.OnMultiNewMap->tf_gamerules",
+   "logic_auto.OnMultiNewRound->groundMove",
+   "logic_auto.OnMultiNewRound->tf_gamerules"
+  ],
+  "inputs_unimplemented": [
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_capturezone",
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:path_track (ignored)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "volume_unrecorded:func_regenerate#367 red_ressuply_area",
+   "volume_unrecorded:func_regenerate#512 blue_ressuply_area"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 3,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 6,
+  "keys_unmapped": 2,
+  "links_unresolved": 4,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 13
+ },
+ "prop_fit": {
+  "unmeasured": 710,
+  "rescaled": 11,
+  "fits": 37
+ }
+}
