@@ -1,0 +1,40 @@
+{
+ "id": "daybreak",
+ "author": "Guest (GameBanana 64057)",
+ "attribution": {
+  "author": "Guest",
+  "source": "https://gamebanana.com/mods/64057",
+  "archive": "dod_daybreak_b2.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    312.932,
+    384.334,
+    -359.233
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    112.0,
+    -1192.1,
+    -416.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

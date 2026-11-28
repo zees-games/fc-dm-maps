@@ -803,6 +803,90 @@
       ]
     },
     {
+      "id": "anvil",
+      "author": "Guest (GameBanana 63848)",
+      "source": "https://gamebanana.com/mods/63848",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "hill-classic",
+      "author": "BigDog (GameBanana 64229)",
+      "source": "https://gamebanana.com/mods/64229",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "tunisia",
+      "author": "BigDog (GameBanana 64783)",
+      "source": "https://gamebanana.com/mods/64783",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "farmers",
+      "author": "BigDog (GameBanana 64136)",
+      "source": "https://gamebanana.com/mods/64136",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "daybreak",
+      "author": "Guest (GameBanana 64057)",
+      "source": "https://gamebanana.com/mods/64057",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "omaha-v2",
+      "author": "Guest (GameBanana 64382)",
+      "source": "https://gamebanana.com/mods/64382",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
       "id": "kolsch",
       "author": "Klink (GameBanana 64306)",
       "source": "https://gamebanana.com/mods/64306",

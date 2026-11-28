@@ -749,6 +749,72 @@
   },
   {
     "paths": [
+      "maps/anvil"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_anvil",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/63848",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/hill-classic"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_hill_classic",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64229",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/tunisia"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_tunisia",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64783",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/farmers"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_farmers",
+    "author": "BigDog",
+    "source_url": "https://gamebanana.com/mods/64136",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/daybreak"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_daybreak",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/64057",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/omaha-v2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dod_omaha_v2",
+    "author": "Guest",
+    "source_url": "https://gamebanana.com/mods/64382",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
       "maps/kolsch"
     ],
     "licence": "CC-BY-NC-ND-4.0",

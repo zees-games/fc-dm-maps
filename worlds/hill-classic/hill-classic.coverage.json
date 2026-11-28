@@ -1,0 +1,282 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "hill-classic",
+ "sha256": "d9d4b0929189f618c22ba06a14dc00baba9d95cf3768854aa84f22a5c1c95070",
+ "textures": {
+  "looked_up": 56,
+  "drawn": 77,
+  "by_tier": {
+   "addon": 22,
+   "default": 30,
+   "fallback": 4
+  },
+  "free_by_tier": {
+   "addon": 76,
+   "default": 1
+  },
+  "nearest_photo": [
+   "american_gear",
+   "brick/brickwall002a",
+   "brick/brickwall002b",
+   "concrete/concretetrim001a",
+   "concrete/concretewall001",
+   "concrete/pcon2trim",
+   "concrete/standin_block",
+   "german_gear",
+   "ground/cobble_flash001",
+   "metal/standin_rail",
+   "models/mapmodels/barbed_wire/wood1",
+   "models/player/american/american_dead1",
+   "models/player/american/american_gear",
+   "models/player/german/german_dead1",
+   "models/player/german/german_gear",
+   "models/props_farm/cow_blackwhitedirty",
+   "models/props_farm/cow_brown",
+   "models/props_farm/cow_browndirty",
+   "models/props_farm/cow_greydirty",
+   "models/props_fortifications/trench_support",
+   "models/props_fortifications/trenchwall002a",
+   "models/props_urban/wood_fence",
+   "models/props_wasteland/rockcliff_standin",
+   "models/surgeon/mortar",
+   "nature/cloud002",
+   "nature/mountain001",
+   "plaster/marketwall06c",
+   "plaster/wallpaper001",
+   "ranson/flak18",
+   "rubble/ava_edge1",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "rubble/blendrubbledirt001a_avalanche",
+   "rubble/debrisedge001",
+   "stone/pi_archt32b",
+   "stone/stairoutdoor02",
+   "stone/stonefloor002",
+   "stone/stonefloor002b",
+   "stone/stonetrim001a",
+   "stone/stonetrim002",
+   "wicked_custom/blend_grassdirt",
+   "wicked_custom/blend_grassdirt2",
+   "wicked_custom/blend_grassrock2",
+   "wicked_custom/water_1_beneath",
+   "wood/shingles006",
+   "wood/shingles006a",
+   "wood/wood_halftimber004",
+   "wood/wood_halftimber005",
+   "wood/woodbeam001",
+   "wood/woodfloor002",
+   "wood/woodstair02"
+  ]
+ },
+ "models": {
+  "looked_up": 116,
+  "by_tier": {
+   "category": 7,
+   "default": 100,
+   "fallback": 9
+  }
+ },
+ "sounds": {
+  "looked_up": 13,
+  "by_tier": {
+   "default": 10,
+   "fallback": 3
+  }
+ },
+ "classes": {
+  "distinct": 51,
+  "entities": 663,
+  "by_tier": {
+   "default": 44,
+   "fallback": 7
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_bomb_dispenser": [
+    "StartDisabled",
+    "dispense_team"
+   ],
+   "dod_bomb_target": [
+    "StartDisabled",
+    "bombing_team"
+   ],
+   "dod_capture_area": [
+    "StartDisabled",
+    "area_allies_cancap",
+    "area_allies_numcap",
+    "area_axis_cancap",
+    "area_axis_numcap",
+    "area_cap_point",
+    "area_time_to_cap"
+   ],
+   "dod_control_point": [
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_capsound",
+    "point_axis_model",
+    "point_axis_model_bodygroup",
+    "point_default_owner",
+    "point_group",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_neutral",
+    "point_index",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis",
+    "spawnflags"
+   ],
+   "dod_control_point_master": [
+    "StartDisabled",
+    "cpm_group",
+    "cpm_timer_length",
+    "cpm_timer_team",
+    "cpm_use_timer"
+   ],
+   "func_team_wall": [
+    "blockteam"
+   ],
+   "info_doddetect": [
+    "StartDisabled",
+    "detect_allies_respawnfactor",
+    "detect_allies_startroundvoice",
+    "detect_axis_respawnfactor",
+    "detect_axis_startroundvoice"
+   ]
+  }
+ },
+ "links": {
+  "total": 62,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 1,
+   "input_unimplemented": 1
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 5,
+   "implemented": 37,
+   "unknown": 7
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "NATURE/CLOUD002",
+   "NATURE/MOUNTAIN001",
+   "RUBBLE/AVA_EDGE1",
+   "RUBBLE/DEBRISEDGE001"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_farm/cow_dead2_hornless.mdl",
+   "props_farm/cow_dead3_hornless.mdl",
+   "props_fortifications/dragonsteeth_large.mdl",
+   "props_fortifications/dragonsteeth_small.mdl",
+   "props_fortifications/trench_high_z_512.mdl",
+   "props_misc/reins.mdl",
+   "props_misc/saddle-1.mdl",
+   "ranson/ranson_flak18.mdl",
+   "surgeon/mortar.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient.flag",
+   "weapons/mortar_load.wav",
+   "weapons/mortar_shoot.wav"
+  ],
+  "classes_unmapped": [
+   "dod_bomb_dispenser",
+   "dod_bomb_target",
+   "dod_capture_area",
+   "dod_control_point",
+   "dod_control_point_master",
+   "func_team_wall",
+   "info_doddetect"
+  ],
+  "keys_unmapped": [
+   "dod_bomb_dispenser.StartDisabled",
+   "dod_bomb_dispenser.dispense_team",
+   "dod_bomb_target.StartDisabled",
+   "dod_bomb_target.bombing_team",
+   "dod_capture_area.StartDisabled",
+   "dod_capture_area.area_allies_cancap",
+   "dod_capture_area.area_allies_numcap",
+   "dod_capture_area.area_axis_cancap",
+   "dod_capture_area.area_axis_numcap",
+   "dod_capture_area.area_cap_point",
+   "dod_capture_area.area_time_to_cap",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_capsound",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_axis_model_bodygroup",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_group",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_index",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point.spawnflags",
+   "dod_control_point_master.StartDisabled",
+   "dod_control_point_master.cpm_group",
+   "dod_control_point_master.cpm_timer_length",
+   "dod_control_point_master.cpm_timer_team",
+   "dod_control_point_master.cpm_use_timer",
+   "func_team_wall.blockteam",
+   "info_doddetect.StartDisabled",
+   "info_doddetect.detect_allies_respawnfactor",
+   "info_doddetect.detect_allies_startroundvoice",
+   "info_doddetect.detect_axis_respawnfactor",
+   "info_doddetect.detect_axis_startroundvoice"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "env_shooter.Shoot"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:dod_bomb_target",
+   "class_unknown:dod_control_point",
+   "class_unsupported:path_track (ignored)",
+   "input_unimplemented:env_shooter.Shoot"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 4,
+  "textures_flat": 0,
+  "models_unmapped": 9,
+  "sounds_unmapped": 3,
+  "classes_unmapped": 7,
+  "keys_unmapped": 40,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 4
+ },
+ "prop_fit": {
+  "unmeasured": 191,
+  "fits": 137,
+  "rescaled": 121,
+  "fitted_in": 67,
+  "rescaled_upright": 9,
+  "boxed": 13
+ }
+}

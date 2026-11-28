@@ -1,0 +1,299 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "tunisia",
+ "sha256": "dcb5fd14c7983f666cbdb9a531262e594823646f02aa7f5bdd221abceb099770",
+ "textures": {
+  "looked_up": 71,
+  "drawn": 99,
+  "by_tier": {
+   "addon": 25,
+   "default": 43,
+   "fallback": 3
+  },
+  "free_by_tier": {
+   "addon": 97,
+   "default": 2
+  },
+  "nearest_photo": [
+   "brick/brickwall007a",
+   "concrete/pcon2trim",
+   "concrete/standin_block",
+   "crate_64x64",
+   "cs_italy/marketwall04a",
+   "cs_italy/marketwall04b",
+   "de_dust/door05",
+   "de_dust/groundsand_blend",
+   "de_dust/marketwall02",
+   "de_dust/residbwall01",
+   "de_dust/residbwall01a",
+   "de_dust/residbwall01b",
+   "de_dust/residbwall03",
+   "de_dust/residbwall04b",
+   "de_dust/residwall05b",
+   "de_dust/residwall06",
+   "de_dust/sitebwall05",
+   "de_dust/sitebwall08a",
+   "de_dust/sitebwall11a",
+   "de_dust/sitebwall13b",
+   "de_dust/sitebwall14",
+   "de_dust/stonestep01",
+   "de_dust/stonestep03",
+   "de_dust/templewall02a",
+   "de_dust/templewall03",
+   "de_dust/templewall03b",
+   "ground/cellarfloor01",
+   "jake/mysandblendcobble",
+   "jake/mysandblendgrass",
+   "jake/mysanddustrock",
+   "jake/tunblend_sandrock",
+   "jake/tunis_inlay",
+   "jake/tunisia_sign",
+   "metal/metaldoor041a",
+   "models/cherokemodels/palmy/coconutpalm_09_leaves",
+   "models/cherokemodels/palmy/coconutpalm_leaves",
+   "models/de_dust/crates/crate_64x64h",
+   "models/de_dust/doors/door01",
+   "models/de_dust/objects/stoneblocks01",
+   "models/de_dust/windows/window_6x8_shutters",
+   "models/props/de_inferno/doorarchb",
+   "nature/argentan_blendrubbledirt",
+   "rubble/ava_edge1",
+   "stone/cellarfloor01",
+   "stone/cobble04",
+   "stone/pi_intrimt2",
+   "wood/pwtrim2",
+   "wood/shingles003",
+   "wood/wood_ladder001",
+   "wood/woodfence001",
+   "wood/woodfloor002",
+   "wood/woodwall004b"
+  ]
+ },
+ "models": {
+  "looked_up": 173,
+  "by_tier": {
+   "category": 22,
+   "default": 147,
+   "fallback": 4
+  }
+ },
+ "sounds": {
+  "looked_up": 11,
+  "by_tier": {
+   "default": 10,
+   "fallback": 1
+  }
+ },
+ "classes": {
+  "distinct": 48,
+  "entities": 1429,
+  "by_tier": {
+   "default": 41,
+   "fallback": 7
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_bomb_dispenser": [
+    "StartDisabled",
+    "dispense_team"
+   ],
+   "dod_bomb_target": [
+    "StartDisabled",
+    "add_timer_seconds",
+    "bombing_team",
+    "target_control_point"
+   ],
+   "dod_control_point": [
+    "StartDisabled",
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_model",
+    "point_axis_model_bodygroup",
+    "point_default_owner",
+    "point_group",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_bombed",
+    "point_hud_icon_neutral",
+    "point_hud_icon_timercap",
+    "point_index",
+    "point_num_bombs",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis",
+    "spawnflags"
+   ],
+   "dod_control_point_master": [
+    "cpm_timer_length",
+    "cpm_timer_team",
+    "cpm_use_timer"
+   ],
+   "dod_scoring": [
+    "TeamNum",
+    "point_give_amount",
+    "point_give_delay",
+    "point_give_max_times"
+   ],
+   "func_team_wall": [
+    "blockteam",
+    "warn"
+   ],
+   "info_doddetect": [
+    "detect_allies_respawnfactor",
+    "detect_allies_startroundvoice",
+    "detect_axis_respawnfactor",
+    "detect_axis_startroundvoice"
+   ],
+   "prop_physics_multiplayer": [
+    "solid"
+   ]
+  }
+ },
+ "links": {
+  "total": 96,
+  "unresolved": 3
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 3,
+   "class_unsupported": 4,
+   "input_unimplemented": 5,
+   "target_dangling": 3
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 4,
+   "implemented": 34,
+   "unknown": 7
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "JAKE/TUNISIA_SIGN",
+   "JAKE/TUNIS_INLAY",
+   "RUBBLE/AVA_EDGE1"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_italian/anzio_bell.mdl",
+   "props_misc/flour_sack-3.mdl",
+   "props_misc/pan-1.mdl",
+   "props_misc/well-1.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient/charge1.wav"
+  ],
+  "classes_unmapped": [
+   "dod_bomb_dispenser",
+   "dod_bomb_target",
+   "dod_control_point",
+   "dod_control_point_master",
+   "dod_scoring",
+   "func_team_wall",
+   "info_doddetect"
+  ],
+  "keys_unmapped": [
+   "dod_bomb_dispenser.StartDisabled",
+   "dod_bomb_dispenser.dispense_team",
+   "dod_bomb_target.StartDisabled",
+   "dod_bomb_target.add_timer_seconds",
+   "dod_bomb_target.bombing_team",
+   "dod_bomb_target.target_control_point",
+   "dod_control_point.StartDisabled",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_axis_model_bodygroup",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_group",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_bombed",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_hud_icon_timercap",
+   "dod_control_point.point_index",
+   "dod_control_point.point_num_bombs",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point.spawnflags",
+   "dod_control_point_master.cpm_timer_length",
+   "dod_control_point_master.cpm_timer_team",
+   "dod_control_point_master.cpm_use_timer",
+   "dod_scoring.TeamNum",
+   "dod_scoring.point_give_amount",
+   "dod_scoring.point_give_delay",
+   "dod_scoring.point_give_max_times",
+   "func_team_wall.blockteam",
+   "func_team_wall.warn",
+   "info_doddetect.detect_allies_respawnfactor",
+   "info_doddetect.detect_allies_startroundvoice",
+   "info_doddetect.detect_axis_respawnfactor",
+   "info_doddetect.detect_axis_startroundvoice",
+   "prop_physics_multiplayer.solid"
+  ],
+  "links_unresolved": [
+   "logic_relay.OnTrigger->radio_sound1",
+   "logic_relay.OnTrigger->radio_sound2",
+   "logic_relay.OnTrigger->radio_sound_timer"
+  ],
+  "inputs_unimplemented": [
+   "dod_control_point.HideModel",
+   "dod_scoring.GiveTickPoints",
+   "func_areaportal.Open",
+   "move_rope.Break",
+   "prop_dynamic_override.Break"
+  ],
+  "surfaces_opaque": [
+   "models/effects/vol_light001"
+  ],
+  "gameplay_lost": [
+   "class_unknown:dod_bomb_target",
+   "class_unknown:dod_control_point",
+   "class_unknown:dod_scoring",
+   "class_unsupported:env_firesource (ignored)",
+   "class_unsupported:func_areaportal (approximated)",
+   "class_unsupported:move_rope (approximated)",
+   "class_unsupported:point_viewcontrol (ignored)",
+   "input_unimplemented:dod_control_point.HideModel",
+   "input_unimplemented:dod_scoring.GiveTickPoints",
+   "input_unimplemented:func_areaportal.Open",
+   "input_unimplemented:move_rope.Break",
+   "input_unimplemented:prop_dynamic_override.Break"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 3,
+  "textures_flat": 0,
+  "models_unmapped": 4,
+  "sounds_unmapped": 1,
+  "classes_unmapped": 7,
+  "keys_unmapped": 41,
+  "links_unresolved": 3,
+  "inputs_unimplemented": 5,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 12
+ },
+ "prop_fit": {
+  "unmeasured": 421,
+  "rescaled": 166,
+  "boxed": 11,
+  "fits": 332,
+  "fitted_in": 13
+ }
+}

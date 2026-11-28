@@ -1,14 +1,1 @@
-{
- "harrington": {
-  "fails": {
-   "high": 29
-  },
-  "reason": "DoD map with raised walkways; floor probe reads the street below the spawn plates"
- },
- "kolsch": {
-  "fails": {
-   "high": 16
-  },
-  "reason": "DoD map with upper-floor spawns; floor probe reads the street below"
- }
-}
+{}
