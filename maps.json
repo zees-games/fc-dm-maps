@@ -1615,6 +1615,18 @@
         "gungame",
         "ctf"
       ]
+    },
+    {
+      "id": "dm-moron",
+      "author": "mr-thermaltake (GameBanana 117485)",
+      "source": "https://gamebanana.com/mods/117485",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame"
+      ]
     }
   ]
 }

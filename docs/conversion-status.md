@@ -119,7 +119,7 @@ Convoy v2 and Outset were first recorded as unconvertible (zeroed entity lump). 
 | `warehouse-atx` | 117980 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; blue wash came from exponential fog, now Source's linear fog (gs-map); props and roof read; not re-judged |
 | `destruction` | 117306 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok |
 
-### Not converted
+### Re-fetched with unar (branch `fix-failed-maps-1`)
 
 | Map | Reason |
 | --- | --- |
@@ -128,22 +128,15 @@ Convoy v2 and Outset were first recorded as unconvertible (zeroed entity lump). 
 
 Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme). Capture points come from `dod_control_point` / `dod_capture_area`, mapped to the `control_points` schema (default owner 1 = Allies = blue, 2 = Axis = red; spawns from `info_player_allies` / `info_player_axis`). 19 of 25 ids converted. Modes: ffa tdm gungame, control points. Not done: moving props (mover runtime), GPU look pass, full `./game.sh test`.
 
-Converted: adanti, caen-b07, cherbourg, churchyard, coire-rc3, dijon, goodwood, harrington, kolsch, lennon, marseilles, pacific-b1, salerno, snowbridge-explode, strand, sturm, stuttgart, vigilance, wn71.
+Converted: adanti, caen-b07, cherbourg, churchyard, coire-rc3, dijon, goodwood, harrington, kolsch, lennon, marseilles, pacific-b1, salerno, snowbridge-explode, strand, sturm, stuttgart, vigilance, wn71, anvil, hill-classic, tunisia, farmers, daybreak, omaha-v2.
 
 Known spawn failures (`tools/spawns_known.json`): harrington 29 and kolsch 16 spawns sit more than 96 units above the probed floor (raised walkways).
 
 Id 64811: the owner list gave it for both Harrionton and Vigilance. It is `dod_vigilance`; Harrington is `dod_harrington` (64215, used; 64216 and 64217 are alternates).
 
-### Not converted
+### Previously listed as not converted
 
-| GameBanana | Map | Reason |
-| --- | --- | --- |
-| 63848 | Anvil | entity lump zeroed in the BSP: no spawns or points |
-| 64229 | Hill Classic | entity lump zeroed |
-| 64783 | Tunisia | entity lump zeroed |
-| 64136 | Farmers | entity lump zeroed |
-| 64057 | Daybreak | entity lump zeroed |
-| 64382 | Omaha v2 | no BSP in the archive |
+Anvil, Hill Classic, Tunisia, Farmers, Daybreak ("entity lump zeroed") and Omaha v2 ("no BSP in the archive") were all the same extraction bug (old RAR methods, bsdtar/7z zero-fill); `gb_batch.py` extracts with `unar` first and all six are converted (branch `review-dod-1`).
 
 ## Review (all 30 rendered on a GPU box)
 
@@ -167,3 +160,11 @@ Known gaps: a real client fetching a delivered CP pack over the wire is not cove
 ## Control point checker
 
 `tools/check_control_points.py` (launcher for the shared gs-map-convert checker) validates schema, floor, radius, reachability from both teams' spawns, and that blue starts at the low orders. `tools/control_points_known.json` is the ratchet (28 maps, simulated from the pre-fix manifests); regenerate the maps with the new converter (radius clamp, orient_points) and shrink it. DoD visual defects (adanti spawn void, tunisia darkness, stand-in props) are not fixed yet: no godot binary on this box to render.
+
+### Re-fetched with unar (branch `fix-failed-maps-1`)
+
+dm_moron (117485) was recorded as having an empty entity lump; the RAR was extracted wrongly (see the CTF section). It is converted now.
+
+| Map id | GameBanana id | Modes | Gameplay lost | Look | Notes |
+| --- | --- | --- | --- | --- | --- |
+| `dm-moron` | 117485 | ffa gungame tdm | 0 | not viewed yet | no flags or capture points in the BSP |

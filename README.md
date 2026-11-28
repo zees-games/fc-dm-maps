@@ -194,6 +194,7 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `farmers` | BigDog | https://gamebanana.com/mods/64136 | CC BY-NC-ND 4.0 |
 | `daybreak` | Guest | https://gamebanana.com/mods/64057 | CC BY-NC-ND 4.0 |
 | `omaha-v2` | Guest | https://gamebanana.com/mods/64382 | CC BY-NC-ND 4.0 |
+| `dm-moron` | mr-thermaltake | https://gamebanana.com/mods/117485 | CC BY-NC-ND 4.0 |
 | `ctf-convoy-v2` | jahrain | https://gamebanana.com/mods/70635 | CC BY-NC-ND 4.0 |
 | `ctf-outset` | doodle550 | https://gamebanana.com/mods/70883 | CC BY-NC-ND 4.0 |
 | `ctf-convoy` | jahrain | https://gamebanana.com/mods/70634 | CC BY-NC-ND 4.0 |

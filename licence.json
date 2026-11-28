@@ -1450,5 +1450,16 @@
     "author": "jahrain",
     "source_url": "https://gamebanana.com/mods/70634",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/dm-moron"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "dm_moron",
+    "author": "mr-thermaltake",
+    "source_url": "https://gamebanana.com/mods/117485",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]
