@@ -5,61 +5,42 @@
  "sha256": "49b2af29e89c790e6da80e1af748e3b4ddd3677a02fd4ba125a423b0797c02f2",
  "textures": {
   "looked_up": 142,
-  "drawn": 143,
+  "drawn": 147,
   "by_tier": {
-   "addon": 76,
-   "default": 66
+   "addon": 95,
+   "default": 47
   },
   "free_by_tier": {
-   "addon": 126,
+   "addon": 130,
    "default": 17
   },
   "nearest_photo": [
-   "brick/brickwall008d",
-   "brick/offwlla",
    "brick/offwllb",
-   "brick/offwllbedge",
    "brick/offwllc",
-   "brick/offwlld",
    "buildings/gen11",
    "buildings/gen12",
    "buildings/gen20",
    "buildings/gen23",
    "buildings/gen25",
-   "concrete/base01",
    "concrete/concretewall021b",
    "concrete/concretewall041b",
    "concrete/concretewall041d",
-   "concrete/curba",
-   "concrete/offceilinga",
-   "concrete/offceilingb",
-   "concrete/offflra",
    "concrete/offwlla",
-   "concrete/offwllatpsnow",
-   "cs_assault/assault_brick1",
-   "cs_assault/metalwall001",
-   "cs_assault/metalwall001a",
    "de_train/train_blinds_01",
-   "de_train/train_cement_wall_01",
-   "de_train/train_cement_wall_02",
    "de_train/train_metal_door_01",
    "de_train/train_metal_door_02",
    "de_train/train_metalceiling_02",
    "ground/blendsnow_asphault",
    "ground/blendsnow_conc",
    "ground/offterrain",
-   "ground/snow01",
-   "metal/ibeama",
    "metal/metalcombine001",
    "metal/metaldoor028b",
    "metal/metalroof008a_cheap",
    "metal/metaltruss003a",
    "metal/metaltruss017a",
-   "metal/metalwall018f_cheap",
    "metal/metalwall045a_nobump",
    "metal/prodibeama",
    "metal/prodventb",
-   "metal/stairsatp",
    "plaster/offwllf",
    "props/metalcrate002b",
    "props/metalcrate002c",
@@ -95,6 +76,18 @@
   "total": 6,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 6,
+   "implemented": 24
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -122,17 +115,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 6,
-   "implemented": 23
-  }
+ "prop_fit": {
+  "rescaled": 369,
+  "boxed": 53,
+  "fits": 330,
+  "unmeasured": 280,
+  "fitted_in": 14
  }
 }

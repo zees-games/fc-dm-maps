@@ -177,13 +177,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_MetalPlates009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal042B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Metal042B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -617,11 +627,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_brick_wall_02",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Bricks003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_brick_wall_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },
@@ -637,11 +647,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_whitewashed_brick",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Bricks035",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/whitewashed_brick",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks035",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 9
   },
@@ -937,23 +947,13 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "model",
    "name": "cabinet",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1163,7 +1163,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 8
   },
   {
    "kind": "model",
@@ -1174,6 +1174,16 @@
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_survival-kit_bottle",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "source": "Kenney Survival Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1243,7 +1253,7 @@
    "url": "https://polyhaven.com/a/compost_bag_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 5
   },
   {
    "kind": "model",
@@ -1454,16 +1464,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_vintage_telephone_wall_clock",
-   "author": "Adrian C",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/vintage_telephone_wall_clock",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",

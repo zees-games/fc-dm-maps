@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_marble_rock_02",
-   "author": "Amal Kumar",
+   "name": "pbr_Bricks053",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_rock_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks053",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 58
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -27,6 +27,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_marble_rock_02",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/marble_rock_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Travertine009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -37,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_rock_tile_floor",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
+   "url": "https://polyhaven.com/a/rock_tile_floor",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -87,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
+   "name": "pbr_sand_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -113,7 +123,17 @@
    "url": "https://ambientcg.com/view?id=Rock040",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Tiles079",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Tiles079",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -147,11 +167,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
-   "author": "Amal Kumar",
+   "name": "pbr_marble_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
+   "url": "https://polyhaven.com/a/marble_01",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rocks004",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rocks004",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 14
   },
@@ -236,6 +266,26 @@
    "uses": 2
   },
   {
+   "kind": "texture",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 0
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
+  },
+  {
    "kind": "model",
    "name": "factory/door",
    "author": "Kenney",
@@ -253,7 +303,17 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 9
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_rockcluster2",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -293,7 +353,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 88
+   "uses": 87
   },
   {
    "kind": "model",
@@ -313,7 +373,7 @@
    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "model",

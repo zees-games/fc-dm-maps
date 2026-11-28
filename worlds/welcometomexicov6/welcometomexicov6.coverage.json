@@ -5,58 +5,42 @@
  "sha256": "2e1ecd2f73386818062e4edc173a08988cf7192fd119af063a13db1dece7421b",
  "textures": {
   "looked_up": 128,
-  "drawn": 129,
+  "drawn": 134,
   "by_tier": {
-   "addon": 78,
-   "default": 50
+   "addon": 101,
+   "default": 27
   },
   "free_by_tier": {
-   "addon": 116,
-   "default": 13
+   "addon": 123,
+   "default": 11
   },
   "nearest_photo": [
-   "brick/brickwall003d",
-   "brick/brickwall019a",
    "brick/brickwall031d",
    "brick/brickwall038c",
-   "brick/brickwall048a",
    "building_template/building_template001a",
    "building_template/building_template001i",
-   "building_template/building_template005a",
    "building_template/building_template005c",
    "building_template/building_template005d",
    "building_template/building_template005e",
    "building_template/building_template005g",
-   "building_template/building_template012i",
    "building_template/building_template017e",
    "building_template/building_template017n",
-   "concrete/base01",
-   "concrete/concretefloor013c",
-   "concrete/concretefloor028a_c17",
-   "cs_havana/dirtfloor009c",
    "cs_havana/floor02",
    "cs_havana/floor03",
-   "cs_italy/ceiling01",
    "customtext/gc textures/wood/wood_unfinished05",
    "customtext/guns",
-   "de_cbble/grassdirt_blend_wvt_patch",
-   "de_cbble/grassfloor01",
    "de_chateau/brickhmrtr",
    "de_dust/dusandwllbroken",
-   "de_dust/marketwall05a",
-   "de_dust/tilefloor01",
-   "de_tides/blendgrassstonepath_wvt_patch",
-   "de_train/trainyard_metalwall05",
-   "effects/offgaragedr",
-   "metal/metalwall021f_plain",
    "metal/metalwall061h",
    "metal/metalwall065b",
+   "metal/standin_car",
+   "metal/standin_fence",
+   "metal/standin_rail",
+   "models/props_wasteland/rockcliff_standin",
    "nature/blenddirtgrass001b",
    "nature/blendgrassgrass001a_wvt_patch",
    "nature/blendgrassgravel003a_wvt_patch",
    "nature/infblendgrassdirt001a_wvt_patch",
-   "plaster/plasterceiling007a",
-   "wood/milwall012",
    "wood/milwndw003",
    "wood/woodwall037a"
   ]
@@ -89,6 +73,21 @@
   "total": 96,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 1,
+   "implemented": 33
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -97,19 +96,14 @@
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "prop_physics.Ignite"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "links_dangling": [
-   "trigger_once.OnStartTouch->physboom1"
-  ],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (approximated)",
-   "class_unsupported:keyframe_rope (approximated)",
-   "class_unsupported:npc_metropolice (approximated)",
-   "class_unsupported:point_tesla (approximated)",
-   "input_unimplemented:prop_physics.Ignite"
+   "class_unsupported:keyframe_rope (approximated)"
+  ],
+  "links_dangling": [
+   "trigger_once.OnStartTouch->physboom1"
   ]
  },
  "counts": {
@@ -120,26 +114,16 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "links_dangling": 1,
-  "gameplay_lost": 5
+  "gameplay_lost": 2,
+  "links_dangling": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 4,
-   "input_unimplemented": 1,
-   "target_dangling": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 8,
-   "ignored": 1,
-   "implemented": 27
-  }
+ "prop_fit": {
+  "unmeasured": 674,
+  "rescaled": 393,
+  "fits": 583,
+  "boxed": 54,
+  "rescaled_upright": 55
  }
 }
