@@ -118,6 +118,47 @@
         "ctf"
       ],
       "bytes": 3290104
+    },
+    {
+      "id": "cp-orange-z7",
+      "author": "xDarkBirdx (GameBanana 69907)",
+      "source": "https://gamebanana.com/mods/69907",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "cp-orange-final",
+      "author": "temion (GameBanana 69835)",
+      "source": "https://gamebanana.com/mods/69835",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp",
+        "ctf"
+      ]
+    },
+    {
+      "id": "cp-orange-vertical",
+      "author": "Ztride (GameBanana 69879)",
+      "source": "https://gamebanana.com/mods/69879",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "cp"
+      ]
     }
   ]
 }

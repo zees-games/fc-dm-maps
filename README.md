@@ -40,6 +40,9 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | Map | Modes |
 | --- | --- |
 | `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `cp-orange-z7` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-orange-final` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-orange-vertical` | free-for-all, gun game, team deathmatch, control points |
 | every other map | free-for-all and gun game |
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). Only `cp-orange-x3` is large enough.
@@ -74,5 +77,8 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `gg-woods` | X-tr3m3r | https://gamebanana.com/mods/137426 | CC BY-NC-ND 4.0 |
 | `welcometomexicov6` | zaki90 | https://gamebanana.com/mods/117984 | CC BY-NC-ND 4.0 |
 | `cp-orange-x3` | White wolf, GGODD2, renguard, mwhahaha (Orange_X variant; wiki: https://wiki.teamfortress.com/wiki/Orange_X) | https://gamebanana.com/mods/69885 | CC BY-NC-ND 4.0 |
+| `cp-orange-z7` | xDarkBirdx | https://gamebanana.com/mods/69907 | CC BY-NC-ND 4.0 |
+| `cp-orange-final` | temion | https://gamebanana.com/mods/69835 | CC BY-NC-ND 4.0 |
+| `cp-orange-vertical` | Ztride | https://gamebanana.com/mods/69879 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

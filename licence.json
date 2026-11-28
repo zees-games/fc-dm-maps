@@ -196,5 +196,38 @@
     "author": "zaki90",
     "source_url": "https://gamebanana.com/mods/117984",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-z7"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_z7",
+    "author": "xDarkBirdx",
+    "source_url": "https://gamebanana.com/mods/69907",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-final"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_final",
+    "author": "temion",
+    "source_url": "https://gamebanana.com/mods/69835",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-orange-vertical"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "cp_orange_vertical",
+    "author": "Ztride",
+    "source_url": "https://gamebanana.com/mods/69879",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]

@@ -1,0 +1,254 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-orange-z7",
+ "sha256": "935255d264c28654d9757396e807295835fa7a0b7d97065111be8d42e24b771a",
+ "textures": {
+  "looked_up": 98,
+  "drawn": 98,
+  "by_tier": {
+   "addon": 31,
+   "default": 47,
+   "fallback": 20
+  },
+  "free_by_tier": {
+   "addon": 89,
+   "default": 9
+  },
+  "nearest_photo": [
+   "coalmines/red_wall3_middle",
+   "composite/citymap001d",
+   "composite/citymap002c",
+   "concrete/computerwall002",
+   "concrete/computerwall003a",
+   "concrete/computerwall003e",
+   "concrete/computerwall004",
+   "concrete/computerwall005a",
+   "concrete/computerwall005d",
+   "concrete/computerwall007",
+   "concrete/concretefloor002",
+   "concrete/concretefloor005",
+   "concrete/concretefloor008",
+   "concrete/concretewall004",
+   "concrete/concretewall005",
+   "concrete/concretewall009",
+   "concrete/floor_carpet002",
+   "cp_manor/wood_floor01",
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red",
+   "customdev/dev_measurewall01blu",
+   "customdev/dev_measurewall01red",
+   "decals/decalsigndanger002a",
+   "dev/dev_prisontvoverlay001",
+   "dev/dev_prisontvoverlay003",
+   "dev/dev_waterbeneath2",
+   "egypt/noflat_wall_02",
+   "lights/blue001",
+   "medieval/woodtrim001",
+   "metal/floorplate01",
+   "metal/imetal001",
+   "metal/metalpipe006a",
+   "metal/metaltrim01",
+   "metal/metaltruss001",
+   "plaster/plasterwall043d",
+   "props/combine_display01b",
+   "props/combine_display01c",
+   "props/hazardstrip001a",
+   "props/metaldoor01_192",
+   "props/metaldoor01_96",
+   "props/metaldoor01_96_noentry",
+   "props/plasticexitsign001b",
+   "props/plasticwall001a",
+   "props/plasticwall002a",
+   "signs/hazard_blue001",
+   "signs/hazard_red001",
+   "swamp/tile/floor_tile_002a_worn",
+   "test/color005",
+   "test/color006",
+   "test/color008",
+   "test/color011",
+   "test/color012",
+   "test/color_blue",
+   "test/color_green",
+   "test/color_red",
+   "tile/tile_ceiling_001a",
+   "tools/toolsblack",
+   "water/water_well_beneath.vmt",
+   "wood/redwood_badlands_01",
+   "wood/wall003"
+  ]
+ },
+ "models": {
+  "looked_up": 43,
+  "by_tier": {
+   "category": 11,
+   "default": 20,
+   "fallback": 3,
+   "skybox": 9
+  }
+ },
+ "sounds": {
+  "looked_up": 9,
+  "by_tier": {
+   "default": 7,
+   "fallback": 2
+  }
+ },
+ "classes": {
+  "distinct": 57,
+  "entities": 1293,
+  "by_tier": {
+   "default": 54,
+   "fallback": 3
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ],
+   "item_ammopack_full": [
+    "AutoMaterialize"
+   ],
+   "item_ammopack_medium": [
+    "AutoMaterialize"
+   ],
+   "item_ammopack_small": [
+    "AutoMaterialize"
+   ],
+   "item_healthkit_medium": [
+    "AutoMaterialize"
+   ],
+   "item_healthkit_small": [
+    "AutoMaterialize"
+   ]
+  }
+ },
+ "links": {
+  "total": 151,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 5,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 2,
+   "player_input": 1,
+   "target_dangling": 1,
+   "volume_unrecorded": 10
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 11,
+   "ignored": 5,
+   "implemented": 37,
+   "unknown": 3
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "COALMINES/RED_WALL3_MIDDLE",
+   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
+   "CUSTOMDEV/DEV_MEASUREGENERIC01RED",
+   "CUSTOMDEV/DEV_MEASUREWALL01BLU",
+   "CUSTOMDEV/DEV_MEASUREWALL01RED",
+   "EGYPT/NOFLAT_WALL_02",
+   "PROPS/COMBINE_DISPLAY01B",
+   "PROPS/COMBINE_DISPLAY01C",
+   "PROPS/PLASTICWALL001A",
+   "PROPS/PLASTICWALL002A",
+   "SIGNS/HAZARD_BLUE001",
+   "SIGNS/HAZARD_RED001",
+   "TEST/COLOR005",
+   "TEST/COLOR006",
+   "TEST/COLOR008",
+   "TEST/COLOR011",
+   "TEST/COLOR012",
+   "TEST/COLOR_BLUE",
+   "TEST/COLOR_GREEN",
+   "TEST/COLOR_RED"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "buildables/teleporter.mdl",
+   "props_combine/breenlight.mdl",
+   "props_manor/portrait_01.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient.cliff",
+   "ambient.computerworking"
+  ],
+  "classes_unmapped": [
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum",
+   "item_ammopack_full.AutoMaterialize",
+   "item_ammopack_medium.AutoMaterialize",
+   "item_ammopack_small.AutoMaterialize",
+   "item_healthkit_medium.AutoMaterialize",
+   "item_healthkit_small.AutoMaterialize"
+  ],
+  "links_unresolved": [
+   "logic_timer.OnTimer->bluespot"
+  ],
+  "inputs_unimplemented": [
+   "point_spotlight.LightOff",
+   "point_spotlight.LightOn"
+  ],
+  "surfaces_opaque": [
+   "dev/dev_prisontvoverlay003"
+  ],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unsupported:env_laser (approximated)",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:point_tesla (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:point_spotlight.LightOff",
+   "input_unimplemented:point_spotlight.LightOn",
+   "player_input:setdamagefilter x4",
+   "volume_unrecorded:func_regenerate#1017 ",
+   "volume_unrecorded:func_regenerate#1019 ",
+   "volume_unrecorded:func_regenerate#323 ",
+   "volume_unrecorded:func_regenerate#325 ",
+   "volume_unrecorded:func_regenerate#359 ",
+   "volume_unrecorded:func_regenerate#361 ",
+   "volume_unrecorded:func_regenerate#732 ",
+   "volume_unrecorded:func_regenerate#735 ",
+   "volume_unrecorded:func_regenerate#869 ",
+   "volume_unrecorded:func_regenerate#886 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 20,
+  "textures_flat": 0,
+  "models_unmapped": 3,
+  "sounds_unmapped": 2,
+  "classes_unmapped": 3,
+  "keys_unmapped": 6,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 21
+ },
+ "prop_fit": {
+  "unmeasured": 242,
+  "fits": 16
+ }
+}

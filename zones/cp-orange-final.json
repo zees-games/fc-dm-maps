@@ -1,0 +1,40 @@
+{
+ "id": "cp-orange-final",
+ "author": "temion (GameBanana 69835)",
+ "attribution": {
+  "author": "temion",
+  "source": "https://gamebanana.com/mods/69835",
+  "archive": "cp_orange_final.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    2043.58,
+    2481.63,
+    167.25
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    -1769.42,
+    -2471.37,
+    167.25
+   ],
+   "yaw_src": 0
+  }
+ ]
+}
