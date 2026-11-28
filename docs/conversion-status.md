@@ -78,43 +78,43 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 
 | Map id | GameBanana id | Modes | Gameplay lost | Look | Notes |
 | --- | --- | --- | --- | --- | --- |
-| `3houses` | 117132 | ffa gungame tdm | 3 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast from sky ambient (authentic); trees/ferns/crates are flat stand-ins |
+| `3houses` | 117132 | ffa gungame tdm | 3 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast from sky ambient (authentic); trees/ferns/crates are flat stand-ins; ambient chroma limit 1.2 (rules/<id>/environment.json) |
 | `operation-925` | 117899 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; dark blue cast, flat stand-ins |
 | `hangumhigh` | 117405 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast, flat stand-in props |
-| `tropic-wars` | 117671 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `tropic-wars` | 117671 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; island reads well; walls and water fine |
 | `cloud-factory` | 117013 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; extreme blue ambient (0.04,0.2,0.47), authentic; candidate for chroma limit |
 | `seine-crossing` | 117934 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; heavy fog, flat stand-in trees |
 | `cartersville-highschool` | 116911 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; flat stand-in props; spawns turned |
 | `dawnville` | 117289 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; spawns turned (21 of 34); some face-on-wall views remain |
 | `hangar` | 117117 | ffa gungame tdm | 10 | judged 2026-11-28 | no flags or capture points in the BSP; DANGER decals mirrored (V flip), overview fog-washed |
-| `wild-west` | 117985 | ffa gungame tdm | 0 | not viewed yet | spawn warning: 1 spawn too high |
+| `wild-west` | 117985 | ffa gungame tdm | 0 | judged 2026-11-28 | spawn warning: 1 spawn too high; town reads; sand terrain shows a perforated stand-in texture; first spawn faces a wall |
 | `aimz-pool-stalker` | 116969 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; desk/bench are flat stand-ins; spawns turned off walls |
 | `modern-shootout` | 117882 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; terrazzo/pier ok, flat stand-in trees |
 | `nature-survival` | 117498 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; authentic white fog (end 38 m); whiteout reduced by ambient scaling, overview still fog-washed |
 | `factory-secrets` | 117348 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; flat stand-in props |
 | `alley` | 117149 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: few spawns; ok |
-| `radiactivno` | 117553 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
-| `ware` | 117115 | ffa gungame tdm | 1 | not viewed yet | spawn warning: 12 spawns too high |
-| `backyard` | 117174 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; strong blue sky-ambient cast (authentic) |
+| `radiactivno` | 117553 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; heavy fog wash: interiors and overview nearly grey |
+| `ware` | 117115 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: 12 spawns too high; blue cast softened with a 1.2 ambient chroma limit; still dark and foggy from above |
+| `backyard` | 117174 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; strong blue sky-ambient cast (authentic); ambient chroma limit 1.2 (rules/<id>/environment.json) |
 | `frostfire` | 117373 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; dark interiors, flat stand-ins |
-| `tunnel-rats` | 117832 | ffa gungame tdm | 0 | not viewed yet | spawn warning: 1 spawn too high |
+| `tunnel-rats` | 117832 | ffa gungame tdm | 0 | judged 2026-11-28 | spawn warning: 1 spawn too high; blue cast softened with a 1.2 ambient chroma limit; wood and metal read |
 | `dust-factory` | 117334 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: 5 spawns set too high; flat stand-in buildings and trees |
-| `whitehouse` | 117736 | ffa gungame tdm | 3 | not viewed yet | no flags or capture points in the BSP |
+| `whitehouse` | 117736 | ffa gungame tdm | 3 | judged 2026-11-28 | no flags or capture points in the BSP; courtyard, building and props read well; stand-in truck/trees are flat |
 | `mansion` | 117058 | ffa gungame tdm | 0 | judged 2026-11-28 | no flags or capture points in the BSP; tan/ochre cast, flat stand-in props |
 | `oxe-battleground` | 117902 | ffa gungame tdm | 7 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast, walls ok |
-| `texture-crazy-run` | 117644 | ffa gungame tdm | 1 | not viewed yet | spawn warning: 1 spawn faces a wall |
-| `chupong-mountain` | 117008 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `texture-crazy-run` | 117644 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: 1 spawn faces a wall; maze and brick read well; one spawn faces a wall |
+| `chupong-mountain` | 117008 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; hedge maze and pines read well; spawns close to hedges |
 | `industrial-beta` | 117425 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast, fog-washed overview |
 | `militia-anticover` | 117059 | ffa gungame tdm | 1 | judged 2026-11-28 | spawn warning: 3 spawns too high; dark flat stand-in boxes, terrain ok |
 | `poolhouse` | 117545 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; blue cast, ok |
-| `mendrion` | 117476 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
+| `mendrion` | 117476 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; corridors, crates and pool read well |
 | `steamlab-fix` | 117613 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; dark, yellow floor oversaturated |
-| `tension` | 117639 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `tension` | 117639 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; strong orange wash (fog/ambient); DANGER decals mirrored; overview washed |
 | `devtown` | 117045 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok |
 | `deserted` | 117302 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok, fog-washed overview |
 | `karnak` | 117438 | ffa gungame tdm | 0 | judged 2026-11-28 | no flags or capture points in the BSP; dark blue cast, water ok |
 | `abandoned-house` | 116922 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; plausible |
-| `warehouse-atx` | 117980 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
+| `warehouse-atx` | 117980 | ffa gungame tdm | 2 | judged 2026-11-28 | no flags or capture points in the BSP; pale blue wash over the whole map; props and roof read |
 | `destruction` | 117306 | ffa gungame tdm | 1 | judged 2026-11-28 | no flags or capture points in the BSP; ok |
 
 ### Not converted
