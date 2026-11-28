@@ -111,3 +111,7 @@ Each map was rendered at `--view=overview` and `--view=spawn` (gs-map `tools/scr
 `tools/make_orig.sh` writes the full-replica packs (original textures and models) to `~/projects/mapsrc/orig/<id>_orig/` for all 30 batch maps. They are never published. `cp-orange-x3` (an older map, not in the batch) has none.
 
 Known gaps: a real client fetching a delivered CP pack over the wire is not covered by a suite (see game-fatal-contact `docs/imported-maps.md`, Delivered maps: the catalogue adopts a pack without fetching it and `FcMapSession._mount_delivered` fetches on the change).
+
+## Control point checker
+
+`tools/check_control_points.py` (launcher for the shared gs-map-convert checker) validates schema, floor, radius, reachability from both teams' spawns, and that blue starts at the low orders. `tools/control_points_known.json` is the ratchet (28 maps, simulated from the pre-fix manifests); regenerate the maps with the new converter (radius clamp, orient_points) and shrink it. DoD visual defects (adanti spawn void, tunisia darkness, stand-in props) are not fixed yet: no godot binary on this box to render.

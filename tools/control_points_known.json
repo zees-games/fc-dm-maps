@@ -1,0 +1,178 @@
+{
+ "adanti": {
+  "fails": {
+   "no_floor": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "cp-2skyscraper": {
+  "fails": {
+   "wrong_side": 2
+  },
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-balloon-race": {
+  "fails": {
+   "ends": 1,
+   "no_floor": 1
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order; the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "cp-beach-invasion": {
+  "fails": {
+   "wrong_side": 1
+  },
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-corporation-b3": {
+  "fails": {
+   "wrong_side": 3
+  },
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-gallery-b1": {
+  "fails": {
+   "in_solid": 1
+  },
+  "reason": "the point's origin is inside solid geometry"
+ },
+ "cp-glacier-rc6": {
+  "fails": {
+   "wrong_side": 1
+  },
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-gold-rush": {
+  "fails": {
+   "no_floor": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "cp-lost": {
+  "fails": {
+   "no_floor": 2,
+   "wrong_side": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-orange-final": {
+  "fails": {
+   "ends": 1
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order"
+ },
+ "cp-orange-horizon": {
+  "fails": {
+   "no_floor": 4
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "cp-orange-vertical": {
+  "fails": {
+   "no_floor": 4
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "cp-orange-z7": {
+  "fails": {
+   "ends": 1
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order"
+ },
+ "cp-shock": {
+  "fails": {
+   "wrong_side": 1
+  },
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-toystore": {
+  "fails": {
+   "ends": 1,
+   "no_floor": 1,
+   "wrong_side": 1
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order; the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-treehouse": {
+  "fails": {
+   "no_floor": 1,
+   "wrong_side": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-warpath2": {
+  "fails": {
+   "ends": 1
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order"
+ },
+ "cp-whitebase-v1": {
+  "fails": {
+   "ends": 1,
+   "wrong_side": 2
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "cp-wolf": {
+  "fails": {
+   "no_floor": 1,
+   "wrong_side": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "daybreak": {
+  "fails": {
+   "in_solid": 1
+  },
+  "reason": "the point's origin is inside solid geometry"
+ },
+ "kolsch": {
+  "fails": {
+   "no_floor": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "lennon": {
+  "fails": {
+   "no_floor": 1
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "omaha-v2": {
+  "fails": {
+   "wrong_side": 1
+  },
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance review of the layout"
+ },
+ "salerno": {
+  "fails": {
+   "in_solid": 1
+  },
+  "reason": "the point's origin is inside solid geometry"
+ },
+ "strand": {
+  "fails": {
+   "in_solid": 1,
+   "no_floor": 1
+  },
+  "reason": "the point's origin is inside solid geometry; the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "tunisia": {
+  "fails": {
+   "no_floor": 2
+  },
+  "reason": "the point's origin has no floor within 128 units below it (floating or pit marker); the converter does not snap points to the floor yet"
+ },
+ "vigilance": {
+  "fails": {
+   "in_solid": 2
+  },
+  "reason": "the point's origin is inside solid geometry"
+ },
+ "wn71": {
+  "fails": {
+   "ends": 1
+  },
+  "reason": "both teams spawn nearest the same point (symmetric layout) or blue is nearest a higher order"
+ }
+}
