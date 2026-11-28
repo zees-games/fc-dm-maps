@@ -60,10 +60,10 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | `ctf-operative` | 70871 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured, bright lightmapped interior (overexposed but nothing untextured) | 2 flags from the BSP |
 | `ctf-atrophy` | 70400 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured desert base and interior, sky fine | 2 flags from the BSP |
 | `ctf-100-yards` | 70448 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured; main hall floor renders near black (dim lightmap under the skylight), not a missing texture | 2 flags from the BSP |
-| `ctf-freezers-v2` | 70737 | ffa gungame tdm ctf | not counted | 2026-11-28: ok in spawn views (brick, plaster, stone floor textured); the overview render crashed twice in the GPU compute pass, not re-shot | 2 flags from the BSP |
+| `ctf-freezers-v2` | 70737 | ffa gungame tdm ctf | not counted | 2026-11-28: ok in spawn views (brick, plaster, stone floor textured); overview re-shot 2026-11-28 (llvmpipe, fog off): whole map textured, no defect | 2 flags from the BSP |
 | `ctf-installation-v2` | 70794 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured desert base, rusty walls and floors, sky fine | 2 flags from the BSP |
-| `ctf-canyon-final` | 70596 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured concrete rooms, tiles and ceilings (overview render crashed in the GPU compute pass, not re-shot) | 2 flags from the BSP |
-| `ctf-cruise-b3a` | 70649 | ffa gungame tdm ctf | not counted | 2026-11-28: ok overview only (no BSP spawns to shoot from): textured ship on water | 2 flags from the BSP |
+| `ctf-canyon-final` | 70596 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: textured concrete rooms, tiles and ceilings (overview re-shot 2026-11-28 on llvmpipe: textured, no defect) | 2 flags from the BSP |
+| `ctf-cruise-b3a` | 70649 | ffa gungame tdm ctf | not counted | 2026-11-28: ok: overview plus 8 of the 32 spawns shot 2026-11-28 (hold and upper deck rooms): textured steel, deck tiles, lit portholes, no black or untextured faces (banner props are stand-in colour) | 2 flags from the BSP |
 
 ### Not converted
 
