@@ -1,0 +1,303 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-artpass-ym",
+ "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
+ "textures": {
+  "looked_up": 82,
+  "drawn": 178,
+  "by_tier": {
+   "addon": 4,
+   "default": 69,
+   "fallback": 9
+  },
+  "free_by_tier": {
+   "addon": 174,
+   "default": 4
+  },
+  "nearest_photo": [
+   "brick/brickwall001",
+   "brick/brickwall001d",
+   "brick/brickwall002c",
+   "brick/brickwall004",
+   "brick/wall028",
+   "concrete/concretefloor003",
+   "concrete/concretefloor007",
+   "concrete/concretefloor007b",
+   "concrete/concretewall005",
+   "concrete/concretewall007",
+   "concrete/concretewall009",
+   "dev/dev_plasterwall001c",
+   "halloween/ash_01",
+   "halloween/baseboards_01",
+   "halloween/blendgroundtograss",
+   "halloween/blendgroundtograss_nodetail",
+   "halloween/brass",
+   "halloween/burnt_beam",
+   "halloween/burnt_beam02",
+   "halloween/carpet_01",
+   "halloween/carpet_02",
+   "halloween/wallpaper_01",
+   "halloween/wallpaper_02",
+   "halloween/wallpaper_03",
+   "halloween/white_plaster01",
+   "halloween/wood_burnt",
+   "halloween/wood_burnt_b",
+   "halloween/wood_floor01",
+   "halloween/wood_shingles01",
+   "metal/bridgebeam001",
+   "metal/chicken_wire001",
+   "metal/ibeam001",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/ibeam003",
+   "metal/imetal001b",
+   "metal/metalstair001a",
+   "metal/metaltrack001",
+   "metal/standin_fence",
+   "metal/wall011d",
+   "metal/wall012",
+   "metal/wall015g",
+   "metal/wall015h",
+   "metal/wall015i",
+   "metal/wall016",
+   "metal/wall016a",
+   "metal/wall019",
+   "metal/wall019a",
+   "metal/wall019b",
+   "metal/wall027",
+   "metal/wall027b",
+   "metal/wall028",
+   "metal/wall030",
+   "models/props_foliage/deadtree01",
+   "models/props_forest/huge_cliff_01",
+   "models/props_forest/rock_waterfall",
+   "models/props_forest/wood_pile_indoor",
+   "models/props_halloween/couch_01",
+   "models/props_halloween/couch_01a",
+   "models/props_halloween/curtains_01",
+   "models/props_halloween/curtains_02",
+   "models/props_halloween/doorframe_01",
+   "models/props_halloween/doorframe_01_door_01",
+   "models/props_halloween/front_doors_01",
+   "models/props_halloween/oak_leaf_sheet_01",
+   "models/props_halloween/oak_leaf_sheet_02",
+   "models/props_halloween/oak_leaf_sheet_03",
+   "models/props_halloween/ornate_rug_01",
+   "models/props_halloween/ornate_rug_01a",
+   "models/props_halloween/painting_sheet_01",
+   "models/props_halloween/painting_sheet_02",
+   "models/props_halloween/pumpkin",
+   "models/props_halloween/red_door_01",
+   "models/props_halloween/wall_candelabra_01",
+   "models/props_halloween/wall_candelabra_02",
+   "nature/blendgroundtomud001",
+   "props/cobweb001",
+   "props/cobweb002",
+   "props/cobweb004",
+   "rock_waterfall",
+   "signs/hazard_yellow001",
+   "tile/floor_tile_001a",
+   "winter/rockwall014",
+   "wood/fake_wood001",
+   "wood/grain_elevator_silo_09",
+   "wood/grain_elevator_silo_10a",
+   "wood/wall007",
+   "wood/wall007a",
+   "wood/wall008",
+   "wood/wall020b",
+   "wood/wood_beam02",
+   "wood/wood_beam03",
+   "wood/wood_bridge001",
+   "wood/wood_bridge002",
+   "wood/wood_floor002",
+   "wood/wood_wall001",
+   "wood/wood_wall002",
+   "wood/wood_wall003",
+   "wood/wood_wall006",
+   "wood_pile_indoor"
+  ]
+ },
+ "models": {
+  "looked_up": 254,
+  "by_tier": {
+   "category": 73,
+   "default": 146,
+   "fallback": 29,
+   "skybox": 6
+  }
+ },
+ "sounds": {
+  "looked_up": 2,
+  "by_tier": {
+   "default": 2
+  }
+ },
+ "classes": {
+  "distinct": 50,
+  "entities": 2191,
+  "by_tier": {
+   "default": 45,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "game_round_win": [
+    "force_map_reset",
+    "switch_teams"
+   ],
+   "item_healthkit_full": [
+    "powerup_model",
+    "skin"
+   ],
+   "item_healthkit_medium": [
+    "powerup_model",
+    "skin"
+   ],
+   "sky_camera": [
+    "skin"
+   ]
+  }
+ },
+ "links": {
+  "total": 35,
+  "unresolved": 4
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 4,
+   "class_unsupported": 3,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 2,
+   "target_dangling": 6,
+   "volume_unrecorded": 3
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 4,
+   "implemented": 35,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "HALLOWEEN/ASH_01",
+   "HALLOWEEN/BASEBOARDS_01",
+   "HALLOWEEN/BRASS",
+   "HALLOWEEN/BURNT_BEAM",
+   "HALLOWEEN/BURNT_BEAM02",
+   "PROPS/COBWEB001",
+   "PROPS/COBWEB002",
+   "PROPS/COBWEB004",
+   "SIGNS/HAZARD_YELLOW001"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/frog.mdl",
+   "props_2fort/hose001.mdl",
+   "props_forest/chimney01.mdl",
+   "props_forest/chimney04.mdl",
+   "props_forest/chimney06.mdl",
+   "props_forest/chimney08.mdl",
+   "props_forest/chimney09.mdl",
+   "props_forest/waterfall001.mdl",
+   "props_forest/wood_patch1_small.mdl",
+   "props_gameplay/tape_wrap.mdl",
+   "props_halloween/banner_01.mdl",
+   "props_halloween/cobweb_01.mdl",
+   "props_halloween/cobweb_02.mdl",
+   "props_halloween/cobweb_04.mdl",
+   "props_halloween/coffin_01.mdl",
+   "props_halloween/coffin_02.mdl",
+   "props_halloween/gargoyle_01.mdl",
+   "props_halloween/immortality_machine_01.mdl",
+   "props_halloween/observatory.mdl",
+   "props_halloween/portrait_01.mdl",
+   "props_halloween/scarecrow_01.mdl",
+   "props_halloween/smlprop_ghost.mdl",
+   "props_halloween/smlprop_spider.mdl",
+   "props_halloween/spooky_eyes_01.mdl",
+   "props_halloween/tarp_01.mdl",
+   "props_halloween/waterfall001.mdl",
+   "props_lights/hangingbulb.mdl",
+   "props_mining/crane001.mdl",
+   "props_mining/crane001_small.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_round_win",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "game_round_win.force_map_reset",
+   "game_round_win.switch_teams",
+   "item_healthkit_full.powerup_model",
+   "item_healthkit_full.skin",
+   "item_healthkit_medium.powerup_model",
+   "item_healthkit_medium.skin",
+   "sky_camera.skin"
+  ],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->tf_gamerules",
+   "logic_auto.OnMultiNewMap->tf_gamerules",
+   "logic_auto.OnMultiNewRound->door_stage2_gate1_1*",
+   "logic_relay.OnTrigger->blu_spawn_door_locka"
+  ],
+  "inputs_unimplemented": [
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime"
+  ],
+  "surfaces_opaque": [
+   "props/cobweb001",
+   "props/cobweb002",
+   "props/cobweb004"
+  ],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "volume_unrecorded:func_regenerate#1 ",
+   "volume_unrecorded:func_regenerate#3 ",
+   "volume_unrecorded:func_regenerate#334 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 9,
+  "textures_flat": 0,
+  "models_unmapped": 29,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 5,
+  "keys_unmapped": 7,
+  "links_unresolved": 4,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 3,
+  "gameplay_lost": 13
+ },
+ "prop_fit": {
+  "unmeasured": 384,
+  "rescaled": 224,
+  "boxed": 51,
+  "fitted_in": 19,
+  "fits": 269
+ }
+}

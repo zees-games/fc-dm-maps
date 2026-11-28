@@ -1,0 +1,19 @@
+{
+ "id": "cp-whitebase-v1",
+ "author": "dertend2000 (GameBanana 70213)",
+ "attribution": {
+  "author": "dertend2000",
+  "source": "https://gamebanana.com/mods/70213",
+  "archive": "cp_whitebase_v1.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp"
+ ]
+}

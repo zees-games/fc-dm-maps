@@ -50,6 +50,25 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `cp-process` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-science2` | free-for-all, gun game, team deathmatch, control points |
 | `cp-toystore` | free-for-all, gun game, team deathmatch, control points |
+| `cp-balloon-race` | free-for-all, gun game, team deathmatch, control points |
+| `cp-2skyscraper` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-shock` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-train` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-beach-invasion` | free-for-all, gun game, team deathmatch, control points |
+| `cp-artpass-ym` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-box-killer` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-station` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-overflow-v4` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-gallery-b1` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-degrootkeep-v2` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-corporation-b3` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-gold-rush` | free-for-all, gun game, team deathmatch, control points |
+| `cp-whitebase-v1` | free-for-all, gun game, team deathmatch, control points |
+| `cp-treehouse` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-lost` | free-for-all, gun game, team deathmatch, control points |
+| `cp-orange-superfort-tbr` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-frantic-factory` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cp-orange-horizon` | free-for-all, gun game, team deathmatch, control points |
 | every other map | free-for-all and gun game |
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). Only `cp-orange-x3` is large enough.
@@ -94,5 +113,25 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `cp-process` | Deadman | https://gamebanana.com/mods/69953 | CC BY-NC-ND 4.0 |
 | `cp-science2` | Shmitz | https://gamebanana.com/mods/70027 | CC BY-NC-ND 4.0 |
 | `cp-toystore` | Kev_Boy | https://gamebanana.com/mods/70353 | CC BY-NC-ND 4.0 |
+| `cp-balloon-race` | Chuckstar | https://gamebanana.com/mods/69142 | CC BY-NC-ND 4.0 |
+| `cp-2skyscraper` | Termaximus | https://gamebanana.com/mods/69226 | CC BY-NC-ND 4.0 |
+| `cp-shock` | Snipergen | https://gamebanana.com/mods/69195 | CC BY-NC-ND 4.0 |
+| `cp-train` | UndeadSpectre | https://gamebanana.com/mods/69230 | CC BY-NC-ND 4.0 |
+| `cp-beach-invasion` | Boneyard | https://gamebanana.com/mods/69294 | CC BY-NC-ND 4.0 |
+| `cp-artpass-ym` | Youme | https://gamebanana.com/mods/69135 | CC BY-NC-ND 4.0 |
+| `cp-box-killer` | ts2do | https://gamebanana.com/mods/69325 | CC BY-NC-ND 4.0 |
+| `cp-station` | Youme | https://gamebanana.com/mods/70085 | CC BY-NC-ND 4.0 |
+| `cp-overflow-v4` | Predulus | https://gamebanana.com/mods/69921 | CC BY-NC-ND 4.0 |
+| `cp-gallery-b1` | Brainsample | https://gamebanana.com/mods/69570 | CC BY-NC-ND 4.0 |
+| `cp-degrootkeep-v2` | JBEZORG | https://gamebanana.com/mods/69446 | CC BY-NC-ND 4.0 |
+| `cp-towerbridge` | dertend2000 | https://gamebanana.com/mods/70130 | CC BY-NC-ND 4.0 |
+| `cp-corporation-b3` | TheHawk | https://gamebanana.com/mods/69410 | CC BY-NC-ND 4.0 |
+| `cp-gold-rush` | Tehk | https://gamebanana.com/mods/70272 | CC BY-NC-ND 4.0 |
+| `cp-whitebase-v1` | dertend2000 | https://gamebanana.com/mods/70213 | CC BY-NC-ND 4.0 |
+| `cp-treehouse` | Gonfin | https://gamebanana.com/mods/70154 | CC BY-NC-ND 4.0 |
+| `cp-lost` | delrio | https://gamebanana.com/mods/69720 | CC BY-NC-ND 4.0 |
+| `cp-orange-superfort-tbr` | OranjeHazelnoot | https://gamebanana.com/mods/69864 | CC BY-NC-ND 4.0 |
+| `cp-frantic-factory` | DevBat | https://gamebanana.com/mods/69556 | CC BY-NC-ND 4.0 |
+| `cp-orange-horizon` | Ztride | https://gamebanana.com/mods/69843 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

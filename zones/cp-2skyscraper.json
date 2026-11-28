@@ -1,0 +1,40 @@
+{
+ "id": "cp-2skyscraper",
+ "author": "Termaximus (GameBanana 69226)",
+ "attribution": {
+  "author": "Termaximus",
+  "source": "https://gamebanana.com/mods/69226",
+  "archive": "cp_2Skyscraper_b3.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    0.0,
+    2046.0,
+    366.0
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    33.0,
+    -2103.0,
+    356.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

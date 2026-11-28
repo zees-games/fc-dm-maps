@@ -1,0 +1,247 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "cp-2skyscraper",
+ "sha256": "40295413191da32e273847ab3ebbebaf791dce03ed05bd0f6c9fce517dec5852",
+ "textures": {
+  "looked_up": 89,
+  "drawn": 89,
+  "by_tier": {
+   "addon": 6,
+   "default": 61,
+   "fallback": 22
+  },
+  "free_by_tier": {
+   "addon": 86,
+   "default": 3
+  },
+  "nearest_photo": [
+   "brick/brickwall001",
+   "brick/brickwall001b",
+   "brick/brickwall004",
+   "brick/brickwall004e",
+   "brick/wall029",
+   "concrete/ceiling_01",
+   "concrete/computerwall001",
+   "concrete/computerwall002",
+   "concrete/computerwall003b",
+   "concrete/computerwall006b",
+   "concrete/computerwall007",
+   "concrete/computerwall009",
+   "concrete/concretefloor004",
+   "concrete/concretewall006",
+   "concrete/concretewall008",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "custom/signs/painting_escher",
+   "custom/signs/painting_escher2",
+   "custom/signs/painting_last_supper",
+   "custom/signs/painting_murakami",
+   "custom/signs/painting_murakami2",
+   "custom/signs/painting_seuss",
+   "custom/signs/painting_vitruvian",
+   "metal/chicken_wire001",
+   "metal/imetal001",
+   "metal/imetal001b",
+   "metal/imetal002",
+   "metal/imetal004",
+   "metal/metalchrome001",
+   "metal/metalchrome002",
+   "metal/metalpanel01",
+   "metal/metalpanel02",
+   "metal/metalwall001",
+   "metal/officedoor001b",
+   "metal/officedoor002",
+   "metal/wall012",
+   "metal/wall013",
+   "metal/wall019b",
+   "metal/wall027",
+   "metal/wall029",
+   "models/props_2fort/wood_bridge001",
+   "models/props_farm/toolsblack",
+   "models/props_farm/wood_beam01",
+   "models/props_mining/wood_wall002",
+   "models/props_skybox/concretewall007",
+   "models/props_skybox/metaldoor001",
+   "nature/blendgrass_canyon_wvt_patch",
+   "nature/grass_03",
+   "nature/gravelground001",
+   "nature/rockwall008",
+   "props/metaldoor01_96",
+   "props/metaldoor01_96_noentry",
+   "props/screen001a",
+   "props/screen001b",
+   "props/screen001c",
+   "props/screen002a",
+   "props/screen002b",
+   "props/screen002c",
+   "signs/frame",
+   "signs/hazard_yellow001",
+   "signs/marija_wedding",
+   "signs/painting_alleycat",
+   "signs/pavement",
+   "signs/poster_avatar",
+   "signs/poster_founder_red",
+   "signs/poster_futility",
+   "signs/poster_motivation_blue",
+   "tile/floor_tile_001a",
+   "tile/floor_tileblue01",
+   "tile/tile_ceiling_001a",
+   "water/water_2fort_beneath.vmt",
+   "wood/grain_elevator_facade_01",
+   "wood/grain_elevator_facade_03",
+   "wood/grain_elevator_silo_07",
+   "wood/grain_elevator_silo_09",
+   "wood/grain_elevator_silo_10b",
+   "wood/wall004",
+   "wood/wall023",
+   "wood/wood_beam01",
+   "wood/wood_bridge001"
+  ]
+ },
+ "models": {
+  "looked_up": 74,
+  "by_tier": {
+   "category": 10,
+   "default": 49,
+   "fallback": 8,
+   "skybox": 7
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 35,
+  "entities": 1309,
+  "by_tier": {
+   "default": 30,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "game_round_win": [
+    "force_map_reset"
+   ]
+  }
+ },
+ "links": {
+  "total": 136,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 5,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 3,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 7,
+   "ignored": 2,
+   "implemented": 20,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "CUSTOM/SIGNS/PAINTING_ESCHER",
+   "CUSTOM/SIGNS/PAINTING_ESCHER2",
+   "CUSTOM/SIGNS/PAINTING_LAST_SUPPER",
+   "CUSTOM/SIGNS/PAINTING_MURAKAMI",
+   "CUSTOM/SIGNS/PAINTING_MURAKAMI2",
+   "CUSTOM/SIGNS/PAINTING_SEUSS",
+   "CUSTOM/SIGNS/PAINTING_VITRUVIAN",
+   "MODELS/PROPS_FARM/TOOLSBLACK",
+   "PROPS/SCREEN001A",
+   "PROPS/SCREEN001B",
+   "PROPS/SCREEN001C",
+   "PROPS/SCREEN002A",
+   "PROPS/SCREEN002B",
+   "PROPS/SCREEN002C",
+   "SIGNS/FRAME",
+   "SIGNS/HAZARD_YELLOW001",
+   "SIGNS/MARIJA_WEDDING",
+   "SIGNS/PAINTING_ALLEYCAT",
+   "SIGNS/POSTER_AVATAR",
+   "SIGNS/POSTER_FOUNDER_RED",
+   "SIGNS/POSTER_FUTILITY",
+   "SIGNS/POSTER_MOTIVATION_BLUE"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_farm/padlock.mdl",
+   "props_gameplay/weight_scale.mdl",
+   "props_hydro/cap_point_arrow.mdl",
+   "props_hydro/cap_point_arrow_small.mdl",
+   "props_hydro/wall_map.mdl",
+   "props_spytech/fire_bell02.mdl",
+   "props_spytech/time_card_machine.mdl",
+   "props_spytech/watercooler.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_end",
+   "game_round_win",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "game_round_win.force_map_reset"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "game_end.EndGame",
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_end",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "class_unsupported:water_lod_control (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_end.EndGame",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "volume_unrecorded:func_regenerate#623 ",
+   "volume_unrecorded:func_regenerate#624 ",
+   "volume_unrecorded:func_regenerate#646 ",
+   "volume_unrecorded:func_regenerate#647 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 22,
+  "textures_flat": 0,
+  "models_unmapped": 8,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 5,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 3,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 18
+ },
+ "prop_fit": {
+  "unmeasured": 458
+ }
+}

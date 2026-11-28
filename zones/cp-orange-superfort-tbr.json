@@ -1,0 +1,40 @@
+{
+ "id": "cp-orange-superfort-tbr",
+ "author": "OranjeHazelnoot (GameBanana 69864)",
+ "attribution": {
+  "author": "OranjeHazelnoot",
+  "source": "https://gamebanana.com/mods/69864",
+  "archive": "cp_orange_superfort_tbrv2.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    -832.0,
+    -1240.0,
+    -967.0
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    1728.0,
+    1576.0,
+    -967.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

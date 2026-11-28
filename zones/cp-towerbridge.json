@@ -1,0 +1,39 @@
+{
+ "id": "cp-towerbridge",
+ "author": "dertend2000 (GameBanana 70130)",
+ "attribution": {
+  "author": "dertend2000",
+  "source": "https://gamebanana.com/mods/70130",
+  "archive": "cp_towerbridge_v3.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Control point map for game-fatal-contact: team spawns become red/blue spawns and control points and resupply are kept as markers. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    41.4966,
+    26.0,
+    363.0
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    41.4966,
+    26.0,
+    363.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}
