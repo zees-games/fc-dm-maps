@@ -5,14 +5,14 @@
  "sha256": "37c6186be70df1e9bde12a665d8d53ada230fe92be7ee67ce6bec0a518f2c61a",
  "textures": {
   "looked_up": 203,
-  "drawn": 214,
+  "drawn": 209,
   "by_tier": {
    "addon": 67,
    "default": 91,
    "fallback": 45
   },
   "free_by_tier": {
-   "addon": 201,
+   "addon": 196,
    "default": 13
   },
   "nearest_photo": [
@@ -27,8 +27,6 @@
    "building_template/building_template028i",
    "concrete/concrete_sidewalk001a",
    "concrete/concrete_sidewalk001b",
-   "concrete/standin_block",
-   "decals/ivy03",
    "dod_dijon/general/books",
    "dod_dijon/general/station1",
    "dod_dijon/general/station10",
@@ -133,7 +131,6 @@
    "wood/shingles003",
    "wood/shingles004a",
    "wood/shingles006",
-   "wood/standin_piling",
    "wood/wood_fence001a",
    "wood/wood_halftimber001",
    "wood/wood_halftimber002",
@@ -391,10 +388,10 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 197,
-  "fits": 368,
+  "rescaled": 198,
+  "fits": 369,
   "boxed": 8,
-  "unmeasured": 1215,
+  "unmeasured": 1214,
   "rescaled_upright": 2,
   "fitted_in": 24
  }

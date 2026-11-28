@@ -5,20 +5,17 @@
  "sha256": "15f607c08c6437b3803041fa4a9490d838c93742f01998bef9a4fb55ab788aa1",
  "textures": {
   "looked_up": 16,
-  "drawn": 31,
+  "drawn": 28,
   "by_tier": {
    "addon": 4,
    "default": 12
   },
   "free_by_tier": {
-   "addon": 31
+   "addon": 28
   },
   "nearest_photo": [
    "models/_outdoor/pflanzen/baum01d",
    "models/pedroleum/majorcornsack_v1",
-   "models/pedroleum/oberstweizensack_v1",
-   "models/props_foliage/corn_long_v1",
-   "models/props_foliage/corn_long_v2",
    "models/props_foliage/grain_long_v1",
    "models/props_foliage/hedge_128",
    "models/props_foliage/hedge_128_plateau",

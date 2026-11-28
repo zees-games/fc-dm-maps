@@ -423,7 +423,7 @@
    "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
+   "uses": 81
   },
   {
    "kind": "texture",
@@ -514,16 +514,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Grate001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 72
   },
   {
    "kind": "texture",

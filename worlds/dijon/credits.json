@@ -1287,26 +1287,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
    "name": "pbr_ThatchedRoof002A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1326,16 +1306,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_Wood080",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood080",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "bathtub",
    "author": "Kenney",
@@ -1343,7 +1313,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 314
+   "uses": 313
   },
   {
    "kind": "model",
@@ -1704,6 +1674,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_side_table_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/side_table_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",

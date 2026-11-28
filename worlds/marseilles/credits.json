@@ -1506,16 +1506,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_Wood080",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood080",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "barrel",
    "author": "Kenney",
@@ -1533,7 +1523,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 121
+   "uses": 114
   },
   {
    "kind": "model",
@@ -1558,12 +1548,12 @@
   {
    "kind": "model",
    "name": "lib/dm_antenna",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/clutter.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 18
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1614,6 +1604,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_driftwood1",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/clutter.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 17
   },
   {
    "kind": "model",
@@ -1854,6 +1854,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_side_table_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/side_table_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "model",

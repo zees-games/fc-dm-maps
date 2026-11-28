@@ -5,14 +5,14 @@
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
   "looked_up": 285,
-  "drawn": 305,
+  "drawn": 300,
   "by_tier": {
    "addon": 115,
    "default": 152,
    "fallback": 18
   },
   "free_by_tier": {
-   "addon": 294,
+   "addon": 289,
    "default": 11
   },
   "nearest_photo": [
@@ -36,7 +36,6 @@
    "concrete/concretefloor018a",
    "concrete/concretewall015d",
    "concrete/pcurb2",
-   "concrete/standin_block",
    "dev/dev_cratewood01a",
    "ground/cobble07",
    "ground/flash_ground_skybox",
@@ -54,8 +53,6 @@
    "models/props_animated_breakable/smokestack/brickwall002a",
    "models/props_debris/woodfloor_composite",
    "models/props_foliage/leaf_ncweeping02de_de",
-   "models/props_foliage/tree_deciduous_01a_branches",
-   "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_urban/railing04a",
    "models/props_wasteland/wood_fence01a",
    "nature/argentan_blendcliffgrass",
@@ -162,7 +159,6 @@
    "wood/wood_halftimber004",
    "wood/wood_halftimber005",
    "wood/wood_halftimber006",
-   "wood/wood_halftimber006b",
    "wood/wood_halftimber006d",
    "wood/wood_halftimber006e",
    "wood/woodbeam001",
@@ -391,9 +387,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "unmeasured": 667,
-  "rescaled": 119,
-  "fits": 157,
+  "unmeasured": 666,
+  "rescaled": 120,
+  "fits": 158,
   "fitted_in": 29,
   "boxed": 9,
   "rescaled_upright": 3

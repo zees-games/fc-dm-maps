@@ -5,14 +5,14 @@
  "sha256": "ab5a29e0382d091562f58da139baf952240db4858a51ef64045acc21e3fa823b",
  "textures": {
   "looked_up": 328,
-  "drawn": 339,
+  "drawn": 338,
   "by_tier": {
    "addon": 120,
    "default": 176,
    "fallback": 32
   },
   "free_by_tier": {
-   "addon": 329,
+   "addon": 328,
    "default": 10
   },
   "nearest_photo": [
@@ -44,7 +44,6 @@
    "concrete/concretefloor033q_c17",
    "concrete/concretewall003a",
    "concrete/concretewall008a",
-   "concrete/standin_block",
    "dev/dev_stonewall001a",
    "fachwerk1/b3",
    "fachwerk1/b5",

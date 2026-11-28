@@ -7,8 +7,8 @@
   "looked_up": 127,
   "drawn": 137,
   "by_tier": {
-   "addon": 9,
-   "default": 106,
+   "addon": 11,
+   "default": 104,
    "fallback": 12
   },
   "free_by_tier": {
@@ -52,10 +52,8 @@
    "lights/gradient_window_warm001",
    "metal/chicken_wire001",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/ibeam001_medium",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003_thin",
    "metal/ibeam003b",
@@ -67,8 +65,6 @@
    "metal/metaldoor001",
    "metal/metalpanel01",
    "metal/metalpanel02",
-   "metal/metalstair001a",
-   "metal/metaltrack001",
    "metal/officedoor001b",
    "metal/officedoor002",
    "metal/steeldoor001",

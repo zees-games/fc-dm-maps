@@ -5,14 +5,14 @@
  "sha256": "26d5c42a5757efe0d264a5f7c7bc7aadac2fc6456221d5bc28a7c589e0ad5d45",
  "textures": {
   "looked_up": 85,
-  "drawn": 89,
+  "drawn": 87,
   "by_tier": {
    "addon": 25,
    "default": 53,
    "fallback": 7
   },
   "free_by_tier": {
-   "addon": 84,
+   "addon": 82,
    "default": 5
   },
   "nearest_photo": [
@@ -22,11 +22,9 @@
    "building_template/building_template004f",
    "building_template/building_template015f",
    "building_template/building_template020g",
-   "concrete/standin_block",
    "ground/flash_ground_skyboxtrees",
    "ground/pi_ground",
    "models/flak18/flak18",
-   "models/props_wasteland/rockcliff_standin",
    "nature/anvilcliffface001a",
    "nature/blenddirtgrass006a",
    "nature/hay001",
@@ -262,9 +260,9 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 162,
+  "rescaled": 164,
   "unmeasured": 862,
-  "fits": 257,
+  "fits": 259,
   "fitted_in": 19,
   "boxed": 2
  }

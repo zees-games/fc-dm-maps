@@ -5,14 +5,14 @@
  "sha256": "331d2cdb12b26d1f5bcf4f20d1af5444aad996f5422246450707079213ebc048",
  "textures": {
   "looked_up": 19,
-  "drawn": 40,
+  "drawn": 38,
   "by_tier": {
    "addon": 10,
    "default": 5,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 37,
+   "addon": 35,
    "default": 3
   },
   "nearest_photo": [
@@ -38,9 +38,7 @@
    "models/cherokemodels/palmy/tree_2meterpalmtrunk",
    "models/lduke/chicken/chicken2",
    "models/props/cs_office/clouds",
-   "models/props_wasteland/rockcliff_standin",
-   "nature/hay001",
-   "nature/water_canals_waterbeneath2"
+   "nature/hay001"
   ]
  },
  "models": {

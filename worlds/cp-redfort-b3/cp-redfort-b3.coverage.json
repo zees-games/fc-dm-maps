@@ -7,8 +7,8 @@
   "looked_up": 35,
   "drawn": 36,
   "by_tier": {
-   "addon": 3,
-   "default": 30,
+   "addon": 5,
+   "default": 28,
    "fallback": 2
   },
   "free_by_tier": {
@@ -20,10 +20,7 @@
    "brick/wall029",
    "concrete/concretefloor003",
    "metal/chicken_wire001",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
-   "metal/metaltrack001",
    "metal/wall019",
    "metal/wall027",
    "nature/blendgroundtograss008",

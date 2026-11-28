@@ -5,14 +5,14 @@
  "sha256": "883804cc3889899096318bb61f02399f2559c30f828d57ebc60d201a825f0095",
  "textures": {
   "looked_up": 413,
-  "drawn": 420,
+  "drawn": 416,
   "by_tier": {
    "addon": 153,
    "default": 226,
    "fallback": 34
   },
   "free_by_tier": {
-   "addon": 406,
+   "addon": 402,
    "default": 14
   },
   "nearest_photo": [
@@ -37,7 +37,6 @@
    "concrete/concretewall026f",
    "concrete/concretewall026h",
    "concrete/pcurb2",
-   "concrete/standin_block",
    "dev/dev_measuregeneric01b",
    "dev/dev_plasterwall001c",
    "ground/flash_ground_blend",
@@ -56,7 +55,6 @@
    "nature/rockfloor003a",
    "nature/rockwall011d",
    "nature/rockwall021b",
-   "nature/water_canals_waterbeneath2",
    "ninja/blend_donner_rocks",
    "ninja/made",
    "plaster/cellarwall01b",
@@ -122,7 +120,6 @@
    "rubble/rubble001",
    "rubble/rubble002",
    "spineroyal/bunkerz/bunkerzdoor2_spi",
-   "spineroyal/decal/decal_poster12_spi",
    "spineroyal/destruction/destruct_brokend1_spi",
    "spineroyal/destruction/destruct_brokend2_spi",
    "spineroyal/destruction/destruct_brokend3_spi",

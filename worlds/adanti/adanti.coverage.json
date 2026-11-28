@@ -5,20 +5,19 @@
  "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
  "textures": {
   "looked_up": 100,
-  "drawn": 107,
+  "drawn": 106,
   "by_tier": {
    "addon": 36,
    "default": 62,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 100,
+   "addon": 99,
    "default": 7
   },
   "nearest_photo": [
    "adanti/cthulhu",
    "adanti/shingles1",
-   "dev/dev_waterbeneath2",
    "ground/blendcobblesnow01",
    "ground/flash_ground_blend",
    "nature/blendcobblegrass002",
@@ -256,9 +255,9 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "unmeasured": 1051,
-  "fits": 365,
-  "rescaled": 221,
+  "unmeasured": 1049,
+  "fits": 367,
+  "rescaled": 223,
   "rescaled_upright": 7,
   "fitted_in": 70,
   "boxed": 5

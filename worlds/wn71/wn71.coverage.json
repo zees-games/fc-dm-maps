@@ -5,21 +5,19 @@
  "sha256": "2826fbc9aef2453a8ed6e618400246de1f0447dee39106910e0d2ef8d7f3d8c8",
  "textures": {
   "looked_up": 45,
-  "drawn": 48,
+  "drawn": 45,
   "by_tier": {
    "addon": 12,
    "default": 23,
    "fallback": 10
   },
   "free_by_tier": {
-   "addon": 47,
+   "addon": 44,
    "default": 1
   },
   "nearest_photo": [
    "concrete/concretefloor028a_c17",
    "concrete/concretewall001",
-   "decals/decalmetalgrate016a",
-   "models/props_wasteland/rockcliff_standin",
    "nature/cloud001d_slow",
    "rubble/debrisedge001",
    "spineroyal/bunkerz/bunkerzhatch2_spi",
@@ -48,7 +46,6 @@
    "wicked_custom/terrain/mud_3",
    "wicked_custom/terrain/mud_4",
    "wicked_custom/terrain/rock_4",
-   "wicked_custom/water/water_ocean_1_beneath",
    "wicked_custom/wood/wood_trench_2"
   ]
  },

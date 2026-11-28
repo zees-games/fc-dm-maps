@@ -7,8 +7,8 @@
   "looked_up": 85,
   "drawn": 86,
   "by_tier": {
-   "addon": 16,
-   "default": 68,
+   "addon": 17,
+   "default": 67,
    "fallback": 1
   },
   "free_by_tier": {
@@ -45,7 +45,6 @@
    "lights/fluorescentcool001a",
    "metal/avanti_ibeam001b",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/imetal001",
    "metal/imetal001b",
    "metal/imetal002",

@@ -5,14 +5,14 @@
  "sha256": "96bf1bd77621165cf250fdd4ac6342cd652f9c1907502573ee896b09b9fc7731",
  "textures": {
   "looked_up": 175,
-  "drawn": 179,
+  "drawn": 177,
   "by_tier": {
    "addon": 45,
    "default": 118,
    "fallback": 12
   },
   "free_by_tier": {
-   "addon": 175,
+   "addon": 173,
    "default": 4
   },
   "nearest_photo": [
@@ -23,7 +23,6 @@
    "brick/brickwall037c",
    "brick/brickwall057b",
    "concrete/pcurb1",
-   "concrete/standin_block",
    "dart/dart_timber1",
    "dart/dart_timber2",
    "dart/dplasterwall04",
@@ -39,7 +38,6 @@
    "nature/blendcliffgrass001a",
    "nature/blendcobbledirt001",
    "nature/hay001",
-   "nature/sewer_water001_bottom",
    "plaster/cellarwall01b",
    "plaster/it_marketwall03",
    "plaster/it_marketwall03b",
@@ -347,9 +345,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 640,
-  "rescaled": 90,
-  "fits": 139,
+  "unmeasured": 639,
+  "rescaled": 91,
+  "fits": 140,
   "boxed": 8,
   "fitted_in": 16
  }

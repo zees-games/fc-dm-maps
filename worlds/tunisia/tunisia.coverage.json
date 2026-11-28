@@ -5,20 +5,19 @@
  "sha256": "dcb5fd14c7983f666cbdb9a531262e594823646f02aa7f5bdd221abceb099770",
  "textures": {
   "looked_up": 71,
-  "drawn": 99,
+  "drawn": 96,
   "by_tier": {
    "addon": 25,
    "default": 43,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 97,
+   "addon": 94,
    "default": 2
   },
   "nearest_photo": [
    "brick/brickwall007a",
    "concrete/pcon2trim",
-   "concrete/standin_block",
    "crate_64x64",
    "cs_italy/marketwall04a",
    "cs_italy/marketwall04b",
@@ -52,7 +51,6 @@
    "metal/metaldoor041a",
    "models/cherokemodels/palmy/coconutpalm_09_leaves",
    "models/cherokemodels/palmy/coconutpalm_leaves",
-   "models/de_dust/crates/crate_64x64h",
    "models/de_dust/doors/door01",
    "models/de_dust/objects/stoneblocks01",
    "models/de_dust/windows/window_6x8_shutters",
@@ -290,10 +288,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "unmeasured": 421,
-  "rescaled": 166,
+  "unmeasured": 418,
+  "rescaled": 169,
   "boxed": 11,
-  "fits": 332,
+  "fits": 335,
   "fitted_in": 13
  }
 }

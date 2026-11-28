@@ -7,8 +7,8 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 13,
-   "default": 60,
+   "addon": 15,
+   "default": 58,
    "fallback": 14
   },
   "free_by_tier": {
@@ -44,9 +44,7 @@
    "cp_overflow/overflow_sealcredits1",
    "de_prodigy/prodmapd",
    "dev/valuesand80",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/imetal001",
    "metal/imetal002",
    "metal/imetal004",

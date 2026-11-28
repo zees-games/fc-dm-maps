@@ -5,14 +5,14 @@
  "sha256": "92fdf8da96db4489832bb4884af81b4d6ab7c06f72588766dce5e97d26b7a93d",
  "textures": {
   "looked_up": 267,
-  "drawn": 281,
+  "drawn": 279,
   "by_tier": {
    "addon": 98,
    "default": 166,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 273,
+   "addon": 271,
    "default": 8
   },
   "nearest_photo": [
@@ -47,7 +47,6 @@
    "nature/blendsandsand007a",
    "nature/cobblegrass001",
    "nature/dirtfloor013a",
-   "nature/water_canals_city_beneath",
    "plaster/cellarwall01b",
    "plaster/it_marketwall03a",
    "plaster/marketwall01e",
@@ -158,7 +157,6 @@
    "wood/shingles005a",
    "wood/shingles006",
    "wood/shingles006a",
-   "wood/standin_piling",
    "wood/wood_fence001a",
    "wood/wood_halftimber001",
    "wood/wood_halftimber002",
@@ -369,9 +367,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "unmeasured": 790,
-  "rescaled": 121,
-  "fits": 150,
+  "unmeasured": 784,
+  "rescaled": 128,
+  "fits": 157,
   "boxed": 3,
   "fitted_in": 22,
   "rescaled_upright": 1

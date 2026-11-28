@@ -7,8 +7,8 @@
   "looked_up": 86,
   "drawn": 88,
   "by_tier": {
-   "addon": 13,
-   "default": 69,
+   "addon": 15,
+   "default": 67,
    "fallback": 4
   },
   "free_by_tier": {
@@ -46,9 +46,7 @@
    "concrete/concretewall015",
    "concrete/wall011",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001",
@@ -59,8 +57,6 @@
    "metal/metaldoor001",
    "metal/metalgrate011a",
    "metal/metalpanel02",
-   "metal/metalstair001a",
-   "metal/metaltrack001",
    "metal/metaltrim01",
    "metal/metaltrim02",
    "metal/metaltruss001",

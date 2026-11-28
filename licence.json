@@ -254,17 +254,6 @@
   },
   {
     "paths": [
-      "maps/cp-haarp"
-    ],
-    "licence": "CC-BY-NC-ND-4.0",
-    "exception": "credited-community-map",
-    "title": "Cp Haarp",
-    "author": "Dr. Spud",
-    "source_url": "https://gamebanana.com/mods/70766",
-    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
-  },
-  {
-    "paths": [
       "maps/ctf-powerhouse-final"
     ],
     "licence": "CC-BY-NC-ND-4.0",

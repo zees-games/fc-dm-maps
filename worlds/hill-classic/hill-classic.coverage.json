@@ -5,14 +5,14 @@
  "sha256": "d9d4b0929189f618c22ba06a14dc00baba9d95cf3768854aa84f22a5c1c95070",
  "textures": {
   "looked_up": 56,
-  "drawn": 77,
+  "drawn": 68,
   "by_tier": {
    "addon": 22,
    "default": 30,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 76,
+   "addon": 67,
    "default": 1
   },
   "nearest_photo": [
@@ -22,23 +22,15 @@
    "concrete/concretetrim001a",
    "concrete/concretewall001",
    "concrete/pcon2trim",
-   "concrete/standin_block",
    "german_gear",
    "ground/cobble_flash001",
-   "metal/standin_rail",
    "models/mapmodels/barbed_wire/wood1",
    "models/player/american/american_dead1",
-   "models/player/american/american_gear",
    "models/player/german/german_dead1",
-   "models/player/german/german_gear",
-   "models/props_farm/cow_blackwhitedirty",
    "models/props_farm/cow_brown",
-   "models/props_farm/cow_browndirty",
-   "models/props_farm/cow_greydirty",
    "models/props_fortifications/trench_support",
    "models/props_fortifications/trenchwall002a",
    "models/props_urban/wood_fence",
-   "models/props_wasteland/rockcliff_standin",
    "models/surgeon/mortar",
    "nature/cloud002",
    "nature/mountain001",
@@ -58,7 +50,6 @@
    "wicked_custom/blend_grassdirt",
    "wicked_custom/blend_grassdirt2",
    "wicked_custom/blend_grassrock2",
-   "wicked_custom/water_1_beneath",
    "wood/shingles006",
    "wood/shingles006a",
    "wood/wood_halftimber004",

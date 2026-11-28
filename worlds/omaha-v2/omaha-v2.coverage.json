@@ -5,14 +5,14 @@
  "sha256": "0868012ca1d4f44729b03792aa5e92449be17e4ba705dde60e779e62cfe3d429",
  "textures": {
   "looked_up": 44,
-  "drawn": 46,
+  "drawn": 44,
   "by_tier": {
    "addon": 24,
    "default": 18,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 43,
+   "addon": 41,
    "default": 3
   },
   "nearest_photo": [
@@ -20,13 +20,11 @@
    "models/mapmodels/barbed_wire/wood1",
    "models/mapmodels/flags/axisflag",
    "models/props_c17/paper01",
-   "models/props_wasteland/rockcliff_standin",
    "nature/blenddirtgrass008b",
    "nature/blendgrassgravel001b",
    "nature/blendsandsand008b",
    "nature/gravelfloor004a",
    "nature/nature_dirt_flash001",
-   "nature/water_ati_beneath",
    "pharaon",
    "plaster/marketwall06a",
    "plaster/wallpaper001",

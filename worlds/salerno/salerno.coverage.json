@@ -5,14 +5,14 @@
  "sha256": "c66c3c3c45035fbe4a75fcc75d32b506cbb6aad599fcdb7ccc2a8439b4155089",
  "textures": {
   "looked_up": 131,
-  "drawn": 137,
+  "drawn": 134,
   "by_tier": {
    "addon": 25,
    "default": 102,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 131,
+   "addon": 128,
    "default": 6
   },
   "nearest_photo": [
@@ -20,13 +20,11 @@
    "brick/brickwall002b",
    "brick/brickwall007a",
    "concrete/concretewall001",
-   "concrete/standin_block",
    "dod_salerno/wndc_w",
    "ground/skybox_ground01",
    "ground/skybox_ground01_blend",
    "metal/ironmetal01",
    "metal/metalbox001",
-   "models/props_wasteland/rockcliff_standin",
    "nature/anzio_grass_blend",
    "nature/anzio_grass_blend002",
    "nature/argentan_blendcliffgrass",
@@ -306,9 +304,9 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "unmeasured": 539,
-  "rescaled": 103,
-  "fits": 101,
+  "unmeasured": 537,
+  "rescaled": 105,
+  "fits": 103,
   "fitted_in": 30,
   "rescaled_upright": 2,
   "boxed": 3

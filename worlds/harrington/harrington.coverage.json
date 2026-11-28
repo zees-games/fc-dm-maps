@@ -5,14 +5,14 @@
  "sha256": "9ef1a278b33f044533d4062830dd495c293d2fd85cfab69d6b664dc2d8ba42c9",
  "textures": {
   "looked_up": 153,
-  "drawn": 159,
+  "drawn": 156,
   "by_tier": {
    "addon": 50,
    "default": 102,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 151,
+   "addon": 148,
    "default": 8
   },
   "nearest_photo": [
@@ -24,12 +24,10 @@
    "concrete/concretewall001",
    "concrete/concretewall043a",
    "concrete/concretewall056c",
-   "concrete/standin_block",
    "ground/flash_ground_skyboxtrees",
    "ground/pi_ground_blend",
    "metal/ironmetal01",
    "metal/metalbox001",
-   "models/props_wasteland/rockcliff_standin",
    "nature/nature_dirt_flash001",
    "plaster/it_marketwall03",
    "plaster/it_marketwall03b",
@@ -280,9 +278,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 632,
-  "fits": 145,
-  "rescaled": 120,
+  "unmeasured": 631,
+  "fits": 147,
+  "rescaled": 122,
   "boxed": 4,
   "fitted_in": 30
  }

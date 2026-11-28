@@ -7,8 +7,8 @@
   "looked_up": 82,
   "drawn": 163,
   "by_tier": {
-   "addon": 4,
-   "default": 69,
+   "addon": 6,
+   "default": 67,
    "fallback": 9
   },
   "free_by_tier": {
@@ -52,7 +52,6 @@
    "metal/ibeam002",
    "metal/ibeam003",
    "metal/imetal001b",
-   "metal/metalstair001a",
    "metal/metaltrack001",
    "metal/wall011d",
    "metal/wall012",

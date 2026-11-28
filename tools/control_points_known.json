@@ -55,12 +55,6 @@
   },
   "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
  },
- "cp-orange-x3": {
-  "fails": {
-   "ends": 1
-  },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
- },
  "cp-orange-z7": {
   "fails": {
    "ends": 1

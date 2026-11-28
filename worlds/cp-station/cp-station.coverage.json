@@ -7,8 +7,8 @@
   "looked_up": 105,
   "drawn": 105,
   "by_tier": {
-   "addon": 11,
-   "default": 94
+   "addon": 12,
+   "default": 93
   },
   "free_by_tier": {
    "addon": 102,
@@ -37,7 +37,6 @@
    "concrete/concretewall011a",
    "metal/chicken_wire001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/imetal002",
    "metal/imetal004",

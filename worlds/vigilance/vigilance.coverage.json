@@ -5,19 +5,18 @@
  "sha256": "5d9132522874691ab4c2280488943102c7df9b255db71f990e562a047a00280c",
  "textures": {
   "looked_up": 135,
-  "drawn": 155,
+  "drawn": 150,
   "by_tier": {
    "addon": 55,
    "default": 69,
    "fallback": 11
   },
   "free_by_tier": {
-   "addon": 151,
+   "addon": 146,
    "default": 4
   },
   "nearest_photo": [
    "brick/brickwall007a",
-   "concrete/standin_block",
    "custom/vigilance/blendbrickdestruction",
    "custom/vigilance/blendbrickdestruction2",
    "custom/vigilance/blendcobblesnow01",
@@ -49,9 +48,6 @@
    "plaster/wallpaper004",
    "plaster/wallpaper005a",
    "plaster/wallpaper006",
-   "ranson/flak18a_snow",
-   "ranson/flak18b_snow",
-   "ranson/flak18c_snow",
    "rubble/ava_edge1",
    "rubble/ava_edge4",
    "rubble/blend_donner_rubble1_dirtfloor013a",

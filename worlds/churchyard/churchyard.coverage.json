@@ -5,23 +5,21 @@
  "sha256": "e7c030b42aa09353d1815c0b4d3e732720d66fa8f09552dbcd81d326532edd83",
  "textures": {
   "looked_up": 91,
-  "drawn": 98,
+  "drawn": 96,
   "by_tier": {
    "addon": 37,
    "default": 52,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 96,
+   "addon": 94,
    "default": 2
   },
   "nearest_photo": [
    "brick/brickwall014b",
    "concrete/concrete_sidewalk001a",
    "concrete/concrete_sidewalk001b",
-   "concrete/standin_block",
    "ground/blendcobblesnow01",
-   "models/props_wasteland/rockcliff_standin",
    "nature/anzio_grass_blend",
    "nature/blenddirtgrass001a",
    "nature/blenddirtgrass008a",
@@ -252,8 +250,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 472,
-  "rescaled": 75,
+  "unmeasured": 470,
+  "rescaled": 77,
   "fits": 141,
   "fitted_in": 17,
   "boxed": 5,

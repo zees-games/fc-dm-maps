@@ -5,14 +5,14 @@
  "sha256": "4b7dd21b91c13202a0f2df8e110cf3467ce67d179c401fb6965bedb2e0aa7951",
  "textures": {
   "looked_up": 134,
-  "drawn": 138,
+  "drawn": 136,
   "by_tier": {
    "addon": 56,
    "default": 62,
    "fallback": 16
   },
   "free_by_tier": {
-   "addon": 126,
+   "addon": 124,
    "default": 12
   },
   "nearest_photo": [
@@ -24,7 +24,6 @@
    "building_template/building_template029f",
    "building_template/building_template029i",
    "concrete/concretewall007b",
-   "concrete/standin_block",
    "dev/dev_stonewall001a",
    "fachwerk1/blend_cblrubble",
    "fachwerk1/cbl1",
@@ -32,7 +31,6 @@
    "fachwerk1/church3",
    "fachwerk1/lagerlu4",
    "fachwerk1/lagerlu5",
-   "metal/standin_pole",
    "plaster/cellarwall01b",
    "plaster/cellarwall01c",
    "plaster/it_marketwall03",
@@ -277,9 +275,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "unmeasured": 601,
-  "rescaled": 54,
-  "fits": 55,
+  "unmeasured": 590,
+  "rescaled": 65,
+  "fits": 66,
   "boxed": 6,
   "fitted_in": 8
  }

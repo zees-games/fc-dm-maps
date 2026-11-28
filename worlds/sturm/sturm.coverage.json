@@ -5,14 +5,14 @@
  "sha256": "7b8282701d84186f40638f02f83131be83f68236c0a5c44ae67cbe0fe39b73a8",
  "textures": {
   "looked_up": 219,
-  "drawn": 258,
+  "drawn": 252,
   "by_tier": {
    "addon": 91,
    "default": 124,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 253,
+   "addon": 247,
    "default": 5
   },
   "nearest_photo": [
@@ -30,8 +30,6 @@
    "concrete/concretewall026f",
    "concrete/concretewall026h",
    "concrete/pcon2trim",
-   "concrete/standin_block",
-   "decals/sandbagoverlay01",
    "dev/dev_blendmeasure2_wvt_patch",
    "dev/dev_measuregeneric01b",
    "dod_sturm/wooden_gate",
@@ -42,13 +40,9 @@
    "models/props_fields/scarecrow_v1",
    "models/props_vehicles/gmc_cckw_armygreen",
    "models/props_vehicles/gmc_cckw_window",
-   "models/props_wasteland/rockcliff_standin",
-   "models/surgeon/blitzdesert",
    "models/surgeon/blitzgrey",
    "models/surgeon/citroen",
    "models/surgeon/citroen_int",
-   "models/surgeon/citroen_war",
-   "models/surgeon/citroen_war_windows",
    "models/surgeon/citroen_windows",
    "models/ww2/balconies/balcony1_diffuse",
    "models/ww2/balconies/balcony_01_diff",
@@ -350,9 +344,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "unmeasured": 735,
-  "fits": 181,
-  "rescaled": 119,
+  "unmeasured": 733,
+  "fits": 183,
+  "rescaled": 121,
   "boxed": 21,
   "fitted_in": 17,
   "rescaled_upright": 1

@@ -7,8 +7,8 @@
   "looked_up": 144,
   "drawn": 143,
   "by_tier": {
-   "addon": 10,
-   "default": 113,
+   "addon": 12,
+   "default": 111,
    "fallback": 21
   },
   "free_by_tier": {

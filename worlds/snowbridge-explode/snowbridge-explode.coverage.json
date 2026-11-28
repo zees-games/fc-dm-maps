@@ -5,16 +5,15 @@
  "sha256": "7e50152d4acb0b7ff975db7e82c8cd61ee565a58f89e51448f27fa2f07e79e3a",
  "textures": {
   "looked_up": 24,
-  "drawn": 29,
+  "drawn": 28,
   "by_tier": {
    "addon": 15,
    "default": 9
   },
   "free_by_tier": {
-   "addon": 29
+   "addon": 28
   },
   "nearest_photo": [
-   "decals/decalsigndanger001f",
    "ground/blenddirtsnow01",
    "ground/blenddirtsnow01_wvt_patch",
    "ground/blendsnowgrass01",

@@ -7,8 +7,8 @@
   "looked_up": 58,
   "drawn": 61,
   "by_tier": {
-   "addon": 8,
-   "default": 47,
+   "addon": 9,
+   "default": 46,
    "fallback": 3
   },
   "free_by_tier": {
@@ -29,7 +29,6 @@
    "concrete/floor_carpet001",
    "concrete/floor_carpet002",
    "metal/chicken_wire001",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/metaldoor001",
    "metal/metalgrate011b",

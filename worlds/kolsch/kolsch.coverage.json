@@ -5,18 +5,17 @@
  "sha256": "8d3734ab7ee7994f8d6f9bb58ecc0edb5be396521fb7fc8a0a9fb42de74dc1c7",
  "textures": {
   "looked_up": 56,
-  "drawn": 58,
+  "drawn": 55,
   "by_tier": {
    "addon": 4,
    "default": 25,
    "fallback": 27
   },
   "free_by_tier": {
-   "addon": 53,
+   "addon": 50,
    "default": 5
   },
   "nearest_photo": [
-   "concrete/standin_block",
    "dod_kolsch/blend_ground03_ground03b",
    "dod_kolsch/brick01",
    "dod_kolsch/canal03",
@@ -64,9 +63,7 @@
    "dod_kolsch/wall13",
    "dod_kolsch/wood01",
    "dod_kolsch/wood02",
-   "lights/white001",
-   "metal/standin_pole",
-   "nature/water_canals_city_beneath"
+   "lights/white001"
   ]
  },
  "models": {

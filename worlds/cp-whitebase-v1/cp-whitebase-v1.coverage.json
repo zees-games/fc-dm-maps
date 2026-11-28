@@ -7,8 +7,8 @@
   "looked_up": 93,
   "drawn": 95,
   "by_tier": {
-   "addon": 30,
-   "default": 49,
+   "addon": 32,
+   "default": 47,
    "fallback": 14
   },
   "free_by_tier": {
@@ -33,9 +33,7 @@
    "halflife/c1a1_w1",
    "halflife/c3a2b_reac2e4",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001",
@@ -48,7 +46,6 @@
    "metal/metaldoor001",
    "metal/metaldoor018a",
    "metal/metalwall089a",
-   "metal/metalwall090a",
    "metal/officedoor002",
    "metal/wall014d",
    "metal/wall016d",

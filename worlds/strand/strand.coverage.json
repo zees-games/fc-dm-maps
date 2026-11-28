@@ -5,20 +5,19 @@
  "sha256": "a82e36635ffc17922d269277b95a11dbc0c9f29704fb7664634185966d0ac1b9",
  "textures": {
   "looked_up": 95,
-  "drawn": 126,
+  "drawn": 118,
   "by_tier": {
    "addon": 47,
    "default": 35,
    "fallback": 13
   },
   "free_by_tier": {
-   "addon": 115,
+   "addon": 107,
    "default": 10
   },
   "nearest_photo": [
    "concrete/concretestair005a",
    "concrete/concretewall039a",
-   "concrete/standin_block",
    "ground/flash_ground_skybox",
    "hedgehog",
    "metal/ironmetal01",
@@ -26,9 +25,6 @@
    "models/props_bunkers/blanket_gray",
    "models/props_bunkers/cloth_tan",
    "models/props_bunkers/metalwall020a",
-   "models/props_crates/tnt_dump",
-   "models/props_fortifications/hedgehog",
-   "models/props_wasteland/rockcliff_standin",
    "models/surgeon/barrel",
    "models/surgeon/metalgrate002a",
    "nature/cloud001d",

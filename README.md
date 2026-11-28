@@ -58,7 +58,6 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `ctf-canyon-final` | free-for-all, gun game, team deathmatch, capture the flag |
 | `ctf-cruise-b3a` | free-for-all, gun game, team deathmatch, capture the flag |
 | `ctf-aerospace-b4` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `cp-haarp` | free-for-all, gun game, snipers, team deathmatch, control points |
 | `ctf-powerhouse-final` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `cp-orange-z7` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-orange-final` | free-for-all, gun game, team deathmatch, control points, capture the flag |
@@ -153,7 +152,6 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `ctf-well2` | Ghost136115 | https://gamebanana.com/mods/71135 | CC BY-NC-ND 4.0 |
 | `ctf-pirate-ship` | Snuffles10155 | https://gamebanana.com/mods/70899 | CC BY-NC-ND 4.0 |
 | `ctf-aerospace-b4` | arhurt | https://gamebanana.com/mods/70511 | CC BY-NC-ND 4.0 |
-| `cp-haarp` | Dr. Spud | https://gamebanana.com/mods/70766 | CC BY-NC-ND 4.0 |
 | `ctf-powerhouse-final` | Noggin | https://gamebanana.com/mods/70907 | CC BY-NC-ND 4.0 |
 | `cp-orange-z7` | xDarkBirdx | https://gamebanana.com/mods/69907 | CC BY-NC-ND 4.0 |
 | `cp-orange-final` | temion | https://gamebanana.com/mods/69835 | CC BY-NC-ND 4.0 |

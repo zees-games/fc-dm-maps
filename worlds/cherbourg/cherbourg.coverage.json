@@ -5,14 +5,14 @@
  "sha256": "fdb4c46ba3e0ee5cafa8420d0bd1de61cebd9ca8621f0acc14df94004b3b112e",
  "textures": {
   "looked_up": 201,
-  "drawn": 235,
+  "drawn": 228,
   "by_tier": {
    "addon": 48,
    "default": 139,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 223,
+   "addon": 216,
    "default": 12
   },
   "nearest_photo": [
@@ -31,7 +31,6 @@
    "building_template/building_template027k",
    "building_template/courtyard_template001c",
    "concrete/concretewall001",
-   "concrete/standin_block",
    "ground/cobble03",
    "ground/cobble04",
    "ground/flash_ground_blend",
@@ -41,7 +40,6 @@
    "models/brg_foliage/brg_alder_brn",
    "models/brg_foliage/brg_eik_brn2",
    "models/surgeon/metaltable",
-   "models/surgeon/metaltable2",
    "nature/argentan_blendgrassdirt",
    "nature/cobblegrass001",
    "nature/nature_dirt_flash001",
@@ -386,9 +384,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 996,
-  "fits": 264,
-  "rescaled": 241,
+  "unmeasured": 994,
+  "fits": 266,
+  "rescaled": 243,
   "fitted_in": 41,
   "boxed": 22
  }
