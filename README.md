@@ -51,7 +51,7 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `ctf-powerhouse-final` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | every other map | free-for-all and gun game |
 
-Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). Only `cp-orange-x3` is large enough.
+Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). `cp-orange-x3` and the converted GameBanana CTF maps (see docs/conversion-status.md) are large enough.
 
 `cp-orange-x3` is a Team Fortress 2 control point map. Every Valve texture and model is replaced by a free one (CC0), and none of the original art ships. Its team spawns become `red` and `blue` spawns, and `zones/cp-orange-x3.json` places a flag marker at each side's last control point.
 
