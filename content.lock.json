@@ -8,6 +8,9 @@
 			"into": "maps/aim-forts",
 			"kind": "store",
 			"manifest_sha256": "40aa8f618ccecfc61544ff8ae826fa16f6f67e36bb064f4af86534a74a9b978a",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "fad11c1f32ef81d40ee053594328dcdfdbb69eb77f1e1a3ba29c0bc60e3cffb9"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -16,6 +19,9 @@
 			"into": "maps/blackhawkdown",
 			"kind": "store",
 			"manifest_sha256": "aedd8c85b020e4ae0d9aec42f248ee81b6c51f985a54832031c6b4f239f5b2d3",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "7464eb2b5cd1a4a0663a8066fad4b5e8cf6b8b0545d51b3acddfdf88f0e2dd24"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -24,6 +30,9 @@
 			"into": "maps/cp-orange-x3",
 			"kind": "store",
 			"manifest_sha256": "0f2eb8020710f743b1e85180c4430341d65d042b7e0a0b6d4d476adc9547fe5c",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "64b43595021acff743b177ffb3acb29868012d26421268c10dbbc21c0e7e4198"
+			},
 			"optional": true,
 			"version": "1.0.12"
 		},
@@ -32,6 +41,9 @@
 			"into": "maps/crackhouse",
 			"kind": "store",
 			"manifest_sha256": "6cb5d5435ec4bbd971271905a09ac8a95708f478e7a57b911b1f7ca7d5e2f7bc",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "7c6890a04310d34460964c530ddbc597627926ec59ad953aef19612fccd81de7"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -40,6 +52,9 @@
 			"into": "maps/dm-hot-cn-v1",
 			"kind": "store",
 			"manifest_sha256": "7188aaa91720b9ed9b899fb227a91f78e667be1dfc43b474e08a884f46f00d7e",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "b245815765595d419ec1d182e348138f75ddef85ec5ab2a15e7a8ee87335fd0e"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -48,6 +63,9 @@
 			"into": "maps/dm-industrial-gamma",
 			"kind": "store",
 			"manifest_sha256": "8db6868e5df69278b1c6c63de9a97ec9f514f5ac844d3e9392831e5e89676d65",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "4ce87c2df19af37fc29b3c53ca7f75ea47b076b1f46733a6812e22fcd8af0189"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -56,6 +74,9 @@
 			"into": "maps/dm-morpheus",
 			"kind": "store",
 			"manifest_sha256": "260fb96828717de03e777c0e70d5f2f80e43c21ed0e412a17490d06882dee669",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "6c9a7d56fc8bee5edef1cd6695e2ee81e50d59e590508dd4ec725535dbccfa16"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -64,6 +85,9 @@
 			"into": "maps/dm-overwatch",
 			"kind": "store",
 			"manifest_sha256": "852916c276c3655f7b562814a1b00af21f31fee6ef81627a3c43b4df3e36786f",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "fcfe68b6041084300651cb919c37da8ee55da4083d41c2cbf6d50748acd4181e"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -72,6 +96,9 @@
 			"into": "maps/dm-scarletdevilmansion",
 			"kind": "store",
 			"manifest_sha256": "59354ea5c2965a74cde1d600c3dd19d3c654a8e2a626a1f3c4602e6fa3b5c6f7",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "6911aed2c1fed0d9c4f5e3599dad67a169f694afd14b05410c61609b741af0c4"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -80,6 +107,9 @@
 			"into": "maps/gg-canyon",
 			"kind": "store",
 			"manifest_sha256": "f9f73c2512e911a332310f139b9dcce061df37ccff78299983c12c576c4d4b1b",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "aa87e2314ffdd39c0288ea77d52cec09743e5895904b0f4f514d1c37d3f198a0"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -88,6 +118,9 @@
 			"into": "maps/gg-fy-snow",
 			"kind": "store",
 			"manifest_sha256": "9f6c27c7c6562fbd2a2e60ec782987d032946206176cbdebc41a66f6ee1dab64",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "eb66f6c8b8ac327043e346bff0a87ba50c04416a66c8bc34061f732ed59fdd5d"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -96,6 +129,9 @@
 			"into": "maps/gg-garage",
 			"kind": "store",
 			"manifest_sha256": "3ac5abb8696fc4208dac7e465fb0ea0e6d85ada3222935f957a989c7f2b693e4",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "94140fbc41204c7bdeaf40dfc8d6061a622973f47c421ce290c033d2b2fbf5bc"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -104,6 +140,9 @@
 			"into": "maps/gg-krusty-krab",
 			"kind": "store",
 			"manifest_sha256": "9dca41aacdc34b734ec71b71041a6973b655a66f8582b4b278224398b1dc5ba7",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "c47a360bcead566b08b493c0ceb69b7c9b494028362c35a416aa6a2994c3d138"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -112,6 +151,9 @@
 			"into": "maps/gg-lego-arena",
 			"kind": "store",
 			"manifest_sha256": "fd695550ff3dcf7dda04c1112183fcac8c2be0cd5f781637bad648f3d3802721",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "5dc2aeea29d58ebe27c5d7f18c06e0eaa258cc998ec24663c13d8c5009a984ac"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -120,6 +162,9 @@
 			"into": "maps/gg-punishment",
 			"kind": "store",
 			"manifest_sha256": "532f8d49a3fd5f91027889fc393642f841775cdd30bb2e7eae7cd57f57c95fb6",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "e0a14ddb46edc4e9ce76391e6b432009b00abb17d98c877c9643298edfa6ecd0"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -128,6 +173,9 @@
 			"into": "maps/gg-simpsons-x",
 			"kind": "store",
 			"manifest_sha256": "f481293709015773f1a22570efe71672538ecb98b612e2ff55d4e5684a928c54",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "f60c9c8bb8d63da8d39f3692fdfec03d4438533eecfe28a0b14c0dd663fa4b81"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -136,6 +184,9 @@
 			"into": "maps/gg-woods",
 			"kind": "store",
 			"manifest_sha256": "3b3ba238f082294178a2a5b709c872cfef9d9b67024bfc43449d3085f1e978a5",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "a72f31f3fc0c305bf59a5ba259f7e70a6e984d0f8bc4f9dfb74051aa09b7bdd2"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		},
@@ -144,6 +195,9 @@
 			"into": "maps/welcometomexicov6",
 			"kind": "store",
 			"manifest_sha256": "591d8cee4be75d24c7609428b47b0656474bf36c1440f1643b240b73bf680622",
+			"manifest_sha256_by_origin": {
+				"https://dev.dotgames.org/content": "7b3c2bbacd2029be00cc1c4b5829d8818ab3c2db62985afbe3757c34476eb2d1"
+			},
 			"optional": true,
 			"version": "1.0.10"
 		}
