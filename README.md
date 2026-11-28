@@ -40,7 +40,6 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | Map | Modes |
 | --- | --- |
 | `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, control points, capture the flag |
-| `ctf-bball2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-magnetic` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-pirate-ship` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
@@ -147,7 +146,6 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `gg-woods` | X-tr3m3r | https://gamebanana.com/mods/137426 | CC BY-NC-ND 4.0 |
 | `welcometomexicov6` | zaki90 | https://gamebanana.com/mods/117984 | CC BY-NC-ND 4.0 |
 | `cp-orange-x3` | White wolf, GGODD2, renguard, mwhahaha (Orange_X variant; wiki: https://wiki.teamfortress.com/wiki/Orange_X) | https://gamebanana.com/mods/69885 | CC BY-NC-ND 4.0 |
-| `ctf-bball2` | greenridge | https://gamebanana.com/mods/70551 | CC BY-NC-ND 4.0 |
 | `ctf-magnetic` | Acegikmo | https://gamebanana.com/mods/70829 | CC BY-NC-ND 4.0 |
 | `ctf-well2` | Ghost136115 | https://gamebanana.com/mods/71135 | CC BY-NC-ND 4.0 |
 | `ctf-pirate-ship` | Snuffles10155 | https://gamebanana.com/mods/70899 | CC BY-NC-ND 4.0 |
