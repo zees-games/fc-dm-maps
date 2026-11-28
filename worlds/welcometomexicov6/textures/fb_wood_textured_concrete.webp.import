@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c88a5ph213y80"
-path="res://.godot/imported/fb_wood_textured_concrete.webp-50d42fa25a38c66140dce7d5eea21252.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/welcometomexicov6/textures/fb_wood_textured_concrete.webp"
-dest_files=["res://.godot/imported/fb_wood_textured_concrete.webp-50d42fa25a38c66140dce7d5eea21252.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

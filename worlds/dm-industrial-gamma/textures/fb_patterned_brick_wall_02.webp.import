@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccrvyr3a7aqh6"
-path="res://.godot/imported/fb_patterned_brick_wall_02.webp-4e8589ba621781d981dee2e7abb6005f.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-industrial-gamma/textures/fb_patterned_brick_wall_02.webp"
-dest_files=["res://.godot/imported/fb_patterned_brick_wall_02.webp-4e8589ba621781d981dee2e7abb6005f.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://be88fdm0k77ba"
-path="res://.godot/imported/fb_dark_wooden_planks.webp-8f39f27163253a6230a3a6b81de3f02c.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/welcometomexicov6/textures/fb_dark_wooden_planks.webp"
-dest_files=["res://.godot/imported/fb_dark_wooden_planks.webp-8f39f27163253a6230a3a6b81de3f02c.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

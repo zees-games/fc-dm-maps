@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c86slbei8fl1t"
-path="res://.godot/imported/fb_rusty_corrugated_iron.webp-e673ef4a6bc09bb95891414c78f70279.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-simpsons-x/textures/fb_rusty_corrugated_iron.webp"
-dest_files=["res://.godot/imported/fb_rusty_corrugated_iron.webp-e673ef4a6bc09bb95891414c78f70279.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://os5jbpg0y2vr"
-path="res://.godot/imported/fb_rebar_reinforced_concrete.webp-e5f5eecba337dc2ace986e6a65a8e635.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-garage/textures/fb_rebar_reinforced_concrete.webp"
-dest_files=["res://.godot/imported/fb_rebar_reinforced_concrete.webp-e5f5eecba337dc2ace986e6a65a8e635.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

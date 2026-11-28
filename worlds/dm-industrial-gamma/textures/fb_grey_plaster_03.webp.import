@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://f24yf2ofjs8l"
-path="res://.godot/imported/fb_grey_plaster_03.webp-5c4c183d37da776cb4ad65afb77b3b62.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-industrial-gamma/textures/fb_grey_plaster_03.webp"
-dest_files=["res://.godot/imported/fb_grey_plaster_03.webp-5c4c183d37da776cb4ad65afb77b3b62.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdl1bq1vqn1ni"
-path="res://.godot/imported/fb_brown_planks_04.webp-a7fb1c7ec6446f0a9402789b1599b4da.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/welcometomexicov6/textures/fb_brown_planks_04.webp"
-dest_files=["res://.godot/imported/fb_brown_planks_04.webp-a7fb1c7ec6446f0a9402789b1599b4da.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

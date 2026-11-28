@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byyq1vgccdcis"
-path="res://.godot/imported/fb_concrete_tiles_02.webp-58bd441f5dd181f658c81930caaccffa.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-overwatch/textures/fb_concrete_tiles_02.webp"
-dest_files=["res://.godot/imported/fb_concrete_tiles_02.webp-58bd441f5dd181f658c81930caaccffa.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvtvt2drdum6q"
-path="res://.godot/imported/fb_Metal047B.webp-bcbefe70adb8df7e78036fe282865a15.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-industrial-gamma/textures/fb_Metal047B.webp"
-dest_files=["res://.godot/imported/fb_Metal047B.webp-bcbefe70adb8df7e78036fe282865a15.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

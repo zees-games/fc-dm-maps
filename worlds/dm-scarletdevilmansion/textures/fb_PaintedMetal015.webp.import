@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bm1c18qp6so70"
-path="res://.godot/imported/fb_PaintedMetal015.webp-14600e387b997898019fa6c2c6d79095.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-scarletdevilmansion/textures/fb_PaintedMetal015.webp"
-dest_files=["res://.godot/imported/fb_PaintedMetal015.webp-14600e387b997898019fa6c2c6d79095.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

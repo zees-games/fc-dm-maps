@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxs7ffa25ppam"
-path="res://.godot/imported/fb_Bricks030.webp-0cd1f0028d1df0ffa65c6893c744f2d2.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-scarletdevilmansion/textures/fb_Bricks030.webp"
-dest_files=["res://.godot/imported/fb_Bricks030.webp-0cd1f0028d1df0ffa65c6893c744f2d2.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

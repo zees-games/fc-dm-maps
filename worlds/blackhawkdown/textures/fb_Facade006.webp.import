@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cv0m6takppa7c"
-path="res://.godot/imported/fb_Facade006.webp-6a8ab21143d94b6092944ee1ab384cd0.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/blackhawkdown/textures/fb_Facade006.webp"
-dest_files=["res://.godot/imported/fb_Facade006.webp-6a8ab21143d94b6092944ee1ab384cd0.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

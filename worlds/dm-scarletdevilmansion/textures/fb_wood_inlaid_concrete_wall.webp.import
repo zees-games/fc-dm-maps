@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cib27yi5x5t4n"
-path="res://.godot/imported/fb_wood_inlaid_concrete_wall.webp-186618ef6cd5d7b411666e106ec3c441.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-scarletdevilmansion/textures/fb_wood_inlaid_concrete_wall.webp"
-dest_files=["res://.godot/imported/fb_wood_inlaid_concrete_wall.webp-186618ef6cd5d7b411666e106ec3c441.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

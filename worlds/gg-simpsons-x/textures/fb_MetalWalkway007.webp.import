@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8gmievcev58v"
-path="res://.godot/imported/fb_MetalWalkway007.webp-b0d757c94c590cb5eacabe017ce912d2.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-simpsons-x/textures/fb_MetalWalkway007.webp"
-dest_files=["res://.godot/imported/fb_MetalWalkway007.webp-b0d757c94c590cb5eacabe017ce912d2.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dui6wg2m52rtw"
-path="res://.godot/imported/fb_CorrugatedSteel009.webp-5c05aad6949d504a99e6ad379fbda569.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/crackhouse/textures/fb_CorrugatedSteel009.webp"
-dest_files=["res://.godot/imported/fb_CorrugatedSteel009.webp-5c05aad6949d504a99e6ad379fbda569.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

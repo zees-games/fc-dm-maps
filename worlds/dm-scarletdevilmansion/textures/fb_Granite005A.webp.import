@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://woy14q5w6brt"
-path="res://.godot/imported/fb_Granite005A.webp-b96e30b6e7352e4f0ad09253a133a3bc.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/dm-scarletdevilmansion/textures/fb_Granite005A.webp"
-dest_files=["res://.godot/imported/fb_Granite005A.webp-b96e30b6e7352e4f0ad09253a133a3bc.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

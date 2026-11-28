@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://mkw2p7dstrfa"
-path="res://.godot/imported/gen_water_202020.png-189fbae5ebdf362f0bcc2e25e381eeb7.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-woods/textures/gen_water_202020.png"
-dest_files=["res://.godot/imported/gen_water_202020.png-189fbae5ebdf362f0bcc2e25e381eeb7.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

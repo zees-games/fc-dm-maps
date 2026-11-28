@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c71a5ulcbm0g2"
-path="res://.godot/imported/fb_Wood071.webp-340483050f2f5c3db290c9060f88222d.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/aim-forts/textures/fb_Wood071.webp"
-dest_files=["res://.godot/imported/fb_Wood071.webp-340483050f2f5c3db290c9060f88222d.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

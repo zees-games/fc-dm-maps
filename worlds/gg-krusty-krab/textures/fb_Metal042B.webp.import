@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bm48mrvkmnndd"
-path="res://.godot/imported/fb_Metal042B.webp-5a8de38ee272f99d828f0f67d923f934.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-krusty-krab/textures/fb_Metal042B.webp"
-dest_files=["res://.godot/imported/fb_Metal042B.webp-5a8de38ee272f99d828f0f67d923f934.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

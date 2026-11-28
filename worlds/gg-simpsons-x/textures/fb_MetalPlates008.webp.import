@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://df6ovwbnvsiho"
-path="res://.godot/imported/fb_MetalPlates008.webp-ee3f4f8e6421ec593fab628d66a34036.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-simpsons-x/textures/fb_MetalPlates008.webp"
-dest_files=["res://.godot/imported/fb_MetalPlates008.webp-ee3f4f8e6421ec593fab628d66a34036.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

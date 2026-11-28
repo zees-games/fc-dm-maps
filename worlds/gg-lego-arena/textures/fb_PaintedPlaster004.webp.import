@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cmwgmexi8olwk"
-path="res://.godot/imported/fb_PaintedPlaster004.webp-28d90dca1290bb91e7f5f0e67240b723.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds_dm/gg-lego-arena/textures/fb_PaintedPlaster004.webp"
-dest_files=["res://.godot/imported/fb_PaintedPlaster004.webp-28d90dca1290bb91e7f5f0e67240b723.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
