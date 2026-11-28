@@ -120,21 +120,6 @@
       "bytes": 3290104
     },
     {
-      "id": "ctf-bball2",
-      "author": "greenridge",
-      "source": "https://gamebanana.com/mods/70551",
-      "licence": "credited-community-map exception, textures and models replaced with free ones",
-      "published": false,
-      "modes": [
-        "ffa",
-        "gungame",
-        "snipers",
-        "tdm",
-        "ctf"
-      ],
-      "bytes": 334839
-    },
-    {
       "id": "ctf-magnetic",
       "author": "Acegikmo",
       "source": "https://gamebanana.com/mods/70829",

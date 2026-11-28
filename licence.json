@@ -199,17 +199,6 @@
   },
   {
     "paths": [
-      "maps/ctf-bball2"
-    ],
-    "licence": "CC-BY-NC-ND-4.0",
-    "exception": "credited-community-map",
-    "title": "Ctf Bball2",
-    "author": "greenridge",
-    "source_url": "https://gamebanana.com/mods/70551",
-    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
-  },
-  {
-    "paths": [
       "maps/ctf-magnetic"
     ],
     "licence": "CC-BY-NC-ND-4.0",

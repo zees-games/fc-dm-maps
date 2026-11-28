@@ -45,7 +45,6 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 
 | Map id | GameBanana | Modes | Gameplay lost | Look | Notes |
 | --- | --- | --- | --- | --- | --- |
-| `ctf-bball2` | 70551 | ffa gungame snipers tdm ctf | 9 | ok: sand court, backboards visible | |
 | `ctf-magnetic` | 70829 | ffa gungame snipers tdm ctf | 12 | 2026-11-28: black wall-panel gaps were metal/ibeam001/002 mapped to the alpha grate; remapped to steel plate (rules/pbr/textures.tsv), re-render queued. Black sky is authored (toolsblack). Box stand-ins for 12 models remain | |
 | `ctf-well2` | 71135 | ffa gungame snipers tdm ctf | 12 | 2026-11-28: ok, re-viewed: textured multi-level interior, sky and glass fine | 16 models unmapped (boxes) |
 | `ctf-pirate-ship` | 70899 | ffa gungame snipers tdm ctf | 16 | ok: two ships on water | 10 textures unmapped |

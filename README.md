@@ -44,8 +44,8 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Every
 | --- | --- |
 | every other map (55) | free-for-all, gun game, team deathmatch |
 | `cp-balloon-race`, `cp-beach-invasion`, `cp-gold-rush`, `cp-lost`, `cp-orange-horizon`, `cp-orange-vertical`, `cp-redfort-b3`, `cp-science2`, `cp-toystore`, `cp-whitebase-v1`, `wn71` | free-for-all, gun game, team deathmatch, control points |
-| `cp-towerbridge`, `ctf-100-yards`, `ctf-atrophy`, `ctf-bank-job`, `ctf-barn`, `ctf-canyon-final`, `ctf-cruise-b3a`, `ctf-dark-tower`, `ctf-freezers-v2`, `ctf-hall-of-death`, `ctf-installation-v2`, `ctf-operative`, `ctf-royal-b3`, `ctf-skating-rink` | free-for-all, gun game, team deathmatch, capture the flag |
-| `ctf-aerospace-b4`, `ctf-bball2`, `ctf-magnetic`, `ctf-pirate-ship`, `ctf-powerhouse-final`, `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `cp-towerbridge`, `ctf-100-yards`, `ctf-atrophy`, `ctf-bank-job`, `ctf-barn`, `ctf-canyon-final`, `ctf-convoy`, `ctf-convoy-v2`, `ctf-cruise-b3a`, `ctf-dark-tower`, `ctf-freezers-v2`, `ctf-hall-of-death`, `ctf-installation-v2`, `ctf-operative`, `ctf-outset`, `ctf-royal-b3`, `ctf-skating-rink` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-aerospace-b4`, `ctf-magnetic`, `ctf-pirate-ship`, `ctf-powerhouse-final`, `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `adanti`, `anvil`, `caen-b07`, `cherbourg`, `churchyard`, `coire-rc3`, `cp-2skyscraper`, `cp-artpass-ym`, `cp-box-killer`, `cp-corporation-b3`, `cp-degrootkeep-v2`, `cp-frantic-factory`, `cp-gallery-b1`, `cp-glacier-rc6`, `cp-orange-final`, `cp-orange-superfort-tbr`, `cp-orange-z7`, `cp-overflow-v4`, `cp-process`, `cp-shock`, `cp-station`, `cp-train`, `cp-treehouse`, `cp-warpath2`, `cp-wolf`, `daybreak`, `dijon`, `farmers`, `goodwood`, `harrington`, `hill-classic`, `kolsch`, `lennon`, `marseilles`, `omaha-v2`, `pacific-b1`, `salerno`, `snowbridge-explode`, `strand`, `sturm`, `stuttgart`, `tunisia`, `vigilance` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, control points, capture the flag |
 
@@ -83,7 +83,6 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `gg-woods` | X-tr3m3r | https://gamebanana.com/mods/137426 | CC BY-NC-ND 4.0 |
 | `welcometomexicov6` | zaki90 | https://gamebanana.com/mods/117984 | CC BY-NC-ND 4.0 |
 | `cp-orange-x3` | White wolf, GGODD2, renguard, mwhahaha (Orange_X variant; wiki: https://wiki.teamfortress.com/wiki/Orange_X) | https://gamebanana.com/mods/69885 | CC BY-NC-ND 4.0 |
-| `ctf-bball2` | greenridge | https://gamebanana.com/mods/70551 | CC BY-NC-ND 4.0 |
 | `ctf-magnetic` | Acegikmo | https://gamebanana.com/mods/70829 | CC BY-NC-ND 4.0 |
 | `ctf-well2` | Ghost136115 | https://gamebanana.com/mods/71135 | CC BY-NC-ND 4.0 |
 | `ctf-pirate-ship` | Snuffles10155 | https://gamebanana.com/mods/70899 | CC BY-NC-ND 4.0 |
