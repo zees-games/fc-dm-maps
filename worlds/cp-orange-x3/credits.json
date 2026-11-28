@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Concrete025",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_kenney_prototype_light_02",
+   "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete025",
-   "source": "ambientCG",
+   "url": "https://kenney.nl/assets/prototype-textures",
+   "source": "Kenney",
    "attribution": false,
-   "uses": 18
+   "uses": 109
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 32
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 80
   },
   {
    "kind": "texture",
@@ -87,13 +77,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brick_wall_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Concrete030",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brick_wall_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete030",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete025",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete025",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",

@@ -1,14 +1,15 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "cp_orange_x3",
+ "map": "cp-orange-x3",
  "sha256": "cfe25f37dc9bb8cbc6727d6478e43c422194ba5d8d83e16c90a84389601c9554",
  "textures": {
   "looked_up": 19,
   "drawn": 19,
   "by_tier": {
-   "addon": 11,
-   "default": 8
+   "addon": 7,
+   "default": 8,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 19
@@ -17,6 +18,8 @@
    "brick/brickwall002",
    "brick/brickwall003",
    "concrete/concretefloor005",
+   "concrete/concretefloor007b",
+   "concrete/concretewall002d",
    "concrete/concretewall002e",
    "concrete/concretewall004",
    "concrete/concretewall005"
