@@ -2,35 +2,32 @@
  "format": "gs-bsp-coverage",
  "version": 1,
  "map": "cp-gold-rush",
- "sha256": "a8cb27653ef2722b67878a6ba69b9fba12aad2d98097fa2df8dab057e3ac86af",
+ "sha256": "d949610ba21d5331ca3cc147a1ace67045cda3276c9e990b199735e1d2f79ad8",
  "textures": {
-  "looked_up": 0,
-  "drawn": 97,
-  "by_tier": {},
+  "looked_up": 96,
+  "drawn": 100,
+  "by_tier": {
+   "addon": 9,
+   "default": 82,
+   "fallback": 5
+  },
   "free_by_tier": {
-   "addon": 97
+   "addon": 97,
+   "default": 3
   },
   "nearest_photo": [
    "brick/wall028",
    "brick/wall029",
    "concrete/computerwall002",
-   "concrete/computerwall003",
    "concrete/computerwall003c",
    "concrete/computerwall004",
    "concrete/concrete_track001",
    "concrete/concretefloor003",
-   "concrete/concretewall001a",
    "concrete/concretewall001c",
-   "concrete/concretewall002b",
    "concrete/concretewall008",
-   "concrete/concretewall008b",
    "concrete/concretewall011a",
-   "concrete/concretewall011c",
    "concrete/concretewall013b",
    "concrete/concretewall014a",
-   "glass/glasswindow001a",
-   "glass/glasswindow002a",
-   "lights/white001",
    "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/ibeam001",
@@ -41,7 +38,6 @@
    "metal/imetal005",
    "metal/metalchrome001",
    "metal/metaldoor001",
-   "metal/metalfence007a",
    "metal/metalstair001a",
    "metal/officedoor001b",
    "metal/officedoor002",
@@ -78,7 +74,6 @@
    "nature/rockwall011",
    "nature/rockwall012",
    "nature/rockwall013",
-   "props/acousticceiling002a",
    "props/cobweb001",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
@@ -90,7 +85,6 @@
    "tile/floor_tile_002a",
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
-   "tools/toolsblack",
    "wood/grain_elevator_facade_10",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14c",
@@ -111,54 +105,217 @@
   ]
  },
  "models": {
-  "looked_up": 0,
-  "by_tier": {}
+  "looked_up": 224,
+  "by_tier": {
+   "category": 62,
+   "default": 123,
+   "fallback": 39
+  }
  },
  "sounds": {
-  "looked_up": 0,
-  "by_tier": {}
+  "looked_up": 6,
+  "by_tier": {
+   "default": 1,
+   "fallback": 5
+  }
  },
  "classes": {
-  "distinct": 0,
-  "entities": 0,
-  "by_tier": {}
+  "distinct": 51,
+  "entities": 3094,
+  "by_tier": {
+   "default": 43,
+   "fallback": 8
+  }
  },
  "keys": {
   "catalogue": true,
-  "unmapped": {}
+  "unmapped": {
+   "game_round_win": [
+    "force_map_reset",
+    "switch_teams"
+   ]
+  }
  },
  "links": {
-  "total": 0,
+  "total": 193,
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {}
+  "findings": {
+   "class_unknown": 6,
+   "class_unsupported": 7,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 18,
+   "player_input": 1,
+   "volume_unrecorded": 6
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 11,
+   "ignored": 3,
+   "implemented": 28,
+   "unknown": 8
+  }
  },
  "lists": {
-  "textures_unmapped": [],
+  "textures_unmapped": [
+   "PROPS/COBWEB001",
+   "PROPS/MONITOR_WORLD_RED",
+   "PROPS/PLASTICWALL003B",
+   "SIGNS/HAZARD_YELLOW001",
+   "TEST/COLOR003"
+  ],
   "textures_flat": [],
-  "models_unmapped": [],
-  "sounds_unmapped": [],
-  "classes_unmapped": [],
-  "keys_unmapped": [],
+  "models_unmapped": [
+   "hybridphysx/c_destruction_part1.mdl",
+   "hybridphysx/c_destruction_part10.mdl",
+   "hybridphysx/c_destruction_part11.mdl",
+   "hybridphysx/c_destruction_part12.mdl",
+   "hybridphysx/c_destruction_part13.mdl",
+   "hybridphysx/c_destruction_part14.mdl",
+   "hybridphysx/c_destruction_part2.mdl",
+   "hybridphysx/c_destruction_part3.mdl",
+   "hybridphysx/c_destruction_part4.mdl",
+   "hybridphysx/c_destruction_part5.mdl",
+   "hybridphysx/c_destruction_part7.mdl",
+   "hybridphysx/c_destruction_part8.mdl",
+   "hybridphysx/c_destruction_part9.mdl",
+   "hybridphysx/internaldestructionslab.mdl",
+   "hybridphysx/predestructionslab.mdl",
+   "props_2fort/bullskull001.mdl",
+   "props_2fort/chimney003.mdl",
+   "props_2fort/chimney004.mdl",
+   "props_2fort/chimney005.mdl",
+   "props_2fort/chimney006.mdl",
+   "props_2fort/hose001.mdl",
+   "props_2fort/hubcap.mdl",
+   "props_2fort/pick001.mdl",
+   "props_farm/sewer_cap001a.mdl",
+   "props_farm/sewer_grate_end01.mdl",
+   "props_farm/silo001.mdl",
+   "props_farm/welding_machine01.mdl",
+   "props_mining/conveyor_belt.mdl",
+   "props_mining/crane001.mdl",
+   "props_mining/crane002.mdl",
+   "props_mining/crane003.mdl",
+   "props_mining/minehead.mdl",
+   "props_mining/watertower.mdl",
+   "props_spytech/fire_bell01.mdl",
+   "props_spytech/fire_bell02.mdl",
+   "props_spytech/siren.mdl",
+   "props_spytech/siren001.mdl",
+   "props_trainyard/cap_light.mdl",
+   "props_trainyard/drainage_grate01.mdl"
+  ],
+  "sounds_unmapped": [
+   "announcer.roundends2minutes",
+   "announcer.roundends5minutes",
+   "cart.falling",
+   "cart.trigger",
+   "hud.endroundscored"
+  ],
+  "classes_unmapped": [
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_round_win",
+   "path_corner",
+   "team_control_point_round",
+   "team_round_timer",
+   "tf_gamerules"
+  ],
+  "keys_unmapped": [
+   "game_round_win.force_map_reset",
+   "game_round_win.switch_teams"
+  ],
   "links_unresolved": [],
-  "inputs_unimplemented": [],
-  "surfaces_opaque": [],
-  "gameplay_lost": []
+  "inputs_unimplemented": [
+   "func_occluder.Activate",
+   "func_occluder.Deactivate",
+   "func_respawnroom.SetTeam",
+   "game_round_win.RoundWin",
+   "prop_dynamic.EnableCollision",
+   "team_control_point.HideModel",
+   "team_control_point.SetOwner",
+   "team_round_timer.AddTeamTime",
+   "team_round_timer.Pause",
+   "team_round_timer.Resume",
+   "tf_gamerules.SetBlueTeamGoalString",
+   "tf_gamerules.SetBlueTeamRole",
+   "tf_gamerules.SetRedTeamGoalString",
+   "tf_gamerules.SetRedTeamRole",
+   "tf_gamerules.SetRequiredObserverTarget",
+   "tf_gamerules.setblueteamrespawnwavetime",
+   "tf_gamerules.setredteamrespawnwavetime",
+   "trigger_multiple.TouchTest"
+  ],
+  "surfaces_opaque": [
+   "props/cobweb001"
+  ],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_round_win",
+   "class_unknown:path_corner",
+   "class_unknown:team_round_timer",
+   "class_unknown:tf_gamerules",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_occluder (approximated)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:info_observer_point (approximated)",
+   "class_unsupported:info_player_teamspawn (approximated)",
+   "class_unsupported:team_control_point (approximated)",
+   "class_unsupported:trigger_capture_area (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:func_occluder.Activate",
+   "input_unimplemented:func_occluder.Deactivate",
+   "input_unimplemented:func_respawnroom.SetTeam",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:prop_dynamic.EnableCollision",
+   "input_unimplemented:team_control_point.HideModel",
+   "input_unimplemented:team_control_point.SetOwner",
+   "input_unimplemented:team_round_timer.AddTeamTime",
+   "input_unimplemented:team_round_timer.Pause",
+   "input_unimplemented:team_round_timer.Resume",
+   "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetBlueTeamRole",
+   "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetRedTeamRole",
+   "input_unimplemented:tf_gamerules.SetRequiredObserverTarget",
+   "input_unimplemented:tf_gamerules.setblueteamrespawnwavetime",
+   "input_unimplemented:tf_gamerules.setredteamrespawnwavetime",
+   "input_unimplemented:trigger_multiple.TouchTest",
+   "player_input:sethealth x2",
+   "volume_unrecorded:func_regenerate#382 ",
+   "volume_unrecorded:func_regenerate#384 ",
+   "volume_unrecorded:func_regenerate#561 ",
+   "volume_unrecorded:func_regenerate#715 ",
+   "volume_unrecorded:func_regenerate#832 ",
+   "volume_unrecorded:func_regenerate#839 "
+  ]
  },
  "counts": {
-  "textures_unmapped": 0,
+  "textures_unmapped": 5,
   "textures_flat": 0,
-  "models_unmapped": 0,
-  "sounds_unmapped": 0,
-  "classes_unmapped": 0,
-  "keys_unmapped": 0,
+  "models_unmapped": 39,
+  "sounds_unmapped": 5,
+  "classes_unmapped": 8,
+  "keys_unmapped": 2,
   "links_unresolved": 0,
-  "inputs_unimplemented": 0,
-  "surfaces_opaque": 0,
-  "gameplay_lost": 0
+  "inputs_unimplemented": 18,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 39
  },
- "prop_fit": {}
+ "prop_fit": {
+  "unmeasured": 1218,
+  "rescaled": 39,
+  "fits": 25
+ }
 }

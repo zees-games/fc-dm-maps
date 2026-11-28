@@ -14,7 +14,7 @@ Generated from `zones/`, `worlds/` and `licence.json` by the batch conversion (b
 | cp-frantic-factory | [69556](https://gamebanana.com/mods/69556) | DevBat | ffa, tdm, gungame, cp, ctf | 47 | 27 |
 | cp-gallery-b1 | [69570](https://gamebanana.com/mods/69570) | Brainsample | ffa, tdm, gungame, cp, ctf | 38 | 21 |
 | cp-glacier-rc6 | [69577](https://gamebanana.com/mods/69577) | Acegikmo | ffa, tdm, gungame, cp, ctf | 9 | 24 |
-| cp-gold-rush | [70272](https://gamebanana.com/mods/70272) | Tehk | ffa, tdm, gungame, cp | 0 | 0 |
+| cp-gold-rush | [70272](https://gamebanana.com/mods/70272) | Tehk | ffa, tdm, gungame, cp | 34 | not recounted |
 | cp-lost | [69720](https://gamebanana.com/mods/69720) | delrio | ffa, tdm, gungame, cp | 4 | 15 |
 | cp-orange-final | [69835](https://gamebanana.com/mods/69835) | temion | ffa, tdm, gungame, cp, ctf | 0 | 13 |
 | cp-orange-horizon | [69843](https://gamebanana.com/mods/69843) | Ztride | ffa, tdm, gungame, cp | 2 | 66 |
@@ -92,3 +92,22 @@ Id 64811: the owner list gave it for both Harrionton and Vigilance. It is `dod_v
 | 64136 | Farmers | entity lump zeroed |
 | 64057 | Daybreak | entity lump zeroed |
 | 64382 | Omaha v2 | no BSP in the archive |
+
+## Review (all 30 rendered on a GPU box)
+
+Each map was rendered at `--view=overview` and `--view=spawn` (gs-map `tools/screenshot.sh` through `gpu.sh`) and the images were looked at. Verdict for every map: **textured, lit, geometry present, no black or untextured surfaces, no unmapped model**; the coverage reports list 0 unmapped textures and models. The orange maps (`cp-orange-*`), `cp-train` (dust haze) and `cp-wolf` are dark or tinted by their own lighting, not by missing textures. Only spawn views were checked for spawns in walls and team sides; control-point reachability and per-team side were not walked through, so they stay unverified.
+
+**cp-gold-rush was empty in the first batch** (0 surfaces): `bsp.py regen arena/cp-gold-rush` resolved to an earlier corrupt same-size extraction in the lossless store. `regen_worlds.sh` and `make_orig.sh` now regen by the sha256 prefix of the file, and gold-rush has 2154 surfaces, 146 models, 34 movers.
+
+## Movers
+
+- `logic_timer` with `RefireTime 0` (cp-train has some) used to flood tick 0; gs-map's `GSMapTimer` now never refires inside the tick it fired in (gs-map 27ba638, with an `io_demo` check).
+- `tools/check_driven.gd` loads a stored world headless and advances time with no inputs: cp-train 14 of 14 tracktrains move on their own (the 4 still ones are spawn doors); cp-balloon-race 12 of 37 (both balloons, both sharks and the flags); the rest are doors, arrows and pointers that wait for a trigger.
+- `chest_01_door` (cp-balloon-race, `func_door_rotating`) is opened by a `logic_relay`; sent `Unlock` then `Open` it swings (`--send=chest_01_door:Unlock --send=chest_01_door:Open`). It was not broken, it only waits for its relay.
+- surf-logic-audit-1 (origin) has no global mover-collision change that main lacks (its commits are I/O coverage and toggled brushes), so nothing was pulled.
+
+## Internal `_orig` packs
+
+`tools/make_orig.sh` writes the full-replica packs (original textures and models) to `~/projects/mapsrc/orig/<id>_orig/` for all 30 batch maps. They are never published. `cp-orange-x3` (an older map, not in the batch) has none.
+
+Known gaps: a real client fetching a delivered CP pack over the wire is not covered by a suite (see game-fatal-contact `docs/imported-maps.md`, Delivered maps: the catalogue adopts a pack without fetching it and `FcMapSession._mount_delivered` fetches on the change).
