@@ -1,0 +1,243 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf_aerospace_b4",
+ "sha256": "034b78c57e172ac4d7b9302fc40f023444d8a21eee1b8fdb56f609e3175eef72",
+ "textures": {
+  "looked_up": 92,
+  "drawn": 117,
+  "by_tier": {
+   "addon": 13,
+   "default": 72,
+   "fallback": 7
+  },
+  "free_by_tier": {
+   "addon": 106,
+   "default": 11
+  },
+  "nearest_photo": [
+   "boards/aerospace_bluboard",
+   "boards/aerospace_redboard",
+   "brick/brickwall002",
+   "brick/brickwall004d",
+   "complex/blindsnight",
+   "concrete/computerwall003c",
+   "concrete/computerwall004",
+   "concrete/computerwall005c",
+   "concrete/computerwall006b",
+   "concrete/computerwall007",
+   "concrete/computerwall011",
+   "concrete/concretefloor003",
+   "concrete/concretefloor007b",
+   "concrete/concretewall001e",
+   "concrete/concretewall002",
+   "concrete/concretewall007",
+   "concrete/concretewall011",
+   "concrete/concretewall015",
+   "concrete/floor_carpet001",
+   "dev/dev_measuregeneric01b",
+   "hangardoor/skyboxhangardoor",
+   "hangardoor/skyboxhangardoorred",
+   "metal/chicken_wire001",
+   "metal/floorplate01",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/ibeam003",
+   "metal/ibeam003b",
+   "metal/imetal001",
+   "metal/imetal001b",
+   "metal/imetal002",
+   "metal/imetal004",
+   "metal/imetal005",
+   "metal/metalchrome001",
+   "metal/metaldoor001",
+   "metal/metalpanel01",
+   "metal/metalstair001a",
+   "metal/metaltrim01",
+   "metal/officedoor002",
+   "metal/steeldoor001",
+   "metal/vent001",
+   "metal/wall011d",
+   "metal/wall012",
+   "metal/wall016d",
+   "metal/wall027b",
+   "metal/wall028",
+   "models/aerospace/cavecrystal/cavecrystal",
+   "models/aerospace/cavecrystal/cavecrystalred",
+   "models/aerospace/hangarceiling/ceilingpart1shadowsmap",
+   "nature/blendgroundtograss007_wvt_patch",
+   "rockwall/blendrockgroundwallforest01",
+   "rockwall/blendrockgroundwallforest01_wvt_patch",
+   "rockwall/blendrockgroundwallforest02",
+   "signs/world_map001a",
+   "signs/world_map002a",
+   "stonecave/stonecave",
+   "stonecave/stonecave_musgo1_musgo2",
+   "stonecave/stonecave_musgo2_grass",
+   "stonecave/stonecave_rock_musgo1",
+   "stonecave/stonecavenewgrass",
+   "tile/floor_tile_002a",
+   "tile/floor_tile_004a",
+   "tile/floor_tile_006a",
+   "tile/floor_tileblue01",
+   "tile/tile_ceiling_001a",
+   "wood/fake_wood001",
+   "wood/grain_elevator_facade_10",
+   "wood/wall007a",
+   "wood/wood_beam01",
+   "wood/wood_beam02",
+   "wood/wood_beam03",
+   "wood/wood_bridge001",
+   "wood/wood_bridge002",
+   "wood/wood_floor001",
+   "wood/wood_wall003"
+  ]
+ },
+ "models": {
+  "looked_up": 173,
+  "by_tier": {
+   "category": 42,
+   "default": 88,
+   "fallback": 27,
+   "skybox": 16
+  }
+ },
+ "sounds": {
+  "looked_up": 1,
+  "by_tier": {
+   "default": 1
+  }
+ },
+ "classes": {
+  "distinct": 46,
+  "entities": 1995,
+  "by_tier": {
+   "default": 42,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ]
+  }
+ },
+ "links": {
+  "total": 29,
+  "unresolved": 2
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 4,
+   "filter_class_unsupported": 1,
+   "target_dangling": 1,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 4,
+   "ignored": 4,
+   "implemented": 33,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "BOARDS/AEROSPACE_BLUBOARD",
+   "BOARDS/AEROSPACE_REDBOARD",
+   "COMPLEX/BLINDSNIGHT",
+   "SIGNS/WORLD_MAP001A",
+   "SIGNS/WORLD_MAP002A",
+   "VINES/VINES",
+   "VINES/VINES2"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "aerospace/blue_hangar_ceilingclosed.mdl",
+   "aerospace/blue_hangar_ceilingopen.mdl",
+   "aerospace/blue_hangar_ceilingopen2.mdl",
+   "aerospace/blustar.mdl",
+   "aerospace/cavecrystalcluster.mdl",
+   "aerospace/crumpled.mdl",
+   "aerospace/holder.mdl",
+   "aerospace/lightstick.mdl",
+   "aerospace/redbaron.mdl",
+   "props_2fort/hose001.mdl",
+   "props_2fort/hubcap.mdl",
+   "props_2fort/lunchbag.mdl",
+   "props_farm/building001.mdl",
+   "props_farm/building002.mdl",
+   "props_farm/welding_machine01.mdl",
+   "props_farm/wood_shack001.mdl",
+   "props_gameplay/tape_wrap.mdl",
+   "props_gameplay/weight_scale.mdl",
+   "props_hydro/metal_barrier01.mdl",
+   "props_hydro/metal_barrier02.mdl",
+   "props_spytech/fire_bell01.mdl",
+   "props_spytech/outlet01.mdl",
+   "props_spytech/radar001.mdl",
+   "props_spytech/siren001.mdl",
+   "props_spytech/time_card_machine.mdl",
+   "props_spytech/watercooler.mdl",
+   "props_well/overhead_crane.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum"
+  ],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->",
+   "logic_auto.OnMapSpawn->tf_gamerules"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:item_teamflag (approximated)",
+   "class_unsupported:point_proximity_sensor (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "volume_unrecorded:func_regenerate#352 ",
+   "volume_unrecorded:func_regenerate#353 ",
+   "volume_unrecorded:func_regenerate#354 ",
+   "volume_unrecorded:func_regenerate#355 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 7,
+  "textures_flat": 0,
+  "models_unmapped": 27,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 1,
+  "links_unresolved": 2,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 11
+ },
+ "prop_fit": {
+  "unmeasured": 689,
+  "rescaled": 54,
+  "boxed": 21,
+  "fitted_in": 12,
+  "fits": 100,
+  "rescaled_upright": 10
+ }
+}

@@ -196,5 +196,104 @@
     "author": "zaki90",
     "source_url": "https://gamebanana.com/mods/117984",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-bball2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Bball2",
+    "author": "greenridge",
+    "source_url": "https://gamebanana.com/mods/70551",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-magnetic"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Magnetic",
+    "author": "Acegikmo",
+    "source_url": "https://gamebanana.com/mods/70829",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-well2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Well2",
+    "author": "Ghost136115",
+    "source_url": "https://gamebanana.com/mods/71135",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-pirate-ship"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Pirate Ship",
+    "author": "Snuffles10155",
+    "source_url": "https://gamebanana.com/mods/70899",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-canyon-a1"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Canyon A1",
+    "author": "The Gabage Min",
+    "source_url": "https://gamebanana.com/mods/70592",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-aerospace-b4"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Aerospace B4",
+    "author": "arhurt",
+    "source_url": "https://gamebanana.com/mods/70511",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-cruise-b1"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Cruise B1",
+    "author": "Narkissus",
+    "source_url": "https://gamebanana.com/mods/70648",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/cp-haarp"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Cp Haarp",
+    "author": "Dr. Spud",
+    "source_url": "https://gamebanana.com/mods/70766",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-powerhouse-final"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Ctf Powerhouse Final",
+    "author": "Noggin",
+    "source_url": "https://gamebanana.com/mods/70907",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]

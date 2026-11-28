@@ -118,6 +118,141 @@
         "ctf"
       ],
       "bytes": 3290104
+    },
+    {
+      "id": "ctf-bball2",
+      "author": "greenridge",
+      "source": "https://gamebanana.com/mods/70551",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 334839
+    },
+    {
+      "id": "ctf-magnetic",
+      "author": "Acegikmo",
+      "source": "https://gamebanana.com/mods/70829",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 1526102
+    },
+    {
+      "id": "ctf-well2",
+      "author": "Ghost136115",
+      "source": "https://gamebanana.com/mods/71135",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 3796820
+    },
+    {
+      "id": "ctf-pirate-ship",
+      "author": "Snuffles10155",
+      "source": "https://gamebanana.com/mods/70899",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 3437115
+    },
+    {
+      "id": "ctf-canyon-a1",
+      "author": "The Gabage Min",
+      "source": "https://gamebanana.com/mods/70592",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 877725
+    },
+    {
+      "id": "ctf-aerospace-b4",
+      "author": "arhurt",
+      "source": "https://gamebanana.com/mods/70511",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 20044443
+    },
+    {
+      "id": "ctf-cruise-b1",
+      "author": "Narkissus",
+      "source": "https://gamebanana.com/mods/70648",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 8958949
+    },
+    {
+      "id": "cp-haarp",
+      "author": "Dr. Spud",
+      "source": "https://gamebanana.com/mods/70766",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "cp"
+      ],
+      "bytes": 19355798
+    },
+    {
+      "id": "ctf-powerhouse-final",
+      "author": "Noggin",
+      "source": "https://gamebanana.com/mods/70907",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": false,
+      "modes": [
+        "ffa",
+        "gungame",
+        "snipers",
+        "tdm",
+        "ctf"
+      ],
+      "bytes": 5235686
     }
   ]
 }

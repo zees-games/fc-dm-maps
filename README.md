@@ -40,6 +40,15 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | Map | Modes |
 | --- | --- |
 | `cp-orange-x3` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-bball2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-magnetic` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-pirate-ship` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-canyon-a1` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-aerospace-b4` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-cruise-b1` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `cp-haarp` | free-for-all, gun game, snipers, team deathmatch, control points |
+| `ctf-powerhouse-final` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | every other map | free-for-all and gun game |
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). Only `cp-orange-x3` is large enough.
@@ -74,5 +83,14 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `gg-woods` | X-tr3m3r | https://gamebanana.com/mods/137426 | CC BY-NC-ND 4.0 |
 | `welcometomexicov6` | zaki90 | https://gamebanana.com/mods/117984 | CC BY-NC-ND 4.0 |
 | `cp-orange-x3` | White wolf, GGODD2, renguard, mwhahaha (Orange_X variant; wiki: https://wiki.teamfortress.com/wiki/Orange_X) | https://gamebanana.com/mods/69885 | CC BY-NC-ND 4.0 |
+| `ctf-bball2` | greenridge | https://gamebanana.com/mods/70551 | CC BY-NC-ND 4.0 |
+| `ctf-magnetic` | Acegikmo | https://gamebanana.com/mods/70829 | CC BY-NC-ND 4.0 |
+| `ctf-well2` | Ghost136115 | https://gamebanana.com/mods/71135 | CC BY-NC-ND 4.0 |
+| `ctf-pirate-ship` | Snuffles10155 | https://gamebanana.com/mods/70899 | CC BY-NC-ND 4.0 |
+| `ctf-canyon-a1` | The Gabage Min | https://gamebanana.com/mods/70592 | CC BY-NC-ND 4.0 |
+| `ctf-aerospace-b4` | arhurt | https://gamebanana.com/mods/70511 | CC BY-NC-ND 4.0 |
+| `ctf-cruise-b1` | Narkissus | https://gamebanana.com/mods/70648 | CC BY-NC-ND 4.0 |
+| `cp-haarp` | Dr. Spud | https://gamebanana.com/mods/70766 | CC BY-NC-ND 4.0 |
+| `ctf-powerhouse-final` | Noggin | https://gamebanana.com/mods/70907 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

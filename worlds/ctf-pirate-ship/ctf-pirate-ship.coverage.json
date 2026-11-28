@@ -1,0 +1,173 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf_pirate_ship",
+ "sha256": "b68430e41ff43c7314c4c80dbff7ee45b50779236aa4660d9f49f872e3f8e676",
+ "textures": {
+  "looked_up": 49,
+  "drawn": 56,
+  "by_tier": {
+   "addon": 10,
+   "default": 29,
+   "fallback": 10
+  },
+  "free_by_tier": {
+   "addon": 54,
+   "default": 1
+  },
+  "nearest_photo": [
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "halflife/c3a2b_reac",
+   "metal/metalchrome002",
+   "metal/metaldoor001",
+   "models/props_c17/paper01",
+   "pirate_ship/17th_century_war_soldier_book",
+   "pirate_ship/blackbeard_poster1",
+   "pirate_ship/goldcoins",
+   "pirate_ship/napoleon_book",
+   "pirate_ship/napoleon_picture1",
+   "pirate_ship/napoleon_picture2",
+   "pirate_ship/pirate_map",
+   "pirate_ship/pirate_ship_skull",
+   "test/color_blue",
+   "test/color_red",
+   "wood/fake_wood001",
+   "wood/grain_elevator_facade_08",
+   "wood/grain_elevator_facade_12",
+   "wood/grain_elevator_silo_01",
+   "wood/grain_elevator_silo_08",
+   "wood/grain_elevator_silo_10b",
+   "wood/redwood_badlands_01",
+   "wood/wall007a",
+   "wood/wall015",
+   "wood/wall015a",
+   "wood/wall020b",
+   "wood/wood_beam01",
+   "wood/wood_beam02",
+   "wood/wood_beam03",
+   "wood/wood_bridge001",
+   "wood/wood_floor001",
+   "wood/wood_wall001",
+   "wood/wood_wall002",
+   "wood/wood_wall003",
+   "wood/wood_wall004",
+   "wood/wood_wall006"
+  ]
+ },
+ "models": {
+  "looked_up": 29,
+  "by_tier": {
+   "category": 3,
+   "default": 24,
+   "fallback": 2
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 27,
+  "entities": 474,
+  "by_tier": {
+   "default": 26,
+   "fallback": 1
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 38,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "input_unimplemented": 1,
+   "volume_parented": 8,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_parented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 1,
+   "implemented": 21,
+   "unknown": 1
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "PIRATE_SHIP/17TH_CENTURY_WAR_SOLDIER_BOOK",
+   "PIRATE_SHIP/BLACKBEARD_POSTER1",
+   "PIRATE_SHIP/GOLDCOINS",
+   "PIRATE_SHIP/NAPOLEON_BOOK",
+   "PIRATE_SHIP/NAPOLEON_PICTURE1",
+   "PIRATE_SHIP/NAPOLEON_PICTURE2",
+   "PIRATE_SHIP/PIRATE_MAP",
+   "PIRATE_SHIP/PIRATE_SHIP_SKULL",
+   "TEST/COLOR_BLUE",
+   "TEST/COLOR_RED"
+  ],
+  "textures_flat": [
+   "vgui/black"
+  ],
+  "models_unmapped": [
+   "props_2fort/bullskull001.mdl",
+   "props_granary/grain_sack.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "point_teleport.Teleport"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:item_teamflag (approximated)",
+   "class_unsupported:point_teleport (approximated)",
+   "input_unimplemented:point_teleport.Teleport",
+   "volume_parented:trigger_hurt#171 -> ship1_cannonball3",
+   "volume_parented:trigger_hurt#179 -> ship1_cannonball2",
+   "volume_parented:trigger_hurt#183 -> ship1_cannonball1",
+   "volume_parented:trigger_hurt#188 -> ship1_cannonball4",
+   "volume_parented:trigger_hurt#191 -> ship2_cannonball3",
+   "volume_parented:trigger_hurt#199 -> ship2_cannonball2",
+   "volume_parented:trigger_hurt#203 -> ship2_cannonball1",
+   "volume_parented:trigger_hurt#208 -> ship2_cannonball4",
+   "volume_unrecorded:func_regenerate#164 ",
+   "volume_unrecorded:func_regenerate#165 ",
+   "volume_unrecorded:func_regenerate#82 ",
+   "volume_unrecorded:func_regenerate#83 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 10,
+  "textures_flat": 1,
+  "models_unmapped": 2,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 1,
+  "keys_unmapped": 0,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 16
+ },
+ "prop_fit": {
+  "unmeasured": 151,
+  "fits": 99,
+  "rescaled": 109,
+  "boxed": 9
+ }
+}

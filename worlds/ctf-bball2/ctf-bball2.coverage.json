@@ -1,0 +1,121 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-bball2",
+ "sha256": "e62e9133489690977d88c99052397acbfbd701a43a3351553386eb922e50c0cd",
+ "textures": {
+  "looked_up": 7,
+  "drawn": 8,
+  "by_tier": {
+   "addon": 1,
+   "default": 6
+  },
+  "free_by_tier": {
+   "addon": 8
+  },
+  "nearest_photo": [
+   "concrete/concretefloor003",
+   "metal/chicken_wire001",
+   "metal/ibeam003b",
+   "nature/blendrockground004",
+   "wood/wall001",
+   "wood/wood_beam03"
+  ]
+ },
+ "models": {
+  "looked_up": 3,
+  "by_tier": {
+   "default": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 15,
+  "entities": 70,
+  "by_tier": {
+   "default": 11,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 20,
+  "unresolved": 3
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 4,
+   "class_unsupported": 2,
+   "input_unimplemented": 3,
+   "target_dangling": 6
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 8,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "game_end",
+   "game_forcerespawn",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->tf_gamerules",
+   "logic_auto.OnMultiNewMap->tf_gamerules",
+   "logic_auto.OnMultiNewRound->tf_gamerules"
+  ],
+  "inputs_unimplemented": [
+   "game_end.EndGame",
+   "game_forcerespawn.ForceRespawn",
+   "point_servercommand.Command"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_capturezone",
+   "class_unknown:game_end",
+   "class_unknown:game_forcerespawn",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:item_teamflag (approximated)",
+   "input_unimplemented:game_end.EndGame",
+   "input_unimplemented:game_forcerespawn.ForceRespawn",
+   "input_unimplemented:point_servercommand.Command"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 0,
+  "links_unresolved": 3,
+  "inputs_unimplemented": 3,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 9
+ },
+ "prop_fit": {
+  "unmeasured": 18
+ }
+}

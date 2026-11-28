@@ -1,0 +1,211 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf_magnetic",
+ "sha256": "b4a37dc3c804f3ddfd147dd6271aabb40824c8413ba4daf521d17f7eef7a533c",
+ "textures": {
+  "looked_up": 49,
+  "drawn": 49,
+  "by_tier": {
+   "addon": 8,
+   "default": 37,
+   "fallback": 4
+  },
+  "free_by_tier": {
+   "addon": 46,
+   "default": 3
+  },
+  "nearest_photo": [
+   "brick/wall028",
+   "concrete/computerwall003a",
+   "concrete/computerwall003c",
+   "concrete/computerwall003e",
+   "concrete/computerwall005",
+   "concrete/computerwall005a",
+   "concrete/computerwall005c",
+   "concrete/concretefloor004",
+   "concrete/concretefloor005",
+   "concrete/concretefloor007b",
+   "concrete/concretewall008",
+   "concrete/concretewall011a",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "lights/white001",
+   "lights/white007",
+   "metal/floorplate01",
+   "metal/ibeam001",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/imetal001",
+   "metal/imetal001b",
+   "metal/imetal002",
+   "metal/metalchrome001",
+   "metal/metaldoor001",
+   "metal/metalpanel01",
+   "metal/metaltrim01",
+   "models/props_farm/toolsblack",
+   "nature/blendgroundtoconcrete002_wvt_patch",
+   "props/metaldoor01_192",
+   "signs/hazard_blue001",
+   "signs/hazard_red001",
+   "signs/hazard_yellow001",
+   "tile/floor_tile_001a",
+   "tile/floor_tile_004b",
+   "tile/floor_tile_005b",
+   "tile/floor_tile_006a",
+   "tile/floor_tileblue01",
+   "tile/tile_ceiling_001a",
+   "wood/grain_elevator_facade_14a"
+  ]
+ },
+ "models": {
+  "looked_up": 29,
+  "by_tier": {
+   "category": 8,
+   "default": 19,
+   "fallback": 2
+  }
+ },
+ "sounds": {
+  "looked_up": 4,
+  "by_tier": {
+   "default": 2,
+   "fallback": 2
+  }
+ },
+ "classes": {
+  "distinct": 31,
+  "entities": 331,
+  "by_tier": {
+   "default": 25,
+   "fallback": 6
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ],
+   "game_text_tf": [
+    "background"
+   ]
+  }
+ },
+ "links": {
+  "total": 101,
+  "unresolved": 23
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 4,
+   "class_unsupported": 1,
+   "input_unimplemented": 5,
+   "target_dangling": 48,
+   "volume_parented": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 5,
+   "implemented": 19,
+   "unknown": 6
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "MODELS/PROPS_FARM/TOOLSBLACK",
+   "SIGNS/HAZARD_BLUE001",
+   "SIGNS/HAZARD_RED001",
+   "SIGNS/HAZARD_YELLOW001"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_spytech/fire_bell01.mdl",
+   "props_spytech/siren001.mdl"
+  ],
+  "sounds_unmapped": [
+   "building_dispenser.heal",
+   "building_dispenser.idle"
+  ],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_text_tf",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum",
+   "game_text_tf.background"
+  ],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->tf_gamerules",
+   "logic_auto.OnMultiNewMap->tf_gamerules",
+   "logic_auto.OnMultiNewRound->tf_gamerules",
+   "trigger_multiple.OnTrigger->tf_weapon_bat",
+   "trigger_multiple.OnTrigger->tf_weapon_flamethrower",
+   "trigger_multiple.OnTrigger->tf_weapon_grenadelauncher",
+   "trigger_multiple.OnTrigger->tf_weapon_medigun",
+   "trigger_multiple.OnTrigger->tf_weapon_minigun",
+   "trigger_multiple.OnTrigger->tf_weapon_pda_engineer_build",
+   "trigger_multiple.OnTrigger->tf_weapon_pda_engineer_destroy",
+   "trigger_multiple.OnTrigger->tf_weapon_pipebomblauncher",
+   "trigger_multiple.OnTrigger->tf_weapon_pistol",
+   "trigger_multiple.OnTrigger->tf_weapon_pistol_scout",
+   "trigger_multiple.OnTrigger->tf_weapon_revolver",
+   "trigger_multiple.OnTrigger->tf_weapon_rocketlauncher",
+   "trigger_multiple.OnTrigger->tf_weapon_scattergun",
+   "trigger_multiple.OnTrigger->tf_weapon_shotgun_hwg",
+   "trigger_multiple.OnTrigger->tf_weapon_shotgun_primary",
+   "trigger_multiple.OnTrigger->tf_weapon_shotgun_pyro",
+   "trigger_multiple.OnTrigger->tf_weapon_shotgun_soldier",
+   "trigger_multiple.OnTrigger->tf_weapon_smg",
+   "trigger_multiple.OnTrigger->tf_weapon_sniperrifle",
+   "trigger_multiple.OnTrigger->tf_weapon_syringegun_medic"
+  ],
+  "inputs_unimplemented": [
+   "game_text_tf.Display",
+   "point_servercommand.Command",
+   "point_spotlight.LightOff",
+   "point_spotlight.LightOn",
+   "team_round_timer.SetTime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_text_tf",
+   "class_unknown:team_round_timer",
+   "class_unsupported:item_teamflag (approximated)",
+   "input_unimplemented:game_text_tf.Display",
+   "input_unimplemented:point_servercommand.Command",
+   "input_unimplemented:point_spotlight.LightOff",
+   "input_unimplemented:point_spotlight.LightOn",
+   "input_unimplemented:team_round_timer.SetTime",
+   "volume_parented:trigger_hurt#189 -> blu_train",
+   "volume_parented:trigger_hurt#192 -> red_train"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 4,
+  "textures_flat": 0,
+  "models_unmapped": 2,
+  "sounds_unmapped": 2,
+  "classes_unmapped": 6,
+  "keys_unmapped": 2,
+  "links_unresolved": 23,
+  "inputs_unimplemented": 5,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 12
+ },
+ "prop_fit": {
+  "unmeasured": 83
+ }
+}

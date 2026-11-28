@@ -1,0 +1,166 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf_cruise_b1",
+ "sha256": "16268fbc56b1e96446a4082384c27b58548de5fe1e1b5839e64984bbf480a9e9",
+ "textures": {
+  "looked_up": 54,
+  "drawn": 55,
+  "by_tier": {
+   "addon": 7,
+   "default": 46,
+   "fallback": 1
+  },
+  "free_by_tier": {
+   "addon": 50,
+   "default": 5
+  },
+  "nearest_photo": [
+   "brick/wall029",
+   "concrete/computerwall003a",
+   "concrete/computerwall003b",
+   "concrete/computerwall005b",
+   "concrete/computerwall011",
+   "concrete/concretewall004",
+   "concrete/concretewall015",
+   "ctf_cruise/metal_hull_01",
+   "ctf_cruise/metal_hull_02",
+   "ctf_cruise/metal_hull_03",
+   "ctf_cruise/metal_hull_04",
+   "halflife/black",
+   "metal/ibeam001",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/imetal001",
+   "metal/imetal001b",
+   "metal/imetal002",
+   "metal/imetal003",
+   "metal/imetal004",
+   "metal/metalchrome002",
+   "metal/metalwall001",
+   "models/ctf_cruise/vfig-lifebuoy",
+   "nature/blendgroundtogravel001_wvt_patch",
+   "nature/grass_03",
+   "props/metaldoor01_96_noentry",
+   "signs/hazard_yellow001",
+   "skybox/card002",
+   "tile/floor_tile_001a",
+   "tile/floor_tile_002a",
+   "tile/floor_tile_006a",
+   "tile/floor_tile_007a",
+   "tile/tile_ceiling_001a",
+   "water/water_caribbean01_beneath",
+   "water/water_caribbean01_scrolling_beneath",
+   "wood/grain_elevator_facade_07",
+   "wood/grain_elevator_facade_14a",
+   "wood/grain_elevator_facade_14b",
+   "wood/grain_elevator_silo_09",
+   "wood/grain_elevator_silo_10d",
+   "wood/wall019",
+   "wood/wood_beam03",
+   "wood/wood_floor001",
+   "wood/wood_wall002b",
+   "wood/wood_wall004"
+  ]
+ },
+ "models": {
+  "looked_up": 29,
+  "by_tier": {
+   "category": 4,
+   "default": 25
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 30,
+  "entities": 562,
+  "by_tier": {
+   "default": 26,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ]
+  }
+ },
+ "links": {
+  "total": 23,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 3,
+   "filter_class_unsupported": 1,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 4,
+   "ignored": 1,
+   "implemented": 20,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "SIGNS/HAZARD_YELLOW001"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:path_track (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "volume_unrecorded:func_regenerate#133 ",
+   "volume_unrecorded:func_regenerate#134 ",
+   "volume_unrecorded:func_regenerate#140 ",
+   "volume_unrecorded:func_regenerate#48 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 10
+ },
+ "prop_fit": {
+  "unmeasured": 141,
+  "rescaled": 98,
+  "fits": 54
+ }
+}

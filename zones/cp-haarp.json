@@ -1,0 +1,32 @@
+{
+ "id": "cp-haarp",
+ "author": "Dr. Spud",
+ "attribution": {
+  "author": "Dr. Spud",
+  "source": "https://gamebanana.com/mods/70766",
+  "archive": "ctf_haarp.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team fortress community map for game-fatal-contact: team spawns become red/blue spawns, flags and capture zones become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "kind_why": "A team map played as deathmatch, team deathmatch and capture the flag: built to fight on rather than to time.",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "gungame",
+  "snipers",
+  "tdm",
+  "cp"
+ ],
+ "flag_spawns": [
+  {
+   "team": "blue",
+   "origin_src": [
+    -5981.0,
+    -5696.0,
+    -344.0
+   ],
+   "yaw_src": 0.0
+  }
+ ]
+}
