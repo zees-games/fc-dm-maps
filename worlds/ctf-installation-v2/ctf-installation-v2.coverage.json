@@ -1,0 +1,192 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-installation-v2",
+ "sha256": "947cde19fa7d300879969bbcf770816394453a1dfa2824e61dbeb50fa8329f99",
+ "textures": {
+  "looked_up": 68,
+  "drawn": 69,
+  "by_tier": {
+   "addon": 11,
+   "default": 55,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 66,
+   "default": 3
+  },
+  "nearest_photo": [
+   "brick/brickwall001",
+   "brick/brickwall002",
+   "brick/brickwall003",
+   "cable/cable_back",
+   "concrete/computerwall002",
+   "concrete/computerwall003a",
+   "concrete/computerwall005a",
+   "concrete/computerwall009",
+   "concrete/computerwall010",
+   "concrete/concretewall002",
+   "concrete/concretewall002e",
+   "concrete/wall011b",
+   "metal/floorplate01",
+   "metal/ibeam001",
+   "metal/ibeam001b",
+   "metal/ibeam002",
+   "metal/ibeam003",
+   "metal/ibeam003b",
+   "metal/imetal001b",
+   "metal/imetal002",
+   "metal/imetal005",
+   "metal/metalchrome001",
+   "metal/metalchrome002",
+   "metal/officedoor001",
+   "metal/officedoor002",
+   "metal/standin_fence",
+   "metal/steeldoor001",
+   "metal/vent001",
+   "metal/wall012",
+   "metal/wall016d",
+   "metal/wall017",
+   "metal/wall026",
+   "models/props_2fort/building_farm01_roof",
+   "nature/blendrockground001_wvt_patch",
+   "nature/blendrockgroundwall002",
+   "nature/blendrockgroundwall004_wvt_patch",
+   "nature/rockwall004",
+   "props/metaldoor01_192",
+   "props/metaldoor01_192_noentry",
+   "props/plasticwall001a",
+   "signs/hazard_yellow001",
+   "tile/floor_tile_004a",
+   "tile/floor_tile_004b",
+   "tile/floor_tile_005a",
+   "tile/floor_tile_005b",
+   "tile/floor_tile_007a",
+   "wood/grain_elevator_facade_09",
+   "wood/grain_elevator_facade_12",
+   "wood/grain_elevator_silo_08",
+   "wood/grain_elevator_silo_09",
+   "wood/wall007",
+   "wood/wood_beam02",
+   "wood/wood_wall002",
+   "wood/wood_wall002b"
+  ]
+ },
+ "models": {
+  "looked_up": 92,
+  "by_tier": {
+   "category": 23,
+   "default": 54,
+   "fallback": 7,
+   "skybox": 8
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 29,
+  "entities": 1238,
+  "by_tier": {
+   "default": 24,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "func_nobuild": [
+    "TeamNum"
+   ]
+  }
+ },
+ "links": {
+  "total": 15,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 2,
+   "filter_class_unsupported": 1,
+   "volume_unrecorded": 10
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 1,
+   "implemented": 20,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "PROPS/PLASTICWALL001A",
+   "SIGNS/HAZARD_YELLOW001"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_hydro/construction_light.mdl",
+   "props_hydro/wall_map.mdl",
+   "props_spytech/fire_bell02.mdl",
+   "props_spytech/siren001.mdl",
+   "props_spytech/time_card_machine.mdl",
+   "props_spytech/watercooler.mdl",
+   "props_well/overhead_crane.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_nobuild",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "func_nobuild.TeamNum"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "volume_unrecorded:func_regenerate#113 ",
+   "volume_unrecorded:func_regenerate#182 ",
+   "volume_unrecorded:func_regenerate#183 ",
+   "volume_unrecorded:func_regenerate#312 ",
+   "volume_unrecorded:func_regenerate#313 ",
+   "volume_unrecorded:func_regenerate#316 ",
+   "volume_unrecorded:func_regenerate#336 ",
+   "volume_unrecorded:func_regenerate#337 ",
+   "volume_unrecorded:func_regenerate#52 ",
+   "volume_unrecorded:func_regenerate#53 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 7,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 5,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 15
+ },
+ "prop_fit": {
+  "unmeasured": 592,
+  "boxed": 6,
+  "fits": 14
+ }
+}

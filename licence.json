@@ -243,17 +243,6 @@
   },
   {
     "paths": [
-      "maps/ctf-canyon-a1"
-    ],
-    "licence": "CC-BY-NC-ND-4.0",
-    "exception": "credited-community-map",
-    "title": "Ctf Canyon A1",
-    "author": "The Gabage Min",
-    "source_url": "https://gamebanana.com/mods/70592",
-    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
-  },
-  {
-    "paths": [
       "maps/ctf-aerospace-b4"
     ],
     "licence": "CC-BY-NC-ND-4.0",
@@ -261,17 +250,6 @@
     "title": "Ctf Aerospace B4",
     "author": "arhurt",
     "source_url": "https://gamebanana.com/mods/70511",
-    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
-  },
-  {
-    "paths": [
-      "maps/ctf-cruise-b1"
-    ],
-    "licence": "CC-BY-NC-ND-4.0",
-    "exception": "credited-community-map",
-    "title": "Ctf Cruise B1",
-    "author": "Narkissus",
-    "source_url": "https://gamebanana.com/mods/70648",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   },
   {
@@ -624,6 +602,149 @@
     "title": "cp_orange_horizon",
     "author": "Ztride",
     "source_url": "https://gamebanana.com/mods/69843",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-hall-of-death"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_hallofdeath",
+    "author": "Cc_NIPPER",
+    "source_url": "https://gamebanana.com/mods/70768",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-royal-b3"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_royal_b3",
+    "author": "Redfox431",
+    "source_url": "https://gamebanana.com/mods/70961",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-bank-job"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_bankjob",
+    "author": "DWILL",
+    "source_url": "https://gamebanana.com/mods/70536",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-dark-tower"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "CTF - DarkTower",
+    "author": "Z00L",
+    "source_url": "https://gamebanana.com/mods/70396",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-skating-rink"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_theskatingrink",
+    "author": "Beetle",
+    "source_url": "https://gamebanana.com/mods/71051",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-barn"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_barn",
+    "author": "Yotho",
+    "source_url": "https://gamebanana.com/mods/70539",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-operative"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_operative",
+    "author": "Emeriastone",
+    "source_url": "https://gamebanana.com/mods/70871",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-atrophy"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "CTF Atrophy",
+    "author": "MangyCarface",
+    "source_url": "https://gamebanana.com/mods/70400",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-100-yards"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_100yards_final",
+    "author": "Chiuey",
+    "source_url": "https://gamebanana.com/mods/70448",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-freezers-v2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_freezers_v2",
+    "author": "woodbulb",
+    "source_url": "https://gamebanana.com/mods/70737",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-installation-v2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_installation_v2",
+    "author": "cybris",
+    "source_url": "https://gamebanana.com/mods/70794",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-canyon-final"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_canyon_final",
+    "author": "Darkea",
+    "source_url": "https://gamebanana.com/mods/70596",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-cruise-b3a"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_cruise_b3a",
+    "author": "Narkissus",
+    "source_url": "https://gamebanana.com/mods/70649",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]

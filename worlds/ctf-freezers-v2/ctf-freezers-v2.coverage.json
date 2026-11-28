@@ -1,0 +1,219 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-freezers-v2",
+ "sha256": "65695f7b207bd23a74e16bb90490ac68c50e19e8b5117012155d07d5b4bc123b",
+ "textures": {
+  "looked_up": 87,
+  "drawn": 90,
+  "by_tier": {
+   "addon": 11,
+   "default": 76
+  },
+  "free_by_tier": {
+   "addon": 87,
+   "default": 3
+  },
+  "nearest_photo": [
+   "brick/brickwall002",
+   "brick/brickwall002c",
+   "brick/wall029",
+   "concrete/computerwall002",
+   "concrete/concretefloor003",
+   "concrete/concretefloor007b",
+   "concrete/concretewall001b",
+   "concrete/concretewall001d",
+   "concrete/concretewall002d",
+   "concrete/concretewall002e",
+   "concrete/concretewall003c",
+   "concrete/concretewall005",
+   "concrete/concretewall011",
+   "concrete/concretewall011a",
+   "concrete/concretewall013",
+   "concrete/concretewall013b",
+   "concrete/concretewall014",
+   "concrete/concretewall014a",
+   "concrete/concretewall014c",
+   "concrete/wall010",
+   "concrete/wall011",
+   "concrete/wall024",
+   "concrete/wall025",
+   "metal/chicken_wire001",
+   "metal/ibeam003b",
+   "metal/metalgrate011b",
+   "metal/metaltrim01",
+   "metal/wall013",
+   "metal/wall014b",
+   "metal/wall014d",
+   "metal/wall015g",
+   "metal/wall016",
+   "metal/wall016a",
+   "metal/wall016d",
+   "metal/wall017",
+   "metal/wall025",
+   "metal/wall026",
+   "metal/wall027",
+   "metal/wall028",
+   "models/props_skybox/concretefloor007",
+   "models/props_skybox/concretewall003",
+   "models/props_skybox/concretewall007",
+   "nature/blendgrassground001",
+   "nature/blendgroundtograss001_wvt_patch",
+   "nature/blendgroundtograss001b",
+   "nature/blendrockgroundwall003",
+   "nature/blendrockgroundwall003_wvt_patch",
+   "props/metaldoor01_192",
+   "tile/floor_tile_001a",
+   "tile/floor_tile_002a",
+   "tile/floor_tile_006a",
+   "tile/floor_tile_007a",
+   "tile/floor_tileblue01",
+   "tile/tile_ceiling_001a",
+   "water/water_2fort_beneath.vmt",
+   "wood/grain_elevator_facade_09",
+   "wood/grain_elevator_facade_14a",
+   "wood/grain_elevator_facade_14b",
+   "wood/grain_elevator_facade_14c",
+   "wood/grain_elevator_silo_10a",
+   "wood/grain_elevator_silo_10b",
+   "wood/wall015a",
+   "wood/wall020",
+   "wood/wood_bridge001",
+   "wood/wood_bridge002",
+   "wood/wood_floor001",
+   "wood/wood_wall002",
+   "wood/wood_wall002b",
+   "wood/wood_wall003",
+   "wood/wood_wall005a",
+   "wood/wood_wall005b",
+   "wood/wood_wall005d",
+   "wood/wood_wall006"
+  ]
+ },
+ "models": {
+  "looked_up": 118,
+  "by_tier": {
+   "category": 31,
+   "default": 69,
+   "fallback": 18
+  }
+ },
+ "sounds": {
+  "looked_up": 1,
+  "by_tier": {
+   "default": 1
+  }
+ },
+ "classes": {
+  "distinct": 30,
+  "entities": 724,
+  "by_tier": {
+   "default": 26,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "game_intro_viewpoint": [
+    "event_delay",
+    "step_number",
+    "time_delay"
+   ]
+  }
+ },
+ "links": {
+  "total": 24,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 3,
+   "class_unsupported": 1,
+   "target_dangling": 1,
+   "volume_unrecorded": 6
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 1,
+   "implemented": 22,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_2fort/chimney001.mdl",
+   "props_2fort/chimney003.mdl",
+   "props_2fort/chimney005.mdl",
+   "props_2fort/chimney006.mdl",
+   "props_2fort/chimney007.mdl",
+   "props_2fort/cow001_reference.mdl",
+   "props_2fort/grainconveyor001.mdl",
+   "props_2fort/hose001.mdl",
+   "props_farm/building001.mdl",
+   "props_farm/silo001.mdl",
+   "props_farm/welding_machine01.mdl",
+   "props_hydro/metal_barrier01.mdl",
+   "props_hydro/metal_barrier02.mdl",
+   "props_spytech/fire_bell02.mdl",
+   "props_spytech/siren.mdl",
+   "props_spytech/siren001.mdl",
+   "props_spytech/time_card_machine.mdl",
+   "props_well/brewing_vat.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_intro_viewpoint"
+  ],
+  "keys_unmapped": [
+   "game_intro_viewpoint.event_delay",
+   "game_intro_viewpoint.step_number",
+   "game_intro_viewpoint.time_delay"
+  ],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->tf_gamerules"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_intro_viewpoint",
+   "class_unsupported:func_regenerate (approximated)",
+   "volume_unrecorded:func_regenerate#208 ",
+   "volume_unrecorded:func_regenerate#209 ",
+   "volume_unrecorded:func_regenerate#36 ",
+   "volume_unrecorded:func_regenerate#37 ",
+   "volume_unrecorded:func_regenerate#86 ",
+   "volume_unrecorded:func_regenerate#87 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 18,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 3,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 10
+ },
+ "prop_fit": {
+  "unmeasured": 297,
+  "rescaled": 10,
+  "fits": 11
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-atrophy",
+ "sha256": "71f94d3131eec9b257b6c71a354884beaa327763ce8976a6dbcd19038c2abf51",
+ "textures": {
+  "looked_up": 70,
+  "drawn": 80,
+  "by_tier": {
+   "addon": 6,
+   "default": 57,
+   "fallback": 7
+  },
+  "free_by_tier": {
+   "addon": 77,
+   "default": 3
+  },
+  "nearest_photo": [
+   "brick/wall028",
+   "concrete/computerwall004",
+   "concrete/computerwall004trim",
+   "concrete/computerwall007trim",
+   "concrete/computerwall_blue_stained",
+   "concrete/computerwall_red_stained",
+   "concrete/concretefloor007",
+   "concrete/concretewall012",
+   "concrete/concretewall012c",
+   "concrete/concretewall012d",
+   "cp_atrophy/stonewall01",
+   "egypt/bumpy_wall_01",
+   "egypt/flat_wall_02",
+   "egypt/flat_wall_03",
+   "egypt/flat_wall_skinny_01",
+   "egypt/ground_brick_01",
+   "egypt/hyro_03",
+   "egypt/hyro_border_bump_new",
+   "egypt/smaller_flat_edge_border_01",
+   "egypt/stone_floor_01",
+   "metal/floorplate01",
+   "metal/ibeam001b",
+   "metal/metalchrome002",
+   "metal/metaltrim01",
+   "metal/officedoor002",
+   "metal/steeldoor001",
+   "metal/wall019b",
+   "nature/blendgroundtomud001",
+   "nature/rockwall014",
+   "props/hazardstrip001a",
+   "props/metaldoor01_96",
+   "props/metaldoor01_96_noentry",
+   "stone/bumpy_wall_grey_01",
+   "stone/flat_wall_skinny_grey_01",
+   "stone/ground_brick_grey_01",
+   "stone/hyro_03_grey",
+   "stone/hyro_border_bump_new_grey",
+   "stone/pillar/pillar_skin",
+   "stone/smaller_flat_edge_border_grey_01",
+   "stone/stonewall02",
+   "stone/stonewall02_stained",
+   "swamp/concrete/swampcrete001",
+   "swamp/nature/blenddirtswampgrass001",
+   "swamp/nature/blenddirtswampgrass001_nodetail",
+   "swamp/nature/blenddirtswampgrass001_nodetail_wvt_patch",
+   "swamp/nature/blendswampmudtodirt001",
+   "swamp/nature/blendswampmudtomud001",
+   "swamp/nature/rockwall006",
+   "tile/floor_tile_001a",
+   "tile/floor_tile_002a",
+   "tile/floor_tile_006a",
+   "tile/floor_tile_006b",
+   "tile/floor_tile_worn",
+   "tile/tile_ceiling_worn",
+   "winter/blendrocktorock001",
+   "wood/wood_beam03",
+   "wood/wood_bridge001",
+   "wood/wood_wall002"
+  ]
+ },
+ "models": {
+  "looked_up": 117,
+  "by_tier": {
+   "category": 39,
+   "default": 75,
+   "fallback": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 2,
+  "by_tier": {
+   "default": 2
+  }
+ },
+ "classes": {
+  "distinct": 44,
+  "entities": 1166,
+  "by_tier": {
+   "default": 39,
+   "fallback": 5
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 55,
+  "unresolved": 4
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 4,
+   "class_unsupported": 4,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 8,
+   "parent_dangling": 4,
+   "target_dangling": 4,
+   "volume_follows": 2,
+   "volume_unrecorded": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "parent_dangling": "source",
+   "target_dangling": "source",
+   "volume_follows": "handled",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 1,
+   "implemented": 32,
+   "unknown": 5
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "EGYPT/FLAT_WALL_02",
+   "EGYPT/FLAT_WALL_03",
+   "EGYPT/FLAT_WALL_SKINNY_01",
+   "EGYPT/HYRO_03",
+   "EGYPT/HYRO_BORDER_BUMP_NEW",
+   "EGYPT/SMALLER_FLAT_EDGE_BORDER_01",
+   "SWAMP/NATURE/VINE002"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_farm/sewer_cap001a.mdl",
+   "props_farm/welding_machine01.mdl",
+   "props_spytech/fire_bell01.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "team_train_watcher",
+   "tf_gamerules"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [
+   "func_capturezone.OnCapture->blu_cart_hurt",
+   "func_capturezone.OnCapture->red_cart_hurt",
+   "path_track.OnPass->blu_cart_hurt",
+   "path_track.OnPass->red_cart_hurt"
+  ],
+  "inputs_unimplemented": [
+   "func_tracktrain.SetSpeedDir",
+   "func_tracktrain.SetSpeedDirAccel",
+   "point_servercommand.Command",
+   "tf_gamerules.SetBlueTeamGoalString",
+   "tf_gamerules.SetBlueTeamRespawnWaveTime",
+   "tf_gamerules.SetRedTeamGoalString",
+   "tf_gamerules.SetRedTeamRespawnWaveTime",
+   "tf_gamerules.SetStalemateOnTimelimit"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_capturezone",
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:tf_gamerules",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:item_teamflag (approximated)",
+   "class_unsupported:path_track (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:func_tracktrain.SetSpeedDir",
+   "input_unimplemented:func_tracktrain.SetSpeedDirAccel",
+   "input_unimplemented:point_servercommand.Command",
+   "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
+   "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
+   "input_unimplemented:tf_gamerules.SetRedTeamRespawnWaveTime",
+   "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
+   "volume_unrecorded:func_regenerate#181 ",
+   "volume_unrecorded:func_regenerate#377 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 7,
+  "textures_flat": 0,
+  "models_unmapped": 3,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 5,
+  "keys_unmapped": 0,
+  "links_unresolved": 4,
+  "inputs_unimplemented": 8,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 19
+ },
+ "prop_fit": {
+  "unmeasured": 400,
+  "fits": 52,
+  "rescaled": 15,
+  "fitted_in": 2
+ }
+}

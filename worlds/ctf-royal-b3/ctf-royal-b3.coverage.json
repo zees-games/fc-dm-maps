@@ -1,0 +1,205 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-royal-b3",
+ "sha256": "46385f3a595bd91f53b9b3f577730b4ae75ed46ed8ddbae2268de7d7c8e84738",
+ "textures": {
+  "looked_up": 78,
+  "drawn": 78,
+  "by_tier": {
+   "addon": 2,
+   "default": 76
+  },
+  "free_by_tier": {
+   "addon": 77,
+   "default": 1
+  },
+  "nearest_photo": [
+   "concrete/computerwall002",
+   "concrete/computerwall003a",
+   "concrete/computerwall003e",
+   "concrete/computerwall005",
+   "concrete/concretewall001b",
+   "concrete/concretewall001e",
+   "metal/ibeam001b",
+   "metal/officedoor001b",
+   "mytextures/back_blu_01",
+   "mytextures/back_red_01",
+   "mytextures/back_tf2_01",
+   "mytextures/c#10_01",
+   "mytextures/c#2_01",
+   "mytextures/c#3_01",
+   "mytextures/c#4_01",
+   "mytextures/c#5_01",
+   "mytextures/c#6_01",
+   "mytextures/c#7_01",
+   "mytextures/c#8_01",
+   "mytextures/c#9_01",
+   "mytextures/c#a_01",
+   "mytextures/chip_side_01",
+   "mytextures/cig_filter_01",
+   "mytextures/cigbox_face_01",
+   "mytextures/cigbox_sides_01",
+   "mytextures/d#10_01",
+   "mytextures/d#2_01",
+   "mytextures/d#3_01",
+   "mytextures/d#4_01",
+   "mytextures/d#5_01",
+   "mytextures/d#6_01",
+   "mytextures/d#7_01",
+   "mytextures/d#8_01",
+   "mytextures/d#9_01",
+   "mytextures/d#a_01",
+   "mytextures/demo_kd_01",
+   "mytextures/dice_s1_01",
+   "mytextures/dice_s2_01",
+   "mytextures/dice_s3_01",
+   "mytextures/dice_s4_01",
+   "mytextures/dice_s5_01",
+   "mytextures/dice_s6_01",
+   "mytextures/en_kc_01",
+   "mytextures/h#10_01",
+   "mytextures/h#2_01",
+   "mytextures/h#3_01",
+   "mytextures/h#4_01",
+   "mytextures/h#5_01",
+   "mytextures/h#6_01",
+   "mytextures/h#7_01",
+   "mytextures/h#8_01",
+   "mytextures/h#9_01",
+   "mytextures/h#a_01",
+   "mytextures/hwg_ks_01",
+   "mytextures/med_js_01",
+   "mytextures/poker_chip_tf2_02",
+   "mytextures/pyro_jh_01",
+   "mytextures/s#10_01",
+   "mytextures/s#2_01",
+   "mytextures/s#3_01",
+   "mytextures/s#4_01",
+   "mytextures/s#5_01",
+   "mytextures/s#6_01",
+   "mytextures/s#7_01",
+   "mytextures/s#8_01",
+   "mytextures/s#9_01",
+   "mytextures/s#a_01",
+   "mytextures/snip_jc_01",
+   "mytextures/sol_kh_01",
+   "mytextures/spy_jd_01",
+   "nature/blendgroundtograss003_nodetail_wvt_patch",
+   "wood/grain_elevator_silo_09",
+   "wood/wood_beam02",
+   "wood/wood_bridge001",
+   "wood/wood_wall006"
+  ]
+ },
+ "models": {
+  "looked_up": 28,
+  "by_tier": {
+   "category": 12,
+   "default": 13,
+   "skybox": 3
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 29,
+  "entities": 173,
+  "by_tier": {
+   "default": 23,
+   "fallback": 6
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "game_round_win": [
+    "force_map_reset"
+   ]
+  }
+ },
+ "links": {
+  "total": 10,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 5,
+   "class_unsupported": 3,
+   "filter_class_unsupported": 1,
+   "input_unimplemented": 2,
+   "volume_unrecorded": 4
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 1,
+   "implemented": 18,
+   "unknown": 6
+  }
+ },
+ "lists": {
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_respawnroom",
+   "func_respawnroomvisualizer",
+   "game_end",
+   "game_round_win",
+   "team_round_timer"
+  ],
+  "keys_unmapped": [
+   "game_round_win.force_map_reset"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "game_round_win.RoundWin",
+   "team_round_timer.AddTime"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unknown:game_end",
+   "class_unknown:game_round_win",
+   "class_unknown:team_round_timer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "class_unsupported:item_teamflag (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "input_unimplemented:game_round_win.RoundWin",
+   "input_unimplemented:team_round_timer.AddTime",
+   "volume_unrecorded:func_regenerate#34 ReSupplyZone_04",
+   "volume_unrecorded:func_regenerate#35 ReSupplyZone_03",
+   "volume_unrecorded:func_regenerate#49 ReSupplyZone_01",
+   "volume_unrecorded:func_regenerate#50 ReSupplyZone_02"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 6,
+  "keys_unmapped": 1,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 15
+ },
+ "prop_fit": {
+  "unmeasured": 23,
+  "fits": 2
+ }
+}

@@ -180,21 +180,6 @@
       "bytes": 3437115
     },
     {
-      "id": "ctf-canyon-a1",
-      "author": "The Gabage Min",
-      "source": "https://gamebanana.com/mods/70592",
-      "licence": "credited-community-map exception, textures and models replaced with free ones",
-      "published": false,
-      "modes": [
-        "ffa",
-        "gungame",
-        "snipers",
-        "tdm",
-        "ctf"
-      ],
-      "bytes": 877725
-    },
-    {
       "id": "ctf-aerospace-b4",
       "author": "arhurt",
       "source": "https://gamebanana.com/mods/70511",
@@ -208,21 +193,6 @@
         "ctf"
       ],
       "bytes": 20044443
-    },
-    {
-      "id": "ctf-cruise-b1",
-      "author": "Narkissus",
-      "source": "https://gamebanana.com/mods/70648",
-      "licence": "credited-community-map exception, textures and models replaced with free ones",
-      "published": false,
-      "modes": [
-        "ffa",
-        "gungame",
-        "snipers",
-        "tdm",
-        "ctf"
-      ],
-      "bytes": 8958949
     },
     {
       "id": "cp-haarp",
@@ -661,6 +631,175 @@
         "tdm",
         "gungame",
         "cp"
+      ]
+    },
+    {
+      "id": "ctf-hall-of-death",
+      "author": "Cc_NIPPER (GameBanana 70768)",
+      "source": "https://gamebanana.com/mods/70768",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-royal-b3",
+      "author": "Redfox431 (GameBanana 70961)",
+      "source": "https://gamebanana.com/mods/70961",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-bank-job",
+      "author": "DWILL (GameBanana 70536)",
+      "source": "https://gamebanana.com/mods/70536",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-dark-tower",
+      "author": "Z00L (GameBanana 70396)",
+      "source": "https://gamebanana.com/mods/70396",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-skating-rink",
+      "author": "Beetle (GameBanana 71051)",
+      "source": "https://gamebanana.com/mods/71051",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-barn",
+      "author": "Yotho (GameBanana 70539)",
+      "source": "https://gamebanana.com/mods/70539",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-operative",
+      "author": "Emeriastone (GameBanana 70871)",
+      "source": "https://gamebanana.com/mods/70871",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-atrophy",
+      "author": "MangyCarface (GameBanana 70400)",
+      "source": "https://gamebanana.com/mods/70400",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-100-yards",
+      "author": "Chiuey (GameBanana 70448)",
+      "source": "https://gamebanana.com/mods/70448",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-freezers-v2",
+      "author": "woodbulb (GameBanana 70737)",
+      "source": "https://gamebanana.com/mods/70737",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-installation-v2",
+      "author": "cybris (GameBanana 70794)",
+      "source": "https://gamebanana.com/mods/70794",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-canyon-final",
+      "author": "Darkea (GameBanana 70596)",
+      "source": "https://gamebanana.com/mods/70596",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-cruise-b3a",
+      "author": "Narkissus (GameBanana 70649)",
+      "source": "https://gamebanana.com/mods/70649",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
       ]
     }
   ]

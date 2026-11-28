@@ -44,9 +44,20 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `ctf-magnetic` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `ctf-pirate-ship` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-canyon-a1` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
+| `ctf-hall-of-death` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-royal-b3` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-bank-job` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-dark-tower` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-skating-rink` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-barn` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-operative` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-atrophy` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-100-yards` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-freezers-v2` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-installation-v2` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-canyon-final` | free-for-all, gun game, team deathmatch, capture the flag |
+| `ctf-cruise-b3a` | free-for-all, gun game, team deathmatch, capture the flag |
 | `ctf-aerospace-b4` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
-| `ctf-cruise-b1` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `cp-haarp` | free-for-all, gun game, snipers, team deathmatch, control points |
 | `ctf-powerhouse-final` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
 | `cp-orange-z7` | free-for-all, gun game, team deathmatch, control points, capture the flag |
@@ -116,9 +127,7 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `ctf-magnetic` | Acegikmo | https://gamebanana.com/mods/70829 | CC BY-NC-ND 4.0 |
 | `ctf-well2` | Ghost136115 | https://gamebanana.com/mods/71135 | CC BY-NC-ND 4.0 |
 | `ctf-pirate-ship` | Snuffles10155 | https://gamebanana.com/mods/70899 | CC BY-NC-ND 4.0 |
-| `ctf-canyon-a1` | The Gabage Min | https://gamebanana.com/mods/70592 | CC BY-NC-ND 4.0 |
 | `ctf-aerospace-b4` | arhurt | https://gamebanana.com/mods/70511 | CC BY-NC-ND 4.0 |
-| `ctf-cruise-b1` | Narkissus | https://gamebanana.com/mods/70648 | CC BY-NC-ND 4.0 |
 | `cp-haarp` | Dr. Spud | https://gamebanana.com/mods/70766 | CC BY-NC-ND 4.0 |
 | `ctf-powerhouse-final` | Noggin | https://gamebanana.com/mods/70907 | CC BY-NC-ND 4.0 |
 | `cp-orange-z7` | xDarkBirdx | https://gamebanana.com/mods/69907 | CC BY-NC-ND 4.0 |
@@ -151,5 +160,18 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `cp-orange-superfort-tbr` | OranjeHazelnoot | https://gamebanana.com/mods/69864 | CC BY-NC-ND 4.0 |
 | `cp-frantic-factory` | DevBat | https://gamebanana.com/mods/69556 | CC BY-NC-ND 4.0 |
 | `cp-orange-horizon` | Ztride | https://gamebanana.com/mods/69843 | CC BY-NC-ND 4.0 |
+| `ctf-hall-of-death` | Cc_NIPPER | https://gamebanana.com/mods/70768 | CC BY-NC-ND 4.0 |
+| `ctf-royal-b3` | Redfox431 | https://gamebanana.com/mods/70961 | CC BY-NC-ND 4.0 |
+| `ctf-bank-job` | DWILL | https://gamebanana.com/mods/70536 | CC BY-NC-ND 4.0 |
+| `ctf-dark-tower` | Z00L | https://gamebanana.com/mods/70396 | CC BY-NC-ND 4.0 |
+| `ctf-skating-rink` | Beetle | https://gamebanana.com/mods/71051 | CC BY-NC-ND 4.0 |
+| `ctf-barn` | Yotho | https://gamebanana.com/mods/70539 | CC BY-NC-ND 4.0 |
+| `ctf-operative` | Emeriastone | https://gamebanana.com/mods/70871 | CC BY-NC-ND 4.0 |
+| `ctf-atrophy` | MangyCarface | https://gamebanana.com/mods/70400 | CC BY-NC-ND 4.0 |
+| `ctf-100-yards` | Chiuey | https://gamebanana.com/mods/70448 | CC BY-NC-ND 4.0 |
+| `ctf-freezers-v2` | woodbulb | https://gamebanana.com/mods/70737 | CC BY-NC-ND 4.0 |
+| `ctf-installation-v2` | cybris | https://gamebanana.com/mods/70794 | CC BY-NC-ND 4.0 |
+| `ctf-canyon-final` | Darkea | https://gamebanana.com/mods/70596 | CC BY-NC-ND 4.0 |
+| `ctf-cruise-b3a` | Narkissus | https://gamebanana.com/mods/70649 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

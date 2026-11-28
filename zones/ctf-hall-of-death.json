@@ -1,0 +1,39 @@
+{
+ "id": "ctf-hall-of-death",
+ "author": "Cc_NIPPER (GameBanana 70768)",
+ "attribution": {
+  "author": "Cc_NIPPER",
+  "source": "https://gamebanana.com/mods/70768",
+  "archive": "ctf_hallofdeath.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    -1192.0,
+    320.0,
+    80.0
+   ],
+   "yaw_src": 0.0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    1192.0,
+    320.0,
+    80.0
+   ],
+   "yaw_src": 0.0
+  }
+ ]
+}

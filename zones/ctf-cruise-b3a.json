@@ -1,0 +1,39 @@
+{
+ "id": "ctf-cruise-b3a",
+ "author": "Narkissus (GameBanana 70649)",
+ "attribution": {
+  "author": "Narkissus",
+  "source": "https://gamebanana.com/mods/70649",
+  "archive": "ctf_cruise_b3a.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    -7.2282e-06,
+    334.82,
+    -1510.0
+   ],
+   "yaw_src": 66.5
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    3.07663e-05,
+    -2785.33,
+    -1510.0
+   ],
+   "yaw_src": 245.5
+  }
+ ]
+}
