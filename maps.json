@@ -1591,6 +1591,45 @@
         "cp",
         "ctf"
       ]
+    },
+    {
+      "id": "ctf-convoy-v2",
+      "author": "jahrain (GameBanana 70635)",
+      "source": "https://gamebanana.com/mods/70635",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-outset",
+      "author": "doodle550 (GameBanana 70883)",
+      "source": "https://gamebanana.com/mods/70883",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
+    },
+    {
+      "id": "ctf-convoy",
+      "author": "jahrain (GameBanana 70634)",
+      "source": "https://gamebanana.com/mods/70634",
+      "licence": "credited-community-map exception, textures and models replaced with free ones",
+      "published": true,
+      "modes": [
+        "ffa",
+        "tdm",
+        "gungame",
+        "ctf"
+      ]
     }
   ]
 }

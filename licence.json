@@ -1428,5 +1428,38 @@
     "author": "the_kyom",
     "source_url": "https://gamebanana.com/mods/64215",
     "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-convoy-v2"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_convoy_v2",
+    "author": "jahrain",
+    "source_url": "https://gamebanana.com/mods/70635",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-outset"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_outset",
+    "author": "doodle550",
+    "source_url": "https://gamebanana.com/mods/70883",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
+  },
+  {
+    "paths": [
+      "maps/ctf-convoy"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "ctf_convoy",
+    "author": "jahrain",
+    "source_url": "https://gamebanana.com/mods/70634",
+    "removal_contact": "https://github.com/zees-games/fc-dm-maps/issues"
   }
 ]
