@@ -262,5 +262,9 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `abandoned-house` | anyproblems123 | https://gamebanana.com/mods/116922 | CC BY-NC-ND 4.0 |
 | `warehouse-atx` | ReapFreak | https://gamebanana.com/mods/117980 | CC BY-NC-ND 4.0 |
 | `destruction` | Jackettie | https://gamebanana.com/mods/117306 | CC BY-NC-ND 4.0 |
+| `dm-moron` | mr-thermaltake | https://gamebanana.com/mods/117485 | CC BY-NC-ND 4.0 |
+| `ctf-convoy-v2` | jahrain | https://gamebanana.com/mods/70635 | CC BY-NC-ND 4.0 |
+| `ctf-outset` | doodle550 | https://gamebanana.com/mods/70883 | CC BY-NC-ND 4.0 |
+| `ctf-convoy` | jahrain | https://gamebanana.com/mods/70634 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

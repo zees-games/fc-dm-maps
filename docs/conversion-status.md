@@ -65,33 +65,29 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | `ctf-canyon-final` | 70596 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
 | `ctf-cruise-b3a` | 70649 | ffa gungame tdm ctf | not counted | not viewed yet | 2 flags from the BSP |
 
-### Not converted
+### Re-fetched with unar (branch `fix-failed-maps-1`)
 
-| Map | Reason |
-| --- | --- |
-| Convoy v2 (70635) | the BSP's entity lump is all zero bytes: no spawns, no flags, nothing to play; ask the author for an unprotected build |
-| Outset (70883) | the BSP carries no `classname` in its entity lump: no spawns; same |
+Convoy v2 and Outset were recorded as unconvertible (zeroed entity lump). That was an extraction bug: bsdtar and 7z write zero-filled files for old RAR methods, `unar` extracts them whole (`gb_batch.py` now tries it first). Convoy (70634, the first version, its BSP was 0 bytes) came out of the same archive family and is added too.
+
+| Map id | GameBanana | Modes | Gameplay lost | Look | Notes |
+| --- | --- | --- | --- | --- | --- |
+| `ctf-convoy-v2` | 70635 | ffa gungame tdm ctf | 13 | not viewed yet | 2 flags from the BSP |
+| `ctf-outset` | 70883 | ffa gungame tdm ctf | 8 | not viewed yet | 2 flags from the BSP |
+| `ctf-convoy` | 70634 | ffa gungame tdm ctf | 13 | not viewed yet | 2 flags from the BSP; first version of Convoy |
 
 ## Day of Defeat: Source maps (branch `maps-dod-1`)
 
 Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme). Capture points come from `dod_control_point` / `dod_capture_area`, mapped to the `control_points` schema (default owner 1 = Allies = blue, 2 = Axis = red; spawns from `info_player_allies` / `info_player_axis`). 19 of 25 ids converted. Modes: ffa tdm gungame, control points. Not done: moving props (mover runtime), GPU look pass, full `./game.sh test`.
 
-Converted: adanti, caen-b07, cherbourg, churchyard, coire-rc3, dijon, goodwood, harrington, kolsch, lennon, marseilles, pacific-b1, salerno, snowbridge-explode, strand, sturm, stuttgart, vigilance, wn71.
+Converted: adanti, caen-b07, cherbourg, churchyard, coire-rc3, dijon, goodwood, harrington, kolsch, lennon, marseilles, pacific-b1, salerno, snowbridge-explode, strand, sturm, stuttgart, vigilance, wn71, anvil, hill-classic, tunisia, farmers, daybreak, omaha-v2.
 
 Known spawn failures (`tools/spawns_known.json`): harrington 29 and kolsch 16 spawns sit more than 96 units above the probed floor (raised walkways).
 
 Id 64811: the owner list gave it for both Harrionton and Vigilance. It is `dod_vigilance`; Harrington is `dod_harrington` (64215, used; 64216 and 64217 are alternates).
 
-### Not converted
+### Previously listed as not converted
 
-| GameBanana | Map | Reason |
-| --- | --- | --- |
-| 63848 | Anvil | entity lump zeroed in the BSP: no spawns or points |
-| 64229 | Hill Classic | entity lump zeroed |
-| 64783 | Tunisia | entity lump zeroed |
-| 64136 | Farmers | entity lump zeroed |
-| 64057 | Daybreak | entity lump zeroed |
-| 64382 | Omaha v2 | no BSP in the archive |
+Anvil, Hill Classic, Tunisia, Farmers, Daybreak ("entity lump zeroed") and Omaha v2 ("no BSP in the archive") were all the same extraction bug (old RAR methods, bsdtar/7z zero-fill); `gb_batch.py` extracts with `unar` first and all six are converted (branch `review-dod-1`).
 
 ## Deathmatch / GunGame maps (branch `maps-dm-1`)
 
@@ -136,8 +132,10 @@ Id 64811: the owner list gave it for both Harrionton and Vigilance. It is `dod_v
 | `warehouse-atx` | 117980 | ffa gungame tdm | 2 | not viewed yet | no flags or capture points in the BSP |
 | `destruction` | 117306 | ffa gungame tdm | 1 | not viewed yet | no flags or capture points in the BSP |
 
-### Not converted
+### Re-fetched with unar (branch `fix-failed-maps-1`)
 
-| Map | Reason |
-| --- | --- |
-| dm_moron (117485) | the BSP's entity lump is empty: no spawns, nothing to play; ask the author for an unprotected build |
+dm_moron (117485) was recorded as having an empty entity lump; the RAR was extracted wrongly (see the CTF section). It is converted now.
+
+| Map id | GameBanana id | Modes | Gameplay lost | Look | Notes |
+| --- | --- | --- | --- | --- | --- |
+| `dm-moron` | 117485 | ffa gungame tdm | 0 | not viewed yet | no flags or capture points in the BSP |

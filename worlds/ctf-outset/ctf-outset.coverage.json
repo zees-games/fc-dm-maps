@@ -1,0 +1,159 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "ctf-outset",
+ "sha256": "149b5966b7265ee109d2c546055a89d3d3d342945f1001f73aae52dd63c5eb91",
+ "textures": {
+  "looked_up": 42,
+  "drawn": 52,
+  "by_tier": {
+   "addon": 3,
+   "default": 35,
+   "fallback": 4
+  },
+  "free_by_tier": {
+   "addon": 50,
+   "default": 2
+  },
+  "nearest_photo": [
+   "concrete/computerwall003b",
+   "concrete/computerwall005b",
+   "concrete/concretefloor002",
+   "concrete/concretefloor007b",
+   "linktexts/blendgrasstest2_cliff1",
+   "linktexts/blendgrasstest2_cliff2",
+   "linktexts/blendgrasstest2_cliff2_wvt_patch",
+   "linktexts/blendgrasstest2_sand",
+   "linktexts/blendgrasstest2_sand_wvt_patch",
+   "linktexts/blendsandtest1_sand2",
+   "linktexts/blendsandtest1_sand2_wvt_patch",
+   "linktexts/blendsandtest2_cliff2",
+   "linktexts/grasstest2",
+   "linktexts/greycliff1",
+   "linktexts/greycliff2",
+   "linktexts/numbers",
+   "linktexts/sandtest2",
+   "linktexts/sandtest3",
+   "linktexts/thatch1",
+   "linktexts/zeldoor2",
+   "metal/wall027",
+   "models/plantspike",
+   "models/plantspiketronco",
+   "wood/fake_wood001",
+   "wood/grain_elevator_facade_14a",
+   "wood/grain_elevator_facade_14c",
+   "wood/grain_elevator_silo_04",
+   "wood/grain_elevator_silo_10a",
+   "wood/grain_elevator_silo_10d",
+   "wood/wall001",
+   "wood/wood_beam01",
+   "wood/wood_floor001",
+   "wood/wood_wall001",
+   "wood/wood_wall002",
+   "wood/wood_wall003",
+   "wood/wood_wall004",
+   "wood/wood_wall006"
+  ]
+ },
+ "models": {
+  "looked_up": 19,
+  "by_tier": {
+   "category": 1,
+   "default": 18
+  }
+ },
+ "sounds": {
+  "looked_up": 0,
+  "by_tier": {}
+ },
+ "classes": {
+  "distinct": 23,
+  "entities": 321,
+  "by_tier": {
+   "default": 20,
+   "fallback": 3
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {}
+ },
+ "links": {
+  "total": 14,
+  "unresolved": 3
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 2,
+   "class_unsupported": 2,
+   "filter_class_unsupported": 1,
+   "target_dangling": 6,
+   "volume_unrecorded": 3
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "filter_class_unsupported": "unsupported",
+   "target_dangling": "source",
+   "volume_unrecorded": "lost"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 17,
+   "unknown": 3
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "LINKTEXTS/GREYCLIFF1",
+   "LINKTEXTS/GREYCLIFF2",
+   "LINKTEXTS/NUMBERS",
+   "LINKTEXTS/THATCH1"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "func_capturezone",
+   "func_respawnroom",
+   "func_respawnroomvisualizer"
+  ],
+  "keys_unmapped": [],
+  "links_unresolved": [
+   "logic_auto.OnMapSpawn->tf_gamerules",
+   "logic_auto.OnMultiNewMap->tf_gamerules",
+   "logic_auto.OnMultiNewRound->tf_gamerules"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unknown:func_respawnroom",
+   "class_unknown:func_respawnroomvisualizer",
+   "class_unsupported:filter_activator_tfteam (ignored)",
+   "class_unsupported:func_regenerate (approximated)",
+   "filter_class_unsupported:filter_activator_tfteam",
+   "volume_unrecorded:func_regenerate#40 ",
+   "volume_unrecorded:func_regenerate#70 ",
+   "volume_unrecorded:func_regenerate#95 "
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 4,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 3,
+  "keys_unmapped": 0,
+  "links_unresolved": 3,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 8
+ },
+ "prop_fit": {
+  "unmeasured": 130,
+  "rescaled": 4,
+  "fits": 36,
+  "fitted_in": 2
+ }
+}
