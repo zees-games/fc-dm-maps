@@ -71,3 +71,24 @@ Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme)
 | --- | --- |
 | Convoy v2 (70635) | the BSP's entity lump is all zero bytes: no spawns, no flags, nothing to play; ask the author for an unprotected build |
 | Outset (70883) | the BSP carries no `classname` in its entity lump: no spawns; same |
+
+## Day of Defeat: Source maps (branch `maps-dod-1`)
+
+Same pipeline (`gs-map-convert/tools/gb_batch.py`: fetch, convert, orig, readme). Capture points come from `dod_control_point` / `dod_capture_area`, mapped to the `control_points` schema (default owner 1 = Allies = blue, 2 = Axis = red; spawns from `info_player_allies` / `info_player_axis`). 19 of 25 ids converted. Modes: ffa tdm gungame, control points. Not done: moving props (mover runtime), GPU look pass, full `./game.sh test`.
+
+Converted: adanti, caen-b07, cherbourg, churchyard, coire-rc3, dijon, goodwood, harrington, kolsch, lennon, marseilles, pacific-b1, salerno, snowbridge-explode, strand, sturm, stuttgart, vigilance, wn71.
+
+Known spawn failures (`tools/spawns_known.json`): harrington 29 and kolsch 16 spawns sit more than 96 units above the probed floor (raised walkways).
+
+Id 64811: the owner list gave it for both Harrionton and Vigilance. It is `dod_vigilance`; Harrington is `dod_harrington` (64215, used; 64216 and 64217 are alternates).
+
+### Not converted
+
+| GameBanana | Map | Reason |
+| --- | --- | --- |
+| 63848 | Anvil | entity lump zeroed in the BSP: no spawns or points |
+| 64229 | Hill Classic | entity lump zeroed |
+| 64783 | Tunisia | entity lump zeroed |
+| 64136 | Farmers | entity lump zeroed |
+| 64057 | Daybreak | entity lump zeroed |
+| 64382 | Omaha v2 | no BSP in the archive |

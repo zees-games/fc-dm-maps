@@ -1,0 +1,311 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "wn71",
+ "sha256": "2826fbc9aef2453a8ed6e618400246de1f0447dee39106910e0d2ef8d7f3d8c8",
+ "textures": {
+  "looked_up": 45,
+  "drawn": 48,
+  "by_tier": {
+   "addon": 12,
+   "default": 23,
+   "fallback": 10
+  },
+  "free_by_tier": {
+   "addon": 47,
+   "default": 1
+  },
+  "nearest_photo": [
+   "concrete/concretefloor028a_c17",
+   "concrete/concretewall001",
+   "decals/decalmetalgrate016a",
+   "models/props_wasteland/rockcliff_standin",
+   "nature/cloud001d_slow",
+   "rubble/debrisedge001",
+   "spineroyal/bunkerz/bunkerzhatch2_spi",
+   "stone/stairoutdoor01",
+   "wicked_custom/concrete/concrete_1",
+   "wicked_custom/concrete/concrete_11",
+   "wicked_custom/concrete/concrete_2",
+   "wicked_custom/facade/blimp_facade_1",
+   "wicked_custom/facade/hedgehog_facade_1",
+   "wicked_custom/facade/lcvp_facade_1",
+   "wicked_custom/facade/lcvp_facade_3",
+   "wicked_custom/facade/rock_facade_1",
+   "wicked_custom/facade/sherman_facade_1",
+   "wicked_custom/facade/ship_facade_1",
+   "wicked_custom/facade/tanktrap_facade_1",
+   "wicked_custom/terrain/blend_dirtgrass_5",
+   "wicked_custom/terrain/blend_dirtgrass_5_wvt_patch",
+   "wicked_custom/terrain/blend_dirtgrass_7",
+   "wicked_custom/terrain/blend_dirtgrass_7_wvt_patch",
+   "wicked_custom/terrain/blend_grassgrass_1",
+   "wicked_custom/terrain/blend_grassgrass_1_wvt_patch",
+   "wicked_custom/terrain/blend_sanddirt_2",
+   "wicked_custom/terrain/blend_sandmud_2",
+   "wicked_custom/terrain/dirt_2",
+   "wicked_custom/terrain/mud_2",
+   "wicked_custom/terrain/mud_3",
+   "wicked_custom/terrain/mud_4",
+   "wicked_custom/terrain/rock_4",
+   "wicked_custom/water/water_ocean_1_beneath",
+   "wicked_custom/wood/wood_trench_2"
+  ]
+ },
+ "models": {
+  "looked_up": 115,
+  "by_tier": {
+   "category": 17,
+   "default": 74,
+   "fallback": 15,
+   "skybox": 9
+  }
+ },
+ "sounds": {
+  "looked_up": 26,
+  "by_tier": {
+   "default": 21,
+   "fallback": 5
+  }
+ },
+ "classes": {
+  "distinct": 54,
+  "entities": 1567,
+  "by_tier": {
+   "default": 45,
+   "fallback": 9
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_bomb_dispenser": [
+    "StartDisabled",
+    "dispense_team"
+   ],
+   "dod_bomb_target": [
+    "StartDisabled",
+    "bombing_team"
+   ],
+   "dod_capture_area": [
+    "StartDisabled",
+    "area_allies_cancap",
+    "area_allies_numcap",
+    "area_axis_cancap",
+    "area_axis_numcap",
+    "area_cap_point",
+    "area_time_to_cap"
+   ],
+   "dod_control_point": [
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_capsound",
+    "point_axis_model",
+    "point_axis_model_bodygroup",
+    "point_default_owner",
+    "point_group",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_bombed",
+    "point_hud_icon_neutral",
+    "point_hud_icon_timercap",
+    "point_index",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis",
+    "spawnflags"
+   ],
+   "dod_control_point_master": [
+    "StartDisabled",
+    "cpm_timer_length",
+    "cpm_timer_team",
+    "cpm_use_timer"
+   ],
+   "dod_scoring": [
+    "TeamNum",
+    "point_give_amount",
+    "point_give_delay",
+    "point_give_max_times"
+   ],
+   "func_team_wall": [
+    "blockteam"
+   ],
+   "func_teamblocker": [
+    "TeamNum",
+    "spawnflags"
+   ],
+   "info_doddetect": [
+    "detect_allies_respawnfactor",
+    "detect_allies_startroundvoice",
+    "detect_axis_respawnfactor",
+    "detect_axis_startroundvoice"
+   ]
+  }
+ },
+ "links": {
+  "total": 310,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unknown": 4,
+   "class_unsupported": 2,
+   "input_unimplemented": 3,
+   "volume_parented": 2
+  },
+  "severity": {
+   "class_unknown": "unsupported",
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 3,
+   "implemented": 38,
+   "unknown": 9
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "NATURE/CLOUD001D_SLOW",
+   "RUBBLE/DEBRISEDGE001",
+   "SPINEROYAL/BUNKERZ/BUNKERZHATCH2_SPI",
+   "WICKED_CUSTOM/FACADE/BLIMP_FACADE_1",
+   "WICKED_CUSTOM/FACADE/HEDGEHOG_FACADE_1",
+   "WICKED_CUSTOM/FACADE/LCVP_FACADE_1",
+   "WICKED_CUSTOM/FACADE/LCVP_FACADE_3",
+   "WICKED_CUSTOM/FACADE/SHERMAN_FACADE_1",
+   "WICKED_CUSTOM/FACADE/SHIP_FACADE_1",
+   "WICKED_CUSTOM/FACADE/TANKTRAP_FACADE_1"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_fortifications/dragonsteeth_large.mdl",
+   "props_fortifications/dragonsteeth_small.mdl",
+   "surgeon/150mm.mdl",
+   "surgeon/camonet.mdl",
+   "ukulele/props_jumo211_engine/bomb_stack_1.mdl",
+   "wicked_custom/corpses/corpse_us_lcvp_1.mdl",
+   "wicked_custom/fortifications/trench_wall_1_corner_endout.mdl",
+   "wicked_custom/fortifications/trench_wall_1_corner_leftin.mdl",
+   "wicked_custom/fortifications/trench_wall_1_corner_leftout.mdl",
+   "wicked_custom/fortifications/trench_wall_1_corner_rightin.mdl",
+   "wicked_custom/fortifications/trench_wall_1_corner_rightout.mdl",
+   "wicked_custom/fortifications/trench_wall_1_end.mdl",
+   "wicked_custom/fortifications/trench_wall_1_left.mdl",
+   "wicked_custom/fortifications/trench_wall_1_right.mdl",
+   "wicked_custom/vehicles/lcvp_1.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient.flag",
+   "ambient.flyover2",
+   "ambient.germanradio",
+   "wicked_custom/emitters/higgins_gate_1.wav",
+   "wicked_custom/emitters/higgins_whistle_1.wav"
+  ],
+  "classes_unmapped": [
+   "dod_bomb_dispenser",
+   "dod_bomb_target",
+   "dod_capture_area",
+   "dod_control_point",
+   "dod_control_point_master",
+   "dod_scoring",
+   "func_team_wall",
+   "func_teamblocker",
+   "info_doddetect"
+  ],
+  "keys_unmapped": [
+   "dod_bomb_dispenser.StartDisabled",
+   "dod_bomb_dispenser.dispense_team",
+   "dod_bomb_target.StartDisabled",
+   "dod_bomb_target.bombing_team",
+   "dod_capture_area.StartDisabled",
+   "dod_capture_area.area_allies_cancap",
+   "dod_capture_area.area_allies_numcap",
+   "dod_capture_area.area_axis_cancap",
+   "dod_capture_area.area_axis_numcap",
+   "dod_capture_area.area_cap_point",
+   "dod_capture_area.area_time_to_cap",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_capsound",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_axis_model_bodygroup",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_group",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_bombed",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_hud_icon_timercap",
+   "dod_control_point.point_index",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point.spawnflags",
+   "dod_control_point_master.StartDisabled",
+   "dod_control_point_master.cpm_timer_length",
+   "dod_control_point_master.cpm_timer_team",
+   "dod_control_point_master.cpm_use_timer",
+   "dod_scoring.TeamNum",
+   "dod_scoring.point_give_amount",
+   "dod_scoring.point_give_delay",
+   "dod_scoring.point_give_max_times",
+   "func_team_wall.blockteam",
+   "func_teamblocker.TeamNum",
+   "func_teamblocker.spawnflags",
+   "info_doddetect.detect_allies_respawnfactor",
+   "info_doddetect.detect_allies_startroundvoice",
+   "info_doddetect.detect_axis_respawnfactor",
+   "info_doddetect.detect_axis_startroundvoice"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "dod_control_point_master.AddTimerSeconds",
+   "env_physexplosion.Explode",
+   "prop_dynamic.DisableCollision"
+  ],
+  "surfaces_opaque": [
+   "spineroyal/bunkerz/bunkerzhatch2_spi"
+  ],
+  "gameplay_lost": [
+   "class_unknown:dod_bomb_target",
+   "class_unknown:dod_control_point",
+   "class_unknown:dod_control_point_master",
+   "class_unknown:func_teamblocker",
+   "class_unsupported:path_track (approximated)",
+   "class_unsupported:point_viewcontrol (ignored)",
+   "input_unimplemented:dod_control_point_master.AddTimerSeconds",
+   "input_unimplemented:env_physexplosion.Explode",
+   "input_unimplemented:prop_dynamic.DisableCollision",
+   "volume_parented:trigger_once#154 -> lcvp_2",
+   "volume_parented:trigger_once#165 -> lcvp_3"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 10,
+  "textures_flat": 0,
+  "models_unmapped": 15,
+  "sounds_unmapped": 5,
+  "classes_unmapped": 9,
+  "keys_unmapped": 46,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 3,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 11
+ },
+ "prop_fit": {
+  "unmeasured": 348,
+  "rescaled": 52,
+  "fits": 50,
+  "boxed": 5,
+  "fitted_in": 4
+ }
+}

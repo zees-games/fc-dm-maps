@@ -1,0 +1,289 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "kolsch",
+ "sha256": "8d3734ab7ee7994f8d6f9bb58ecc0edb5be396521fb7fc8a0a9fb42de74dc1c7",
+ "textures": {
+  "looked_up": 56,
+  "drawn": 58,
+  "by_tier": {
+   "addon": 4,
+   "default": 25,
+   "fallback": 27
+  },
+  "free_by_tier": {
+   "addon": 53,
+   "default": 5
+  },
+  "nearest_photo": [
+   "concrete/standin_block",
+   "dod_kolsch/blend_ground03_ground03b",
+   "dod_kolsch/brick01",
+   "dod_kolsch/canal03",
+   "dod_kolsch/credits",
+   "dod_kolsch/door01",
+   "dod_kolsch/ground01",
+   "dod_kolsch/ground01b",
+   "dod_kolsch/ground02",
+   "dod_kolsch/ground03",
+   "dod_kolsch/ground04",
+   "dod_kolsch/indoorwall01",
+   "dod_kolsch/indoorwall02",
+   "dod_kolsch/indoorwall03",
+   "dod_kolsch/indoorwall04",
+   "dod_kolsch/indoorwall05",
+   "dod_kolsch/indoorwall05b",
+   "dod_kolsch/rails01",
+   "dod_kolsch/roof01",
+   "dod_kolsch/roofdownside",
+   "dod_kolsch/rooftrim01",
+   "dod_kolsch/rubble01",
+   "dod_kolsch/sky_river_detials",
+   "dod_kolsch/stairs01",
+   "dod_kolsch/tiles01",
+   "dod_kolsch/trim01",
+   "dod_kolsch/trim02",
+   "dod_kolsch/trim03",
+   "dod_kolsch/wall01a",
+   "dod_kolsch/wall01b",
+   "dod_kolsch/wall03a",
+   "dod_kolsch/wall03b",
+   "dod_kolsch/wall04a",
+   "dod_kolsch/wall04b",
+   "dod_kolsch/wall05a",
+   "dod_kolsch/wall05b",
+   "dod_kolsch/wall07",
+   "dod_kolsch/wall07b",
+   "dod_kolsch/wall07c",
+   "dod_kolsch/wall08a",
+   "dod_kolsch/wall09a",
+   "dod_kolsch/wall10a",
+   "dod_kolsch/wall10c",
+   "dod_kolsch/wall12a",
+   "dod_kolsch/wall12c",
+   "dod_kolsch/wall13",
+   "dod_kolsch/wood01",
+   "dod_kolsch/wood02",
+   "lights/white001",
+   "metal/standin_pole",
+   "nature/water_canals_city_beneath"
+  ]
+ },
+ "models": {
+  "looked_up": 127,
+  "by_tier": {
+   "category": 23,
+   "default": 74,
+   "fallback": 22,
+   "skybox": 8
+  }
+ },
+ "sounds": {
+  "looked_up": 7,
+  "by_tier": {
+   "default": 5,
+   "fallback": 2
+  }
+ },
+ "classes": {
+  "distinct": 38,
+  "entities": 1553,
+  "by_tier": {
+   "default": 34,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_capture_area": [
+    "StartDisabled",
+    "area_allies_cancap",
+    "area_allies_numcap",
+    "area_axis_cancap",
+    "area_axis_numcap",
+    "area_cap_point",
+    "area_time_to_cap"
+   ],
+   "dod_control_point": [
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_capsound",
+    "point_axis_model",
+    "point_default_owner",
+    "point_group",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_bombed",
+    "point_hud_icon_neutral",
+    "point_hud_icon_timercap",
+    "point_index",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis",
+    "spawnflags"
+   ],
+   "dod_control_point_master": [
+    "cpm_timer_length"
+   ],
+   "func_team_wall": [
+    "blockteam",
+    "warn"
+   ],
+   "light_environment": [
+    "no_decomp"
+   ]
+  }
+ },
+ "links": {
+  "total": 8,
+  "unresolved": 1
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "target_dangling": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 3,
+   "implemented": 29,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "DOD_KOLSCH/CANAL03",
+   "DOD_KOLSCH/CREDITS",
+   "DOD_KOLSCH/RAILS01",
+   "DOD_KOLSCH/RUBBLE01",
+   "DOD_KOLSCH/SKY_RIVER_DETIALS",
+   "DOD_KOLSCH/STAIRS01",
+   "DOD_KOLSCH/TRIM01",
+   "DOD_KOLSCH/TRIM02",
+   "DOD_KOLSCH/TRIM03",
+   "DOD_KOLSCH/WALL01A",
+   "DOD_KOLSCH/WALL01B",
+   "DOD_KOLSCH/WALL03A",
+   "DOD_KOLSCH/WALL03B",
+   "DOD_KOLSCH/WALL04A",
+   "DOD_KOLSCH/WALL04B",
+   "DOD_KOLSCH/WALL05A",
+   "DOD_KOLSCH/WALL05B",
+   "DOD_KOLSCH/WALL07",
+   "DOD_KOLSCH/WALL07B",
+   "DOD_KOLSCH/WALL07C",
+   "DOD_KOLSCH/WALL08A",
+   "DOD_KOLSCH/WALL09A",
+   "DOD_KOLSCH/WALL10A",
+   "DOD_KOLSCH/WALL10C",
+   "DOD_KOLSCH/WALL12A",
+   "DOD_KOLSCH/WALL12C",
+   "DOD_KOLSCH/WALL13"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "dod_kolsch/88.mdl",
+   "dod_kolsch/brewery_deco.mdl",
+   "dod_kolsch/brewery_kettle.mdl",
+   "dod_kolsch/brokenfloor.mdl",
+   "dod_kolsch/chimney.mdl",
+   "dod_kolsch/foam.mdl",
+   "dod_kolsch/glas.mdl",
+   "dod_kolsch/heinzelmaennchenbrunnen_m.mdl",
+   "dod_kolsch/heinzelmaennchenbrunnen_wall_l.mdl",
+   "dod_kolsch/heinzelmaennchenbrunnen_wall_m.mdl",
+   "dod_kolsch/heinzelmaennchenbrunnen_wall_r.mdl",
+   "dod_kolsch/hotelentry.mdl",
+   "dod_kolsch/menu.mdl",
+   "dod_kolsch/naziflag.mdl",
+   "dod_kolsch/panzerkampfwagen.mdl",
+   "dod_kolsch/prop_kolsch_tower_01.mdl",
+   "dod_kolsch/prop_mercedes_700k.mdl",
+   "dod_kolsch/prop_tram_finchen_01.mdl",
+   "dod_kolsch/roadblock.mdl",
+   "dod_kolsch/teh_34s73r_366.mdl",
+   "dod_kolsch/walledge.mdl",
+   "props_furniture/cafe_bar1.mdl"
+  ],
+  "sounds_unmapped": [
+   "ambient.flag",
+   "ambient.tank"
+  ],
+  "classes_unmapped": [
+   "dod_capture_area",
+   "dod_control_point",
+   "dod_control_point_master",
+   "func_team_wall"
+  ],
+  "keys_unmapped": [
+   "dod_capture_area.StartDisabled",
+   "dod_capture_area.area_allies_cancap",
+   "dod_capture_area.area_allies_numcap",
+   "dod_capture_area.area_axis_cancap",
+   "dod_capture_area.area_axis_numcap",
+   "dod_capture_area.area_cap_point",
+   "dod_capture_area.area_time_to_cap",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_capsound",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_group",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_bombed",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_hud_icon_timercap",
+   "dod_control_point.point_index",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point.spawnflags",
+   "dod_control_point_master.cpm_timer_length",
+   "func_team_wall.blockteam",
+   "func_team_wall.warn",
+   "light_environment.no_decomp"
+  ],
+  "links_unresolved": [
+   "path_track.OnPass->bomber_shake"
+  ],
+  "inputs_unimplemented": [],
+  "surfaces_opaque": [
+   "dod_kolsch/credits"
+  ],
+  "gameplay_lost": [
+   "class_unsupported:path_track (approximated)",
+   "class_unsupported:point_viewcontrol (ignored)"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 27,
+  "textures_flat": 0,
+  "models_unmapped": 22,
+  "sounds_unmapped": 2,
+  "classes_unmapped": 4,
+  "keys_unmapped": 30,
+  "links_unresolved": 1,
+  "inputs_unimplemented": 0,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 2
+ },
+ "prop_fit": {
+  "unmeasured": 639,
+  "rescaled": 38,
+  "boxed": 2,
+  "fitted_in": 2,
+  "fits": 32
+ }
+}

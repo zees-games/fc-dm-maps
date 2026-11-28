@@ -1,0 +1,108 @@
+{
+ "adanti": [
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol",
+  "input_unimplemented:point_spotlight.LightOff",
+  "input_unimplemented:point_spotlight.LightOn"
+ ],
+ "caen-b07": [
+  "class_unknown:dod_bomb_target",
+  "class_unsupported:env_firesource",
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol",
+  "input_unimplemented:env_shooter.Shoot",
+  "input_unimplemented:prop_dynamic.Break"
+ ],
+ "cherbourg": [
+  "class_unsupported:point_viewcontrol"
+ ],
+ "churchyard": [
+  "class_unsupported:env_firesource"
+ ],
+ "coire-rc3": [
+  "class_unsupported:point_viewcontrol"
+ ],
+ "dijon": [
+  "class_unsupported:env_firesource",
+  "class_unsupported:func_clip_vphysics",
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol"
+ ],
+ "goodwood": [
+  "class_unknown:dod_bomb_target",
+  "class_unsupported:point_viewcontrol"
+ ],
+ "harrington": [
+  "class_unsupported:point_viewcontrol"
+ ],
+ "kolsch": [
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol"
+ ],
+ "lennon": [
+  "class_unsupported:point_viewcontrol"
+ ],
+ "marseilles": [
+  "class_unsupported:point_viewcontrol",
+  "input_unimplemented:env_physexplosion.Explode"
+ ],
+ "pacific-b1": [
+  "class_unsupported:env_firesource",
+  "class_unsupported:point_viewcontrol"
+ ],
+ "salerno": [
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol",
+  "input_unimplemented:path_track.DisableAlternatePath",
+  "input_unimplemented:path_track.EnableAlternatePath"
+ ],
+ "snowbridge-explode": [
+  "class_unknown:dod_bomb_target",
+  "class_unsupported:point_viewcontrol",
+  "input_unimplemented:env_dustpuff.SpawnDust",
+  "input_unimplemented:env_physexplosion.Explode"
+ ],
+ "strand": [
+  "class_unknown:dod_bomb_target",
+  "class_unknown:dod_control_point",
+  "class_unknown:dod_scoring",
+  "class_unsupported:func_dustcloud",
+  "class_unsupported:keyframe_rope",
+  "class_unsupported:move_rope",
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol",
+  "class_unsupported:trigger_remove",
+  "input_unimplemented:dod_control_point.HideModel",
+  "input_unimplemented:dod_scoring.GiveTickPoints",
+  "input_unimplemented:env_dustpuff.SpawnDust",
+  "input_unimplemented:env_physexplosion.Explode",
+  "input_unimplemented:env_shooter.Shoot",
+  "input_unimplemented:light.SetPattern",
+  "input_unimplemented:light_spot.SetPattern"
+ ],
+ "sturm": [
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol"
+ ],
+ "stuttgart": [
+  "class_unknown:dod_bomb_target",
+  "class_unsupported:path_track",
+  "input_unimplemented:prop_dynamic.Break"
+ ],
+ "vigilance": [
+  "class_unknown:game_ragdoll_manager",
+  "class_unsupported:point_viewcontrol"
+ ],
+ "wn71": [
+  "class_unknown:dod_bomb_target",
+  "class_unknown:dod_control_point",
+  "class_unknown:dod_control_point_master",
+  "class_unknown:func_teamblocker",
+  "class_unsupported:path_track",
+  "class_unsupported:point_viewcontrol",
+  "input_unimplemented:dod_control_point_master.AddTimerSeconds",
+  "input_unimplemented:env_physexplosion.Explode",
+  "input_unimplemented:prop_dynamic.DisableCollision",
+  "volume_parented:trigger_once"
+ ]
+}

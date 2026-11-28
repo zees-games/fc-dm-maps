@@ -1,0 +1,40 @@
+{
+ "id": "marseilles",
+ "author": "Spas 12 (GameBanana 64347)",
+ "attribution": {
+  "author": "Spas 12",
+  "source": "https://gamebanana.com/mods/64347",
+  "archive": "dod_marseilles.bsp",
+  "recorded": "2026-11-28"
+ },
+ "notes": "Team map for game-fatal-contact: team spawns become red/blue spawns, control points and resupply are kept as markers, flags become the capture-the-flag layout. Textures and models are free replacements; published as a credited community map with a removal offer.",
+ "kind": "arena",
+ "movement": "walk",
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame",
+  "cp",
+  "ctf"
+ ],
+ "flag_spawns": [
+  {
+   "team": "red",
+   "origin_src": [
+    2016.0,
+    4136.0,
+    36.0
+   ],
+   "yaw_src": 0
+  },
+  {
+   "team": "blue",
+   "origin_src": [
+    573.0,
+    1479.0,
+    61.0
+   ],
+   "yaw_src": 0
+  }
+ ]
+}

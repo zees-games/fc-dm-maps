@@ -89,6 +89,25 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `cp-orange-superfort-tbr` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-frantic-factory` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `cp-orange-horizon` | free-for-all, gun game, team deathmatch, control points |
+| `kolsch` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `strand` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `salerno` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `wn71` | free-for-all, gun game, team deathmatch, control points |
+| `stuttgart` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `coire-rc3` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `lennon` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `marseilles` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `caen-b07` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `sturm` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `adanti` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `cherbourg` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `snowbridge-explode` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `goodwood` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `churchyard` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `dijon` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `vigilance` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `pacific-b1` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `harrington` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | every other map | free-for-all and gun game |
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). `cp-orange-x3` and the converted GameBanana CTF maps (see docs/conversion-status.md) are large enough.
@@ -173,5 +192,24 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `ctf-installation-v2` | cybris | https://gamebanana.com/mods/70794 | CC BY-NC-ND 4.0 |
 | `ctf-canyon-final` | Darkea | https://gamebanana.com/mods/70596 | CC BY-NC-ND 4.0 |
 | `ctf-cruise-b3a` | Narkissus | https://gamebanana.com/mods/70649 | CC BY-NC-ND 4.0 |
+| `kolsch` | Klink | https://gamebanana.com/mods/64306 | CC BY-NC-ND 4.0 |
+| `strand` | DustinDiamond | https://gamebanana.com/mods/64707 | CC BY-NC-ND 4.0 |
+| `salerno` | BigDog | https://gamebanana.com/mods/64625 | CC BY-NC-ND 4.0 |
+| `wn71` | charlestonn | https://gamebanana.com/mods/64835 | CC BY-NC-ND 4.0 |
+| `stuttgart` | BigDog | https://gamebanana.com/mods/64717 | CC BY-NC-ND 4.0 |
+| `coire-rc3` | dartspants | https://gamebanana.com/mods/64029 | CC BY-NC-ND 4.0 |
+| `lennon` | MiStErMT | https://gamebanana.com/mods/64323 | CC BY-NC-ND 4.0 |
+| `marseilles` | Spas 12 | https://gamebanana.com/mods/64347 | CC BY-NC-ND 4.0 |
+| `caen-b07` | MiStErMT | https://gamebanana.com/mods/64974 | CC BY-NC-ND 4.0 |
+| `sturm` | Hptm.Franz | https://gamebanana.com/mods/64716 | CC BY-NC-ND 4.0 |
+| `adanti` | Steaky | https://gamebanana.com/mods/63826 | CC BY-NC-ND 4.0 |
+| `cherbourg` | BigDog | https://gamebanana.com/mods/64005 | CC BY-NC-ND 4.0 |
+| `snowbridge-explode` | psychocoder | https://gamebanana.com/mods/64898 | CC BY-NC-ND 4.0 |
+| `goodwood` | BigDog | https://gamebanana.com/mods/64199 | CC BY-NC-ND 4.0 |
+| `churchyard` | Guest | https://gamebanana.com/mods/64012 | CC BY-NC-ND 4.0 |
+| `dijon` | Guest | https://gamebanana.com/mods/64073 | CC BY-NC-ND 4.0 |
+| `vigilance` | SGT_kick_ur_ass | https://gamebanana.com/mods/64811 | CC BY-NC-ND 4.0 |
+| `pacific-b1` | cheese-sarnie | https://gamebanana.com/mods/64539 | CC BY-NC-ND 4.0 |
+| `harrington` | the_kyom | https://gamebanana.com/mods/64215 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.

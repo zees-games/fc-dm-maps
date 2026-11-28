@@ -1,0 +1,266 @@
+{
+ "format": "gs-bsp-coverage",
+ "version": 1,
+ "map": "adanti",
+ "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
+ "textures": {
+  "looked_up": 100,
+  "drawn": 107,
+  "by_tier": {
+   "addon": 36,
+   "default": 62,
+   "fallback": 2
+  },
+  "free_by_tier": {
+   "addon": 100,
+   "default": 7
+  },
+  "nearest_photo": [
+   "adanti/cthulhu",
+   "adanti/shingles1",
+   "dev/dev_waterbeneath2",
+   "ground/blendcobblesnow01",
+   "ground/flash_ground_blend",
+   "nature/blendcobblegrass002",
+   "nature/blendsandrock005b",
+   "plaster/it_marketwall03b",
+   "plaster/marketwall03",
+   "plaster/plasterwall004",
+   "plaster/plasterwall005",
+   "plaster/plasterwall007",
+   "plaster/plasterwall007d",
+   "plaster/plasterwall008",
+   "plaster/plasterwall010",
+   "plaster/plasterwall014",
+   "plaster/plasterwall035d",
+   "plaster/plasterwall11b",
+   "plaster/wallpaper001",
+   "plaster/wallpaper002",
+   "plaster/wallpaper003",
+   "plaster/wallpaper004",
+   "plaster/wallpaper005",
+   "plaster/wallpaper006",
+   "ranson/flak18a",
+   "ranson/flak18b",
+   "ranson/flak18c",
+   "stone/base_wall001",
+   "stone/base_wall003",
+   "stone/blendcobbledirt001a_argentan",
+   "stone/blendcobbledirt002a",
+   "stone/blendcobblegrass002a",
+   "stone/castle01",
+   "stone/castle01d",
+   "stone/castle01e",
+   "stone/cellarfloor01",
+   "stone/cobble001",
+   "stone/cobble_donner001",
+   "stone/pi_archt32b",
+   "stone/pi_htrim32",
+   "stone/pi_road",
+   "stone/stonefloor001",
+   "stone/stonefloor002",
+   "stone/stonefloor003a",
+   "stone/stonewall005",
+   "stone/stonewall006b",
+   "stone/stonewall01",
+   "stone/stonewall010",
+   "wood/pwtrim1",
+   "wood/pwtrim2",
+   "wood/wood_halftimber006e",
+   "wood/wood_ladder001",
+   "wood/woodfence001",
+   "wood/woodfloor002",
+   "wood/woodfloor03",
+   "wood/woodtrim001"
+  ]
+ },
+ "models": {
+  "looked_up": 192,
+  "by_tier": {
+   "category": 25,
+   "default": 157,
+   "fallback": 10
+  }
+ },
+ "sounds": {
+  "looked_up": 4,
+  "by_tier": {
+   "default": 4
+  }
+ },
+ "classes": {
+  "distinct": 36,
+  "entities": 2087,
+  "by_tier": {
+   "default": 32,
+   "fallback": 4
+  }
+ },
+ "keys": {
+  "catalogue": true,
+  "unmapped": {
+   "dod_capture_area": [
+    "StartDisabled",
+    "area_allies_cancap",
+    "area_allies_numcap",
+    "area_axis_cancap",
+    "area_axis_numcap",
+    "area_cap_point",
+    "area_time_to_cap",
+    "spawnflags"
+   ],
+   "dod_control_point": [
+    "point_allies_capsound",
+    "point_allies_model",
+    "point_allies_model_bodygroup",
+    "point_axis_capsound",
+    "point_axis_model",
+    "point_axis_model_bodygroup",
+    "point_default_owner",
+    "point_hud_icon_allies",
+    "point_hud_icon_axis",
+    "point_hud_icon_bombed",
+    "point_hud_icon_neutral",
+    "point_hud_icon_timercap",
+    "point_index",
+    "point_points_for_cap",
+    "point_printname",
+    "point_reset_model",
+    "point_reset_model_bodygroup",
+    "point_team_points",
+    "point_timedpoints_allies",
+    "point_timedpoints_axis"
+   ],
+   "dod_control_point_master": [
+    "StartDisabled",
+    "cpm_allies_points",
+    "cpm_axis_points",
+    "cpm_point_give_delay_time",
+    "cpm_timer_length",
+    "cpm_timer_team",
+    "cpm_use_timer"
+   ],
+   "func_team_wall": [
+    "blockteam",
+    "warn"
+   ]
+  }
+ },
+ "links": {
+  "total": 57,
+  "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "input_unimplemented": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 1,
+   "implemented": 28,
+   "unknown": 4
+  }
+ },
+ "lists": {
+  "textures_unmapped": [
+   "ADANTI/CREDITS",
+   "ADANTI/CTHULHU"
+  ],
+  "textures_flat": [],
+  "models_unmapped": [
+   "props_exteriors/blc_med.mdl",
+   "props_exteriors/blc_small.mdl",
+   "props_furniture/cafe_bar1.mdl",
+   "props_italian/ava_church_inner_entrance.mdl",
+   "props_italian/ava_stained_glass.mdl",
+   "props_misc/barn_crane.mdl",
+   "props_misc/flour_sack-2.mdl",
+   "props_misc/well-1.mdl",
+   "props_urban/canal_grating.mdl",
+   "ranson/ranson_flak18_static.mdl"
+  ],
+  "sounds_unmapped": [],
+  "classes_unmapped": [
+   "dod_capture_area",
+   "dod_control_point",
+   "dod_control_point_master",
+   "func_team_wall"
+  ],
+  "keys_unmapped": [
+   "dod_capture_area.StartDisabled",
+   "dod_capture_area.area_allies_cancap",
+   "dod_capture_area.area_allies_numcap",
+   "dod_capture_area.area_axis_cancap",
+   "dod_capture_area.area_axis_numcap",
+   "dod_capture_area.area_cap_point",
+   "dod_capture_area.area_time_to_cap",
+   "dod_capture_area.spawnflags",
+   "dod_control_point.point_allies_capsound",
+   "dod_control_point.point_allies_model",
+   "dod_control_point.point_allies_model_bodygroup",
+   "dod_control_point.point_axis_capsound",
+   "dod_control_point.point_axis_model",
+   "dod_control_point.point_axis_model_bodygroup",
+   "dod_control_point.point_default_owner",
+   "dod_control_point.point_hud_icon_allies",
+   "dod_control_point.point_hud_icon_axis",
+   "dod_control_point.point_hud_icon_bombed",
+   "dod_control_point.point_hud_icon_neutral",
+   "dod_control_point.point_hud_icon_timercap",
+   "dod_control_point.point_index",
+   "dod_control_point.point_points_for_cap",
+   "dod_control_point.point_printname",
+   "dod_control_point.point_reset_model",
+   "dod_control_point.point_reset_model_bodygroup",
+   "dod_control_point.point_team_points",
+   "dod_control_point.point_timedpoints_allies",
+   "dod_control_point.point_timedpoints_axis",
+   "dod_control_point_master.StartDisabled",
+   "dod_control_point_master.cpm_allies_points",
+   "dod_control_point_master.cpm_axis_points",
+   "dod_control_point_master.cpm_point_give_delay_time",
+   "dod_control_point_master.cpm_timer_length",
+   "dod_control_point_master.cpm_timer_team",
+   "dod_control_point_master.cpm_use_timer",
+   "func_team_wall.blockteam",
+   "func_team_wall.warn"
+  ],
+  "links_unresolved": [],
+  "inputs_unimplemented": [
+   "point_spotlight.LightOff",
+   "point_spotlight.LightOn"
+  ],
+  "surfaces_opaque": [],
+  "gameplay_lost": [
+   "class_unsupported:path_track (approximated)",
+   "class_unsupported:point_viewcontrol (ignored)",
+   "input_unimplemented:point_spotlight.LightOff",
+   "input_unimplemented:point_spotlight.LightOn"
+  ]
+ },
+ "counts": {
+  "textures_unmapped": 2,
+  "textures_flat": 0,
+  "models_unmapped": 10,
+  "sounds_unmapped": 0,
+  "classes_unmapped": 4,
+  "keys_unmapped": 37,
+  "links_unresolved": 0,
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 4
+ },
+ "prop_fit": {
+  "unmeasured": 1051,
+  "fits": 365,
+  "rescaled": 221,
+  "rescaled_upright": 7,
+  "fitted_in": 70,
+  "boxed": 5
+ }
+}
