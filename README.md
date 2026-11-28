@@ -108,6 +108,12 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Witho
 | `vigilance` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `pacific-b1` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | `harrington` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `anvil` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `hill-classic` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `tunisia` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `farmers` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `daybreak` | free-for-all, gun game, team deathmatch, control points, capture the flag |
+| `omaha-v2` | free-for-all, gun game, team deathmatch, control points, capture the flag |
 | every other map | free-for-all and gun game |
 
 Capture the flag needs room: each base needs its own spawns and a flag home, and the walk between flags should take over 20 seconds at run speed (about 60 m). `cp-orange-x3` and the converted GameBanana CTF maps (see docs/conversion-status.md) are large enough.
@@ -211,5 +217,11 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `vigilance` | SGT_kick_ur_ass | https://gamebanana.com/mods/64811 | CC BY-NC-ND 4.0 |
 | `pacific-b1` | cheese-sarnie | https://gamebanana.com/mods/64539 | CC BY-NC-ND 4.0 |
 | `harrington` | the_kyom | https://gamebanana.com/mods/64215 | CC BY-NC-ND 4.0 |
+| `anvil` | Guest | https://gamebanana.com/mods/63848 | CC BY-NC-ND 4.0 |
+| `hill-classic` | BigDog | https://gamebanana.com/mods/64229 | CC BY-NC-ND 4.0 |
+| `tunisia` | BigDog | https://gamebanana.com/mods/64783 | CC BY-NC-ND 4.0 |
+| `farmers` | BigDog | https://gamebanana.com/mods/64136 | CC BY-NC-ND 4.0 |
+| `daybreak` | Guest | https://gamebanana.com/mods/64057 | CC BY-NC-ND 4.0 |
+| `omaha-v2` | Guest | https://gamebanana.com/mods/64382 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.
