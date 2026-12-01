@@ -30,6 +30,8 @@ for id in "${IDS[@]}"; do
     # The derived licence.json can say "none stated"; the repo's licence.json is the approved credit.
     python3 -I "$HERE/tools/pack_licence.py" "$OUT/$id" "$id" "$HERE"
     ${GS_PY:-python3 -I} "$CONVERT/bsp.py" bundle "$HERE/worlds/$id" --out "$OUT/$id/worlds" --store "$STORE" --strict
+    # Bundled models still on a plain colour (stand-in boxes, palette-less props) get the converter's grime texture and box UVs, on the pack copy only.
+    ${GS_PY:-python3 -I} "$CONVERT/tools/models/texture_flat.py" "$OUT/$id/worlds" >/dev/null
     [ -z "${PBR_STORE:-}" ] || ${GS_PY:-python3 -I} "$CONVERT/bsp.py" bundle-pbr "$OUT/$id" --store "$PBR_STORE" --strict
     # An `.import` marker names the importing project's .godot cache, absent from a delivered pack: its texture would load null.
     find "$OUT/$id" -name '*.import' -delete
