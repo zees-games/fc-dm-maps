@@ -219,7 +219,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 5,
+   "class_unsupported": 4,
    "filter_class_unsupported": 1,
    "input_unimplemented": 9,
    "player_input": 2,
@@ -237,8 +237,8 @@
   },
   "classes": {
    "approximated": 5,
-   "ignored": 3,
-   "implemented": 33,
+   "ignored": 2,
+   "implemented": 34,
    "unknown": 6
   }
  },
@@ -433,7 +433,6 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:path_track (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
@@ -465,7 +464,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 9,
   "surfaces_opaque": 1,
-  "gameplay_lost": 24
+  "gameplay_lost": 23
  },
  "prop_fit": {
   "rescaled": 3,

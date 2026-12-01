@@ -26,9 +26,9 @@
    "building_template/building_template003o",
    "building_template/building_template004b",
    "building_template/building_template004f",
+   "building_template/building_template005d",
    "building_template/building_template027b",
    "building_template/building_template027c",
-   "building_template/building_template027k",
    "building_template/courtyard_template001c",
    "concrete/concretewall001",
    "ground/cobble03",
@@ -251,16 +251,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
    "target_dangling": 1
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "ignored": 2,
-   "implemented": 26,
+   "ignored": 1,
+   "implemented": 27,
    "unknown": 5
   }
  },
@@ -367,9 +365,7 @@
   "surfaces_opaque": [
    "wood/roof_broken2"
   ],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 14,
@@ -381,7 +377,7 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "unmeasured": 994,

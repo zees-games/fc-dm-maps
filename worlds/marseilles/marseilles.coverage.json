@@ -37,7 +37,6 @@
    "concrete/concretewall056c",
    "dev/dev_stonewall001a",
    "metal/metalbox001",
-   "my_textures/wall2",
    "my_textures/wall3",
    "nature/anzio_grass_blend002",
    "nature/argentan_blendgrassdirt",
@@ -51,15 +50,11 @@
    "plaster/it_marketwall03a",
    "plaster/marketwall01e",
    "plaster/plaster004wall30",
+   "plaster/plasterceiling006a",
    "plaster/plasterwall003d",
-   "plaster/plasterwall004a",
-   "plaster/plasterwall004b",
    "plaster/plasterwall006",
    "plaster/plasterwall006b",
    "plaster/plasterwall006c",
-   "plaster/plasterwall007",
-   "plaster/plasterwall007a",
-   "plaster/plasterwall007b",
    "plaster/plasterwall007d",
    "plaster/plasterwall009",
    "plaster/plasterwall009a",
@@ -72,14 +67,11 @@
    "plaster/plasterwall011a",
    "plaster/plasterwall011b",
    "plaster/plasterwall013d",
-   "plaster/plasterwall014",
-   "plaster/plasterwall014a",
-   "plaster/plasterwall014b",
    "plaster/plasterwall023a",
-   "plaster/plasterwall048c",
    "plaster/plasterwall048d",
    "plaster/plasterwall050c",
    "plaster/wallpaper003",
+   "plaster/wallpaper003a",
    "plaster/wallpaper004",
    "props/sign_hotel01a",
    "ranson/flak18",
@@ -257,17 +249,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
    "input_unimplemented": 1
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
    "approximated": 1,
-   "ignored": 2,
-   "implemented": 25,
+   "ignored": 1,
+   "implemented": 26,
    "unknown": 5
   }
  },
@@ -350,7 +340,6 @@
    "wood/roof_broken2"
   ],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:env_physexplosion.Explode"
   ]
  },
@@ -364,7 +353,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 1,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "unmeasured": 784,

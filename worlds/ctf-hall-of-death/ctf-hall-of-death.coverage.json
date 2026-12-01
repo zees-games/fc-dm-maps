@@ -7,8 +7,8 @@
   "looked_up": 32,
   "drawn": 32,
   "by_tier": {
-   "addon": 2,
-   "default": 30
+   "addon": 4,
+   "default": 28
   },
   "free_by_tier": {
    "addon": 29,
@@ -23,9 +23,7 @@
    "concrete/concretewall006",
    "concrete/floor_carpet001",
    "concrete/floor_carpet002",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/imetal005",
    "metal/metalchrome002",
    "metal/metaldoor001",
@@ -84,7 +82,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "input_unimplemented": 1,
    "target_dangling": 6,
@@ -100,8 +98,7 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 19,
+   "implemented": 20,
    "unknown": 6
   }
  },
@@ -145,7 +142,6 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:game_round_win.RoundWin",
@@ -165,7 +161,7 @@
   "links_unresolved": 3,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 11
  },
  "prop_fit": {
   "rescaled": 77,

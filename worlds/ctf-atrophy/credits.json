@@ -193,7 +193,7 @@
    "url": "https://ambientcg.com/view?id=Grate001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -237,13 +237,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade014",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 32
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal046B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade014",
+   "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 16
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -344,16 +354,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "texture",

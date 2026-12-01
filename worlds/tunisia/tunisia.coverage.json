@@ -160,7 +160,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 3,
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "input_unimplemented": 5,
    "target_dangling": 3
   },
@@ -172,8 +172,8 @@
   },
   "classes": {
    "approximated": 2,
-   "ignored": 4,
-   "implemented": 34,
+   "ignored": 3,
+   "implemented": 35,
    "unknown": 7
   }
  },
@@ -267,7 +267,6 @@
    "class_unsupported:env_firesource (ignored)",
    "class_unsupported:func_areaportal (approximated)",
    "class_unsupported:move_rope (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:dod_control_point.HideModel",
    "input_unimplemented:dod_scoring.GiveTickPoints",
    "input_unimplemented:func_areaportal.Open",
@@ -285,7 +284,7 @@
   "links_unresolved": 3,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 1,
-  "gameplay_lost": 12
+  "gameplay_lost": 11
  },
  "prop_fit": {
   "unmeasured": 418,

@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade015",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade015",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 32
   },
   {
    "kind": "texture",
@@ -54,16 +54,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_decrepit_wallpaper",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/decrepit_wallpaper",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 25
   },
   {
    "kind": "texture",
@@ -217,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade019B",
+   "name": "pbr_PaintedPlaster008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade019B",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -297,16 +287,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster008",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_rock_tile_floor_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -353,7 +333,7 @@
    "url": "https://polyhaven.com/a/patterned_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 86
+   "uses": 102
   },
   {
    "kind": "texture",
@@ -454,16 +434,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 26
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "texture",

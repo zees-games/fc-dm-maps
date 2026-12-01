@@ -13,14 +13,14 @@
    "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade019B",
+   "name": "pbr_PaintedPlaster008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade019B",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -37,13 +37,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tile_facade",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tile_facade",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -51,26 +51,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Rock031",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade016",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade016",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

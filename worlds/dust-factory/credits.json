@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 36
+   "uses": 37
   },
   {
    "kind": "texture",
@@ -247,10 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade015",
+   "name": "pbr_PaintedPlaster008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade015",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -474,16 +474,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete036",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete036",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

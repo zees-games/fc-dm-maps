@@ -373,7 +373,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -617,10 +617,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade003",
+   "name": "pbr_PaintedPlaster011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade003",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -634,16 +634,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",

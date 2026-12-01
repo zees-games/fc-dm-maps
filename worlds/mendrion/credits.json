@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 8
   },

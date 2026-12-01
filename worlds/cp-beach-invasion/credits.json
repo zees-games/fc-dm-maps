@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rectangular_facade_tiles_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_facade_tiles_02",
+   "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -344,16 +344,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade012",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

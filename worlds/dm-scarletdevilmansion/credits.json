@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 140
+   "uses": 144
   },
   {
    "kind": "texture",
@@ -253,7 +253,7 @@
    "url": "https://ambientcg.com/view?id=Wood028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -294,16 +294,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 24
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade016",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade016",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -494,16 +484,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -707,10 +687,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018A",
+   "name": "pbr_Grate002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018A",
+   "url": "https://ambientcg.com/view?id=Grate002",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

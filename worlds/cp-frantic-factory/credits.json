@@ -383,7 +383,7 @@
    "url": "https://ambientcg.com/view?id=Tiles129A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -487,11 +487,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade013",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rough_plaster_brick",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade013",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rough_plaster_brick",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -732,16 +732,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=PavingStones012",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rectangular_facade_tiles",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_facade_tiles",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },

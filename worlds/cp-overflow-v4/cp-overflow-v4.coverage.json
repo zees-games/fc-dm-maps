@@ -143,7 +143,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 5,
-   "class_unsupported": 5,
+   "class_unsupported": 4,
    "filter_class_unsupported": 1,
    "input_unimplemented": 4,
    "volume_unrecorded": 6
@@ -157,8 +157,8 @@
   },
   "classes": {
    "approximated": 3,
-   "ignored": 3,
-   "implemented": 36,
+   "ignored": 2,
+   "implemented": 37,
    "unknown": 6
   }
  },
@@ -234,7 +234,6 @@
    "class_unknown:game_intro_viewpoint",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
@@ -262,7 +261,7 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 4,
   "surfaces_opaque": 1,
-  "gameplay_lost": 21
+  "gameplay_lost": 20
  },
  "prop_fit": {
   "rescaled": 453,

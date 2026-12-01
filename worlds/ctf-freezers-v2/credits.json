@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/granite_tile",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 35
+   "uses": 94
   },
   {
    "kind": "texture",
@@ -77,23 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 37
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rectangular_facade_tiles_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_facade_tiles_02",
+   "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 15
+   "uses": 52
   },
   {
    "kind": "texture",
@@ -254,16 +244,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_tile_facade",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tile_facade",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 59
   },
   {
    "kind": "texture",

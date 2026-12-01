@@ -5,13 +5,13 @@
  "sha256": "3f120682324486aa9ddfb41d098a147f0fdf89a584b4a09dba04f75c08fff9bf",
  "textures": {
   "looked_up": 14,
-  "drawn": 14,
+  "drawn": 13,
   "by_tier": {
    "addon": 7,
    "default": 7
   },
   "free_by_tier": {
-   "addon": 13,
+   "addon": 12,
    "default": 1
   },
   "nearest_photo": [
@@ -19,8 +19,7 @@
    "de_dust/sitebwall01",
    "de_dust/templewall02d",
    "de_dust/templewall02e",
-   "de_dust/templewall03",
-   "nature/water_canals_waterbeneath2"
+   "de_dust/templewall03"
   ]
  },
  "models": {

@@ -5,13 +5,13 @@
  "sha256": "3f8d841944858d22199458f4fac257ef4c696f866c70e40fc0f83b01da8d369f",
  "textures": {
   "looked_up": 81,
-  "drawn": 81,
+  "drawn": 85,
   "by_tier": {
-   "addon": 50,
-   "default": 31
+   "addon": 51,
+   "default": 30
   },
   "free_by_tier": {
-   "addon": 79,
+   "addon": 83,
    "default": 2
   },
   "nearest_photo": [
@@ -27,12 +27,12 @@
    "building_template/building_template020c",
    "building_template/building_template020g",
    "building_template/building_template021h",
-   "building_template/courtyard_template005c",
    "building_template/courtyard_template006b",
    "building_template/courtyard_template006e",
    "building_template/courtyard_template006h",
    "composite/buildingset041a",
    "concrete/concretewall042b",
+   "concrete/standin_block",
    "cs_havana/bldc",
    "cs_havana/blde",
    "cs_havana/bldf",
@@ -42,6 +42,9 @@
    "cs_italy/cxcrptb",
    "cs_italy/tileroof01trim",
    "de_chateau/brickfbrkn01",
+   "metal/standin_car",
+   "metal/standin_pole",
+   "metal/standin_rail",
    "nature/blendproddirtgrass",
    "plaster/plasterwall045d",
    "wood/milflr004"

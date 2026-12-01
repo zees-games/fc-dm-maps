@@ -161,7 +161,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
    "input_unimplemented": 2,
    "target_dangling": 6,
@@ -177,8 +177,8 @@
   },
   "classes": {
    "approximated": 2,
-   "ignored": 4,
-   "implemented": 38,
+   "ignored": 3,
+   "implemented": 39,
    "unknown": 5
   }
  },
@@ -262,7 +262,6 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
@@ -283,7 +282,7 @@
   "links_unresolved": 4,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 3,
-  "gameplay_lost": 13
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 566,

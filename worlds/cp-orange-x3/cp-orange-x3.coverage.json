@@ -7,9 +7,8 @@
   "looked_up": 19,
   "drawn": 19,
   "by_tier": {
-   "addon": 7,
-   "default": 8,
-   "map": 4
+   "addon": 11,
+   "default": 8
   },
   "free_by_tier": {
    "addon": 19
@@ -18,8 +17,6 @@
    "brick/brickwall002",
    "brick/brickwall003",
    "concrete/concretefloor005",
-   "concrete/concretefloor007b",
-   "concrete/concretewall002d",
    "concrete/concretewall002e",
    "concrete/concretewall004",
    "concrete/concretewall005"
@@ -53,7 +50,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "target_dangling": 4,
    "volume_unrecorded": 4
   },
@@ -64,8 +61,7 @@
   },
   "classes": {
    "approximated": 3,
-   "ignored": 1,
-   "implemented": 18
+   "implemented": 19
   }
  },
  "lists": {
@@ -79,7 +75,6 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
@@ -105,7 +100,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 8,
+  "gameplay_lost": 7,
   "links_dangling": 4
  },
  "prop_fit": {

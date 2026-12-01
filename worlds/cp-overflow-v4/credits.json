@@ -157,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade012",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/clay_plaster",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -437,10 +437,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade004",
+   "name": "pbr_Plaster007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
+   "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3

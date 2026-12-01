@@ -7,8 +7,8 @@
   "looked_up": 134,
   "drawn": 144,
   "by_tier": {
-   "addon": 11,
-   "default": 93,
+   "addon": 13,
+   "default": 91,
    "fallback": 30
   },
   "free_by_tier": {
@@ -83,9 +83,7 @@
    "custom_textures/woodcupboard",
    "custom_textures/wooddesk",
    "metal/chicken_wire001",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001",
@@ -167,7 +165,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "volume_unrecorded": 4
   },
@@ -179,8 +177,7 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 19,
+   "implemented": 20,
    "unknown": 4
   }
  },
@@ -253,7 +250,6 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "volume_unrecorded:func_regenerate#111 redsupplyzone_bank1",
@@ -272,7 +268,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 2,
-  "gameplay_lost": 9
+  "gameplay_lost": 8
  },
  "prop_fit": {
   "rescaled": 613,

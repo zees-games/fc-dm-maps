@@ -7,8 +7,8 @@
   "looked_up": 41,
   "drawn": 42,
   "by_tier": {
-   "addon": 3,
-   "default": 28,
+   "addon": 4,
+   "default": 27,
    "fallback": 10
   },
   "free_by_tier": {
@@ -35,7 +35,6 @@
    "medieval/woodbeamwall001a",
    "metal/bridgebeam001",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/imetal005",
    "metal/metalchrome001",
    "metal/officedoor001b",
@@ -100,9 +99,9 @@
  "gameplay": {
   "findings": {
    "class_unknown": 7,
-   "class_unsupported": 6,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 6,
+   "input_unimplemented": 5,
    "volume_follows": 2,
    "volume_unrecorded": 4
   },
@@ -115,9 +114,9 @@
    "volume_unrecorded": "lost"
   },
   "classes": {
-   "approximated": 3,
-   "ignored": 4,
-   "implemented": 30,
+   "approximated": 2,
+   "ignored": 2,
+   "implemented": 33,
    "unknown": 10
   }
  },
@@ -180,7 +179,6 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
    "game_round_win.RoundWin",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetBlueTeamRespawnWaveTime",
@@ -196,14 +194,10 @@
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:env_entity_maker (approximated)",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:item_teamflag (approximated)",
    "class_unsupported:path_track (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
    "input_unimplemented:game_round_win.RoundWin",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
@@ -223,9 +217,9 @@
   "classes_unmapped": 10,
   "keys_unmapped": 7,
   "links_unresolved": 0,
-  "inputs_unimplemented": 6,
+  "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 24
+  "gameplay_lost": 20
  },
  "prop_fit": {
   "rescaled": 206,

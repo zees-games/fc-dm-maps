@@ -177,11 +177,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade012",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/clay_plaster",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },
@@ -303,17 +303,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 30
-  },
-  {
-   "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 116
+   "uses": 25
   },
   {
    "kind": "model",
@@ -327,13 +317,43 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_chinese_commode",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_commode",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_potted_plant_02",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/potted_plant_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 17
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
+   "author": "AllQuad",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 36
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_metal_cabinet_low_poly_105372",
+   "author": "Berk Gedik",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -357,13 +377,33 @@
   },
   {
    "kind": "model",
-   "name": "pirate/bottle",
+   "name": "lib/sf_stylized_bush_9d9ce7",
+   "author": "Daniel",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 42
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_trash_can_02_a4ca1a",
+   "author": "katykate",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-a4ca1a1764e841cc9ce9259e699aebd9",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "log",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/pirate-kit",
-   "source": "Kenney Pirate Kit",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 23
   }
  ]
 }

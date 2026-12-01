@@ -343,7 +343,7 @@
    "url": "https://ambientcg.com/view?id=Concrete036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -987,11 +987,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade017",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_plaster_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade017",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_plaster_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -1112,16 +1112,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Planks004",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },

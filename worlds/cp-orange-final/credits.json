@@ -97,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tile_facade",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_hangar_concrete_floor",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tile_facade",
+   "url": "https://polyhaven.com/a/hangar_concrete_floor",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7

@@ -5,18 +5,21 @@
  "sha256": "49b7d54b554fe58087618d2891ad391ce939ef263b675c914ecd43a89390facd",
  "textures": {
   "looked_up": 7,
-  "drawn": 9,
+  "drawn": 12,
   "by_tier": {
    "addon": 3,
    "default": 4
   },
   "free_by_tier": {
-   "addon": 7,
+   "addon": 10,
    "default": 2
   },
   "nearest_photo": [
+   "dev/dev_waterbeneath2",
    "fy_woods/blendmildg",
    "models/_outdoor/pflanzen/baum01d",
+   "models/_outdoor/pflanzen/tree_deciduous_01a_trunk",
+   "models/props_wasteland/rockcliff_standin",
    "nature/blendmilground005_2",
    "nature/blendmilground008_2_plants",
    "tree_deciduous_01a_trunk"
@@ -53,15 +56,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3
+   "class_unsupported": 2
   },
   "severity": {
    "class_unsupported": "unsupported"
   },
   "classes": {
    "approximated": 2,
-   "ignored": 5,
-   "implemented": 20
+   "ignored": 4,
+   "implemented": 21
   }
  },
  "lists": {
@@ -76,8 +79,7 @@
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:env_microphone (approximated)",
-   "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
@@ -90,7 +92,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 74,

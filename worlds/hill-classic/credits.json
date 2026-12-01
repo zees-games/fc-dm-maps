@@ -157,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
@@ -217,11 +217,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grey_plaster_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
@@ -427,11 +427,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade015",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade015",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },

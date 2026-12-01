@@ -5,13 +5,13 @@
  "sha256": "22182789a1e92fdebd20dc0a7367a06e096548eb84053daa2892f6e36c3a79f9",
  "textures": {
   "looked_up": 107,
-  "drawn": 106,
+  "drawn": 111,
   "by_tier": {
    "addon": 17,
    "default": 90
   },
   "free_by_tier": {
-   "addon": 96,
+   "addon": 101,
    "default": 10
   },
   "nearest_photo": [
@@ -127,7 +127,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "volume_follows": 44,
    "volume_parented": 6
   },
@@ -138,8 +138,8 @@
   },
   "classes": {
    "approximated": 3,
-   "ignored": 4,
-   "implemented": 46
+   "ignored": 3,
+   "implemented": 47
   }
  },
  "lists": {
@@ -155,7 +155,6 @@
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:info_target (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "volume_parented:trigger_hurt#434 -> vuvu2",
    "volume_parented:trigger_hurt#435 -> vuvu1",
    "volume_parented:trigger_hurt#436 -> vuvu3",
@@ -174,7 +173,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 9
+  "gameplay_lost": 8
  },
  "prop_fit": {
   "rescaled": 136,

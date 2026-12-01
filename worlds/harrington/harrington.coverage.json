@@ -32,9 +32,7 @@
    "plaster/it_marketwall03",
    "plaster/it_marketwall03b",
    "plaster/marketwall01e",
-   "plaster/marketwall05",
    "plaster/marketwall06c",
-   "plaster/plasterceiling008a_c17",
    "plaster/plasterwall003d",
    "plaster/plasterwall006c",
    "plaster/plasterwall007",
@@ -42,7 +40,6 @@
    "plaster/plasterwall008b",
    "plaster/plasterwall010",
    "plaster/plasterwall010a",
-   "plaster/plasterwall010b",
    "plaster/plasterwall011b",
    "plaster/plasterwall021a",
    "plaster/plasterwall11b",
@@ -185,15 +182,11 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 2,
-   "implemented": 26,
+   "ignored": 1,
+   "implemented": 27,
    "unknown": 4
   }
  },
@@ -261,9 +254,7 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 1,
@@ -275,7 +266,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "unmeasured": 631,

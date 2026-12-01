@@ -110,20 +110,18 @@
  "gameplay": {
   "findings": {
    "class_unknown": 1,
-   "class_unsupported": 1,
    "input_unimplemented": 2,
    "target_dangling": 1
   },
   "severity": {
    "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
    "approximated": 2,
-   "ignored": 2,
-   "implemented": 22,
+   "ignored": 1,
+   "implemented": 23,
    "unknown": 6
   }
  },
@@ -198,7 +196,6 @@
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:dod_bomb_target",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:env_dustpuff.SpawnDust",
    "input_unimplemented:env_physexplosion.Explode"
   ]
@@ -213,7 +210,7 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "unmeasured": 207,

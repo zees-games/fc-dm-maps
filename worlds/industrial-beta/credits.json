@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rectangular_facade_tiles",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_facade_tiles",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
    "source": "polyhaven",
    "attribution": false,
    "uses": 21
@@ -277,11 +277,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -767,10 +767,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018C",
+   "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018C",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

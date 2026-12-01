@@ -37,6 +37,7 @@
    "nature/argentan_blendrubbledirt",
    "nature/blendsandweed005a",
    "plaster/marketwall06a",
+   "plaster/plasterceiling006a",
    "plaster/plasterwall010b",
    "plaster/plasterwall011a",
    "plaster/plasterwall011b",
@@ -185,16 +186,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 1,
-   "class_unsupported": 1
+   "class_unknown": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported"
+   "class_unknown": "unsupported"
   },
   "classes": {
-   "ignored": 3,
-   "implemented": 35,
+   "ignored": 2,
+   "implemented": 36,
    "unknown": 7
   }
  },
@@ -286,8 +285,7 @@
    "kalt/mountain001"
   ],
   "gameplay_lost": [
-   "class_unknown:game_ragdoll_manager",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unknown:game_ragdoll_manager"
   ]
  },
  "counts": {
@@ -300,7 +298,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "unmeasured": 718,

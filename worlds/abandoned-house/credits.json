@@ -117,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grey_plaster_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },

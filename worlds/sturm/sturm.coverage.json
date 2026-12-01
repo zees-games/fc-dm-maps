@@ -30,7 +30,6 @@
    "concrete/concretewall026f",
    "concrete/concretewall026h",
    "concrete/pcon2trim",
-   "dev/dev_blendmeasure2_wvt_patch",
    "dev/dev_measuregeneric01b",
    "dod_sturm/wooden_gate",
    "ground/cobble03",
@@ -77,14 +76,11 @@
    "plaster/it_marketwall03",
    "plaster/it_marketwall03a",
    "plaster/it_marketwall03b",
-   "plaster/marketwall03",
-   "plaster/marketwall05a",
    "plaster/plaster007wall10",
    "plaster/plasterwall003d",
    "plaster/plasterwall004a",
    "plaster/plasterwall006c",
    "plaster/plasterwall010a",
-   "plaster/plasterwall010c",
    "plaster/plasterwall021a",
    "plaster/plasterwallpaper001a",
    "plaster/wallpaper001",
@@ -243,14 +239,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2
+   "class_unsupported": 1
   },
   "severity": {
    "class_unsupported": "unsupported"
   },
   "classes": {
-   "ignored": 3,
-   "implemented": 30,
+   "ignored": 2,
+   "implemented": 31,
    "unknown": 5
   }
  },
@@ -327,8 +323,7 @@
    "dod_sturm/wooden_gate"
   ],
   "gameplay_lost": [
-   "class_unsupported:path_track (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unsupported:path_track (ignored)"
   ]
  },
  "counts": {
@@ -341,7 +336,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 2,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "unmeasured": 733,

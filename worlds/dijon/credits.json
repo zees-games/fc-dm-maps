@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Facade014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 17
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -197,23 +197,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rectangular_facade_tiles",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_facade_tiles",
+   "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -407,13 +397,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade019B",
+   "name": "pbr_PaintedPlaster008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade019B",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -597,16 +587,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster008",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_rock_tile_floor_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -673,7 +653,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -694,16 +674,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -857,16 +827,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood071",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -997,10 +957,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade003",
+   "name": "pbr_PaintedPlaster011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade003",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

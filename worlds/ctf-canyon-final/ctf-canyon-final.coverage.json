@@ -7,8 +7,8 @@
   "looked_up": 76,
   "drawn": 77,
   "by_tier": {
-   "addon": 8,
-   "default": 67,
+   "addon": 10,
+   "default": 65,
    "fallback": 1
   },
   "free_by_tier": {
@@ -46,9 +46,7 @@
    "dev/dev_measuregeneric01b",
    "metal/chicken_wire001",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal002",

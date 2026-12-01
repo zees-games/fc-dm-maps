@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Facade013",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rough_plaster_brick",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade013",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rough_plaster_brick",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grey_plaster_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -127,13 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_patterned_plaster_wall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/patterned_plaster_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 60
   },
   {
    "kind": "texture",
@@ -154,16 +154,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 19
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_grey_plaster_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grey_plaster_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 14
   },
   {
    "kind": "texture",
@@ -447,10 +437,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade019B",
+   "name": "pbr_PaintedPlaster012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade019B",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster012",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -523,17 +513,7 @@
    "url": "https://ambientcg.com/view?id=Concrete036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -864,16 +844,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 50
   },
   {
    "kind": "texture",
@@ -1294,16 +1264,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

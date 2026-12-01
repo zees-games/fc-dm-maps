@@ -5,13 +5,13 @@
  "sha256": "a8f6bad467ad601f623d404096247ca0536cea342446deaa930b68623fab5186",
  "textures": {
   "looked_up": 15,
-  "drawn": 15,
+  "drawn": 16,
   "by_tier": {
    "addon": 12,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 15
+   "addon": 16
   },
   "nearest_photo": [
    "concrete/curbreda"

@@ -45,6 +45,7 @@
    "plaster/plasterwall007a",
    "plaster/plasterwall007b",
    "plaster/plasterwall008",
+   "plaster/plasterwall008a",
    "plaster/plasterwall008b",
    "plaster/plasterwall009",
    "plaster/plasterwall009a",
@@ -63,6 +64,7 @@
    "plaster/plasterwall017b",
    "plaster/stuccowall01",
    "plaster/wallpaper001",
+   "plaster/wallpaper002a",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper006",
@@ -195,7 +197,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "input_unimplemented": 2
   },
   "severity": {
@@ -204,8 +206,8 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 2,
-   "implemented": 34,
+   "ignored": 1,
+   "implemented": 35,
    "unknown": 5
   }
  },
@@ -286,7 +288,6 @@
   ],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:path_track.DisableAlternatePath",
    "input_unimplemented:path_track.EnableAlternatePath"
   ]
@@ -301,7 +302,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "unmeasured": 537,

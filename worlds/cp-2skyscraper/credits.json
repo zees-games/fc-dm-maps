@@ -187,13 +187,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade004",
+   "name": "pbr_Plaster007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
+   "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -407,10 +407,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tile_facade",
+   "name": "pbr_granite_tile",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tile_facade",
+   "url": "https://polyhaven.com/a/granite_tile",
    "source": "polyhaven",
    "attribution": false,
    "uses": 50
@@ -544,6 +544,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wallpaper001A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper001A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",

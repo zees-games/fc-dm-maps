@@ -149,7 +149,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "input_unimplemented": 3,
    "volume_parented": 2
   },
@@ -161,8 +161,8 @@
   },
   "classes": {
    "approximated": 3,
-   "ignored": 3,
-   "implemented": 38,
+   "ignored": 2,
+   "implemented": 39,
    "unknown": 9
   }
  },
@@ -278,7 +278,6 @@
    "class_unknown:dod_control_point_master",
    "class_unknown:func_teamblocker",
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:dod_control_point_master.AddTimerSeconds",
    "input_unimplemented:env_physexplosion.Explode",
    "input_unimplemented:prop_dynamic.DisableCollision",
@@ -296,7 +295,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 3,
   "surfaces_opaque": 1,
-  "gameplay_lost": 11
+  "gameplay_lost": 10
  },
  "prop_fit": {
   "unmeasured": 348,

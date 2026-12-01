@@ -55,7 +55,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "target_dangling": 1
   },
   "severity": {
@@ -64,8 +64,7 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 34
+   "implemented": 35
   }
  },
  "lists": {
@@ -87,7 +86,6 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_m3 (approximated)"
   ]
  },
@@ -101,7 +99,7 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {}
 }

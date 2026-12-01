@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 49
+   "uses": 68
   },
   {
    "kind": "texture",
@@ -187,16 +187,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "texture",
    "name": "pbr_patterned_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -223,7 +213,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -387,13 +377,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plaster_brick_pattern",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plaster_brick_pattern",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 15
+   "uses": 45
   },
   {
    "kind": "texture",
@@ -414,16 +404,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_plaster_brick_pattern",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_brick_pattern",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 30
   },
   {
    "kind": "texture",
@@ -514,16 +494,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade019B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade019B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
   },
   {
    "kind": "texture",

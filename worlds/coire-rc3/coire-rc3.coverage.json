@@ -72,6 +72,7 @@
    "plaster/plasterwall018d",
    "plaster/plasterwallpaper005a",
    "plaster/wallpaper001",
+   "plaster/wallpaper002a",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper006",
@@ -224,15 +225,10 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 1,
-   "implemented": 21,
+   "implemented": 22,
    "unknown": 5
   }
  },
@@ -328,9 +324,7 @@
    "rain",
    "wood/roof_broken2"
   ],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 12,
@@ -342,7 +336,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 2,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "unmeasured": 639,

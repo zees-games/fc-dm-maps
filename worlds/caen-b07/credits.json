@@ -193,7 +193,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 16
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -297,13 +297,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade015",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade015",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 12
+   "uses": 95
   },
   {
    "kind": "texture",
@@ -773,7 +773,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 38
+   "uses": 49
   },
   {
    "kind": "texture",
@@ -937,16 +937,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_plastered_wall_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -997,13 +987,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -1044,16 +1034,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_decrepit_wallpaper",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/decrepit_wallpaper",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 83
   },
   {
    "kind": "texture",
@@ -1427,16 +1407,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade019B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade019B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1507,13 +1477,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 3
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -1544,16 +1514,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -1747,13 +1707,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete036",
+   "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete036",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 1
   },
   {
    "kind": "texture",

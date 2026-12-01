@@ -7,8 +7,8 @@
   "looked_up": 119,
   "drawn": 119,
   "by_tier": {
-   "addon": 30,
-   "default": 73,
+   "addon": 32,
+   "default": 71,
    "fallback": 16
   },
   "free_by_tier": {
@@ -24,7 +24,6 @@
    "brick/brickwall004d",
    "brick/brickwall004e",
    "brick/wall028",
-   "building_template/building_template011h",
    "building_template/building_template012l",
    "concrete/computerwall004",
    "concrete/computerwall007",
@@ -47,7 +46,6 @@
    "ctf_powerhouse/brickwall001c_brown",
    "ctf_powerhouse/brickwall002e_blu",
    "ctf_powerhouse/brickwall003",
-   "ctf_powerhouse/building_template003",
    "ctf_powerhouse/building_template011b",
    "ctf_powerhouse/building_template011c",
    "ctf_powerhouse/building_template011g",
@@ -66,16 +64,12 @@
    "ctf_powerhouse/sign_rt_red_base",
    "ctf_powerhouse/stonefloor006a",
    "lights/fluorescentcool001b",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/metalchrome001",
    "metal/metaldoor001",
    "metal/metaltruss003a",
    "metal/officedoor002",
    "metal/steeldoor001",
-   "metal/wall026",
-   "metal/wall027",
    "nature/dirtground002",
    "overlays/drain001",
    "props/sign_hotel01a",
@@ -159,7 +153,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 3,
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
    "input_unimplemented": 1,
    "target_dangling": 7,
@@ -175,8 +169,8 @@
   },
   "classes": {
    "approximated": 4,
-   "ignored": 6,
-   "implemented": 37,
+   "ignored": 5,
+   "implemented": 38,
    "unknown": 6
   }
  },
@@ -257,7 +251,6 @@
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_text_tf",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point (approximated)",
    "class_unsupported:trigger_capture_area (ignored)",
@@ -279,7 +272,7 @@
   "links_unresolved": 3,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 1,
-  "gameplay_lost": 13
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 172,

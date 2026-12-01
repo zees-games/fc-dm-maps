@@ -7,8 +7,8 @@
   "looked_up": 49,
   "drawn": 49,
   "by_tier": {
-   "addon": 8,
-   "default": 37,
+   "addon": 10,
+   "default": 35,
    "fallback": 4
   },
   "free_by_tier": {
@@ -33,9 +33,7 @@
    "lights/white001",
    "lights/white007",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/imetal001",
    "metal/imetal001b",
    "metal/imetal002",

@@ -141,7 +141,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "target_dangling": 2
   },
   "severity": {
@@ -150,8 +150,8 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 3,
-   "implemented": 29,
+   "ignored": 2,
+   "implemented": 30,
    "unknown": 4
   }
  },
@@ -260,8 +260,7 @@
    "dod_kolsch/credits"
   ],
   "gameplay_lost": [
-   "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
@@ -274,7 +273,7 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "unmeasured": 639,

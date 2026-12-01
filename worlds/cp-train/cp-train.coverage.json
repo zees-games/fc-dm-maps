@@ -57,7 +57,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
    "filter_dangling": 12,
    "input_unimplemented": 1,
@@ -75,8 +75,8 @@
   },
   "classes": {
    "approximated": 3,
-   "ignored": 3,
-   "implemented": 22,
+   "ignored": 2,
+   "implemented": 23,
    "unknown": 3
   }
  },
@@ -105,7 +105,6 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:path_track (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
@@ -125,7 +124,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 9
  },
  "prop_fit": {
   "rescaled": 178,

@@ -52,14 +52,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2
+   "class_unsupported": 1
   },
   "severity": {
    "class_unsupported": "unsupported"
   },
   "classes": {
-   "ignored": 2,
-   "implemented": 24
+   "ignored": 1,
+   "implemented": 25
   }
  },
  "lists": {
@@ -73,8 +73,7 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unsupported:func_buyzone (ignored)"
   ]
  },
  "counts": {
@@ -87,7 +86,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "rescaled": 162,

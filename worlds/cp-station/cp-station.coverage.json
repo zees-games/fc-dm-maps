@@ -35,6 +35,7 @@
    "concrete/concretewall007",
    "concrete/concretewall011",
    "concrete/concretewall011a",
+   "dev/dev_measurewall01d",
    "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -149,7 +150,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 5,
-   "class_unsupported": 5,
+   "class_unsupported": 4,
    "filter_class_unsupported": 1,
    "input_unimplemented": 3,
    "volume_follows": 8,
@@ -165,8 +166,8 @@
   },
   "classes": {
    "approximated": 4,
-   "ignored": 2,
-   "implemented": 38,
+   "ignored": 1,
+   "implemented": 39,
    "unknown": 5
   }
  },
@@ -210,7 +211,6 @@
    "class_unknown:game_end",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:path_track (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
@@ -235,7 +235,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 18
+  "gameplay_lost": 17
  },
  "prop_fit": {
   "rescaled": 400,

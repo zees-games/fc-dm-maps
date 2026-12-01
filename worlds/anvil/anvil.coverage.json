@@ -21,7 +21,6 @@
    "building_template/anvilbuilding_template020c",
    "building_template/building_template004f",
    "building_template/building_template015f",
-   "building_template/building_template020g",
    "ground/flash_ground_skyboxtrees",
    "ground/pi_ground",
    "models/flak18/flak18",
@@ -59,7 +58,6 @@
    "stone/stonewall036",
    "tile/tilefloor001b",
    "tile/tileroof004_edge",
-   "tile/walltrim01",
    "wood/pi_wood3",
    "wood/shingles001",
    "wood/shingles003",
@@ -146,7 +144,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "input_unimplemented": 1
   },
   "severity": {
@@ -155,8 +153,8 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 7,
-   "implemented": 43,
+   "ignored": 6,
+   "implemented": 44,
    "unknown": 4
   }
  },
@@ -243,7 +241,6 @@
   "gameplay_lost": [
    "class_unsupported:env_firesource (ignored)",
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:prop_physics_multiplayer.Wake"
   ]
  },
@@ -257,7 +254,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "rescaled": 164,

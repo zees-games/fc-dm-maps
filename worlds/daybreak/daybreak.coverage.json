@@ -31,7 +31,6 @@
    "building_template/building_template002i",
    "building_template/building_template002p",
    "building_template/building_template011c",
-   "building_template/building_template012g",
    "building_template/building_template017e",
    "concrete/concretefloor018a",
    "concrete/concretewall015d",
@@ -62,7 +61,6 @@
    "overlays/donner_rubble01",
    "overlays/gravelpath01b",
    "plaster/it_marketwall03",
-   "plaster/marketwall05",
    "plaster/marketwall06a",
    "plaster/plaster003wall40",
    "plaster/plaster007wall10",
@@ -260,17 +258,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 1,
-   "class_unsupported": 1
+   "class_unknown": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported"
+   "class_unknown": "unsupported"
   },
   "classes": {
    "approximated": 1,
-   "ignored": 4,
-   "implemented": 30,
+   "ignored": 3,
+   "implemented": 31,
    "unknown": 5
   }
  },
@@ -370,8 +366,7 @@
    "wood/roof_broken2"
   ],
   "gameplay_lost": [
-   "class_unknown:dod_bomb_target",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unknown:dod_bomb_target"
   ]
  },
  "counts": {
@@ -384,7 +379,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 3,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "unmeasured": 666,

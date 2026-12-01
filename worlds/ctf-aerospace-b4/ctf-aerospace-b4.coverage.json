@@ -7,8 +7,8 @@
   "looked_up": 92,
   "drawn": 111,
   "by_tier": {
-   "addon": 13,
-   "default": 72,
+   "addon": 14,
+   "default": 71,
    "fallback": 7
   },
   "free_by_tier": {
@@ -41,7 +41,6 @@
    "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001",
@@ -52,7 +51,6 @@
    "metal/metalchrome001",
    "metal/metaldoor001",
    "metal/metalpanel01",
-   "metal/metalstair001a",
    "metal/metaltrim01",
    "metal/officedoor002",
    "metal/steeldoor001",
@@ -130,7 +128,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
    "target_dangling": 1,
    "volume_unrecorded": 4
@@ -144,8 +142,8 @@
   },
   "classes": {
    "approximated": 3,
-   "ignored": 4,
-   "implemented": 34,
+   "ignored": 3,
+   "implemented": 35,
    "unknown": 4
   }
  },
@@ -205,7 +203,6 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:item_teamflag (approximated)",
    "class_unsupported:point_proximity_sensor (approximated)",
@@ -226,7 +223,7 @@
   "links_unresolved": 2,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 11
+  "gameplay_lost": 10
  },
  "prop_fit": {
   "rescaled": 650,

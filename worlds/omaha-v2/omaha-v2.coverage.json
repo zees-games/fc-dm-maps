@@ -118,7 +118,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "input_unimplemented": 1
   },
   "severity": {
@@ -127,8 +127,7 @@
   },
   "classes": {
    "approximated": 2,
-   "ignored": 1,
-   "implemented": 25,
+   "implemented": 26,
    "unknown": 4
   }
  },
@@ -205,7 +204,6 @@
   ],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:env_physexplosion.Explode"
   ]
  },
@@ -219,7 +217,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 1,
-  "gameplay_lost": 3
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "unmeasured": 242,

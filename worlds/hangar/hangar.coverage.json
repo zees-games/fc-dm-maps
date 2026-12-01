@@ -18,6 +18,7 @@
   "nearest_photo": [
    "concrete/concretefloor031a",
    "concrete/concretewall013f",
+   "concrete/concretewall032b",
    "concrete/concretewall032c",
    "concrete/concretewall065a",
    "concrete/curbredafire",
@@ -104,7 +105,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 6,
+   "class_unsupported": 5,
    "input_unimplemented": 4
   },
   "severity": {
@@ -113,8 +114,8 @@
   },
   "classes": {
    "approximated": 6,
-   "ignored": 6,
-   "implemented": 42
+   "ignored": 5,
+   "implemented": 43
   }
  },
  "lists": {
@@ -149,7 +150,6 @@
    "class_unsupported:keyframe_rope (approximated)",
    "class_unsupported:move_rope (approximated)",
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:env_sprite_oriented.HideSprite",
    "input_unimplemented:env_sprite_oriented.ShowSprite",
    "input_unimplemented:env_tonemap_controller.SetTonemapRate",
@@ -166,7 +166,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 4,
   "surfaces_opaque": 1,
-  "gameplay_lost": 10
+  "gameplay_lost": 9
  },
  "prop_fit": {
   "unmeasured": 438,

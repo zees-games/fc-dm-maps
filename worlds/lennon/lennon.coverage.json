@@ -43,9 +43,11 @@
    "phonepole1a",
    "pictures",
    "plaster/marketwall06c",
+   "plaster/plasterceiling006a",
    "plaster/plasterwall004a",
    "plaster/plasterwall006c",
    "plaster/plasterwall008",
+   "plaster/plasterwall008a",
    "plaster/plasterwall008b",
    "plaster/plasterwall009b",
    "plaster/plasterwall010a",
@@ -191,15 +193,11 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 2,
-   "implemented": 19,
+   "ignored": 1,
+   "implemented": 20,
    "unknown": 5
   }
  },
@@ -277,9 +275,7 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 5,
@@ -291,7 +287,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "unmeasured": 499,

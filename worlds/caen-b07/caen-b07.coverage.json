@@ -29,11 +29,10 @@
    "building_template/building_template004f",
    "building_template/building_template007i",
    "building_template/building_template020g",
+   "building_template/building_template029b",
    "concrete/concrete_sidewalk001a",
    "concrete/concretefloor020b",
-   "concrete/concretewall004a_c17",
    "concrete/concretewall008a",
-   "concrete/concretewall013g",
    "concrete/concretewall026f",
    "concrete/concretewall026h",
    "concrete/pcurb2",
@@ -67,6 +66,8 @@
    "plaster/plaster001wall50",
    "plaster/plaster005wall30",
    "plaster/plaster007wall10",
+   "plaster/plasterceiling006a",
+   "plaster/plasterceiling007a",
    "plaster/plasterceiling008a_c17",
    "plaster/plasterwall003d",
    "plaster/plasterwall004",
@@ -363,7 +364,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 1,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "input_unimplemented": 2,
    "target_dangling": 1
   },
@@ -375,8 +376,8 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 4,
-   "implemented": 30,
+   "ignored": 3,
+   "implemented": 31,
    "unknown": 7
   }
  },
@@ -523,7 +524,6 @@
    "class_unknown:dod_bomb_target",
    "class_unsupported:env_firesource (ignored)",
    "class_unsupported:path_track (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:env_shooter.Shoot",
    "input_unimplemented:prop_dynamic.Break"
   ]
@@ -538,7 +538,7 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 6
+  "gameplay_lost": 5
  },
  "prop_fit": {
   "unmeasured": 971,

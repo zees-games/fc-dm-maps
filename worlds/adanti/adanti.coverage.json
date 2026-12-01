@@ -23,7 +23,6 @@
    "nature/blendcobblegrass002",
    "nature/blendsandrock005b",
    "plaster/it_marketwall03b",
-   "plaster/marketwall03",
    "plaster/plasterwall004",
    "plaster/plasterwall005",
    "plaster/plasterwall007",
@@ -151,7 +150,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "input_unimplemented": 2
   },
   "severity": {
@@ -160,8 +159,7 @@
   },
   "classes": {
    "approximated": 2,
-   "ignored": 1,
-   "implemented": 28,
+   "implemented": 29,
    "unknown": 4
   }
  },
@@ -237,7 +235,6 @@
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:point_spotlight.LightOn"
   ]
@@ -252,7 +249,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "unmeasured": 1049,

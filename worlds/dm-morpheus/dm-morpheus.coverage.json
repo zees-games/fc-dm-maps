@@ -5,18 +5,19 @@
  "sha256": "2d6a7e906d66fb2870a2f486ce74d27a7b866c7744227f4c401132bde6788aee",
  "textures": {
   "looked_up": 33,
-  "drawn": 32,
+  "drawn": 33,
   "by_tier": {
    "addon": 29,
    "default": 4
   },
   "free_by_tier": {
-   "addon": 31,
+   "addon": 32,
    "default": 1
   },
   "nearest_photo": [
    "models/props/de_nuke/nukconcretewalla",
-   "morpheus/base06"
+   "morpheus/base06",
+   "nature/water_canals_city_beneath"
   ]
  },
  "models": {

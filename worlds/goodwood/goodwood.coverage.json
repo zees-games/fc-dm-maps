@@ -36,9 +36,7 @@
    "building_template/building_template005a",
    "building_template/building_template020c",
    "building_template/building_template028b",
-   "building_template/building_template028c",
    "building_template/building_template028d",
-   "building_template/building_template028f",
    "concrete/concretefloor020b",
    "concrete/concretefloor033b",
    "concrete/concretefloor033q_c17",
@@ -66,7 +64,7 @@
    "plaster/marketwall06a",
    "plaster/marketwall06c",
    "plaster/plaster005wall30",
-   "plaster/plaster007wall10",
+   "plaster/plasterceiling006a",
    "plaster/plasterceiling008a_c17",
    "plaster/plasterwall003d",
    "plaster/plasterwall004",
@@ -93,6 +91,7 @@
    "plaster/plasterwall032a",
    "plaster/plasterwall035d",
    "plaster/plasterwall04",
+   "plaster/plasterwall042a",
    "plaster/plasterwall043c",
    "plaster/plasterwall043d",
    "plaster/plasterwall045a",
@@ -104,7 +103,9 @@
    "plaster/wallpaper001",
    "plaster/wallpaper001b",
    "plaster/wallpaper002",
+   "plaster/wallpaper002a",
    "plaster/wallpaper003",
+   "plaster/wallpaper003a",
    "plaster/wallpaper003b",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
@@ -129,9 +130,6 @@
    "spineroyal/destruction/destruct_wallb1_spi",
    "spineroyal/destruction/destruct_wallb2_spi",
    "spineroyal/destruction/destruct_walld1_spi",
-   "spineroyal/destruction/destruct_walle1_spi",
-   "spineroyal/destruction/destruct_walle2_spi",
-   "spineroyal/destruction/destruct_walle3_spi",
    "spineroyal/destruction/destruct_wallf1_spi",
    "spineroyal/destruction/destruct_wallh1_spi",
    "spineroyal/destruction/destruct_wallpr1_spi",
@@ -147,7 +145,6 @@
    "spineroyal/tudor/tudore1_spi",
    "spineroyal/tudor/tudorf1_spi",
    "spineroyal/tudor/tudorf2_spi",
-   "stone/base_wall003",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobblegrass002a",
    "stone/castle01",
@@ -320,16 +317,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 1,
-   "class_unsupported": 1
+   "class_unknown": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported"
+   "class_unknown": "unsupported"
   },
   "classes": {
-   "ignored": 4,
-   "implemented": 33,
+   "ignored": 3,
+   "implemented": 34,
    "unknown": 7
   }
  },
@@ -450,8 +445,7 @@
    "wood/roof_broken2"
   ],
   "gameplay_lost": [
-   "class_unknown:dod_bomb_target",
-   "class_unsupported:point_viewcontrol (ignored)"
+   "class_unknown:dod_bomb_target"
   ]
  },
  "counts": {
@@ -464,7 +458,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "unmeasured": 805,

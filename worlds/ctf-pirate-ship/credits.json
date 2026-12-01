@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade013",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_red_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade013",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 10
   },

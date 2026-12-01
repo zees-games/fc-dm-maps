@@ -7,8 +7,8 @@
   "looked_up": 68,
   "drawn": 68,
   "by_tier": {
-   "addon": 11,
-   "default": 55,
+   "addon": 13,
+   "default": 53,
    "fallback": 2
   },
   "free_by_tier": {
@@ -29,9 +29,7 @@
    "concrete/concretewall002e",
    "concrete/wall011b",
    "metal/floorplate01",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001b",
@@ -107,7 +105,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "volume_unrecorded": 10
   },
@@ -119,8 +117,7 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 21,
+   "implemented": 22,
    "unknown": 5
   }
  },
@@ -155,7 +152,6 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "volume_unrecorded:func_regenerate#113 ",
@@ -180,7 +176,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 15
+  "gameplay_lost": 14
  },
  "prop_fit": {
   "rescaled": 434,

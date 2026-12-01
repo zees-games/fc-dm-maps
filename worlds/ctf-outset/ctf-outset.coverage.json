@@ -5,14 +5,14 @@
  "sha256": "149b5966b7265ee109d2c546055a89d3d3d342945f1001f73aae52dd63c5eb91",
  "textures": {
   "looked_up": 42,
-  "drawn": 52,
+  "drawn": 50,
   "by_tier": {
    "addon": 3,
    "default": 35,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 50,
+   "addon": 48,
    "default": 2
   },
   "nearest_photo": [
@@ -85,7 +85,7 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "target_dangling": 6,
    "volume_unrecorded": 3
@@ -99,8 +99,7 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 17,
+   "implemented": 18,
    "unknown": 3
   }
  },
@@ -130,7 +129,6 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:filter_activator_tfteam (ignored)",
    "class_unsupported:func_regenerate (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "volume_unrecorded:func_regenerate#40 ",
@@ -148,12 +146,12 @@
   "links_unresolved": 3,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 8
+  "gameplay_lost": 7
  },
  "prop_fit": {
-  "unmeasured": 130,
-  "rescaled": 4,
-  "fits": 36,
-  "fitted_in": 2
+  "rescaled": 133,
+  "fits": 136,
+  "fitted_in": 3,
+  "boxed": 23
  }
 }
