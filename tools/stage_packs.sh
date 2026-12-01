@@ -7,6 +7,8 @@
 # The pack draws from worlds/<id>/textures (fb_ = the CC0 PBR fallback tree, gen_ = generated), the baked .bin and our own
 # lightmap. tools/check_packs.py then verifies every staged pack and the script fails if it finds a source texture.
 # MODEL_STORE: the model store (default GS_ART_LIBRARY/models, else ~/art-library/models), as in fc-surf-dm-maps.
+# PBR_STORE (a folder of <set>/<tier>/): also bundles the PBR sets each world draws into <id>/pbr-library, where its licence.pbr_store points, for a local
+# roam (tools/map_roam.sh --local-packs) before publish. Never set it for a pack that gets published: the store slices deliver the sets.
 # GS_PY overrides the interpreter of the converter (default: python3 -I).
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -28,6 +30,7 @@ for id in "${IDS[@]}"; do
     # The derived licence.json can say "none stated"; the repo's licence.json is the approved credit.
     python3 -I "$HERE/tools/pack_licence.py" "$OUT/$id" "$id" "$HERE"
     ${GS_PY:-python3 -I} "$CONVERT/bsp.py" bundle "$HERE/worlds/$id" --out "$OUT/$id/worlds" --store "$STORE" --strict
+    [ -z "${PBR_STORE:-}" ] || ${GS_PY:-python3 -I} "$CONVERT/bsp.py" bundle-pbr "$OUT/$id" --store "$PBR_STORE" --strict
     # An `.import` marker names the importing project's .godot cache, absent from a delivered pack: its texture would load null.
     find "$OUT/$id" -name '*.import' -delete
     STAGED+=("$id")
