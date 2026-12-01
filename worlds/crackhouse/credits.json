@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Facade018C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_patterned_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/patterned_clay_plaster",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 8
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -157,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_patterned_plaster_wall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/patterned_plaster_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 11
   },
@@ -227,11 +227,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade020C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grey_plaster_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
@@ -267,10 +267,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
+   "name": "pbr_rough_plaster_brick_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9

@@ -53,7 +53,7 @@
    "url": "https://polyhaven.com/a/worn_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 11
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_plaster_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_plaster_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 30
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -183,7 +183,7 @@
    "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -203,14 +203,14 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 14
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade003",
+   "name": "pbr_PaintedPlaster011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade003",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -224,16 +224,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -287,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Facade018C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plaster_brick_pattern",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade018C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plaster_brick_pattern",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 3
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -304,16 +294,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -333,17 +313,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -354,16 +324,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_white_plaster_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_plaster_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -427,16 +387,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_coral_fort_wall_01",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/coral_fort_wall_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -454,26 +404,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade020A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Facade020B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Facade020B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -537,16 +467,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_brick_pattern",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_brick_pattern",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood077",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -584,6 +504,26 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal039",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal039",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
   },
   {
    "kind": "model",

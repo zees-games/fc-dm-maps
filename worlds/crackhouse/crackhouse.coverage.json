@@ -5,18 +5,17 @@
  "sha256": "a8af5cafdc7e8d64f024356b45e84793836638f4be4056a48fba15ec24d6d6d3",
  "textures": {
   "looked_up": 31,
-  "drawn": 30,
+  "drawn": 31,
   "by_tier": {
-   "addon": 23,
-   "default": 8
+   "addon": 24,
+   "default": 7
   },
   "free_by_tier": {
-   "addon": 29,
+   "addon": 30,
    "default": 1
   },
   "nearest_photo": [
    "building_template/building_template022c",
-   "building_template/courtyard_template005c",
    "de_dust/crate_128x128",
    "metal/metalwall061h",
    "models/props/cs_office/table_meeting",
