@@ -1,54 +1,20 @@
 #!/usr/bin/env python3
-"""Fails when a map credit differs between maps.json (the source of truth) and what ships or is committed.
+"""Fails when a map credit differs between maps.json and what ships (check_credits.py [PACKDIR ...]); the check is gs-map-convert's tools/check_credits.py.
 
-Compared per map in maps.json: zones/<id>.json author, worlds/<id>/<id>.json credit.author, and the author in every manifest
-found: maps/<id>/<id>.json (the importer output) and <pack dir>/<id>/<id>.json for each directory given. A map re-credited in
-maps.json but not re-imported would otherwise ship the old credit (cp-orange-x3, Nov 2026).
-
-    python3 tools/check_credits.py [PACKDIR ...]    # exit 1 on any mismatch; maps/ and PACKDIR are skipped where absent
+gs-map-convert is a sibling checkout (`../gs-map-convert`, where gs-bootstrap clones it) or `$GS_MAP_CONVERT_PATH`.
 """
-import json
+
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+for _p in (os.environ.get("GS_MAP_CONVERT_PATH", ""), os.path.join(ROOT, "..", "gs-map-convert")):
+    if _p and os.path.isfile(os.path.join(_p, "tools", "check_credits.py")):
+        sys.path.insert(0, os.path.join(_p, "tools"))
+        break
+else:
+    sys.exit("check_credits: gs-map-convert (with tools/check_credits.py) was not found. Clone it beside this repository or set GS_MAP_CONVERT_PATH.")
+import check_credits  # noqa: E402
 
-def load(path):
-    try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, ValueError):
-        return None
-
-
-def norm(name):
-    """The converter writes a credit's underscores as spaces in the world file; that is not a drift."""
-    return name.replace("_", " ") if isinstance(name, str) else name
-
-
-def check(root=ROOT, packdirs=()):
-    errors = []
-    maps = (load(os.path.join(root, "maps.json")) or {}).get("maps", [])
-    for entry in maps:
-        mid, want = entry["id"], entry.get("author")
-        found = [("zones/%s.json" % mid, (load(os.path.join(root, "zones", mid + ".json")) or {}).get("author")),
-                 ("worlds/%s/%s.json credit" % (mid, mid),
-                  ((load(os.path.join(root, "worlds", mid, mid + ".json")) or {}).get("credit") or {}).get("author"))]
-        for base in [os.path.join(root, "maps")] + list(packdirs):
-            man = load(os.path.join(base, mid, mid + ".json"))
-            if man is not None:
-                found.append((os.path.join(os.path.relpath(base, root) if base.startswith(root) else base, mid, mid + ".json"),
-                              man.get("author")))
-        for where, got in found:
-            if norm(got) != norm(want):
-                errors.append("%s: %s says %r, maps.json says %r (re-import with --zones-dir zones, then republish)" % (mid, where, got, want))
-    return errors
-
-
-if __name__ == "__main__":
-    errs = check(ROOT, [os.path.abspath(a) for a in sys.argv[1:]])
-    for e in errs:
-        print("check_credits: " + e, file=sys.stderr)
-    print("check_credits: %s" % ("%d mismatch(es)" % len(errs) if errs else "credits agree"))
-    sys.exit(1 if errs else 0)
+sys.exit(check_credits.main(ROOT, sys.argv[1:]))
