@@ -13,10 +13,16 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="${1:?usage: stage_packs.sh OUT [id...]}"; shift
 CONVERT="${GS_MAP_CONVERT:-$HERE/../gs-map-convert}"
 STORE="${MODEL_STORE:-${GS_ART_LIBRARY:-$HOME/art-library}/models}"
-IDS=("$@"); [ ${#IDS[@]} -gt 0 ] || mapfile -t IDS < <(cd "$HERE/worlds" && ls)
-STAGED=()
+IDS=("$@"); EXPLICIT=${#IDS[@]}; [ ${#IDS[@]} -gt 0 ] || mapfile -t IDS < <(cd "$HERE/worlds" && ls)
+STAGED=(); NOTFETCHED=()
 for id in "${IDS[@]}"; do
     [ -d "$HERE/worlds/$id" ] || { echo "no world for $id, skipped" >&2; continue; }
+    # maps/<id> (<id>.json, <id>.bin, provides.json) is the delivered tier and lives on the CDN only: a clone that has not fetched it
+    # (fetch-content.sh) would stage a hollow pack. An id named on the command line must be there; a whole-repo run skips the rest.
+    if [ ! -f "$HERE/maps/$id/$id.json" ]; then
+        [ "$EXPLICIT" -eq 0 ] || { echo "stage_packs: maps/$id is not fetched (run fetch-content.sh), cannot stage $id" >&2; exit 1; }
+        NOTFETCHED+=("$id"); continue
+    fi
     rm -rf "${OUT:?}/$id"; mkdir -p "$OUT/$id/worlds"
     [ -d "$HERE/maps/$id" ] && (cd "$HERE/maps/$id" && tar cf - --exclude=./textures .) | tar xf - -C "$OUT/$id"
     # The derived licence.json can say "none stated"; the repo's licence.json is the approved credit.
@@ -26,6 +32,7 @@ for id in "${IDS[@]}"; do
     find "$OUT/$id" -name '*.import' -delete
     STAGED+=("$id")
 done
+[ ${#NOTFETCHED[@]} -eq 0 ] || echo "stage_packs: ${#NOTFETCHED[@]} of ${#IDS[@]} maps not staged, maps/<id> not fetched (fetch-content.sh): ${NOTFETCHED[*]}" >&2
 [ ${#STAGED[@]} -eq 0 ] || python3 -I "$HERE/tools/check_packs.py" "$OUT" "${STAGED[@]}"
 # A staged manifest whose credit differs from maps.json is a map that was re-credited but never re-imported.
 [ ${#STAGED[@]} -eq 0 ] || python3 -I "$HERE/tools/check_credits.py" "$OUT"

@@ -42,7 +42,7 @@ A map's `modes` list (from `zones/<id>.json`) names the modes it can host. Every
 
 | Maps | Modes |
 | --- | --- |
-| every other map (55) | free-for-all, gun game, team deathmatch |
+| every other map (56) | free-for-all, gun game, team deathmatch |
 | `cp-balloon-race`, `cp-beach-invasion`, `cp-gold-rush`, `cp-lost`, `cp-orange-horizon`, `cp-orange-vertical`, `cp-redfort-b3`, `cp-science2`, `cp-toystore`, `cp-whitebase-v1`, `wn71` | free-for-all, gun game, team deathmatch, control points |
 | `cp-towerbridge`, `ctf-100-yards`, `ctf-atrophy`, `ctf-bank-job`, `ctf-barn`, `ctf-canyon-final`, `ctf-convoy`, `ctf-convoy-v2`, `ctf-cruise-b3a`, `ctf-dark-tower`, `ctf-freezers-v2`, `ctf-hall-of-death`, `ctf-installation-v2`, `ctf-operative`, `ctf-outset`, `ctf-royal-b3`, `ctf-skating-rink` | free-for-all, gun game, team deathmatch, capture the flag |
 | `ctf-aerospace-b4`, `ctf-magnetic`, `ctf-pirate-ship`, `ctf-powerhouse-final`, `ctf-well2` | free-for-all, gun game, snipers, team deathmatch, capture the flag |
