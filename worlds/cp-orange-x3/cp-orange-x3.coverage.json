@@ -97,10 +97,10 @@
   "links_dangling": 4
  },
  "prop_fit": {
-  "rescaled": 104,
+  "rescaled": 96,
   "boxed": 12,
-  "fitted_in": 72,
-  "fits": 32,
+  "fitted_in": 2,
+  "fits": 102,
   "unmeasured": 22
  }
 }
