@@ -43,18 +43,16 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
-   "target_dangling": 4,
-   "volume_unrecorded": 4
+   "class_unsupported": 2,
+   "target_dangling": 4
   },
   "severity": {
    "class_unsupported": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 3,
-   "implemented": 19
+   "approximated": 2,
+   "implemented": 20
   }
  },
  "lists": {
@@ -68,13 +66,8 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
-   "class_unsupported:trigger_capture_area (approximated)",
-   "volume_unrecorded:func_regenerate#122 ",
-   "volume_unrecorded:func_regenerate#124 ",
-   "volume_unrecorded:func_regenerate#85 ",
-   "volume_unrecorded:func_regenerate#87 "
+   "class_unsupported:trigger_capture_area (approximated)"
   ],
   "links_dangling": [
    "team_control_point_master.OnWonByTeam1->counter_red_win",
@@ -93,7 +86,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7,
+  "gameplay_lost": 2,
   "links_dangling": 4
  },
  "prop_fit": {

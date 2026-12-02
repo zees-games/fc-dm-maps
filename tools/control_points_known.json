@@ -55,6 +55,12 @@
   },
   "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
  },
+ "cp-orange-x3": {
+  "fails": {
+   "ends": 1
+  },
+  "reason": "both teams' spawns are nearest the middle point 3 by straight distance (red spawns sit between points 1 and 3, blue between 3 and 5); the layout is the mapper's, a nav-distance check would settle it"
+ },
  "cp-orange-z7": {
   "fails": {
    "ends": 1

@@ -11,7 +11,7 @@ Fails when such a map's zone does not list `cp` (the vote would never offer the 
 for a map with no such entity, and when a manifest's `control_points` break the schema: at least two points,
 each an `origin` of three numbers, unique `id` and `index`, an `owner` of "", red or blue, a positive `radius`
 and `capture_seconds`, red's owner at the lowest order and blue's at the highest.
-A manifest with no `control_points` yet is counted, not failed: the mode then runs on its three-point fallback
+A single-point map's manifest is not held to that schema. A manifest with no `control_points` yet is counted, not failed: the mode then runs on its three-point fallback
 until the map is re-converted with a converter that writes the points.
 The shared floor/reachability checker is tools/check_control_points.py.
 """
@@ -75,7 +75,8 @@ def main(argv):
         if lists and not is_cp:
             problems.append("zones/%s.json lists cp but the map has fewer than two capture areas" % mid)
         pts = man.get("control_points")
-        if pts is not None:
+        # A single-point map (one capture area, no cp mode) keeps its lone point as data; the line schema is for maps that host the line.
+        if pts is not None and (lists or is_cp):
             problems += schema_errors(pts)
         elif lists:
             without += 1
