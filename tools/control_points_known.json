@@ -103,11 +103,5 @@
    "ends": 1
   },
   "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
- },
- "sturm": {
-  "fails": {
-   "in_solid": 1
-  },
-  "reason": "the point sits inside solid geometry with no floor to move it to"
  }
 }
