@@ -1,10 +1,4 @@
 {
- "adanti": {
-  "fails": {
-   "no_floor": 1
-  },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
- },
  "cp-2skyscraper": {
   "fails": {
    "wrong_side": 2
@@ -23,12 +17,6 @@
    "wrong_side": 2
   },
   "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
- },
- "cp-gallery-b1": {
-  "fails": {
-   "in_solid": 1
-  },
-  "reason": "the point sits inside solid geometry with no floor to move it to"
  },
  "cp-lost": {
   "fails": {
@@ -69,16 +57,9 @@
  },
  "cp-toystore": {
   "fails": {
-   "no_floor": 1,
    "wrong_side": 1
   },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
- },
- "cp-treehouse": {
-  "fails": {
-   "no_floor": 1
-  },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
  "cp-warpath2": {
   "fails": {
@@ -95,28 +76,9 @@
  },
  "cp-wolf": {
   "fails": {
-   "no_floor": 1,
    "wrong_side": 1
   },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
- },
- "daybreak": {
-  "fails": {
-   "in_solid": 1
-  },
-  "reason": "the point sits inside solid geometry with no floor to move it to"
- },
- "kolsch": {
-  "fails": {
-   "no_floor": 1
-  },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
- },
- "lennon": {
-  "fails": {
-   "no_floor": 1
-  },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
  "omaha-v2": {
   "fails": {
@@ -124,36 +86,28 @@
   },
   "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
- "salerno": {
-  "fails": {
-   "in_solid": 1
-  },
-  "reason": "the point sits inside solid geometry with no floor to move it to"
- },
  "strand": {
   "fails": {
-   "in_solid": 1,
-   "no_floor": 1,
    "wrong_side": 1
   },
-  "reason": "the point sits inside solid geometry with no floor to move it to; no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
  "tunisia": {
   "fails": {
-   "no_floor": 2
+   "wrong_side": 2
   },
-  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
- },
- "vigilance": {
-  "fails": {
-   "in_solid": 2
-  },
-  "reason": "the point sits inside solid geometry with no floor to move it to"
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
  "wn71": {
   "fails": {
    "ends": 1
   },
   "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
+ },
+ "sturm": {
+  "fails": {
+   "in_solid": 1
+  },
+  "reason": "the point sits inside solid geometry with no floor to move it to"
  }
 }

@@ -7,34 +7,25 @@
 			"id": "gamemann/3houses",
 			"into": "maps/3houses",
 			"kind": "store",
-			"manifest_sha256": "300d3d52edcc5a2daa01e763966746c506bfed3f41aae3a4c4781bb4e3310257",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "300d3d52edcc5a2daa01e763966746c506bfed3f41aae3a4c4781bb4e3310257"
-			},
+			"manifest_sha256": "2caf616d217f68cd5e01160b06c1990dd5f21394d9000c8431c16fb179922562",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/abandoned-house",
 			"into": "maps/abandoned-house",
 			"kind": "store",
-			"manifest_sha256": "d923e8691bbaddec347c5a07ce336b7058019a5333d056f787ff02ea99e3cb8b",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "d923e8691bbaddec347c5a07ce336b7058019a5333d056f787ff02ea99e3cb8b"
-			},
+			"manifest_sha256": "10c6e382448968135176a4e4f14f8f4bd98387f97a45d80a90b2ade31180d00c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/adanti",
 			"into": "maps/adanti",
 			"kind": "store",
-			"manifest_sha256": "a1a4cfcbafac6ff3cd070c456d50333ee9c94abb48ca3b91e1711aee7660d48b",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "a1a4cfcbafac6ff3cd070c456d50333ee9c94abb48ca3b91e1711aee7660d48b"
-			},
+			"manifest_sha256": "dcf4918ece7325a946ed8b5137d4993d2f8c6f6d80ced8df12859c2533ab49a8",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/aim-forts",
@@ -48,45 +39,33 @@
 			"id": "gamemann/aimz-pool-stalker",
 			"into": "maps/aimz-pool-stalker",
 			"kind": "store",
-			"manifest_sha256": "07cadf54b649e16c398e1a3a4db41e7db48f47a3298d609576d575cb53c76777",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "07cadf54b649e16c398e1a3a4db41e7db48f47a3298d609576d575cb53c76777"
-			},
+			"manifest_sha256": "8bdb9dc4c6da8a1b5ca289c80b867bc297648130349aeedc5f195327ee43af3c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/alley",
 			"into": "maps/alley",
 			"kind": "store",
-			"manifest_sha256": "08375eb553011ed0762d63bb8af46956533c02d4db955d7a122abbba558a5d4a",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "08375eb553011ed0762d63bb8af46956533c02d4db955d7a122abbba558a5d4a"
-			},
+			"manifest_sha256": "bc569b00799d11bc607f73e8bd88c71ae5eb6a510ce3abe94fa484407075dbcc",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/anvil",
 			"into": "maps/anvil",
 			"kind": "store",
-			"manifest_sha256": "1efb734d85edf35f24fee130ea4de45879a4f0ac1183258123dd0f4212149348",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "1efb734d85edf35f24fee130ea4de45879a4f0ac1183258123dd0f4212149348"
-			},
+			"manifest_sha256": "fba06432d4d23bc6da81bbe7d3c44a37edaa2b258b22d3ab37d6cbb7046c320c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/backyard",
 			"into": "maps/backyard",
 			"kind": "store",
-			"manifest_sha256": "6d869a8ea9a26d115b739a069464e750630adf9d9b24be5a4a7443df481a6772",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "6d869a8ea9a26d115b739a069464e750630adf9d9b24be5a4a7443df481a6772"
-			},
+			"manifest_sha256": "f92e25ee258e4ab742a4f77ba3f74cd47adbe8edcbfa7e9e0277f4cad26ef06c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/blackhawkdown",
@@ -100,251 +79,185 @@
 			"id": "gamemann/caen-b07",
 			"into": "maps/caen-b07",
 			"kind": "store",
-			"manifest_sha256": "92a6e5f06c7e086ade5466a4867481b587e3ab8c9206ee26ac71fae32fe961f7",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "92a6e5f06c7e086ade5466a4867481b587e3ab8c9206ee26ac71fae32fe961f7"
-			},
+			"manifest_sha256": "71ea671bac51027c711f913e22f035e80229c2281d9504bd6ba180c94cccb8f1",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cartersville-highschool",
 			"into": "maps/cartersville-highschool",
 			"kind": "store",
-			"manifest_sha256": "831346507ddab4d5307e64e9bc81611dafecfc44e44f0d4f7066f55ce3d8a93f",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "831346507ddab4d5307e64e9bc81611dafecfc44e44f0d4f7066f55ce3d8a93f"
-			},
+			"manifest_sha256": "024c89120f3d5df9fb5833eef91fc5a1d641bba62df6a998dcd92f06acfafef8",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cherbourg",
 			"into": "maps/cherbourg",
 			"kind": "store",
-			"manifest_sha256": "f6c30dac76c271ffe6926f4f780d616bf26e5837fc6daa8e151bd1e2ee591755",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f6c30dac76c271ffe6926f4f780d616bf26e5837fc6daa8e151bd1e2ee591755"
-			},
+			"manifest_sha256": "d3c1437e46035149ff8877a9ba12595e9543efadbb8ede4bef53787d7160e0b5",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/chupong-mountain",
 			"into": "maps/chupong-mountain",
 			"kind": "store",
-			"manifest_sha256": "7a9651e89d55608b759aa6f937fa1b8b39daccf5eeaea07962bab3d91c23baae",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "7a9651e89d55608b759aa6f937fa1b8b39daccf5eeaea07962bab3d91c23baae"
-			},
+			"manifest_sha256": "5fd47f0090b280f34475897009a141efc8753e8bae429569f68dd848e56a28ae",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/churchyard",
 			"into": "maps/churchyard",
 			"kind": "store",
-			"manifest_sha256": "0b297ec3d7a67ee359446fee86237d342ce1ed9541b31622bba196145cb62499",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "0b297ec3d7a67ee359446fee86237d342ce1ed9541b31622bba196145cb62499"
-			},
+			"manifest_sha256": "af7c91c6d43fff4532f6c1b26257f171c8291090940569293e3b55dd8d30323f",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cloud-factory",
 			"into": "maps/cloud-factory",
 			"kind": "store",
-			"manifest_sha256": "818983280602101d979cce34e9f9f79d5a25200b5737770b3af16675e62f680e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "818983280602101d979cce34e9f9f79d5a25200b5737770b3af16675e62f680e"
-			},
+			"manifest_sha256": "0fe04def09ebc2c4313b03d9463c5d1de4db7b13fa6fd5324d1221e29834179b",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/coire-rc3",
 			"into": "maps/coire-rc3",
 			"kind": "store",
-			"manifest_sha256": "4d4aefd9e5d8593d54918b5b8da92b8b175f2c95a6c384d4b4d1bc8ba5157013",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "4d4aefd9e5d8593d54918b5b8da92b8b175f2c95a6c384d4b4d1bc8ba5157013"
-			},
+			"manifest_sha256": "143b15f89da0625ad2fc835049f107ff7b4529fc9c7d2b5ecd7252d8e7e8c885",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-2skyscraper",
 			"into": "maps/cp-2skyscraper",
 			"kind": "store",
-			"manifest_sha256": "98ae9887cc40007633ee2620022458d6e20acffa79f3313c3ab0a2d82ccec001",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "98ae9887cc40007633ee2620022458d6e20acffa79f3313c3ab0a2d82ccec001"
-			},
+			"manifest_sha256": "b2038293757b50012c597c9ac63afa1bbdda629ea7579ebe169225b234884eec",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-artpass-ym",
 			"into": "maps/cp-artpass-ym",
 			"kind": "store",
-			"manifest_sha256": "3b41bd9a25a3f00a2da928dda9eb0cdc7cbdda38b81836c258186e9cfc353f39",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "3b41bd9a25a3f00a2da928dda9eb0cdc7cbdda38b81836c258186e9cfc353f39"
-			},
+			"manifest_sha256": "2d0d1d982e7536d02129bc7f6bbdc79621c487c2a5275403de48ae9cfab04a29",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-balloon-race",
 			"into": "maps/cp-balloon-race",
 			"kind": "store",
-			"manifest_sha256": "ff815509e6adaa2ec419f9e90219c9fefa4c53ea881e8f3eaab08de4e385dd8e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "ff815509e6adaa2ec419f9e90219c9fefa4c53ea881e8f3eaab08de4e385dd8e"
-			},
+			"manifest_sha256": "7eada121ae5ce355d518845e32f76c06dbb0b0c0191fa1d0be138ba33487c312",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-beach-invasion",
 			"into": "maps/cp-beach-invasion",
 			"kind": "store",
-			"manifest_sha256": "eb01475b191e328eb9ab17ad1586af97284e831c1ccd78d623bd8c4f850c32fc",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "eb01475b191e328eb9ab17ad1586af97284e831c1ccd78d623bd8c4f850c32fc"
-			},
+			"manifest_sha256": "6293052fcb9209edca9bba8150704499b74ecb376cfe89eede9d979c604f418c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-box-killer",
 			"into": "maps/cp-box-killer",
 			"kind": "store",
-			"manifest_sha256": "0edfb5e15c3eadd2abbd4c23a4772c405703888e67578217338f2a66a3f98388",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "0edfb5e15c3eadd2abbd4c23a4772c405703888e67578217338f2a66a3f98388"
-			},
+			"manifest_sha256": "f44d8386a0d61c3792b18e7d9132613474859bfb2af3447c534a83aa6673e3fe",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-corporation-b3",
 			"into": "maps/cp-corporation-b3",
 			"kind": "store",
-			"manifest_sha256": "f5acb094e9dcc9a05357d5d0313032bd5cfce238a655541a9df1b593161a9fd7",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f5acb094e9dcc9a05357d5d0313032bd5cfce238a655541a9df1b593161a9fd7"
-			},
+			"manifest_sha256": "c708d9db6e5d0f4b57aea34161901ca47296e7002e4aa5aa865a875ef436f490",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-degrootkeep-v2",
 			"into": "maps/cp-degrootkeep-v2",
 			"kind": "store",
-			"manifest_sha256": "e3a629e70a6e0a8d7a96a4d55d2d8c1e0ca0a110208ff212637a4c43241fba61",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "e3a629e70a6e0a8d7a96a4d55d2d8c1e0ca0a110208ff212637a4c43241fba61"
-			},
+			"manifest_sha256": "ae9b1d50ee36f9cb26619cc937b0121d1fbda9ba8137c92b75c9bcb66ffb0990",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-frantic-factory",
 			"into": "maps/cp-frantic-factory",
 			"kind": "store",
-			"manifest_sha256": "ee090675b337569142fb9de3e9b270afd330e3e970923669510818f2a6a5cee6",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "ee090675b337569142fb9de3e9b270afd330e3e970923669510818f2a6a5cee6"
-			},
+			"manifest_sha256": "656687d30c4c68b3d33898a2c6efbb6dcc0e52025e2093ef3bac9e28c99cb8da",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-gallery-b1",
 			"into": "maps/cp-gallery-b1",
 			"kind": "store",
-			"manifest_sha256": "3da6c6cd3883e8231ec866d87dd21de614fdb4fdf6622fabcbed1deb23e71d70",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "3da6c6cd3883e8231ec866d87dd21de614fdb4fdf6622fabcbed1deb23e71d70"
-			},
+			"manifest_sha256": "4bb3024d0ecc49aace5ebcf60255f45bec2dd81b2e47f7cace0ce5d41fc76aee",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-glacier-rc6",
 			"into": "maps/cp-glacier-rc6",
 			"kind": "store",
-			"manifest_sha256": "280bd69872188efead7031907e614c6fbe242bb7a75534fc345de0b1b8598fa9",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "280bd69872188efead7031907e614c6fbe242bb7a75534fc345de0b1b8598fa9"
-			},
+			"manifest_sha256": "dc71354c8da3ae023324cafb22eaa22aa0713a45a5c12c7e1dda688d0baaa59b",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-gold-rush",
 			"into": "maps/cp-gold-rush",
 			"kind": "store",
-			"manifest_sha256": "e2ef85d406cdb107303bf269dad88874579666de6d890d739f047df4b7a015a1",
+			"manifest_sha256": "65567ecb2c8049ff810d1675bad879b509287aca8ae09bc45b8aa9b7864af0e6",
 			"optional": true,
-			"version": "1.0.12"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-lost",
 			"into": "maps/cp-lost",
 			"kind": "store",
-			"manifest_sha256": "aceff87568d3bbea69af2a690c3cb03febd13eb125e074e3a7cccb884e44ac8f",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "aceff87568d3bbea69af2a690c3cb03febd13eb125e074e3a7cccb884e44ac8f"
-			},
+			"manifest_sha256": "27cf25e8a5430a7094d8e9b1e8e1289ddb27803e5dcbbff7645e5db2568f754e",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-orange-final",
 			"into": "maps/cp-orange-final",
 			"kind": "store",
-			"manifest_sha256": "76dac23ef6177276ea5e5ab70c1728f99976801ce3302fb16e84ecf79750755b",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "76dac23ef6177276ea5e5ab70c1728f99976801ce3302fb16e84ecf79750755b"
-			},
+			"manifest_sha256": "f2f434f120b78037d222de0de6f422b13f4f25ce3afcad129d94f5963b3a84cd",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-orange-horizon",
 			"into": "maps/cp-orange-horizon",
 			"kind": "store",
-			"manifest_sha256": "2178ed0f4c49d06b87718acfbf06315f8df54810f4bfa9638acbc1db47920280",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "2178ed0f4c49d06b87718acfbf06315f8df54810f4bfa9638acbc1db47920280"
-			},
+			"manifest_sha256": "422dc3fc979ab87ba8775c1a905d02286eeef622a983a26fd518e6529c09202a",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-orange-superfort-tbr",
 			"into": "maps/cp-orange-superfort-tbr",
 			"kind": "store",
-			"manifest_sha256": "f15ba3b419bd7bbf37870799b90a3fd51d13671d262a1e29df6cbc5df2484718",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f15ba3b419bd7bbf37870799b90a3fd51d13671d262a1e29df6cbc5df2484718"
-			},
+			"manifest_sha256": "794d9a651ac8fc6972b1d5d19d18730d36caa7f4de43a27accc58fe8ba8e14c9",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-orange-vertical",
 			"into": "maps/cp-orange-vertical",
 			"kind": "store",
-			"manifest_sha256": "7d65fb5ee73d06aed43e030e45fcf1905d44170f100774e06adbfef5197ea6e7",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "7d65fb5ee73d06aed43e030e45fcf1905d44170f100774e06adbfef5197ea6e7"
-			},
+			"manifest_sha256": "f5ee8584347d6eceb412e54dec5601fbaee3ad9e15920d75545ce78e969ea30e",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-orange-x3",
@@ -358,155 +271,113 @@
 			"id": "gamemann/cp-orange-z7",
 			"into": "maps/cp-orange-z7",
 			"kind": "store",
-			"manifest_sha256": "5ed567eec406877ee4fb1f035d6bfff59e401d96488cfba6533ef9b966ff6690",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "5ed567eec406877ee4fb1f035d6bfff59e401d96488cfba6533ef9b966ff6690"
-			},
+			"manifest_sha256": "60f637eba1eabffab44f2009158c22e32a8aca2910c617f5ac84e10ce78c9873",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-overflow-v4",
 			"into": "maps/cp-overflow-v4",
 			"kind": "store",
-			"manifest_sha256": "ac22e46a4b7123c228f63dc534837e1107687f68987d924b66a22d5fee89d6e2",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "ac22e46a4b7123c228f63dc534837e1107687f68987d924b66a22d5fee89d6e2"
-			},
+			"manifest_sha256": "3d0ff0b026ad4a633f32f24fb3a0beb13f7cad520f43e75344e09f6a4b8f1083",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-process",
 			"into": "maps/cp-process",
 			"kind": "store",
-			"manifest_sha256": "887daaa91e6e0fdc005c0cd18c42e834628a845bc2713bc6bc7bc4572a6def32",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "887daaa91e6e0fdc005c0cd18c42e834628a845bc2713bc6bc7bc4572a6def32"
-			},
+			"manifest_sha256": "1de4a21b2aa061c96b42f1a72a6f80c55aab3bfc68ff010370cb63573392eeaf",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-redfort-b3",
 			"into": "maps/cp-redfort-b3",
 			"kind": "store",
-			"manifest_sha256": "29201f8578d91b583eabeba91620568f60b56936648998c759afbb5a8eb1c6c9",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "29201f8578d91b583eabeba91620568f60b56936648998c759afbb5a8eb1c6c9"
-			},
+			"manifest_sha256": "e2158d51f5247afe1aa4dd587759b092d3581cd12a96258e66ec1ca4f41a9f22",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-science2",
 			"into": "maps/cp-science2",
 			"kind": "store",
-			"manifest_sha256": "deb67259a61d3f1b6d9b788aeb26b1bdc5cd41468d850e6c760885fbfdb567d3",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "deb67259a61d3f1b6d9b788aeb26b1bdc5cd41468d850e6c760885fbfdb567d3"
-			},
+			"manifest_sha256": "1e14d6fc274f0931c56daa9456bdb9971e93cf52f9d8371bd361bce4540a5ce9",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-shock",
 			"into": "maps/cp-shock",
 			"kind": "store",
-			"manifest_sha256": "63b9ac594afffa336237989b9007efa6aae27fc398de3e1f8b9a3d51226aea89",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "63b9ac594afffa336237989b9007efa6aae27fc398de3e1f8b9a3d51226aea89"
-			},
+			"manifest_sha256": "6d2c4075b667a1e6f1aa3e3543664a07a923c554f55fefced03cf7d20f0e95a5",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-station",
 			"into": "maps/cp-station",
 			"kind": "store",
-			"manifest_sha256": "14965d0d68cc869641e2613b5f973468c29c7aab7988d6c43e0aa57f350016a9",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "14965d0d68cc869641e2613b5f973468c29c7aab7988d6c43e0aa57f350016a9"
-			},
+			"manifest_sha256": "7ff4a69297e7afc790107c88fc0e87e4b5e40c50defe0bace36ce31699783228",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-towerbridge",
 			"into": "maps/cp-towerbridge",
 			"kind": "store",
-			"manifest_sha256": "472246202064fb395f8b5651ad7f4e33ad014ad2fc409df68a52d82b35a7c876",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "472246202064fb395f8b5651ad7f4e33ad014ad2fc409df68a52d82b35a7c876"
-			},
+			"manifest_sha256": "893e1087dbbd8649dbe04ca16ba3b9e5152889a007872335d143acfea93fbb58",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-toystore",
 			"into": "maps/cp-toystore",
 			"kind": "store",
-			"manifest_sha256": "c138799ce2b0c976e035e1fd6603e578c7765688c015c417380d15a76c8755c3",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "c138799ce2b0c976e035e1fd6603e578c7765688c015c417380d15a76c8755c3"
-			},
+			"manifest_sha256": "23184298d6cc2c1fbede4057f409c1cf574f8f4057fe8f5f0c92f1a220e73cab",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-train",
 			"into": "maps/cp-train",
 			"kind": "store",
-			"manifest_sha256": "fe99c986618b875d5c605cc6bf45e78582f29c4c8a0c54491c881c6661efb911",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "fe99c986618b875d5c605cc6bf45e78582f29c4c8a0c54491c881c6661efb911"
-			},
+			"manifest_sha256": "61dd63094419ca20e9a77e9afeb27bb3e5f5b256bf7b3d6473e86190a0e97a10",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-treehouse",
 			"into": "maps/cp-treehouse",
 			"kind": "store",
-			"manifest_sha256": "650c0487c5f92590ecc0e44b24d27740bf11bf960c522de2b61acce6434a86a8",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "650c0487c5f92590ecc0e44b24d27740bf11bf960c522de2b61acce6434a86a8"
-			},
+			"manifest_sha256": "8eb4e252fa94a749ca976837b81af8f22c988232c376465f7792a75b17526a37",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-warpath2",
 			"into": "maps/cp-warpath2",
 			"kind": "store",
-			"manifest_sha256": "dfdad366a17824e04c8c91d163803967c4cc9f407868d2302461e1b11dc26622",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "dfdad366a17824e04c8c91d163803967c4cc9f407868d2302461e1b11dc26622"
-			},
+			"manifest_sha256": "2d45e1440e97a3b0a59a3aedca06a716e7afaa4dd1b0d98dea34482954c242ee",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-whitebase-v1",
 			"into": "maps/cp-whitebase-v1",
 			"kind": "store",
-			"manifest_sha256": "33d521e025bd28d847d5f227b7533b92e3f04fec3455af28cb9a5217caf69139",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "33d521e025bd28d847d5f227b7533b92e3f04fec3455af28cb9a5217caf69139"
-			},
+			"manifest_sha256": "449f24a71bfbf49016767124527260bace109229e25235c06dbd60cae74c63fe",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/cp-wolf",
 			"into": "maps/cp-wolf",
 			"kind": "store",
-			"manifest_sha256": "6c79ec32fa71e8c0fc7d8823cc04d2ae1cf8dbd1cc821a7ef3aee7895b77c210",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "6c79ec32fa71e8c0fc7d8823cc04d2ae1cf8dbd1cc821a7ef3aee7895b77c210"
-			},
+			"manifest_sha256": "d7df75b6a3c5e07510b3940f6c46c93b54e9282e8633e8ab6e4f20e66d9a5827",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/crackhouse",
@@ -520,287 +391,217 @@
 			"id": "gamemann/ctf-100-yards",
 			"into": "maps/ctf-100-yards",
 			"kind": "store",
-			"manifest_sha256": "c358b8783d3baad49030333a222ede41bfa63b29fc9e39ddf9e5c60856b9b52e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "c358b8783d3baad49030333a222ede41bfa63b29fc9e39ddf9e5c60856b9b52e"
-			},
+			"manifest_sha256": "99aaa2a27f2abcc7bdc898d7913174786c144a582195c275f1a213df2a5f7a13",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-aerospace-b4",
 			"into": "maps/ctf-aerospace-b4",
 			"kind": "store",
-			"manifest_sha256": "e68aad3e415425fc918c45200d3757915e23cab4e64579dd9f795bb6f68a4443",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "e68aad3e415425fc918c45200d3757915e23cab4e64579dd9f795bb6f68a4443"
-			},
+			"manifest_sha256": "c9bcb93eef781747b0ea883a47447e6e64b9ff68f0415d398aece39d874663d2",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-atrophy",
 			"into": "maps/ctf-atrophy",
 			"kind": "store",
-			"manifest_sha256": "3edafcab3d3c063f87990cca22f4917fe41612edcdfa7db3c4c271b7278eda12",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "3edafcab3d3c063f87990cca22f4917fe41612edcdfa7db3c4c271b7278eda12"
-			},
+			"manifest_sha256": "79c0c90534a068f67f24abdcfaf4c8ab3f0d272dee99389962c69f28373ddffc",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-bank-job",
 			"into": "maps/ctf-bank-job",
 			"kind": "store",
-			"manifest_sha256": "7596cf8ab21784b0ab728e6c1aafd1a9d15af010870bfed7de29b4f3c32313b0",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "7596cf8ab21784b0ab728e6c1aafd1a9d15af010870bfed7de29b4f3c32313b0"
-			},
+			"manifest_sha256": "75672c5fe18b5a5019738a6da8e43f848d12ac5fa47a097f26a0e56f73e237a3",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-barn",
 			"into": "maps/ctf-barn",
 			"kind": "store",
-			"manifest_sha256": "df9067da4f4a1450327cd7e0ea95da6ce19a0e251eac871c8934d8e5c8f2d871",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "df9067da4f4a1450327cd7e0ea95da6ce19a0e251eac871c8934d8e5c8f2d871"
-			},
+			"manifest_sha256": "9926d8cf2aa48422ba20f1fa24d0a995b2f36cccf041bbee6c9d18cdef327377",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-canyon-final",
 			"into": "maps/ctf-canyon-final",
 			"kind": "store",
-			"manifest_sha256": "5d39aa82a71b92c00a1e39b1e0fc975096c6cacbbe6039db1d10391337b54ef2",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "5d39aa82a71b92c00a1e39b1e0fc975096c6cacbbe6039db1d10391337b54ef2"
-			},
+			"manifest_sha256": "7788772d4ba5f3f58f0977787352b1f9c2e0db25ebefbb3c4f1b5b3b3982c86a",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-convoy",
 			"into": "maps/ctf-convoy",
 			"kind": "store",
-			"manifest_sha256": "79e92caab326f545da05a86305e200ac3471bbaf8694f04fe01a44a1f4cdb36b",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "79e92caab326f545da05a86305e200ac3471bbaf8694f04fe01a44a1f4cdb36b"
-			},
+			"manifest_sha256": "645bf4c673d6e026f4c7739758b98dae7140dc1e55fca73ae66c18508655b553",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-convoy-v2",
 			"into": "maps/ctf-convoy-v2",
 			"kind": "store",
-			"manifest_sha256": "3c62efebc57187aed264306d157495b616b9166e8b17bcca60e28d63adecf1f0",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "3c62efebc57187aed264306d157495b616b9166e8b17bcca60e28d63adecf1f0"
-			},
+			"manifest_sha256": "0aee794bfc34bc7aee1dd9a149f777ae25867b5c935761442463666e0d63499d",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-cruise-b3a",
 			"into": "maps/ctf-cruise-b3a",
 			"kind": "store",
-			"manifest_sha256": "f269f960bff3c3f9a6d0a8c5ac4f5f36708967ed43aabeec1d0147c29a87c9d4",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f269f960bff3c3f9a6d0a8c5ac4f5f36708967ed43aabeec1d0147c29a87c9d4"
-			},
+			"manifest_sha256": "dfeb83d7d3c2b4eedf88b1b7c6ffb0fa070ec138efbd1048efee473e42b20c40",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-dark-tower",
 			"into": "maps/ctf-dark-tower",
 			"kind": "store",
-			"manifest_sha256": "ce7c2daa9e56720e865a8b6531f88fb233e172bf6ff6be8cb7b0872c5172667b",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "ce7c2daa9e56720e865a8b6531f88fb233e172bf6ff6be8cb7b0872c5172667b"
-			},
+			"manifest_sha256": "d7c9d3965b6365908a47e1bf98d3b58d05794fc1ccd5ca20f83046bd0e5c6b0c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-freezers-v2",
 			"into": "maps/ctf-freezers-v2",
 			"kind": "store",
-			"manifest_sha256": "df4483379935e2f6c037a3efb4094d375d33489a24e8c17469027c1a39778f71",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "df4483379935e2f6c037a3efb4094d375d33489a24e8c17469027c1a39778f71"
-			},
+			"manifest_sha256": "2baa083ce7cc147ff7424eabdc8393951e5f9794da6313d45909ee2768badfcb",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-hall-of-death",
 			"into": "maps/ctf-hall-of-death",
 			"kind": "store",
-			"manifest_sha256": "a616204d6f595d2ab5d30f9057ad7af0563d1c207d89f7765af514dd40245af6",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "a616204d6f595d2ab5d30f9057ad7af0563d1c207d89f7765af514dd40245af6"
-			},
+			"manifest_sha256": "1b8dc8425193670cf9698aa968565d48dda03e137525e0eb440f98a7d7618918",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-installation-v2",
 			"into": "maps/ctf-installation-v2",
 			"kind": "store",
-			"manifest_sha256": "99ccd9a1f7d1050f6a055f30fd6b175aa3361556242b8a3a3d4f151cf09ad39e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "99ccd9a1f7d1050f6a055f30fd6b175aa3361556242b8a3a3d4f151cf09ad39e"
-			},
+			"manifest_sha256": "cbd897d7f96c1af90f8d9f2d4d5e2b9e9b3f3daf8301d3fc01e1f1717ac39e77",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
+		},
+		{
+			"id": "gamemann/ctf-magnetic",
+			"into": "maps/ctf-magnetic",
+			"kind": "store",
+			"manifest_sha256": "8f2442762d6de3f2e7374b007fb6efc4b6eb668879f46493847d44b374cdaa1e",
+			"optional": false,
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-operative",
 			"into": "maps/ctf-operative",
 			"kind": "store",
-			"manifest_sha256": "864a34087ac03c2cf90d67530b643ecbba07a83d421f7e7ca453fc8cc3daba8e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "864a34087ac03c2cf90d67530b643ecbba07a83d421f7e7ca453fc8cc3daba8e"
-			},
+			"manifest_sha256": "a3a20dfef87e18e1d007ec1755bf2237293664f0851dc645b0d809159ff5ab87",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-outset",
 			"into": "maps/ctf-outset",
 			"kind": "store",
-			"manifest_sha256": "d4f92780072678fa9a41cd82be2ee2101a6999a600fc9f2be65731e56614ee4d",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "d4f92780072678fa9a41cd82be2ee2101a6999a600fc9f2be65731e56614ee4d"
-			},
+			"manifest_sha256": "ad13a497fde76017f39ef211a4100b8977fa7b857163fff9e54a424bcf840afe",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-pirate-ship",
 			"into": "maps/ctf-pirate-ship",
 			"kind": "store",
-			"manifest_sha256": "592f12bea5eccecc91eea2e78ee842d86ad1e8b5fe6b5159036a0ef091bb6bd6",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "592f12bea5eccecc91eea2e78ee842d86ad1e8b5fe6b5159036a0ef091bb6bd6"
-			},
+			"manifest_sha256": "56cccc9474244ad6699cac631b04a69b8d6a61b73207dd37d33aae9bc98c315b",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-powerhouse-final",
 			"into": "maps/ctf-powerhouse-final",
 			"kind": "store",
-			"manifest_sha256": "0034447ba18df7c4704c399f41db555ea3b1f31c95f94f95c3c8adb4c3241ac2",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "0034447ba18df7c4704c399f41db555ea3b1f31c95f94f95c3c8adb4c3241ac2"
-			},
+			"manifest_sha256": "597fc491886fae156b0e14208087d9b05e0e31770f40db08ac3845b83de6f77c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-royal-b3",
 			"into": "maps/ctf-royal-b3",
 			"kind": "store",
-			"manifest_sha256": "1edd1c3e0aeedabeb9dd88dc08facb1ad98d8037be63ab941b1d6eea2ae2e508",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "1edd1c3e0aeedabeb9dd88dc08facb1ad98d8037be63ab941b1d6eea2ae2e508"
-			},
+			"manifest_sha256": "a5fbf4ee8aa08b838ad9d8569c8773caf2398696a333fc82036e05598e9a3965",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-skating-rink",
 			"into": "maps/ctf-skating-rink",
 			"kind": "store",
-			"manifest_sha256": "361deda368ab5bb61790be9a03ccfd601e9d7c98bd7e0412ee9239978c0b48ce",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "361deda368ab5bb61790be9a03ccfd601e9d7c98bd7e0412ee9239978c0b48ce"
-			},
+			"manifest_sha256": "e1305df83e3108dd9d1f008037a02afc566f5fd30e8296b82d5052db771a7f7a",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ctf-well2",
 			"into": "maps/ctf-well2",
 			"kind": "store",
-			"manifest_sha256": "cf8371dc8735fcf687b8bdd6d7cee2228ee4439d882f44f4c887c41f25fb400d",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "cf8371dc8735fcf687b8bdd6d7cee2228ee4439d882f44f4c887c41f25fb400d"
-			},
+			"manifest_sha256": "2ba94e11a66e7d065ea782bc330f851e1f4f5fa7861816bf63095efe1d3e0031",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/dawnville",
 			"into": "maps/dawnville",
 			"kind": "store",
-			"manifest_sha256": "a7c675a2758b16f3d6ff9d268e283f999467c2cc715954dbd20b08206d326c34",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "a7c675a2758b16f3d6ff9d268e283f999467c2cc715954dbd20b08206d326c34"
-			},
+			"manifest_sha256": "93762a0101972b9d0c212f249811b47c12dd4fcb8374b89252f21183d390e466",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/daybreak",
 			"into": "maps/daybreak",
 			"kind": "store",
-			"manifest_sha256": "69cd638c1f4628c24d1fb912071907d544bd6fcb4c882804fedb70fc773071dc",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "69cd638c1f4628c24d1fb912071907d544bd6fcb4c882804fedb70fc773071dc"
-			},
+			"manifest_sha256": "fab78959555b9b109d269e20800999d96d2f1d2198333f7aae080e4333ebce95",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/deserted",
 			"into": "maps/deserted",
 			"kind": "store",
-			"manifest_sha256": "5c9aa3ae575072f494d8d9e104baa32c2a8261f2fc0881a1d0bcae9a3664ab0f",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "5c9aa3ae575072f494d8d9e104baa32c2a8261f2fc0881a1d0bcae9a3664ab0f"
-			},
+			"manifest_sha256": "dd9cab12aac7d5ea4d52a3be438edc8c0dea12562a5ba636e24747af5dc84c23",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/destruction",
 			"into": "maps/destruction",
 			"kind": "store",
-			"manifest_sha256": "56513aef3fc84c0d0c40aedc8660ec4af56f7bf0dc2b21e464524abe32bb9a69",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "56513aef3fc84c0d0c40aedc8660ec4af56f7bf0dc2b21e464524abe32bb9a69"
-			},
+			"manifest_sha256": "ab303293b699e9a545d4badeda30bf3d4782421425a0bb558659ee7225fc156e",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/devtown",
 			"into": "maps/devtown",
 			"kind": "store",
-			"manifest_sha256": "f02646a12342cb19cc31ef4373237339d466419bc81ac12cf894a05332240adc",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f02646a12342cb19cc31ef4373237339d466419bc81ac12cf894a05332240adc"
-			},
+			"manifest_sha256": "eab772a73107d412b96af8055e37feb9f01f2e51647b425db28485c9c289c3b8",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/dijon",
 			"into": "maps/dijon",
 			"kind": "store",
-			"manifest_sha256": "7133f5d66e73cec308cdfbb5df7a515f2c9f63b6f4bd9834a51d820acccd5d1c",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "7133f5d66e73cec308cdfbb5df7a515f2c9f63b6f4bd9834a51d820acccd5d1c"
-			},
+			"manifest_sha256": "7d4bb1e5bcee2ef032aa6f6b7f5b9cae0c614ba0d76b972b1315bdebf01a16d9",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/dm-hot-cn-v1",
@@ -816,6 +617,14 @@
 			"kind": "store",
 			"manifest_sha256": "71babfa45a2efa1983e0f3cb0ed31e5403eb232cb000678c702ff3bd189701a6",
 			"optional": true,
+			"version": "1.0.14"
+		},
+		{
+			"id": "gamemann/dm-moron",
+			"into": "maps/dm-moron",
+			"kind": "store",
+			"manifest_sha256": "8e34edcb04b244439899303bfa93c23e5fce0b01575666db9338abe028e33382",
+			"optional": false,
 			"version": "1.0.14"
 		},
 		{
@@ -846,45 +655,33 @@
 			"id": "gamemann/dust-factory",
 			"into": "maps/dust-factory",
 			"kind": "store",
-			"manifest_sha256": "cfe080c09e4ccb3b8ebdf8afcbaa5195d6acd3bf52ffd1f60ad0583baa457123",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "cfe080c09e4ccb3b8ebdf8afcbaa5195d6acd3bf52ffd1f60ad0583baa457123"
-			},
+			"manifest_sha256": "9c13a49aa955c2d9ac50d8b3e509af254d93a7ce6902b6ecc049ee5e9d747257",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/factory-secrets",
 			"into": "maps/factory-secrets",
 			"kind": "store",
-			"manifest_sha256": "1b3c8d0d64cc5b8eea77add3635369fcf637c933675cf749667698d2112847f0",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "1b3c8d0d64cc5b8eea77add3635369fcf637c933675cf749667698d2112847f0"
-			},
+			"manifest_sha256": "77cfb5c010d9dc813f5980b4b93bf38335b24f558694828cfcfdcd6fe56cc0ed",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/farmers",
 			"into": "maps/farmers",
 			"kind": "store",
-			"manifest_sha256": "9fd070c758faf5e93815fafeb23bd86739263280de8c581aad71ec7e390e2fbf",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "9fd070c758faf5e93815fafeb23bd86739263280de8c581aad71ec7e390e2fbf"
-			},
+			"manifest_sha256": "00704644707d555837b89b4da017343df80c01a2b2f0c2e14285890d8ec0e320",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/frostfire",
 			"into": "maps/frostfire",
 			"kind": "store",
-			"manifest_sha256": "50a39403dc28d3e3b44dc2bb69d57e1956c189e554d51e6d88462a7853861675",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "50a39403dc28d3e3b44dc2bb69d57e1956c189e554d51e6d88462a7853861675"
-			},
+			"manifest_sha256": "76f82f0c2cdeab4d4127944905ae3e88af69925768a15520a9b4e25e673b4abf",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/gg-canyon",
@@ -954,397 +751,289 @@
 			"id": "gamemann/goodwood",
 			"into": "maps/goodwood",
 			"kind": "store",
-			"manifest_sha256": "317c65045575fa6ee45727b1144c15761762627b23f5e71cd5782d8724d6fdff",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "317c65045575fa6ee45727b1144c15761762627b23f5e71cd5782d8724d6fdff"
-			},
+			"manifest_sha256": "8489123d2f927c688abdc3db0fc7ba264d6a57cad36f3c7601035c27f017b6da",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/hangar",
 			"into": "maps/hangar",
 			"kind": "store",
-			"manifest_sha256": "9af85cff8322b093b690266ad859303ce6d73c16d8f9e599614eb8aefa65c622",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "9af85cff8322b093b690266ad859303ce6d73c16d8f9e599614eb8aefa65c622"
-			},
+			"manifest_sha256": "3581b8279860b2588a645678157ffe1f6311671fbde052b646ea2e54bd4fb170",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/hangumhigh",
 			"into": "maps/hangumhigh",
 			"kind": "store",
-			"manifest_sha256": "9019d1884a63a244484111b631c5624e1555d5ed6bba1e242b57f14e0a62b513",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "9019d1884a63a244484111b631c5624e1555d5ed6bba1e242b57f14e0a62b513"
-			},
+			"manifest_sha256": "945ab4beecd3df17e9184f2f64bf0b4474a91a27e12a8a9394901f4d84a3888b",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/harrington",
 			"into": "maps/harrington",
 			"kind": "store",
-			"manifest_sha256": "f44506beef251cc49acfbff591b0f816524ac2dd38969ae0b8229d0daeb78405",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f44506beef251cc49acfbff591b0f816524ac2dd38969ae0b8229d0daeb78405"
-			},
+			"manifest_sha256": "a31060058dbd4d1b9a19bbc3c124d19246782af5acbac0d829e552cc912e24aa",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/hill-classic",
 			"into": "maps/hill-classic",
 			"kind": "store",
-			"manifest_sha256": "80992a2771043d87c4a6767f3fa33628db42bff6753b281e6ee84fd88305e305",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "80992a2771043d87c4a6767f3fa33628db42bff6753b281e6ee84fd88305e305"
-			},
+			"manifest_sha256": "71e75a947fd38ff5fc3fd80e36432e0cb1bc1ee0cf093a1168cb1fe5af76dfe3",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/industrial-beta",
 			"into": "maps/industrial-beta",
 			"kind": "store",
-			"manifest_sha256": "1a8f60d4cbff684efd176177f349c1c0925743a51dc8425eafe31296982dae99",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "1a8f60d4cbff684efd176177f349c1c0925743a51dc8425eafe31296982dae99"
-			},
+			"manifest_sha256": "908678d8df7f28fdfc2836494177b754fcde06f71e23f5c33b788191d03eb4f8",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/karnak",
 			"into": "maps/karnak",
 			"kind": "store",
-			"manifest_sha256": "b6a0c54eb6adfc47c89d8de48dc09f6ad8f0c215c771ba52b68e949ec4d6e3f3",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "b6a0c54eb6adfc47c89d8de48dc09f6ad8f0c215c771ba52b68e949ec4d6e3f3"
-			},
+			"manifest_sha256": "20160bab64bd9553cce3632c17e52290f647ac57f787d8264adc98d8e73c4dd5",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/kolsch",
 			"into": "maps/kolsch",
 			"kind": "store",
-			"manifest_sha256": "215da0778891898b15d6a7c3df83f05bbc76b31e62eb9f21cdeb8694cd29b9f9",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "215da0778891898b15d6a7c3df83f05bbc76b31e62eb9f21cdeb8694cd29b9f9"
-			},
+			"manifest_sha256": "655c11cfa4477bda3fec549208a0a2ce934042851a97a2cc40dd5cb5392976f4",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/lennon",
 			"into": "maps/lennon",
 			"kind": "store",
-			"manifest_sha256": "321cb259fa5fe2de23c6e984325cf823ed9704ac142e0da49fcd066a53d79805",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "321cb259fa5fe2de23c6e984325cf823ed9704ac142e0da49fcd066a53d79805"
-			},
+			"manifest_sha256": "4eb70c887b7a42c7ce8861605160325369984c39f81ee4115af8c41e26967b24",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/mansion",
 			"into": "maps/mansion",
 			"kind": "store",
-			"manifest_sha256": "aa3ad290559d6fb792a923076427167a19d8b097aaf421f4c149f952cac51d65",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "aa3ad290559d6fb792a923076427167a19d8b097aaf421f4c149f952cac51d65"
-			},
+			"manifest_sha256": "6c15cf73e319b24e1171eb9fdd21b7b93db5681359207940883e894c6b86aac0",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/marseilles",
 			"into": "maps/marseilles",
 			"kind": "store",
-			"manifest_sha256": "bb88e540ddf57a0ab356985febf6c61793f83d483bbce60105b0530af7eaffbf",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "bb88e540ddf57a0ab356985febf6c61793f83d483bbce60105b0530af7eaffbf"
-			},
+			"manifest_sha256": "bb946a453df3cc3bf9efa4d1f43dfa263f63dc60a221fadcc5b6e99fb43e372e",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/mendrion",
 			"into": "maps/mendrion",
 			"kind": "store",
-			"manifest_sha256": "46158494feb9c43ecaafd60bced2959fdab457aafedc86bae926255e94d82a1a",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "46158494feb9c43ecaafd60bced2959fdab457aafedc86bae926255e94d82a1a"
-			},
+			"manifest_sha256": "77ac543e5b417c910de679599960ec9c85cb43442edd3c52a3c0b00db086aee7",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/militia-anticover",
 			"into": "maps/militia-anticover",
 			"kind": "store",
-			"manifest_sha256": "8cc32da769b89792a52413d0d153f9fa542ddfea21cb5bf6b283ea92d3679320",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "8cc32da769b89792a52413d0d153f9fa542ddfea21cb5bf6b283ea92d3679320"
-			},
+			"manifest_sha256": "3070dac7c95c3bcc2e5793bd353c98b1e04611c9f02d274429b40e347db760dc",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/modern-shootout",
 			"into": "maps/modern-shootout",
 			"kind": "store",
-			"manifest_sha256": "bb879de3cee1a8d54a35499df80ae8bbf381685c30f8bda6f95154044be618b2",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "bb879de3cee1a8d54a35499df80ae8bbf381685c30f8bda6f95154044be618b2"
-			},
+			"manifest_sha256": "c6dfe56d55d0402d4f4e18660a2be9eee65960e3e2e474f86095c32ba26f6ae9",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/nature-survival",
 			"into": "maps/nature-survival",
 			"kind": "store",
-			"manifest_sha256": "caa7dd05d696c43a0c94acaec29ad6e13169a2054a8bda40bcd6f5ba9b9a49ed",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "caa7dd05d696c43a0c94acaec29ad6e13169a2054a8bda40bcd6f5ba9b9a49ed"
-			},
+			"manifest_sha256": "1c3767cec9309f8757d8bded55d0b3b8291b2bea322107e1f3bee42c231201dc",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/omaha-v2",
 			"into": "maps/omaha-v2",
 			"kind": "store",
-			"manifest_sha256": "9cb39ab4c365e1191a12be0ea041954f5d9d488c72585ce1db4205fe7b599288",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "9cb39ab4c365e1191a12be0ea041954f5d9d488c72585ce1db4205fe7b599288"
-			},
+			"manifest_sha256": "2ea6955408e5357359a1212ab17d5722cf2522f30dd31efdc528d35b1dde988b",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/operation-925",
 			"into": "maps/operation-925",
 			"kind": "store",
-			"manifest_sha256": "4e6d67ac836ad773fdff28408763501144a1ef4486dd57ec9e7e1e745603b84e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "4e6d67ac836ad773fdff28408763501144a1ef4486dd57ec9e7e1e745603b84e"
-			},
+			"manifest_sha256": "72d75bf9906449c9cf8c278e90d0156ac40887fae9160c6b430b3158c25e36ea",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/oxe-battleground",
 			"into": "maps/oxe-battleground",
 			"kind": "store",
-			"manifest_sha256": "a622363635d228a82c9c7c66d0db2f8dc19a46e850f9a80fa6296cc49500f104",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "a622363635d228a82c9c7c66d0db2f8dc19a46e850f9a80fa6296cc49500f104"
-			},
+			"manifest_sha256": "64cc36fa454322af3f5aae82a41d241fd69dd0cce41e7460961168c8c0c23411",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/pacific-b1",
 			"into": "maps/pacific-b1",
 			"kind": "store",
-			"manifest_sha256": "ae4fe357d57387870b141985898ad4270c67c8900cce6196429bdc9732beb3fe",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "ae4fe357d57387870b141985898ad4270c67c8900cce6196429bdc9732beb3fe"
-			},
+			"manifest_sha256": "47efafdb1dabf7ab34abad060ef9d961dd4de0003c5cfe30744fd06858bfaf61",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/poolhouse",
 			"into": "maps/poolhouse",
 			"kind": "store",
-			"manifest_sha256": "977c4055888f9766e2e35794fe0bd14b11d70a3d7069d97c95f20bb789baa66d",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "977c4055888f9766e2e35794fe0bd14b11d70a3d7069d97c95f20bb789baa66d"
-			},
+			"manifest_sha256": "0e946b6847ca43a4f9e976e021c1cc2835f74847e05bec9a39ae2cb351f30135",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/radiactivno",
 			"into": "maps/radiactivno",
 			"kind": "store",
-			"manifest_sha256": "cdea21c48015651ca0ae05cb132aa7984b03a65188594ca4523bd54df70df339",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "cdea21c48015651ca0ae05cb132aa7984b03a65188594ca4523bd54df70df339"
-			},
+			"manifest_sha256": "3e0f2e9615cba24a5584c09eecb0cc9212f2f7909b71ea0b55936e74a707a6ca",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/salerno",
 			"into": "maps/salerno",
 			"kind": "store",
-			"manifest_sha256": "8f797b5cd60a26eb2b4bfc36083e8ab242116ec2d94d5130b1a6872a1fde64b0",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "8f797b5cd60a26eb2b4bfc36083e8ab242116ec2d94d5130b1a6872a1fde64b0"
-			},
+			"manifest_sha256": "33322ee2487c3808db54f62f302e588e56c29ea835b8eb685172a2e252276858",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/seine-crossing",
 			"into": "maps/seine-crossing",
 			"kind": "store",
-			"manifest_sha256": "d234fb9b8bebcec7ecefbb0748524dfe71b721c58178069b85327583add425cf",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "d234fb9b8bebcec7ecefbb0748524dfe71b721c58178069b85327583add425cf"
-			},
+			"manifest_sha256": "278ad26758b5d6a509b38407c8a79442309904f440e4407a240a81f333c70e99",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/snowbridge-explode",
 			"into": "maps/snowbridge-explode",
 			"kind": "store",
-			"manifest_sha256": "b3bc0b6e3c5013ba8cad0f0b222f940c985646755bd419ff866b35f5ff16430e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "b3bc0b6e3c5013ba8cad0f0b222f940c985646755bd419ff866b35f5ff16430e"
-			},
+			"manifest_sha256": "661b3325975b94458b2e9357fb7f4df14dd137657c6b7bbdf5d21a5cca14553f",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/steamlab-fix",
 			"into": "maps/steamlab-fix",
 			"kind": "store",
-			"manifest_sha256": "4683f8578ff10a93e1600e5b50393e765eec5a878f9fbd91d66d1dea3bda2727",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "4683f8578ff10a93e1600e5b50393e765eec5a878f9fbd91d66d1dea3bda2727"
-			},
+			"manifest_sha256": "3a9676d1836a66bbc0652ec3cfc6bed50424a773901c996af8cb2fb05a924317",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/strand",
 			"into": "maps/strand",
 			"kind": "store",
-			"manifest_sha256": "d4fbe7de676cae87f29d95d51990bd858577108d59fb9b79d16f51afb55e9267",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "d4fbe7de676cae87f29d95d51990bd858577108d59fb9b79d16f51afb55e9267"
-			},
+			"manifest_sha256": "44db64e4c9413b271597d70021c373779a62115f7aca313b9c4b5724767d7b49",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/sturm",
 			"into": "maps/sturm",
 			"kind": "store",
-			"manifest_sha256": "f7d9ed5a05dccae64da86794a54395a67fdf1860ed6c9448c4c2209dcb8f4806",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "f7d9ed5a05dccae64da86794a54395a67fdf1860ed6c9448c4c2209dcb8f4806"
-			},
+			"manifest_sha256": "cbeb0a4bec851e5a6b6682edd9a16d7b7624ee23f4a98b24d527d2265441a4dc",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/stuttgart",
 			"into": "maps/stuttgart",
 			"kind": "store",
-			"manifest_sha256": "ad051a76bf287c9349e94170b01d490413027378ba7598fbf10294b4f78370a6",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "ad051a76bf287c9349e94170b01d490413027378ba7598fbf10294b4f78370a6"
-			},
+			"manifest_sha256": "58dd3dbc6c234a284926a663f4d0ba2ed52b9a74df43b02970885d88fc8695a2",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/tension",
 			"into": "maps/tension",
 			"kind": "store",
-			"manifest_sha256": "01c85bfbcdeae87ffac349d1a3a5284841084a0fdab4ed2e0b29831ac13b7e41",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "01c85bfbcdeae87ffac349d1a3a5284841084a0fdab4ed2e0b29831ac13b7e41"
-			},
+			"manifest_sha256": "016e7c7e9fbae219199ed294cfc77e470618e033e1bb69682a7a516902edde25",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/texture-crazy-run",
 			"into": "maps/texture-crazy-run",
 			"kind": "store",
-			"manifest_sha256": "1b9fabf4fc5ac5476f3606144da79a2ce033ea92b34a1bb36d3699fede21c0b9",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "1b9fabf4fc5ac5476f3606144da79a2ce033ea92b34a1bb36d3699fede21c0b9"
-			},
+			"manifest_sha256": "a45f6a24d55f31ba6ab20fffde9cfa30b3ce062915574e2e7ef9437eb573221d",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/tropic-wars",
 			"into": "maps/tropic-wars",
 			"kind": "store",
-			"manifest_sha256": "87245229eb56c55e6b4c6ccc418f0c69fe5db1b14bbe344eb79137277be0065e",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "87245229eb56c55e6b4c6ccc418f0c69fe5db1b14bbe344eb79137277be0065e"
-			},
+			"manifest_sha256": "5e5372ce7de406bebb837737d2b90c549807fb9ad8e07fd5779c59d880e224cd",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/tunisia",
 			"into": "maps/tunisia",
 			"kind": "store",
-			"manifest_sha256": "0c713ddb69f82227c20719b4ceaf906a82314849646c56ebb0306acdc5d41a09",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "0c713ddb69f82227c20719b4ceaf906a82314849646c56ebb0306acdc5d41a09"
-			},
+			"manifest_sha256": "6d97a4e8877d1dc56daf2c32aaf9c372635c42da10f8baa8101b6b2a544cda24",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/tunnel-rats",
 			"into": "maps/tunnel-rats",
 			"kind": "store",
-			"manifest_sha256": "8ec4ecd352266da8695938423e53220972300f6e4ae383c23a1d2edff0364325",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "8ec4ecd352266da8695938423e53220972300f6e4ae383c23a1d2edff0364325"
-			},
+			"manifest_sha256": "73cbc718ced3a20cf8291fa3669b3576313f7ec4b37b1ae8d9d778509dd9df74",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/vigilance",
 			"into": "maps/vigilance",
 			"kind": "store",
-			"manifest_sha256": "26b2920e8b1db71531f99e7490b52366584b8861a250180f380b1cd0d0e3d7b1",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "26b2920e8b1db71531f99e7490b52366584b8861a250180f380b1cd0d0e3d7b1"
-			},
+			"manifest_sha256": "47214da8825b3328f9f1eaca6ee79c4ef3c8a4773a214f22473a907c1473938c",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/ware",
 			"into": "maps/ware",
 			"kind": "store",
-			"manifest_sha256": "c543e882a0bccfc37ca864487209aa43371b47b0e3165db8f32c7f507dd54387",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "c543e882a0bccfc37ca864487209aa43371b47b0e3165db8f32c7f507dd54387"
-			},
+			"manifest_sha256": "3e1b2395ada570419f3e908019db0dfbcbbb436b752393195e1354d2882a5727",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/warehouse-atx",
 			"into": "maps/warehouse-atx",
 			"kind": "store",
-			"manifest_sha256": "4d9eb0b56ef87e7a10836efc8235984254b44526dcd8ad16836022fab97d1639",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "4d9eb0b56ef87e7a10836efc8235984254b44526dcd8ad16836022fab97d1639"
-			},
+			"manifest_sha256": "f6486787af918b222cc56a801e564ee673b0b165867797b85ea459376653d205",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/welcometomexicov6",
@@ -1358,34 +1047,25 @@
 			"id": "gamemann/whitehouse",
 			"into": "maps/whitehouse",
 			"kind": "store",
-			"manifest_sha256": "18f1de513c00e1d8e3c48ac8f63ad5a2bac29bb350293bc2163bc7e6992c4193",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "18f1de513c00e1d8e3c48ac8f63ad5a2bac29bb350293bc2163bc7e6992c4193"
-			},
+			"manifest_sha256": "687de601d9e0c3f051c49413d454645f277d8b07a99d6dc5abf32d9f10cf0f82",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/wild-west",
 			"into": "maps/wild-west",
 			"kind": "store",
-			"manifest_sha256": "3e5d0d87b10dfd822f9761a00f3b8cd7a22cef87d0c6038530ac23aeabb752ca",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "3e5d0d87b10dfd822f9761a00f3b8cd7a22cef87d0c6038530ac23aeabb752ca"
-			},
+			"manifest_sha256": "a8f9d37bbee777b699602fcb3f562d0bda339e571cfae928ad9c0a050bd85ea3",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		},
 		{
 			"id": "gamemann/wn71",
 			"into": "maps/wn71",
 			"kind": "store",
-			"manifest_sha256": "e9116dd808e28db4a18e19a40955ea3d12c1a5db0cbe30a326bcef179d74ef20",
-			"manifest_sha256_by_origin": {
-				"https://dev.dotgames.org/content": "e9116dd808e28db4a18e19a40955ea3d12c1a5db0cbe30a326bcef179d74ef20"
-			},
+			"manifest_sha256": "8859bc85d582398287df128712b36848a66aa09e6fd21b2d443c076554a5db8a",
 			"optional": true,
-			"version": "1.0.11"
+			"version": "1.0.14"
 		}
 	]
 }
