@@ -103,9 +103,9 @@
 			"id": "gamemann/chupong-mountain",
 			"into": "maps/chupong-mountain",
 			"kind": "store",
-			"manifest_sha256": "5fd47f0090b280f34475897009a141efc8753e8bae429569f68dd848e56a28ae",
+			"manifest_sha256": "213cac06ad90358d568ab6b6c75b41a3ec0942e17ce0a70340441fe030e351fe",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/churchyard",
@@ -343,9 +343,9 @@
 			"id": "gamemann/cp-train",
 			"into": "maps/cp-train",
 			"kind": "store",
-			"manifest_sha256": "61dd63094419ca20e9a77e9afeb27bb3e5f5b256bf7b3d6473e86190a0e97a10",
+			"manifest_sha256": "5c4968a3f29db2702da2a88c0d389065010422d9f2b82ebbd7cfc57177dd9035",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-treehouse",
@@ -959,9 +959,9 @@
 			"id": "gamemann/sturm",
 			"into": "maps/sturm",
 			"kind": "store",
-			"manifest_sha256": "cbeb0a4bec851e5a6b6682edd9a16d7b7624ee23f4a98b24d527d2265441a4dc",
+			"manifest_sha256": "042ad02b46265b1b52df9e28538432d85668cc6f3dc50f2301b632f0d90abacf",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/stuttgart",
