@@ -2,7 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hscctwdhwf1jc"
+uid="uid://brh8mg1phcqp8"
+valid=false
+
+[deps]
+
+source_file="res://worlds_dm/cp-orange-x3/textures/fb_brick_wall_02.webp"
 
 [params]
 
@@ -14,7 +19,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

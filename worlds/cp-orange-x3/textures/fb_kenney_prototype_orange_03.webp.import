@@ -3,6 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4uqw32ithtux"
+path="res://.godot/imported/fb_kenney_prototype_orange_03.webp-f4b48ea06977a0ebf1c269f652cd5437.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://worlds_dm/cp-orange-x3/textures/fb_kenney_prototype_orange_03.webp"
+dest_files=["res://.godot/imported/fb_kenney_prototype_orange_03.webp-f4b48ea06977a0ebf1c269f652cd5437.ctex"]
 
 [params]
 
