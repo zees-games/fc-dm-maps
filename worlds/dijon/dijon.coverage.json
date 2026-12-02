@@ -5,14 +5,14 @@
  "sha256": "37c6186be70df1e9bde12a665d8d53ada230fe92be7ee67ce6bec0a518f2c61a",
  "textures": {
   "looked_up": 203,
-  "drawn": 209,
+  "drawn": 206,
   "by_tier": {
    "addon": 67,
    "default": 91,
    "fallback": 45
   },
   "free_by_tier": {
-   "addon": 196,
+   "addon": 193,
    "default": 13
   },
   "nearest_photo": [
@@ -68,7 +68,6 @@
    "lostcoast/monastery/monastery_fresco001h",
    "lostcoast/monastery/monastery_fresco001o",
    "lostcoast/monastery/monastery_wall004a",
-   "models/props/de_inferno/archroofa",
    "models/props/de_inferno/railing01a",
    "nature/dirtfloor008a",
    "nature/dirtfloor013a",

@@ -118,21 +118,19 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 2,
-   "volume_unrecorded": 5
+   "input_unimplemented": 2
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_unrecorded": "lost"
+   "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 3,
-   "implemented": 26,
+   "approximated": 2,
+   "implemented": 27,
    "unknown": 2
   }
  },
@@ -168,17 +166,11 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:team_round_timer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:team_control_point_master.SetWinner",
-   "input_unimplemented:team_round_timer.Restart",
-   "volume_unrecorded:func_regenerate#102 ",
-   "volume_unrecorded:func_regenerate#176 ",
-   "volume_unrecorded:func_regenerate#179 ",
-   "volume_unrecorded:func_regenerate#90 ",
-   "volume_unrecorded:func_regenerate#92 "
+   "input_unimplemented:team_round_timer.Restart"
   ]
  },
  "counts": {
@@ -191,13 +183,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 13
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 199,
   "boxed": 25,
   "fitted_in": 22,
-  "fits": 92,
-  "unmeasured": 19
+  "fits": 90,
+  "unmeasured": 21
  }
 }

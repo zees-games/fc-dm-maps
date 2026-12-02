@@ -139,24 +139,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 6,
-   "class_unsupported": 6,
+   "class_unsupported": 5,
    "filter_class_unsupported": 1,
    "input_unimplemented": 18,
-   "player_input": 1,
-   "volume_unrecorded": 6
+   "player_input": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "volume_unrecorded": "lost"
+   "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 6,
+   "approximated": 5,
    "ignored": 2,
-   "implemented": 34,
+   "implemented": 35,
    "unknown": 8
   }
  },
@@ -262,7 +260,6 @@
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
    "class_unsupported:func_occluder (approximated)",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:info_observer_point (approximated)",
    "class_unsupported:info_player_teamspawn (approximated)",
    "class_unsupported:team_control_point (approximated)",
@@ -286,13 +283,7 @@
    "input_unimplemented:tf_gamerules.setblueteamrespawnwavetime",
    "input_unimplemented:tf_gamerules.setredteamrespawnwavetime",
    "input_unimplemented:trigger_multiple.TouchTest",
-   "player_input:sethealth x2",
-   "volume_unrecorded:func_regenerate#382 ",
-   "volume_unrecorded:func_regenerate#384 ",
-   "volume_unrecorded:func_regenerate#561 ",
-   "volume_unrecorded:func_regenerate#715 ",
-   "volume_unrecorded:func_regenerate#832 ",
-   "volume_unrecorded:func_regenerate#839 "
+   "player_input:sethealth x2"
   ]
  },
  "counts": {
@@ -305,13 +296,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 18,
   "surfaces_opaque": 1,
-  "gameplay_lost": 38
+  "gameplay_lost": 31
  },
  "prop_fit": {
   "rescaled": 1146,
   "fitted_in": 106,
-  "fits": 561,
+  "fits": 572,
   "boxed": 107,
-  "unmeasured": 322
+  "unmeasured": 324
  }
 }

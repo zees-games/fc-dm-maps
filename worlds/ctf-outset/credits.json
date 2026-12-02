@@ -303,7 +303,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 25
+   "uses": 20
   },
   {
    "kind": "model",
@@ -317,11 +317,11 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
+   "name": "lib/own_box_83x193x375_5a6a7a",
+   "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
    "attribution": false,
    "uses": 2
   },
@@ -354,6 +354,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 5
   },
   {
    "kind": "model",

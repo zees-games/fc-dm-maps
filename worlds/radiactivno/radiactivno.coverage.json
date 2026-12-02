@@ -5,14 +5,14 @@
  "sha256": "8c8f5bdb1fc2725cf3ae4555034453e3142e28a85ca62059f80151f0dbdaf086",
  "textures": {
   "looked_up": 14,
-  "drawn": 55,
+  "drawn": 53,
   "by_tier": {
    "addon": 2,
    "default": 7,
    "fallback": 5
   },
   "free_by_tier": {
-   "addon": 53,
+   "addon": 51,
    "default": 2
   },
   "nearest_photo": [
@@ -20,10 +20,8 @@
    "models/convertpwr3d/zver",
    "models/enemy/bus",
    "models/enemy/nogapka",
-   "models/purvisdavid2/vehicles/stalker/moskovitch/glas_dirt",
    "models/purvisdavid2/vehicles/stalker/moskovitch/veh_moskvitch_01",
    "models/purvisdavid2/vehicles/stalker/niva/veh_niva2",
-   "models/purvisdavid2/vehicles/stalker/niva/veh_nivaglass1",
    "models/purvisdavid2/vehicles/stalker/niva/veh_nivawheels1",
    "models/purvisdavid2/vehicles/stalker/niva/veh_nivawheels1a",
    "models/purvisdavid2/vehicles/stalker/uaz/veh_uazik_new",

@@ -5,14 +5,14 @@
  "sha256": "fdb4c46ba3e0ee5cafa8420d0bd1de61cebd9ca8621f0acc14df94004b3b112e",
  "textures": {
   "looked_up": 201,
-  "drawn": 228,
+  "drawn": 227,
   "by_tier": {
    "addon": 48,
    "default": 139,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 216,
+   "addon": 215,
    "default": 12
   },
   "nearest_photo": [
@@ -39,7 +39,6 @@
    "models/brg_foliage/brg_alder_brk2",
    "models/brg_foliage/brg_alder_brn",
    "models/brg_foliage/brg_eik_brn2",
-   "models/surgeon/metaltable",
    "nature/argentan_blendgrassdirt",
    "nature/cobblegrass001",
    "nature/nature_dirt_flash001",

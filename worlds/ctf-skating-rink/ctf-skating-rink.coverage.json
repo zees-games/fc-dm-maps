@@ -5,14 +5,14 @@
  "sha256": "f94c7e4ad4c44a051421a529bdbc500ec2957037c2b641b3a314eba27e40ab73",
  "textures": {
   "looked_up": 41,
-  "drawn": 42,
+  "drawn": 59,
   "by_tier": {
    "addon": 4,
    "default": 27,
    "fallback": 10
   },
   "free_by_tier": {
-   "addon": 40,
+   "addon": 57,
    "default": 2
   },
   "nearest_photo": [
@@ -38,7 +38,6 @@
    "metal/imetal005",
    "metal/metalchrome001",
    "metal/officedoor001b",
-   "models/props_gameplay/sign_wood_cap_redintel",
    "signs/hazard_blue001",
    "signs/hazard_red001",
    "test/color_blue",
@@ -99,24 +98,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 7,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
    "input_unimplemented": 5,
-   "volume_follows": 2,
-   "volume_unrecorded": 4
+   "volume_follows": 2
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "volume_follows": "handled",
-   "volume_unrecorded": "lost"
+   "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 2,
-   "implemented": 33,
+   "implemented": 34,
    "unknown": 10
   }
  },
@@ -194,7 +191,6 @@
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:item_teamflag (approximated)",
    "class_unsupported:path_track (ignored)",
    "filter_class_unsupported:filter_activator_tfteam",
@@ -202,11 +198,7 @@
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
-   "input_unimplemented:tf_gamerules.SetRedTeamRespawnWaveTime",
-   "volume_unrecorded:func_regenerate#768 ",
-   "volume_unrecorded:func_regenerate#769 ",
-   "volume_unrecorded:func_regenerate#825 ",
-   "volume_unrecorded:func_regenerate#826 "
+   "input_unimplemented:tf_gamerules.SetRedTeamRespawnWaveTime"
   ]
  },
  "counts": {
@@ -219,13 +211,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 20
+  "gameplay_lost": 15
  },
  "prop_fit": {
   "rescaled": 206,
   "boxed": 86,
   "fitted_in": 10,
-  "fits": 88,
-  "unmeasured": 30
+  "fits": 90,
+  "unmeasured": 36
  }
 }

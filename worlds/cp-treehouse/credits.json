@@ -187,13 +187,13 @@
   },
   {
    "kind": "model",
-   "name": "bench",
+   "name": "bin",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 138
+   "uses": 134
   },
   {
    "kind": "model",
@@ -213,7 +213,27 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 742
+   "uses": 733
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_roofvent",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_securityfence",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "model",
@@ -247,23 +267,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_120x100x80_707070",
+   "name": "lib/own_box_83x193x375_5a6a7a",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",
@@ -384,6 +394,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
   },
   {
    "kind": "model",

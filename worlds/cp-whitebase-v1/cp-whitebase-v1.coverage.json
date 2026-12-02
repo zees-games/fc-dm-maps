@@ -121,12 +121,11 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "filter_dangling": 1,
    "input_unimplemented": 6,
-   "target_dangling": 9,
-   "volume_unrecorded": 2
+   "target_dangling": 9
   },
   "severity": {
    "class_unknown": "unsupported",
@@ -134,13 +133,12 @@
    "filter_class_unsupported": "unsupported",
    "filter_dangling": "source",
    "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 35,
+   "implemented": 36,
    "unknown": 7
   }
  },
@@ -221,7 +219,6 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:game_round_win.RoundWin",
@@ -229,9 +226,7 @@
    "input_unimplemented:point_servercommand.SetRedTeamRole",
    "input_unimplemented:point_servercommand.addblueteamrespawnwavetime",
    "input_unimplemented:point_servercommand.addredteamrespawnwavetime",
-   "input_unimplemented:team_round_timer.AddTeamTime",
-   "volume_unrecorded:func_regenerate#297 ",
-   "volume_unrecorded:func_regenerate#299 "
+   "input_unimplemented:team_round_timer.AddTeamTime"
   ]
  },
  "counts": {
@@ -244,13 +239,13 @@
   "links_unresolved": 8,
   "inputs_unimplemented": 6,
   "surfaces_opaque": 1,
-  "gameplay_lost": 15
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 415,
   "boxed": 64,
   "fitted_in": 47,
   "fits": 153,
-  "unmeasured": 104
+  "unmeasured": 110
  }
 }

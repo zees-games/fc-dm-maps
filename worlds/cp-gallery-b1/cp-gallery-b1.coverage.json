@@ -5,13 +5,13 @@
  "sha256": "88be970ef1e5d8f81306fc74b4d5a07a30118c4916c330638248b7022d0fb533",
  "textures": {
   "looked_up": 35,
-  "drawn": 69,
+  "drawn": 88,
   "by_tier": {
    "addon": 5,
    "default": 30
   },
   "free_by_tier": {
-   "addon": 67,
+   "addon": 86,
    "default": 2
   },
   "nearest_photo": [
@@ -40,25 +40,41 @@
    "metal/wall030",
    "models/cp_gallery/crate",
    "models/cp_gallery/crate_big",
-   "models/cp_gallery/light1_ceiling_tex",
-   "models/cp_gallery/light4_ceiling",
    "models/cp_gallery/painting_a01",
+   "models/cp_gallery/painting_a02",
+   "models/cp_gallery/painting_a03",
+   "models/cp_gallery/painting_a04",
+   "models/cp_gallery/painting_a05",
+   "models/cp_gallery/painting_a06",
+   "models/cp_gallery/painting_a07",
+   "models/cp_gallery/painting_a08",
+   "models/cp_gallery/painting_a09",
+   "models/cp_gallery/painting_a10",
+   "models/cp_gallery/painting_a11",
    "models/cp_gallery/painting_b01",
    "models/cp_gallery/painting_blong01",
+   "models/cp_gallery/painting_blong02",
+   "models/cp_gallery/painting_blong03",
+   "models/cp_gallery/painting_blong04",
+   "models/cp_gallery/painting_blong05",
    "models/cp_gallery/painting_c01",
+   "models/cp_gallery/painting_c02",
+   "models/cp_gallery/painting_c03",
+   "models/cp_gallery/painting_c04",
    "models/cp_gallery/painting_covered",
+   "models/cp_gallery/painting_covered2",
    "models/cp_gallery/painting_d01",
+   "models/cp_gallery/painting_d02",
    "models/cp_gallery/painting_dondriana",
+   "models/cp_gallery/painting_dondrianb",
    "models/cp_gallery/painting_frame01",
+   "models/cp_gallery/painting_frame02",
+   "models/cp_gallery/painting_frame03",
+   "models/cp_gallery/painting_frame04",
+   "models/cp_gallery/painting_frame05",
+   "models/cp_gallery/painting_frame06",
    "models/cp_gallery/painting_kicassoa",
-   "models/cp_gallery/railing_wood",
-   "models/cp_gallery/rocket_tube",
-   "models/cp_gallery/round_door_tex",
-   "models/cp_gallery/sliding_door_glass_tex",
-   "models/cp_gallery/sliding_door_tex",
-   "models/cp_gallery/steel_beam_red",
-   "models/cp_gallery/steel_beam_sml_red",
-   "models/cp_gallery/wood_stairs",
+   "models/cp_gallery/painting_kicassob",
    "nature/blendrockground001_wvt_patch",
    "nature/blendrockground002_wvt_patch",
    "nature/blendrockgroundwall003",
@@ -98,24 +114,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 5,
+   "class_unsupported": 4,
    "filter_class_unsupported": 1,
    "input_unimplemented": 5,
-   "volume_parented": 1,
-   "volume_unrecorded": 4
+   "volume_parented": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "volume_parented": "unsupported",
-   "volume_unrecorded": "lost"
+   "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 4,
    "ignored": 1,
-   "implemented": 29,
+   "implemented": 30,
    "unknown": 5
   }
  },
@@ -158,7 +172,6 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:info_observer_point (approximated)",
    "class_unsupported:team_control_point (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
@@ -169,11 +182,7 @@
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
-   "volume_parented:trigger_hurt#260 -> globe",
-   "volume_unrecorded:func_regenerate#101 ",
-   "volume_unrecorded:func_regenerate#121 ",
-   "volume_unrecorded:func_regenerate#123 ",
-   "volume_unrecorded:func_regenerate#99 "
+   "volume_parented:trigger_hurt#260 -> globe"
   ]
  },
  "counts": {
@@ -186,14 +195,14 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 20
+  "gameplay_lost": 15
  },
  "prop_fit": {
   "rescaled": 364,
-  "fits": 252,
+  "fits": 250,
   "boxed": 87,
   "rescaled_upright": 4,
-  "unmeasured": 109,
+  "unmeasured": 119,
   "fitted_in": 17
  }
 }

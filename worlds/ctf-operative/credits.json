@@ -453,7 +453,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 139
+   "uses": 103
   },
   {
    "kind": "model",
@@ -513,17 +513,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 456
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
+   "uses": 496
   },
   {
    "kind": "model",

@@ -122,18 +122,13 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 3,
-   "class_unsupported": 1,
-   "volume_unrecorded": 8
+   "class_unknown": 3
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "volume_unrecorded": "lost"
+   "class_unknown": "unsupported"
   },
   "classes": {
-   "approximated": 1,
-   "implemented": 14,
+   "implemented": 15,
    "unknown": 4
   }
  },
@@ -174,16 +169,7 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_intro_viewpoint",
-   "class_unsupported:func_regenerate (approximated)",
-   "volume_unrecorded:func_regenerate#10 ",
-   "volume_unrecorded:func_regenerate#12 ",
-   "volume_unrecorded:func_regenerate#2 ",
-   "volume_unrecorded:func_regenerate#274 ",
-   "volume_unrecorded:func_regenerate#275 ",
-   "volume_unrecorded:func_regenerate#285 ",
-   "volume_unrecorded:func_regenerate#286 ",
-   "volume_unrecorded:func_regenerate#4 "
+   "class_unknown:game_intro_viewpoint"
   ]
  },
  "counts": {
@@ -196,13 +182,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "rescaled": 287,
-  "fits": 190,
+  "fits": 186,
   "boxed": 34,
   "fitted_in": 12,
-  "unmeasured": 142
+  "unmeasured": 146
  }
 }

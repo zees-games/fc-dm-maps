@@ -607,13 +607,13 @@
   },
   {
    "kind": "model",
-   "name": "bench",
+   "name": "bookcase",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 97
+   "uses": 93
   },
   {
    "kind": "model",
@@ -623,7 +623,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 27
+   "uses": 17
   },
   {
    "kind": "model",
@@ -667,13 +667,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_ibeam",
+   "name": "lib/dm_exitsign",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 39
+   "uses": 51
   },
   {
    "kind": "model",
@@ -723,17 +723,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
+   "uses": 21
   },
   {
    "kind": "model",
@@ -904,6 +894,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
   },
   {
    "kind": "model",

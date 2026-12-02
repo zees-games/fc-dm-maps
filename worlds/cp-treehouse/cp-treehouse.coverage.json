@@ -5,19 +5,20 @@
  "sha256": "a941f6a6ac70c4cb7d7fa1ab400e47523a4fc9095108f2bb44b18a73fc47c7f4",
  "textures": {
   "looked_up": 18,
-  "drawn": 20,
+  "drawn": 22,
   "by_tier": {
    "addon": 4,
    "default": 14
   },
   "free_by_tier": {
-   "addon": 19,
+   "addon": 21,
    "default": 1
   },
   "nearest_photo": [
    "concrete/computerwall007",
    "concrete/concretefloor007b",
    "metal/ibeam001b",
+   "models/props_swamp/railing",
    "railing",
    "tile/floor_tile_003a",
    "wood/wall007b",
@@ -72,24 +73,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 5,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "input_unimplemented": 6,
-   "volume_parented": 2,
-   "volume_unrecorded": 6
+   "volume_parented": 2
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "volume_parented": "unsupported",
-   "volume_unrecorded": "lost"
+   "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 2,
-   "implemented": 30,
+   "implemented": 31,
    "unknown": 5
   }
  },
@@ -157,7 +156,6 @@
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:game_round_win.RoundWin",
@@ -167,13 +165,7 @@
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamRole",
    "volume_parented:trigger_hurt#585 -> Big_tree_1",
-   "volume_parented:trigger_hurt#586 -> Big_tree_2",
-   "volume_unrecorded:func_regenerate#179 ",
-   "volume_unrecorded:func_regenerate#181 ",
-   "volume_unrecorded:func_regenerate#183 ",
-   "volume_unrecorded:func_regenerate#67 ",
-   "volume_unrecorded:func_regenerate#69 ",
-   "volume_unrecorded:func_regenerate#71 "
+   "volume_parented:trigger_hurt#586 -> Big_tree_2"
   ]
  },
  "counts": {
@@ -186,13 +178,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 6,
   "surfaces_opaque": 0,
-  "gameplay_lost": 22
+  "gameplay_lost": 15
  },
  "prop_fit": {
   "rescaled": 779,
   "boxed": 50,
   "fitted_in": 65,
-  "fits": 930,
-  "unmeasured": 5
+  "fits": 941,
+  "unmeasured": 7
  }
 }

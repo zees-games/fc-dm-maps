@@ -5,14 +5,14 @@
  "sha256": "12ba8570a205647d559886a05182f77bda0ec0605c99dd868e28c1fdbb98d3dd",
  "textures": {
   "looked_up": 36,
-  "drawn": 65,
+  "drawn": 60,
   "by_tier": {
    "addon": 27,
    "default": 8,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 63,
+   "addon": 58,
    "default": 2
   },
   "nearest_photo": [
@@ -26,7 +26,6 @@
    "models/de_dust2_remake/palm_tree_leaf",
    "models/foliage/palm_top",
    "models/foliage/palmtrunk",
-   "models/jtwoods/sandbags_forest",
    "nature/blendcliffdirt001a",
    "shiroko3/models/nm_leaf10",
    "shiroko3/models/nm_leaf12",

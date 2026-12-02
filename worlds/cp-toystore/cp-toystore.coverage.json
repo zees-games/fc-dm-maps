@@ -5,14 +5,14 @@
  "sha256": "7abd0bc4ec44a143d08e72e2d499ae7c4be1db85b6416396ce59c46abaa7a743",
  "textures": {
   "looked_up": 71,
-  "drawn": 184,
+  "drawn": 181,
   "by_tier": {
    "addon": 2,
    "default": 52,
    "fallback": 17
   },
   "free_by_tier": {
-   "addon": 180,
+   "addon": 177,
    "default": 4
   },
   "nearest_photo": [
@@ -67,27 +67,29 @@
    "toystore_materials/models/bill_1dollar_uvw",
    "toystore_materials/models/blender_uvw",
    "toystore_materials/models/bookcase_books_uvw",
-   "toystore_materials/models/bookcase_glass_uvw",
    "toystore_materials/models/bookcase_light_uvw",
    "toystore_materials/models/bookcase_uvw",
    "toystore_materials/models/bowler_hat_uvw",
-   "toystore_materials/models/bricks_fireplace_interior_uvw",
-   "toystore_materials/models/bricks_hall_arch_uvw",
    "toystore_materials/models/cash_register_uvw",
-   "toystore_materials/models/ceiling_fan_light_uvw",
    "toystore_materials/models/christian_cross_uvw",
+   "toystore_materials/models/christian_emblem_adameve_uvw",
+   "toystore_materials/models/christian_emblem_jesus_uvw",
    "toystore_materials/models/christian_emblem_mary_uvw",
+   "toystore_materials/models/christian_emblem_moses_uvw",
    "toystore_materials/models/christian_p_uvw",
    "toystore_materials/models/christmas_ball_blue_uvw",
    "toystore_materials/models/christmas_card_heavy_uvw",
+   "toystore_materials/models/christmas_card_joe_uvw",
+   "toystore_materials/models/christmas_card_outerlight_uvw",
+   "toystore_materials/models/christmas_card_santa_uvw",
+   "toystore_materials/models/christmas_card_tf2_uvw",
+   "toystore_materials/models/christmas_card_tree_uvw",
    "toystore_materials/models/christmas_fringe_living_uvw",
    "toystore_materials/models/christmas_leaves_hall_arch_uvw",
    "toystore_materials/models/christmas_lights_bedroom_uvw",
    "toystore_materials/models/christmas_lights_hall_uvw",
    "toystore_materials/models/christmas_lights_kitchen_uvw",
    "toystore_materials/models/christmas_lights_living_uvw",
-   "toystore_materials/models/christmas_lights_roof_santa_uvw",
-   "toystore_materials/models/christmas_lights_roof_snowman_uvw",
    "toystore_materials/models/christmas_tree_present_cube_uvw",
    "toystore_materials/models/christmas_tree_present_hexagon_uvw",
    "toystore_materials/models/christmas_tree_present_rectangle_uvw",
@@ -96,7 +98,6 @@
    "toystore_materials/models/christmas_tree_uvw",
    "toystore_materials/models/coat_hanger_dress_uvw",
    "toystore_materials/models/coat_hanger_jeans_uvw",
-   "toystore_materials/models/coat_hanger_wood_uvw",
    "toystore_materials/models/coca_cola_bottle_uvw",
    "toystore_materials/models/coca_cola_clock_uvw",
    "toystore_materials/models/coffee_machine_uvw",
@@ -109,17 +110,12 @@
    "toystore_materials/models/dog_bowl_uvw",
    "toystore_materials/models/dog_crib_uvw",
    "toystore_materials/models/dog_cushion_uvw",
-   "toystore_materials/models/door_bathroom_ornament_uvw",
-   "toystore_materials/models/door_bedroom_uvw",
-   "toystore_materials/models/door_hall_uvw",
-   "toystore_materials/models/door_hatch_hall_uvw",
    "toystore_materials/models/dresser_underpants_uvw",
    "toystore_materials/models/dresser_uvw",
    "toystore_materials/models/duct_fan_uvw",
    "toystore_materials/models/fire_uvw",
    "toystore_materials/models/fridge_magnets_uvw",
    "toystore_materials/models/fridge_uvw",
-   "toystore_materials/models/glasses_uvw",
    "toystore_materials/models/health_bag_uvw",
    "toystore_materials/models/kitchen_cabinets_upper_uvw",
    "toystore_materials/models/kitchen_chair_uvw",
@@ -155,6 +151,7 @@
    "toystore_materials/models/papyrus_scroll_uvw",
    "toystore_materials/models/phone_uvw",
    "toystore_materials/models/picture_frame_vertical_mr_hill_uvw",
+   "toystore_materials/models/picture_frame_vertical_mrs_hill_uvw",
    "toystore_materials/models/plate_uvw",
    "toystore_materials/models/radiator_uvw",
    "toystore_materials/models/radio_uvw",
@@ -169,12 +166,12 @@
    "toystore_materials/models/temperature_box_uvw",
    "toystore_materials/models/vent_jack_uvw",
    "toystore_materials/models/vent_pipe_brace_uvw",
-   "toystore_materials/models/vent_pipe_guard_steel_uvw",
+   "toystore_materials/models/vent_pipe_guard_aluminum_uvw",
+   "toystore_materials/models/vent_pipe_guard_copper_uvw",
    "toystore_materials/models/vent_pipe_uvw",
    "toystore_materials/models/volumetric_light_uvw",
    "toystore_materials/models/wall_piping_uvw",
    "toystore_materials/models/wardrobe_uvw",
-   "toystore_materials/models/wine_glass_uvw",
    "toystore_materials/muskatli_bedroom_carpet",
    "toystore_materials/muskatli_living_floor",
    "toystore_materials/office_building",
@@ -238,24 +235,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 3,
-   "class_unsupported": 7,
+   "class_unsupported": 6,
    "input_unimplemented": 5,
    "target_dangling": 5,
-   "volume_follows": 1,
-   "volume_unrecorded": 3
+   "volume_follows": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "target_dangling": "source",
-   "volume_follows": "handled",
-   "volume_unrecorded": "lost"
+   "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 8,
+   "approximated": 7,
    "ignored": 3,
-   "implemented": 32,
+   "implemented": 33,
    "unknown": 4
   }
  },
@@ -364,7 +359,6 @@
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:team_round_timer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:item_ammopack_full (approximated)",
    "class_unsupported:item_healthkit_full (approximated)",
    "class_unsupported:path_track (ignored)",
@@ -375,10 +369,7 @@
    "input_unimplemented:point_spotlight.LightOn",
    "input_unimplemented:team_control_point.SetOwner",
    "input_unimplemented:team_control_point_master.SetWinner",
-   "input_unimplemented:team_round_timer.AddTime",
-   "volume_unrecorded:func_regenerate#1720 ",
-   "volume_unrecorded:func_regenerate#7 ",
-   "volume_unrecorded:func_regenerate#8 "
+   "input_unimplemented:team_round_timer.AddTime"
   ]
  },
  "counts": {
@@ -391,13 +382,13 @@
   "links_unresolved": 2,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 1,
-  "gameplay_lost": 18
+  "gameplay_lost": 14
  },
  "prop_fit": {
   "rescaled": 325,
-  "fits": 99,
+  "fits": 95,
   "fitted_in": 28,
   "boxed": 71,
-  "unmeasured": 41
+  "unmeasured": 56
  }
 }

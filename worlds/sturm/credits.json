@@ -1376,16 +1376,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_sand_01",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/sand_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "barrel",
    "author": "Kenney",

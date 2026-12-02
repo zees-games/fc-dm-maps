@@ -5,14 +5,14 @@
  "sha256": "abc3c0d2745a410a9f0f12f0fdcfbadd003a4e766cc7f57f8aa54069d4bc59b5",
  "textures": {
   "looked_up": 46,
-  "drawn": 49,
+  "drawn": 51,
   "by_tier": {
    "addon": 8,
    "default": 35,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 47,
+   "addon": 49,
    "default": 2
   },
   "nearest_photo": [
@@ -86,21 +86,19 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 2,
-   "volume_unrecorded": 4
+   "input_unimplemented": 2
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_unrecorded": "lost"
+   "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 3,
-   "implemented": 23,
+   "approximated": 2,
+   "implemented": 24,
    "unknown": 4
   }
  },
@@ -153,16 +151,11 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:func_brush.DisableCollision",
-   "input_unimplemented:trigger_hurt.DisableCollision",
-   "volume_unrecorded:func_regenerate#10 ",
-   "volume_unrecorded:func_regenerate#44 ",
-   "volume_unrecorded:func_regenerate#46 ",
-   "volume_unrecorded:func_regenerate#8 "
+   "input_unimplemented:trigger_hurt.DisableCollision"
   ]
  },
  "counts": {
@@ -175,14 +168,14 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 368,
-  "fits": 177,
+  "fits": 250,
   "boxed": 29,
   "fitted_in": 48,
-  "unmeasured": 41,
+  "unmeasured": 54,
   "rescaled_upright": 1
  }
 }

@@ -287,41 +287,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster016",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_peeling_paint_weathered",
    "author": "Rob Tuytel, Dimitrios Savva",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },
@@ -343,7 +313,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 41
+   "uses": 33
   },
   {
    "kind": "model",
@@ -433,17 +403,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 57
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
+   "uses": 67
   },
   {
    "kind": "model",

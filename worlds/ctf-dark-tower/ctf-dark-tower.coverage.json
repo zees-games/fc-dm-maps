@@ -60,20 +60,17 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 2,
-   "filter_class_unsupported": 1,
-   "volume_unrecorded": 2
+   "class_unsupported": 1,
+   "filter_class_unsupported": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
-   "volume_unrecorded": "lost"
+   "filter_class_unsupported": "unsupported"
   },
   "classes": {
-   "approximated": 1,
    "ignored": 1,
-   "implemented": 29,
+   "implemented": 30,
    "unknown": 5
   }
  },
@@ -111,11 +108,8 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_stun (ignored)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "volume_unrecorded:func_regenerate#100 ",
-   "volume_unrecorded:func_regenerate#251 "
+   "filter_class_unsupported:filter_activator_tfteam"
   ]
  },
  "counts": {
@@ -128,7 +122,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 4
  },
  "prop_fit": {
   "fits": 2

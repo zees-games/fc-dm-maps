@@ -656,16 +656,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "barrel",
    "author": "Kenney",

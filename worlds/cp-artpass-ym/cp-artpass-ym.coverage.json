@@ -5,14 +5,14 @@
  "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
  "textures": {
   "looked_up": 82,
-  "drawn": 163,
+  "drawn": 159,
   "by_tier": {
    "addon": 6,
    "default": 67,
    "fallback": 9
   },
   "free_by_tier": {
-   "addon": 159,
+   "addon": 155,
    "default": 4
   },
   "nearest_photo": [
@@ -67,28 +67,26 @@
    "metal/wall027b",
    "metal/wall028",
    "metal/wall030",
+   "models/props_foliage/deadtree01",
    "models/props_forest/huge_cliff_01",
    "models/props_halloween/couch_01",
    "models/props_halloween/couch_01a",
    "models/props_halloween/curtains_01",
    "models/props_halloween/curtains_02",
-   "models/props_halloween/doorframe_01",
-   "models/props_halloween/doorframe_01_door_01",
-   "models/props_halloween/front_doors_01",
    "models/props_halloween/oak_leaf_sheet_01",
+   "models/props_halloween/oak_leaf_sheet_02",
+   "models/props_halloween/oak_leaf_sheet_03",
    "models/props_halloween/ornate_rug_01",
    "models/props_halloween/ornate_rug_01a",
    "models/props_halloween/painting_sheet_01",
    "models/props_halloween/painting_sheet_02",
    "models/props_halloween/pumpkin",
-   "models/props_halloween/red_door_01",
    "models/props_halloween/wall_candelabra_01",
    "models/props_halloween/wall_candelabra_02",
    "nature/blendgroundtomud001",
    "props/cobweb001",
    "props/cobweb002",
    "props/cobweb004",
-   "rock_waterfall",
    "signs/hazard_yellow001",
    "tile/floor_tile_001a",
    "winter/rockwall014",
@@ -107,8 +105,7 @@
    "wood/wood_wall001",
    "wood/wood_wall002",
    "wood/wood_wall003",
-   "wood/wood_wall006",
-   "wood_pile_indoor"
+   "wood/wood_wall006"
   ]
  },
  "models": {
@@ -161,24 +158,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "input_unimplemented": 2,
-   "target_dangling": 6,
-   "volume_unrecorded": 3
+   "target_dangling": 6
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 3,
-   "implemented": 39,
+   "implemented": 40,
    "unknown": 5
   }
  },
@@ -262,14 +257,10 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:team_round_timer.AddTime",
-   "volume_unrecorded:func_regenerate#1 ",
-   "volume_unrecorded:func_regenerate#3 ",
-   "volume_unrecorded:func_regenerate#334 "
+   "input_unimplemented:team_round_timer.AddTime"
   ]
  },
  "counts": {
@@ -282,13 +273,13 @@
   "links_unresolved": 4,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 3,
-  "gameplay_lost": 12
+  "gameplay_lost": 8
  },
  "prop_fit": {
   "rescaled": 566,
   "boxed": 97,
-  "fits": 505,
+  "fits": 504,
   "fitted_in": 27,
-  "unmeasured": 49
+  "unmeasured": 50
  }
 }

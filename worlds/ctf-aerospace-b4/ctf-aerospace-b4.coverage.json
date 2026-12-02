@@ -5,14 +5,14 @@
  "sha256": "034b78c57e172ac4d7b9302fc40f023444d8a21eee1b8fdb56f609e3175eef72",
  "textures": {
   "looked_up": 92,
-  "drawn": 111,
+  "drawn": 110,
   "by_tier": {
    "addon": 14,
    "default": 71,
    "fallback": 7
   },
   "free_by_tier": {
-   "addon": 100,
+   "addon": 99,
    "default": 11
   },
   "nearest_photo": [
@@ -61,7 +61,7 @@
    "metal/wall027b",
    "metal/wall028",
    "models/aerospace/cavecrystal/cavecrystal",
-   "models/aerospace/hangarceiling/ceilingpart1shadowsmap",
+   "models/aerospace/cavecrystal/cavecrystalred",
    "nature/blendgroundtograss007_wvt_patch",
    "rockwall/blendrockgroundwallforest01",
    "rockwall/blendrockgroundwallforest01_wvt_patch",
@@ -128,22 +128,20 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
-   "target_dangling": 1,
-   "volume_unrecorded": 4
+   "target_dangling": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 3,
+   "approximated": 2,
    "ignored": 3,
-   "implemented": 35,
+   "implemented": 36,
    "unknown": 4
   }
  },
@@ -203,14 +201,9 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:item_teamflag (approximated)",
    "class_unsupported:point_proximity_sensor (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "volume_unrecorded:func_regenerate#352 ",
-   "volume_unrecorded:func_regenerate#353 ",
-   "volume_unrecorded:func_regenerate#354 ",
-   "volume_unrecorded:func_regenerate#355 "
+   "filter_class_unsupported:filter_activator_tfteam"
   ]
  },
  "counts": {
@@ -223,14 +216,14 @@
   "links_unresolved": 2,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 5
  },
  "prop_fit": {
   "rescaled": 650,
   "boxed": 177,
-  "fits": 398,
+  "fits": 403,
   "fitted_in": 20,
-  "unmeasured": 124,
+  "unmeasured": 136,
   "rescaled_upright": 34
  }
 }

@@ -119,22 +119,20 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 5,
-   "volume_unrecorded": 4
+   "input_unimplemented": 5
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_unrecorded": "lost"
+   "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 3,
+   "approximated": 2,
    "ignored": 1,
-   "implemented": 30,
+   "implemented": 31,
    "unknown": 4
   }
  },
@@ -180,7 +178,6 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
@@ -188,11 +185,7 @@
    "input_unimplemented:team_round_timer.SetTime",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
-   "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
-   "volume_unrecorded:func_regenerate#646 ",
-   "volume_unrecorded:func_regenerate#683 ",
-   "volume_unrecorded:func_regenerate#694 ",
-   "volume_unrecorded:func_regenerate#695 "
+   "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit"
   ]
  },
  "counts": {
@@ -205,14 +198,14 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 17
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 823,
   "boxed": 320,
   "fitted_in": 51,
-  "fits": 239,
+  "fits": 241,
   "rescaled_upright": 4,
-  "unmeasured": 157
+  "unmeasured": 177
  }
 }

@@ -806,16 +806,6 @@
    "uses": 4
   },
   {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "bench",
    "author": "Kenney",
@@ -833,7 +823,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 36
+   "uses": 34
   },
   {
    "kind": "model",
@@ -893,7 +883,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 18
   },
   {
    "kind": "model",
@@ -943,17 +933,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "TMC generated model",
    "attribution": false,
-   "uses": 24
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
+   "uses": 26
   },
   {
    "kind": "model",

@@ -446,16 +446,6 @@
    "uses": 4
   },
   {
-   "kind": "texture",
-   "name": "pbr_PavingStones001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "bench",
    "author": "Kenney",
@@ -473,7 +463,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 27
+   "uses": 21
   },
   {
    "kind": "model",
@@ -483,7 +473,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 44
+   "uses": 16
   },
   {
    "kind": "model",
@@ -537,6 +527,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_securityfence",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_signpole",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -573,7 +573,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 2
+   "uses": 30
   },
   {
    "kind": "model",

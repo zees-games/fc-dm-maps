@@ -567,16 +567,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Carpet001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -587,11 +577,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_stone_wall_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Metal039",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal039",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },

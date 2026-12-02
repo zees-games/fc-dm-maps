@@ -129,12 +129,11 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "input_unimplemented": 2,
    "player_input": 1,
-   "target_dangling": 1,
-   "volume_unrecorded": 10
+   "target_dangling": 1
   },
   "severity": {
    "class_unknown": "unsupported",
@@ -142,13 +141,12 @@
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "player_input": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 3,
+   "approximated": 2,
    "ignored": 4,
-   "implemented": 46,
+   "implemented": 47,
    "unknown": 3
   }
  },
@@ -210,22 +208,11 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:point_spotlight.LightOn",
-   "player_input:setdamagefilter x4",
-   "volume_unrecorded:func_regenerate#1017 ",
-   "volume_unrecorded:func_regenerate#1019 ",
-   "volume_unrecorded:func_regenerate#323 ",
-   "volume_unrecorded:func_regenerate#325 ",
-   "volume_unrecorded:func_regenerate#359 ",
-   "volume_unrecorded:func_regenerate#361 ",
-   "volume_unrecorded:func_regenerate#732 ",
-   "volume_unrecorded:func_regenerate#735 ",
-   "volume_unrecorded:func_regenerate#869 ",
-   "volume_unrecorded:func_regenerate#886 "
+   "player_input:setdamagefilter x4"
   ]
  },
  "counts": {
@@ -238,13 +225,13 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 18
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 233,
   "boxed": 37,
   "fitted_in": 38,
-  "unmeasured": 151,
-  "fits": 39
+  "unmeasured": 161,
+  "fits": 113
  }
 }

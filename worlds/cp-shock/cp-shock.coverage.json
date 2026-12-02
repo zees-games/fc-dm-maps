@@ -115,20 +115,18 @@
  "gameplay": {
   "findings": {
    "class_unknown": 4,
-   "class_unsupported": 2,
-   "input_unimplemented": 2,
-   "volume_unrecorded": 4
+   "class_unsupported": 1,
+   "input_unimplemented": 2
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_unrecorded": "lost"
+   "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 29,
+   "implemented": 30,
    "unknown": 5
   }
  },
@@ -185,14 +183,9 @@
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:team_round_timer.AddTeamTime",
-   "volume_unrecorded:func_regenerate#103 regenerate1_blue",
-   "volume_unrecorded:func_regenerate#18 regenerate2",
-   "volume_unrecorded:func_regenerate#268 regenerate1",
-   "volume_unrecorded:func_regenerate#37 regenerate3"
+   "input_unimplemented:team_round_timer.AddTeamTime"
   ]
  },
  "counts": {
@@ -205,13 +198,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 12
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 399,
   "boxed": 56,
-  "fits": 243,
+  "fits": 255,
   "fitted_in": 40,
-  "unmeasured": 95
+  "unmeasured": 102
  }
 }

@@ -105,19 +105,14 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 1,
-   "filter_class_unsupported": 1,
-   "volume_unrecorded": 10
+   "filter_class_unsupported": 1
   },
   "severity": {
    "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
-   "volume_unrecorded": "lost"
+   "filter_class_unsupported": "unsupported"
   },
   "classes": {
-   "approximated": 1,
-   "implemented": 22,
+   "implemented": 23,
    "unknown": 5
   }
  },
@@ -152,18 +147,7 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:func_regenerate (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "volume_unrecorded:func_regenerate#113 ",
-   "volume_unrecorded:func_regenerate#182 ",
-   "volume_unrecorded:func_regenerate#183 ",
-   "volume_unrecorded:func_regenerate#312 ",
-   "volume_unrecorded:func_regenerate#313 ",
-   "volume_unrecorded:func_regenerate#316 ",
-   "volume_unrecorded:func_regenerate#336 ",
-   "volume_unrecorded:func_regenerate#337 ",
-   "volume_unrecorded:func_regenerate#52 ",
-   "volume_unrecorded:func_regenerate#53 "
+   "filter_class_unsupported:filter_activator_tfteam"
   ]
  },
  "counts": {
@@ -176,13 +160,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 14
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "rescaled": 434,
-  "unmeasured": 266,
+  "unmeasured": 284,
   "boxed": 20,
   "fitted_in": 104,
-  "fits": 167
+  "fits": 171
  }
 }

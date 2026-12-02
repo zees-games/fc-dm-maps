@@ -5,14 +5,14 @@
  "sha256": "ad8ac80a6829f109a39ca80e453d601f978028878af7dbd7c0e96a3ac816e1dc",
  "textures": {
   "looked_up": 127,
-  "drawn": 137,
+  "drawn": 130,
   "by_tier": {
    "addon": 11,
    "default": 104,
    "fallback": 12
   },
   "free_by_tier": {
-   "addon": 131,
+   "addon": 124,
    "default": 6
   },
   "nearest_photo": [
@@ -76,13 +76,6 @@
    "metal/wall025",
    "metal/wall027b",
    "metal/wall030",
-   "models/props_snowmdls/security_fence_alpha",
-   "models/props_snowmdls/security_fence_big",
-   "models/props_stones/rock001",
-   "models/props_stones/rock002",
-   "models/props_stones/rock003",
-   "models/props_stones/rock005",
-   "models/props_stones/rock007",
    "nature/blendgrassground001",
    "nature/blendgroundtograss007",
    "nature/blendgroundtograss007_wvt_patch",
@@ -190,22 +183,20 @@
  "gameplay": {
   "findings": {
    "class_unknown": 6,
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 8,
-   "volume_unrecorded": 4
+   "input_unimplemented": 8
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_unrecorded": "lost"
+   "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 4,
+   "approximated": 3,
    "ignored": 4,
-   "implemented": 44,
+   "implemented": 45,
    "unknown": 7
   }
  },
@@ -292,7 +283,6 @@
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:info_observer_point (approximated)",
    "class_unsupported:info_player_teamspawn (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
@@ -304,11 +294,7 @@
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRole",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
-   "input_unimplemented:tf_gamerules.SetRedTeamRole",
-   "volume_unrecorded:func_regenerate#379 blue_spawn_resupply_trigger",
-   "volume_unrecorded:func_regenerate#737 ",
-   "volume_unrecorded:func_regenerate#776 ",
-   "volume_unrecorded:func_regenerate#777 "
+   "input_unimplemented:tf_gamerules.SetRedTeamRole"
   ]
  },
  "counts": {
@@ -321,14 +307,14 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 8,
   "surfaces_opaque": 0,
-  "gameplay_lost": 23
+  "gameplay_lost": 18
  },
  "prop_fit": {
   "rescaled": 678,
   "fitted_in": 48,
-  "fits": 261,
+  "fits": 260,
   "boxed": 72,
   "rescaled_upright": 9,
-  "unmeasured": 82
+  "unmeasured": 85
  }
 }

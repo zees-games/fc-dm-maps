@@ -5,14 +5,14 @@
  "sha256": "8c1f76bcaea8e1378bd079c45c4b0f958e6c58f4c7e8645fb986d4959cb5374d",
  "textures": {
   "looked_up": 134,
-  "drawn": 144,
+  "drawn": 145,
   "by_tier": {
    "addon": 13,
    "default": 91,
    "fallback": 30
   },
   "free_by_tier": {
-   "addon": 134,
+   "addon": 135,
    "default": 10
   },
   "nearest_photo": [
@@ -165,19 +165,14 @@
  "gameplay": {
   "findings": {
    "class_unknown": 2,
-   "class_unsupported": 1,
-   "filter_class_unsupported": 1,
-   "volume_unrecorded": 4
+   "filter_class_unsupported": 1
   },
   "severity": {
    "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
-   "volume_unrecorded": "lost"
+   "filter_class_unsupported": "unsupported"
   },
   "classes": {
-   "approximated": 1,
-   "implemented": 20,
+   "implemented": 21,
    "unknown": 4
   }
  },
@@ -250,12 +245,7 @@
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:func_regenerate (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "volume_unrecorded:func_regenerate#111 redsupplyzone_bank1",
-   "volume_unrecorded:func_regenerate#112 redsupplyzone_bank2",
-   "volume_unrecorded:func_regenerate#142 bluesupplyzone_bank1",
-   "volume_unrecorded:func_regenerate#145 "
+   "filter_class_unsupported:filter_activator_tfteam"
   ]
  },
  "counts": {
@@ -268,13 +258,13 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 2,
-  "gameplay_lost": 8
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "rescaled": 613,
   "boxed": 123,
-  "fits": 289,
+  "fits": 285,
   "fitted_in": 37,
-  "unmeasured": 51
+  "unmeasured": 57
  }
 }

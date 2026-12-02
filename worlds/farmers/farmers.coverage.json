@@ -5,17 +5,19 @@
  "sha256": "15f607c08c6437b3803041fa4a9490d838c93742f01998bef9a4fb55ab788aa1",
  "textures": {
   "looked_up": 16,
-  "drawn": 28,
+  "drawn": 29,
   "by_tier": {
    "addon": 4,
    "default": 12
   },
   "free_by_tier": {
-   "addon": 28
+   "addon": 29
   },
   "nearest_photo": [
-   "models/_outdoor/pflanzen/baum01d",
    "models/pedroleum/majorcornsack_v1",
+   "models/pedroleum/oberstweizensack_v1",
+   "models/props_foliage/corn_long_v1",
+   "models/props_foliage/corn_long_v2",
    "models/props_foliage/grain_long_v1",
    "models/props_foliage/hedge_128",
    "models/props_foliage/hedge_128_plateau",
@@ -23,7 +25,6 @@
    "models/props_foliage/tree_deciduous_01a_trunk",
    "models/surgeon/citroen",
    "models/surgeon/citroen_int",
-   "models/surgeon/citroen_windows",
    "nature/plateau_blendgrassdirt",
    "stone/castle01e",
    "stone/stonewall008",

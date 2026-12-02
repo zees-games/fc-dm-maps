@@ -186,24 +186,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 5,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
    "input_unimplemented": 5,
-   "target_dangling": 1,
-   "volume_unrecorded": 5
+   "target_dangling": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 4,
    "ignored": 2,
-   "implemented": 31,
+   "implemented": 32,
    "unknown": 6
   }
  },
@@ -277,7 +275,6 @@
    "class_unknown:game_round_win",
    "class_unknown:team_control_point_round",
    "class_unknown:team_round_timer",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:info_observer_point (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
@@ -285,12 +282,7 @@
    "input_unimplemented:game_round_win.RoundWin",
    "input_unimplemented:prop_dynamic.DisableCollision",
    "input_unimplemented:prop_dynamic.EnableCollision",
-   "input_unimplemented:team_round_timer.AddTime",
-   "volume_unrecorded:func_regenerate#107 ",
-   "volume_unrecorded:func_regenerate#144 ",
-   "volume_unrecorded:func_regenerate#147 ",
-   "volume_unrecorded:func_regenerate#43 ",
-   "volume_unrecorded:func_regenerate#44 "
+   "input_unimplemented:team_round_timer.AddTime"
   ]
  },
  "counts": {
@@ -303,13 +295,13 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 19
+  "gameplay_lost": 13
  },
  "prop_fit": {
   "rescaled": 625,
-  "fits": 308,
+  "fits": 310,
   "boxed": 118,
   "fitted_in": 25,
-  "unmeasured": 65
+  "unmeasured": 75
  }
 }

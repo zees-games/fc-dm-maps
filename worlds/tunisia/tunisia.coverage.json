@@ -5,14 +5,14 @@
  "sha256": "dcb5fd14c7983f666cbdb9a531262e594823646f02aa7f5bdd221abceb099770",
  "textures": {
   "looked_up": 71,
-  "drawn": 96,
+  "drawn": 86,
   "by_tier": {
    "addon": 25,
    "default": 43,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 94,
+   "addon": 84,
    "default": 2
   },
   "nearest_photo": [
@@ -51,10 +51,7 @@
    "metal/metaldoor041a",
    "models/cherokemodels/palmy/coconutpalm_09_leaves",
    "models/cherokemodels/palmy/coconutpalm_leaves",
-   "models/de_dust/doors/door01",
-   "models/de_dust/objects/stoneblocks01",
-   "models/de_dust/windows/window_6x8_shutters",
-   "models/props/de_inferno/doorarchb",
+   "models/de_dust/crates/crate_64x64h",
    "nature/argentan_blendrubbledirt",
    "rubble/ava_edge1",
    "stone/cellarfloor01",

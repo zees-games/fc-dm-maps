@@ -427,13 +427,13 @@
   },
   {
    "kind": "model",
-   "name": "bench",
+   "name": "bin",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 73
+   "uses": 57
   },
   {
    "kind": "model",
@@ -457,6 +457,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_exitsign",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_railtrack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -473,7 +483,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 7
+   "uses": 10
   },
   {
    "kind": "model",
@@ -487,23 +497,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_120x100x80_707070",
+   "name": "lib/own_box_200x100x20_8a6a40",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "TMC generated model",
    "attribution": false,
-   "uses": 28
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
+   "uses": 25
   },
   {
    "kind": "model",
@@ -687,6 +687,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 16
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_office_chair_modern_675f34",
    "author": "thethieme",
    "licence": "CC-BY-4.0",
@@ -733,7 +743,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 14
+   "uses": 11
   },
   {
    "kind": "model",

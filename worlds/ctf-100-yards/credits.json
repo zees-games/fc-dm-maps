@@ -673,7 +673,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 39
+   "uses": 37
   },
   {
    "kind": "model",
@@ -723,7 +723,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 18
+   "uses": 20
   },
   {
    "kind": "model",
@@ -757,23 +757,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_120x100x80_707070",
+   "name": "lib/own_box_200x100x20_8a6a40",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "TMC generated model",
    "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
+   "uses": 8
   },
   {
    "kind": "model",

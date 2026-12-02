@@ -5,14 +5,14 @@
  "sha256": "82e17083fe53cc256075248afefe2747b8dbb4be423774028cc73993594eca6f",
  "textures": {
   "looked_up": 196,
-  "drawn": 220,
+  "drawn": 224,
   "by_tier": {
    "addon": 132,
    "default": 62,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 207,
+   "addon": 211,
    "default": 13
   },
   "nearest_photo": [
@@ -60,8 +60,6 @@
    "metal/metalwall065b",
    "metal/metalwall070a",
    "metal/prodibeama",
-   "models/cscgroupe/foliage/bush_wall64a",
-   "models/cscgroupe/injustrial/concretepipes_pile",
    "models/props_foliage/foliage1",
    "models/props_foliage/vines01",
    "nature/blendmuddirt001a",

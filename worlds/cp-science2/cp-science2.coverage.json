@@ -5,14 +5,14 @@
  "sha256": "86d16a9c02438333b36721caf3e23de3a5ba6a1f65a7adb3d0178b0796651941",
  "textures": {
   "looked_up": 113,
-  "drawn": 116,
+  "drawn": 119,
   "by_tier": {
    "addon": 22,
    "default": 85,
    "fallback": 6
   },
   "free_by_tier": {
-   "addon": 108,
+   "addon": 111,
    "default": 8
   },
   "nearest_photo": [
@@ -149,12 +149,11 @@
  "gameplay": {
   "findings": {
    "class_unknown": 5,
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "filter_class_unsupported": 1,
    "input_unimplemented": 7,
    "player_input": 1,
-   "target_dangling": 3,
-   "volume_unrecorded": 8
+   "target_dangling": 3
   },
   "severity": {
    "class_unknown": "unsupported",
@@ -162,13 +161,12 @@
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "player_input": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 4,
    "ignored": 2,
-   "implemented": 38,
+   "implemented": 39,
    "unknown": 6
   }
  },
@@ -238,7 +236,6 @@
    "class_unknown:game_text_tf",
    "class_unknown:team_round_timer",
    "class_unsupported:func_areaportal (approximated)",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:info_player_teamspawn (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
@@ -249,15 +246,7 @@
    "input_unimplemented:game_round_win.RoundWin",
    "input_unimplemented:game_text_tf.Display",
    "input_unimplemented:team_round_timer.AddTime",
-   "player_input:setfogcontroller x46",
-   "volume_unrecorded:func_regenerate#868 ",
-   "volume_unrecorded:func_regenerate#870 ",
-   "volume_unrecorded:func_regenerate#871 ",
-   "volume_unrecorded:func_regenerate#872 ",
-   "volume_unrecorded:func_regenerate#94 ",
-   "volume_unrecorded:func_regenerate#95 ",
-   "volume_unrecorded:func_regenerate#96 ",
-   "volume_unrecorded:func_regenerate#97 "
+   "player_input:setfogcontroller x46"
   ]
  },
  "counts": {
@@ -270,12 +259,12 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 7,
   "surfaces_opaque": 1,
-  "gameplay_lost": 26
+  "gameplay_lost": 17
  },
  "prop_fit": {
   "rescaled": 522,
   "fitted_in": 48,
-  "unmeasured": 198,
+  "unmeasured": 214,
   "boxed": 101,
   "fits": 173
  }

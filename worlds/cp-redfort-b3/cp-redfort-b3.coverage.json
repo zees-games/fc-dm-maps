@@ -83,24 +83,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 5,
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_class_unsupported": 1,
    "input_unimplemented": 8,
-   "target_dangling": 1,
-   "volume_unrecorded": 3
+   "target_dangling": 1
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 31,
+   "implemented": 32,
    "unknown": 5
   }
  },
@@ -152,7 +150,6 @@
    "class_unknown:game_round_win",
    "class_unknown:team_round_timer",
    "class_unknown:tf_gamerules",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:game_round_win.RoundWin",
@@ -162,10 +159,7 @@
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamRole",
    "input_unimplemented:tf_gamerules.setblueteamrespawnwavetime",
-   "input_unimplemented:tf_gamerules.setredteamrespawnwavetime",
-   "volume_unrecorded:func_regenerate#101 ",
-   "volume_unrecorded:func_regenerate#39 ",
-   "volume_unrecorded:func_regenerate#72 "
+   "input_unimplemented:tf_gamerules.setredteamrespawnwavetime"
   ]
  },
  "counts": {
@@ -178,14 +172,14 @@
   "links_unresolved": 1,
   "inputs_unimplemented": 8,
   "surfaces_opaque": 0,
-  "gameplay_lost": 19
+  "gameplay_lost": 15
  },
  "prop_fit": {
   "rescaled": 204,
-  "fits": 85,
+  "fits": 88,
   "rescaled_upright": 9,
   "boxed": 12,
   "fitted_in": 2,
-  "unmeasured": 13
+  "unmeasured": 23
  }
 }

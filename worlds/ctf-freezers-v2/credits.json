@@ -483,7 +483,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 30
+   "uses": 26
   },
   {
    "kind": "model",
@@ -533,7 +533,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "model",
@@ -557,13 +557,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_120x100x80_707070",
+   "name": "lib/own_box_200x200x10_7a6a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 58
+   "uses": 61
   },
   {
    "kind": "model",

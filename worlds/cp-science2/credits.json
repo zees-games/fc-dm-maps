@@ -713,7 +713,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 176
+   "uses": 174
   },
   {
    "kind": "model",
@@ -723,7 +723,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 35
+   "uses": 21
   },
   {
    "kind": "model",
@@ -787,6 +787,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_roofvent",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -807,13 +817,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_120x100x80_707070",
+   "name": "lib/own_box_200x200x10_7a6a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 25
+   "uses": 40
   },
   {
    "kind": "model",
@@ -831,16 +841,6 @@
    "author": "Rahul Chaudhary",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/cardboard_box_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_chinese_commode",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/chinese_commode",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -1024,6 +1024,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 16
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
   },
   {
    "kind": "model",

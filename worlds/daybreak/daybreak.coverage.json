@@ -5,14 +5,14 @@
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
   "looked_up": 285,
-  "drawn": 300,
+  "drawn": 302,
   "by_tier": {
    "addon": 115,
    "default": 152,
    "fallback": 18
   },
   "free_by_tier": {
-   "addon": 289,
+   "addon": 291,
    "default": 11
   },
   "nearest_photo": [
@@ -52,6 +52,8 @@
    "models/props_animated_breakable/smokestack/brickwall002a",
    "models/props_debris/woodfloor_composite",
    "models/props_foliage/leaf_ncweeping02de_de",
+   "models/props_foliage/tree_deciduous_01a_branches",
+   "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_urban/railing04a",
    "models/props_wasteland/wood_fence01a",
    "nature/argentan_blendcliffgrass",

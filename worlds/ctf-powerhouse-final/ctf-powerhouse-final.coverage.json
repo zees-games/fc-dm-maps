@@ -153,24 +153,22 @@
  "gameplay": {
   "findings": {
    "class_unknown": 3,
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_class_unsupported": 1,
    "input_unimplemented": 1,
-   "target_dangling": 7,
-   "volume_unrecorded": 4
+   "target_dangling": 7
   },
   "severity": {
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_unrecorded": "lost"
+   "target_dangling": "source"
   },
   "classes": {
-   "approximated": 4,
+   "approximated": 3,
    "ignored": 5,
-   "implemented": 38,
+   "implemented": 39,
    "unknown": 6
   }
  },
@@ -251,15 +249,10 @@
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
    "class_unknown:game_text_tf",
-   "class_unsupported:func_regenerate (approximated)",
    "class_unsupported:team_control_point (approximated)",
    "class_unsupported:trigger_capture_area (ignored)",
    "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:game_text_tf.Display",
-   "volume_unrecorded:func_regenerate#370 ",
-   "volume_unrecorded:func_regenerate#389 ",
-   "volume_unrecorded:func_regenerate#544 ",
-   "volume_unrecorded:func_regenerate#9 "
+   "input_unimplemented:game_text_tf.Display"
   ]
  },
  "counts": {
@@ -272,14 +265,14 @@
   "links_unresolved": 3,
   "inputs_unimplemented": 1,
   "surfaces_opaque": 1,
-  "gameplay_lost": 12
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 172,
   "rescaled_upright": 8,
-  "unmeasured": 247,
+  "unmeasured": 249,
   "boxed": 13,
-  "fits": 69,
+  "fits": 73,
   "fitted_in": 2
  }
 }
