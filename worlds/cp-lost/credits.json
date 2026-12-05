@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
+   "name": "pbr_Concrete013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
+   "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
    "uses": 44
@@ -107,17 +107,17 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
    "attribution": false,
    "uses": 4
   },
   {
    "kind": "model",
-   "name": "factory/door",
+   "name": "lib/kenney_factory-kit_door-wide-half",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
@@ -127,7 +127,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_cyl_160x15x160_6a6a6a",
+   "name": "lib/own_cyl_387x15x387_6a6a6a",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

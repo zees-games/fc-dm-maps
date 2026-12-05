@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/flower_scattered_dirt",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -184,16 +184,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -396,44 +386,14 @@
    "uses": 1
   },
   {
-   "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 28
-  },
-  {
-   "kind": "model",
-   "name": "bin",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 35
-  },
-  {
-   "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 61
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 129
+   "uses": 0
   },
   {
    "kind": "model",
@@ -477,6 +437,36 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_building-kit_wall-window-round-detailed",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_machine",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 36
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_stairs",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_barrel",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -487,23 +477,43 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_tree-pine-small",
+   "name": "lib/kenney_retro-urban-kit_grass-hill",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 17
   },
   {
    "kind": "model",
-   "name": "lib/own_box_100x5x100_8a6a40",
+   "name": "lib/own_box_134x47x6_c8a020",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 24
+   "uses": 158
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_CoffeeCart_01",
+   "author": "Joe Seabuhr",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/CoffeeCart_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "model",
@@ -524,6 +534,46 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_desk_lamp_arm_01",
+   "author": "Yann Kervran, Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_grass_medium_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_medium_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hand_truck",
+   "author": "Mutanzom3D",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hand_truck",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hanging_industrial_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -567,6 +617,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_modular_airduct_circular_01",
+   "author": "Riley Queen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_modular_airduct_rectangular_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modular_airduct_rectangular_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_plastic_jerrycan",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -604,6 +674,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rollershutter_window_03",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rollershutter_window_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -727,13 +807,23 @@
   },
   {
    "kind": "model",
-   "name": "vehicles/sedan",
+   "name": "lib/sf_wooden_door_8726b6",
+   "author": "HASSAN",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "rock",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 8
+   "uses": 2
   }
  ]
 }

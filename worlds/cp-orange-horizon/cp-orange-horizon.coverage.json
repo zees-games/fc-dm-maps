@@ -12,8 +12,8 @@
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 48,
-   "default": 4
+   "addon": 47,
+   "default": 5
   },
   "nearest_photo": [
    "coalmines/rockwall012",
@@ -50,16 +50,15 @@
    "swamp/nature/blenddirtswampgrass001",
    "swamp/nature/blenddirtswampgrass001_wvt_patch",
    "test/color003",
-   "tile/floor_tile_001a",
-   "tools/toolsinvisibledisplacement"
+   "tile/floor_tile_001a"
   ]
  },
  "models": {
   "looked_up": 136,
   "by_tier": {
-   "category": 27,
+   "category": 28,
    "default": 88,
-   "fallback": 9,
+   "fallback": 8,
    "skybox": 12
   }
  },
@@ -131,7 +130,6 @@
    "props_farm/sewer_cap001a.mdl",
    "props_farm/welding_machine01.mdl",
    "props_spytech/fire_bell01.mdl",
-   "props_spytech/outlet.mdl",
    "props_spytech/safe.mdl",
    "props_spytech/siren001.mdl"
   ],
@@ -200,7 +198,7 @@
  "counts": {
   "textures_unmapped": 3,
   "textures_flat": 0,
-  "models_unmapped": 9,
+  "models_unmapped": 8,
   "sounds_unmapped": 0,
   "classes_unmapped": 7,
   "keys_unmapped": 3,
@@ -210,11 +208,11 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 391,
-  "fits": 112,
-  "unmeasured": 147,
-  "boxed": 106,
-  "fitted_in": 9,
+  "rescaled": 435,
+  "fits": 178,
+  "unmeasured": 300,
+  "boxed": 114,
+  "fitted_in": 11,
   "rescaled_upright": 3
  }
 }

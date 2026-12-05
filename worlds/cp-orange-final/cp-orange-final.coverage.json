@@ -5,14 +5,14 @@
  "sha256": "abc3c0d2745a410a9f0f12f0fdcfbadd003a4e766cc7f57f8aa54069d4bc59b5",
  "textures": {
   "looked_up": 46,
-  "drawn": 51,
+  "drawn": 49,
   "by_tier": {
-   "addon": 8,
-   "default": 35,
+   "addon": 7,
+   "default": 36,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 49,
+   "addon": 46,
    "default": 2
   },
   "nearest_photo": [
@@ -42,6 +42,9 @@
    "metal/officedoor001b",
    "metal/officedoor002",
    "metal/steeldoor001",
+   "models/j_theory/car01",
+   "models/j_theory/policecar",
+   "models/props_spytech/raygun001_b",
    "nature/blenddirtmud003a",
    "props/metaldoor01_192",
    "props/metaldoor01_96_noentry",
@@ -57,9 +60,9 @@
  "models": {
   "looked_up": 156,
   "by_tier": {
-   "category": 32,
+   "category": 33,
    "default": 93,
-   "fallback": 23,
+   "fallback": 22,
    "skybox": 8
   }
  },
@@ -124,7 +127,6 @@
    "props_mining/smoke_stack001.mdl",
    "props_mining/watertower002.mdl",
    "props_nucleus/mp_base.mdl",
-   "props_spytech/outlet.mdl",
    "props_spytech/safe.mdl",
    "props_spytech/siren.mdl",
    "props_spytech/siren001.mdl",
@@ -161,7 +163,7 @@
  "counts": {
   "textures_unmapped": 3,
   "textures_flat": 0,
-  "models_unmapped": 23,
+  "models_unmapped": 22,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 0,
@@ -171,11 +173,11 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 368,
-  "fits": 250,
-  "boxed": 29,
-  "fitted_in": 48,
-  "unmeasured": 54,
+  "rescaled": 452,
+  "fits": 301,
+  "boxed": 45,
+  "fitted_in": 91,
+  "unmeasured": 159,
   "rescaled_upright": 1
  }
 }

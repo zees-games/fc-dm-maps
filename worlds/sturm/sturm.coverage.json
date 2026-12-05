@@ -5,14 +5,14 @@
  "sha256": "7b8282701d84186f40638f02f83131be83f68236c0a5c44ae67cbe0fe39b73a8",
  "textures": {
   "looked_up": 219,
-  "drawn": 238,
+  "drawn": 236,
   "by_tier": {
    "addon": 91,
    "default": 124,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 233,
+   "addon": 231,
    "default": 5
   },
   "nearest_photo": [
@@ -28,7 +28,6 @@
    "concrete/concretewall002b",
    "concrete/concretewall026b",
    "concrete/concretewall026f",
-   "concrete/concretewall026h",
    "concrete/pcon2trim",
    "dev/dev_measuregeneric01b",
    "dod_sturm/wooden_gate",
@@ -38,11 +37,9 @@
    "ground/pi_road",
    "models/props_fields/scarecrow_v1",
    "models/props_vehicles/gmc_cckw_armygreen",
-   "models/surgeon/blitzdesert",
    "models/surgeon/blitzgrey",
    "models/surgeon/citroen",
    "models/surgeon/citroen_int",
-   "models/surgeon/citroen_war",
    "models/ww2/balconies/balcony1_diffuse",
    "models/ww2/balconies/balcony_01_diff",
    "models/ww2/crate_winchester/winchesterbox",
@@ -63,6 +60,7 @@
    "plaster/it_marketwall03a",
    "plaster/it_marketwall03b",
    "plaster/plaster007wall10",
+   "plaster/plasterceiling005b",
    "plaster/plasterwall003d",
    "plaster/plasterwall004a",
    "plaster/plasterwall006c",
@@ -325,11 +323,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 733,
-  "fits": 183,
-  "rescaled": 121,
-  "boxed": 21,
-  "fitted_in": 17,
+  "rescaled": 283,
+  "unmeasured": 758,
+  "fits": 267,
+  "boxed": 38,
+  "fitted_in": 43,
   "rescaled_upright": 1
  }
 }

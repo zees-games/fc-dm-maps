@@ -24,9 +24,9 @@
  "models": {
   "looked_up": 162,
   "by_tier": {
-   "category": 16,
+   "category": 17,
    "default": 135,
-   "fallback": 3,
+   "fallback": 2,
    "parts": 2,
    "skybox": 6
   }
@@ -68,7 +68,6 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props/cs_assault/water_tower.mdl",
    "props/de_nuke/warehouse_structure1.mdl",
    "props_animated_breakable/smokestack.mdl"
   ],
@@ -85,7 +84,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -95,11 +94,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 280,
-  "fits": 238,
-  "rescaled": 259,
-  "fitted_in": 23,
-  "boxed": 30,
-  "rescaled_upright": 9
+  "fits": 309,
+  "rescaled": 469,
+  "boxed": 90,
+  "fitted_in": 45,
+  "rescaled_upright": 9,
+  "unmeasured": 21
  }
 }
