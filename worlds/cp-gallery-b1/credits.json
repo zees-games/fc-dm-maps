@@ -327,6 +327,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_ceilinglightpanel",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 130
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_industriallamp",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -407,13 +417,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_122x15x122_e8e8e0",
+   "name": "lib/own_box_134x47x6_c8a020",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 209
+   "uses": 79
   },
   {
    "kind": "model",
