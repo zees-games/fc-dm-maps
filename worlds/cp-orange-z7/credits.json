@@ -163,7 +163,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -667,36 +667,6 @@
   },
   {
    "kind": "model",
-   "name": "ceiling_light",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 54
-  },
-  {
-   "kind": "model",
-   "name": "crate",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 38
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_exitsign",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -757,13 +727,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_6x47x134_c8a020",
+   "name": "lib/own_box_100x34x48_7a6a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 27
+   "uses": 114
   },
   {
    "kind": "model",
@@ -817,6 +787,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_sofa_03",
+   "author": "Fran Calvente",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/sofa_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_street_lamp_01",
+   "author": "Josh Dean",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/street_lamp_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_metal_cabinet_low_poly_105372",
    "author": "Berk Gedik",
    "licence": "CC-BY-4.0",
@@ -834,6 +824,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "radio",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "sound",

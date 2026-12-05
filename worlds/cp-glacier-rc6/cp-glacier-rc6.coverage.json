@@ -7,13 +7,13 @@
   "looked_up": 127,
   "drawn": 130,
   "by_tier": {
-   "addon": 11,
-   "default": 104,
+   "addon": 10,
+   "default": 105,
    "fallback": 12
   },
   "free_by_tier": {
-   "addon": 124,
-   "default": 6
+   "addon": 122,
+   "default": 7
   },
   "nearest_photo": [
    "brick/cobblewall001_snow",
@@ -41,8 +41,10 @@
    "concrete/concretewall009",
    "concrete/concretewall011a",
    "concrete/concretewall013",
+   "concrete/concretewall013a",
    "concrete/concretewall013b",
    "concrete/concretewall015",
+   "concrete/concretewall015a",
    "concrete/wall011b",
    "cp_glacier/bathroomdoor_male",
    "cp_glacier/bathroomdoor_pyro",
@@ -85,7 +87,6 @@
    "props/plasticwall003b",
    "signs/hazard_yellow001",
    "tile/floor_tileblue01",
-   "tools/toolsinvisibledisplacement",
    "winter/blendgraveltogravel001",
    "winter/blendgraveltomud001",
    "winter/blendsmsnowtogravel002",
@@ -131,9 +132,9 @@
  "models": {
   "looked_up": 223,
   "by_tier": {
-   "category": 70,
+   "category": 71,
    "default": 136,
-   "fallback": 14,
+   "fallback": 13,
    "skybox": 3
   }
  },
@@ -225,7 +226,6 @@
    "props_forest/wood_platform2.mdl",
    "props_gameplay/tape_wrap.mdl",
    "props_spytech/fire_bell02.mdl",
-   "props_spytech/outlet.mdl",
    "props_spytech/watercooler.mdl",
    "props_well/brewing_vat.mdl",
    "props_well/overhead_crane.mdl",
@@ -300,7 +300,7 @@
  "counts": {
   "textures_unmapped": 12,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 13,
   "sounds_unmapped": 8,
   "classes_unmapped": 7,
   "keys_unmapped": 11,
@@ -310,11 +310,11 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "rescaled": 678,
-  "fitted_in": 48,
-  "fits": 260,
-  "boxed": 72,
+  "rescaled": 720,
+  "fitted_in": 54,
+  "fits": 411,
+  "boxed": 88,
   "rescaled_upright": 9,
-  "unmeasured": 85
+  "unmeasured": 390
  }
 }

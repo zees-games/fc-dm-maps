@@ -5,14 +5,14 @@
  "sha256": "86d16a9c02438333b36721caf3e23de3a5ba6a1f65a7adb3d0178b0796651941",
  "textures": {
   "looked_up": 113,
-  "drawn": 119,
+  "drawn": 116,
   "by_tier": {
-   "addon": 22,
-   "default": 85,
+   "addon": 21,
+   "default": 86,
    "fallback": 6
   },
   "free_by_tier": {
-   "addon": 111,
+   "addon": 107,
    "default": 8
   },
   "nearest_photo": [
@@ -46,9 +46,11 @@
    "concrete/concretewall014b",
    "concrete/concretewall014c",
    "concrete/concretewall015",
+   "concrete/concretewall015a",
    "concrete/wall022",
    "concrete/wall025",
    "dev/dev_interiorlight02b",
+   "lights/blue001",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -92,6 +94,9 @@
    "props/metaldoor01_96_noentry",
    "props/plasticwall002a",
    "props/plasticwall003a",
+   "shmitz/lab/laser_top",
+   "shmitz/lab/strut_horizontal",
+   "shmitz/lab/strut_vertical",
    "signs/hazard_yellow001",
    "tile/floor_tile_007a",
    "tile/tile_ceiling_001a",
@@ -262,10 +267,10 @@
   "gameplay_lost": 17
  },
  "prop_fit": {
-  "rescaled": 522,
-  "fitted_in": 48,
-  "unmeasured": 214,
-  "boxed": 101,
-  "fits": 173
+  "rescaled": 749,
+  "fitted_in": 141,
+  "fits": 268,
+  "boxed": 115,
+  "unmeasured": 263
  }
 }

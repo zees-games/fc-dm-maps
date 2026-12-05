@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 65
+   "uses": 68
   },
   {
    "kind": "texture",
@@ -333,7 +333,7 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 17
+   "uses": 27
   },
   {
    "kind": "texture",
@@ -394,16 +394,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Terrazzo013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -534,16 +524,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 48
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 10
   },
   {
    "kind": "texture",
@@ -777,10 +757,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_rock_tiles",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_slab_tiles",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_rock_tiles",
+   "url": "https://polyhaven.com/a/slab_tiles",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -857,43 +837,13 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 44
-  },
-  {
-   "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 152
-  },
-  {
-   "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 74
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
+   "name": "factory/window",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 105
+   "uses": 19
   },
   {
    "kind": "model",
@@ -903,7 +853,17 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ceilinglantern",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "model",
@@ -914,16 +874,6 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_industriallamp",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "model",
@@ -943,7 +893,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 12
   },
   {
    "kind": "model",
@@ -957,23 +907,73 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_retro-urban-kit_balcony-ladder-top",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 2
+   "uses": 6
   },
   {
    "kind": "model",
-   "name": "lib/own_box_200x200x10_7a6a58",
+   "name": "lib/own_box_101x117x91_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 55
+   "uses": 339
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_book_encyclopedia_set_01",
+   "author": "John Malcolm",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_chinese_sofa",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_sofa",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_grass_medium_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_medium_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 28
   },
   {
    "kind": "model",
@@ -981,6 +981,26 @@
    "author": "UM JOORIN",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_modular_airduct_circular_01",
+   "author": "Riley Queen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_modular_airduct_rectangular_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modular_airduct_rectangular_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -1097,6 +1117,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_lantern_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_lantern_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_picnic_table",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -1104,6 +1134,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_chain_link_fence_low_poly_version_f7d346",
+   "author": "Kain Hunter",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-f7d34687536a45108fac3bf1a1055ee2",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1134,6 +1174,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1177,13 +1227,23 @@
   },
   {
    "kind": "model",
-   "name": "vehicles/sedan",
+   "name": "radio",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 11
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "sound",

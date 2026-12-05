@@ -167,16 +167,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_trunk_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -457,53 +447,13 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 26
-  },
-  {
-   "kind": "model",
    "name": "bush",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 99
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 8
+   "uses": 21
   },
   {
    "kind": "model",
@@ -517,13 +467,53 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_6x47x134_c8a020",
+   "name": "lib/dm_securityfence512",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 33
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_door-wide-half",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_115x83x257_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 13
+   "uses": 91
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hand_truck",
+   "author": "Mutanzom3D",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hand_truck",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -657,6 +647,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modular_chain_link_fence_set_bd85a8",
+   "author": "FrodoUndead",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-bd85a8005ff0403cab2f1e9845016b8f",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_oak_tree_6468dd",
    "author": "evolveduk",
    "licence": "CC-BY-4.0",
@@ -684,16 +694,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "sound",

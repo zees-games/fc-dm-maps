@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 33
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 8
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -267,16 +267,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete034",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 18
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -324,16 +314,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -577,63 +557,13 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 75
-  },
-  {
-   "kind": "model",
-   "name": "crate_large",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 28
-  },
-  {
-   "kind": "model",
-   "name": "factory/pipe",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 18
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_ibeam",
+   "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 4
+   "uses": 24
   },
   {
    "kind": "model",
@@ -647,6 +577,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_securityfence512",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -657,13 +597,63 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_83x193x375_5a6a7a",
+   "name": "lib/kenney_factory-kit_machine",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_graveyard-kit_iron-fence-damaged",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/graveyard-kit",
+   "source": "Kenney Graveyard Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_101x117x91_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 5
+   "uses": 80
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_CoffeeCart_01",
+   "author": "Joe Seabuhr",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/CoffeeCart_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_desk_lamp_arm_01",
+   "author": "Yann Kervran, Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -674,6 +664,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_modular_airduct_circular_01",
+   "author": "Riley Queen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -717,6 +717,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
+   "author": "Libau Media",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_metal_cabinet_low_poly_105372",
    "author": "Berk Gedik",
    "licence": "CC-BY-4.0",
@@ -724,6 +734,26 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modular_chain_link_fence_set_bd85a8",
+   "author": "FrodoUndead",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-bd85a8005ff0403cab2f1e9845016b8f",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -737,13 +767,13 @@
   },
   {
    "kind": "model",
-   "name": "vehicles/garbage-truck",
+   "name": "radio",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 1
   }
  ]
 }

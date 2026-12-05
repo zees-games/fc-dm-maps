@@ -5,14 +5,14 @@
  "sha256": "034b78c57e172ac4d7b9302fc40f023444d8a21eee1b8fdb56f609e3175eef72",
  "textures": {
   "looked_up": 92,
-  "drawn": 110,
+  "drawn": 105,
   "by_tier": {
-   "addon": 14,
-   "default": 71,
+   "addon": 13,
+   "default": 72,
    "fallback": 7
   },
   "free_by_tier": {
-   "addon": 99,
+   "addon": 93,
    "default": 11
   },
   "nearest_photo": [
@@ -61,7 +61,6 @@
    "metal/wall027b",
    "metal/wall028",
    "models/aerospace/cavecrystal/cavecrystal",
-   "models/aerospace/cavecrystal/cavecrystalred",
    "nature/blendgroundtograss007_wvt_patch",
    "rockwall/blendrockgroundwallforest01",
    "rockwall/blendrockgroundwallforest01_wvt_patch",
@@ -93,9 +92,9 @@
  "models": {
   "looked_up": 173,
   "by_tier": {
-   "category": 45,
+   "category": 46,
    "default": 88,
-   "fallback": 24,
+   "fallback": 23,
    "skybox": 16
   }
  },
@@ -162,7 +161,6 @@
    "aerospace/blue_hangar_ceilingopen2.mdl",
    "aerospace/blustar.mdl",
    "aerospace/cavecrystalcluster.mdl",
-   "aerospace/crumpled.mdl",
    "aerospace/holder.mdl",
    "aerospace/redbaron.mdl",
    "props_2fort/hose001.mdl",
@@ -209,7 +207,7 @@
  "counts": {
   "textures_unmapped": 7,
   "textures_flat": 0,
-  "models_unmapped": 24,
+  "models_unmapped": 23,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 1,
@@ -219,11 +217,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 650,
-  "boxed": 177,
-  "fits": 403,
+  "rescaled": 693,
+  "boxed": 181,
+  "fits": 526,
   "fitted_in": 20,
-  "unmeasured": 136,
+  "unmeasured": 485,
   "rescaled_upright": 34
  }
 }

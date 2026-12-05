@@ -417,6 +417,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_securityfence512",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -477,13 +487,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x591x994_7a7a78",
+   "name": "lib/own_box_123x12x25_e8e8e0",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 230
+   "uses": 228
   },
   {
    "kind": "model",

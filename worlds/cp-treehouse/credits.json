@@ -163,7 +163,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 0
   },
   {
    "kind": "texture",
@@ -177,43 +177,13 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
+   "name": "lib/dm_exitsign",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 136
-  },
-  {
-   "kind": "model",
-   "name": "bin",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 134
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 114
-  },
-  {
-   "kind": "model",
-   "name": "fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 733
+   "uses": 1
   },
   {
    "kind": "model",
@@ -233,17 +203,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 9
+   "uses": 10
   },
   {
    "kind": "model",
-   "name": "lib/dm_weaponrifle",
+   "name": "lib/dm_weaponshotgun",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/weapons.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 2
   },
   {
    "kind": "model",
@@ -257,23 +227,53 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_building-kit_wall-window-round-detailed",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 59
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_graveyard-kit_iron-fence-damaged",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/graveyard-kit",
+   "source": "Kenney Graveyard Kit",
+   "attribution": false,
+   "uses": 20
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_barrel",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 42
+   "uses": 8
   },
   {
    "kind": "model",
-   "name": "lib/own_box_83x193x375_5a6a7a",
+   "name": "lib/own_box_101x117x91_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 5
+   "uses": 1072
   },
   {
    "kind": "model",
@@ -294,6 +294,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_electric_stove",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/electric_stove",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -347,6 +357,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -374,6 +394,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_chain_link_fence_low_poly_version_f7d346",
+   "author": "Kain Hunter",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-f7d34687536a45108fac3bf1a1055ee2",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -414,16 +444,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 165
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 3
   }
  ]
 }

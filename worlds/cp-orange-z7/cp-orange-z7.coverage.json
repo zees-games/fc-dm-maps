@@ -7,12 +7,12 @@
   "looked_up": 98,
   "drawn": 95,
   "by_tier": {
-   "addon": 31,
-   "default": 47,
+   "addon": 30,
+   "default": 48,
    "fallback": 20
   },
   "free_by_tier": {
-   "addon": 86,
+   "addon": 85,
    "default": 9
   },
   "nearest_photo": [
@@ -70,7 +70,6 @@
    "test/color_green",
    "test/color_red",
    "tile/tile_ceiling_001a",
-   "tools/toolsblack",
    "wood/redwood_badlands_01",
    "wood/wall003"
   ]
@@ -228,10 +227,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 233,
-  "boxed": 37,
+  "rescaled": 250,
+  "boxed": 41,
   "fitted_in": 38,
-  "unmeasured": 161,
-  "fits": 113
+  "unmeasured": 114,
+  "fits": 235
  }
 }

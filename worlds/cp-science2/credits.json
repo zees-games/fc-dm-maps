@@ -183,7 +183,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 33
+   "uses": 35
   },
   {
    "kind": "texture",
@@ -284,16 +284,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -487,16 +477,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_concrete_wall_004",
    "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -677,6 +657,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_CorrugatedSteel009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -707,63 +697,23 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 174
-  },
-  {
-   "kind": "model",
-   "name": "chest",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 154
-  },
-  {
-   "kind": "model",
    "name": "fence",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 41
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
    "uses": 12
   },
   {
    "kind": "model",
-   "name": "lib/dm_ibeam",
+   "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 26
+   "uses": 38
   },
   {
    "kind": "model",
@@ -797,6 +747,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_securityfence512",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -804,6 +764,16 @@
    "source": "dot-map Blender remodel",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -817,13 +787,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_200x200x10_7a6a58",
+   "name": "lib/kenney_factory-kit_machine",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 55
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_101x117x91_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 40
+   "uses": 263
   },
   {
    "kind": "model",
@@ -854,6 +834,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 26
   },
   {
    "kind": "model",
@@ -893,7 +883,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 60
   },
   {
    "kind": "model",
@@ -967,6 +957,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_rollershutter_door",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rollershutter_door",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_security_camera_01",
    "author": "Alexander Otterbeck, Yann Kervran",
    "licence": "CC0-1.0",
@@ -994,6 +994,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_chain_link_fence_low_poly_version_f7d346",
+   "author": "Kain Hunter",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-f7d34687536a45108fac3bf1a1055ee2",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_door_845565",
+   "author": "Rud_H",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-845565caed7644148b45d88c4e8987bb",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1033,7 +1053,7 @@
    "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1084,6 +1104,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "radio",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "sound",

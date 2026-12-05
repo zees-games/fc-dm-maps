@@ -113,17 +113,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 8
+   "uses": 32
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x591x994_7a7a78",
+   "name": "lib/own_box_134x47x6_c8a020",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 129
+   "uses": 105
   },
   {
    "kind": "model",

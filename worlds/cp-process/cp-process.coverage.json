@@ -44,6 +44,7 @@
    "concrete/concretewall014a",
    "concrete/concretewall014b",
    "concrete/concretewall015",
+   "concrete/concretewall015a",
    "concrete/wall011",
    "metal/floorplate01",
    "metal/ibeam001b",
@@ -201,11 +202,11 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 823,
-  "boxed": 320,
-  "fitted_in": 51,
-  "fits": 241,
+  "rescaled": 967,
+  "boxed": 372,
+  "fitted_in": 127,
+  "fits": 349,
   "rescaled_upright": 4,
-  "unmeasured": 177
+  "unmeasured": 660
  }
 }

@@ -5,14 +5,14 @@
  "sha256": "8c1f76bcaea8e1378bd079c45c4b0f958e6c58f4c7e8645fb986d4959cb5374d",
  "textures": {
   "looked_up": 134,
-  "drawn": 145,
+  "drawn": 144,
   "by_tier": {
-   "addon": 13,
-   "default": 91,
+   "addon": 12,
+   "default": 92,
    "fallback": 30
   },
   "free_by_tier": {
-   "addon": 135,
+   "addon": 133,
    "default": 10
   },
   "nearest_photo": [
@@ -36,6 +36,7 @@
    "concrete/computerwall006",
    "concrete/computerwall006b",
    "concrete/computerwall007",
+   "concrete/computerwall008",
    "concrete/computerwall009",
    "concrete/concretefloor003",
    "concrete/concretefloor004",
@@ -48,8 +49,10 @@
    "concrete/concretewall007",
    "concrete/concretewall011",
    "concrete/concretewall013",
+   "concrete/concretewall013a",
    "concrete/concretewall014a",
    "concrete/concretewall015",
+   "concrete/concretewall015a",
    "concrete/floor_carpet001",
    "concrete/floor_carpet002",
    "concrete/wall025",
@@ -82,6 +85,10 @@
    "custom_textures/silverprojector",
    "custom_textures/woodcupboard",
    "custom_textures/wooddesk",
+   "dumps",
+   "dumpstere",
+   "dumpt",
+   "goldbar",
    "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -103,6 +110,14 @@
    "metal/wall011d",
    "metal/wall011g",
    "metal/wall030",
+   "models/blackclops/baseball_texturemap",
+   "models/blackclops/basketball_texturemap",
+   "models/blackclops/football_texturemap",
+   "models/blackclops/goldbartexturemap",
+   "models/blackclops/pyroworks_texturemap",
+   "models/blackclops/sentryshack_texturemap",
+   "models/blackclops/tennisball_texturemap",
+   "models/j_theory/car01",
    "nature/dirtground001",
    "nature/dirtground002",
    "props/monitor_world_blue",
@@ -132,9 +147,9 @@
  "models": {
   "looked_up": 130,
   "by_tier": {
-   "category": 27,
+   "category": 28,
    "default": 82,
-   "fallback": 14,
+   "fallback": 13,
    "skybox": 7
   }
  },
@@ -211,7 +226,6 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "goldstack.mdl",
    "props_2fort/chimney001.mdl",
    "props_2fort/chimney003.mdl",
    "props_2fort/chimney005.mdl",
@@ -251,7 +265,7 @@
  "counts": {
   "textures_unmapped": 30,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 13,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 1,
@@ -261,10 +275,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 613,
-  "boxed": 123,
-  "fits": 285,
-  "fitted_in": 37,
-  "unmeasured": 57
+  "rescaled": 737,
+  "boxed": 131,
+  "fits": 348,
+  "fitted_in": 68,
+  "unmeasured": 352
  }
 }
