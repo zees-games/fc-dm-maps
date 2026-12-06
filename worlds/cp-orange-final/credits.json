@@ -217,11 +217,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rebar_reinforced_concrete",
-   "author": "Amal Kumar",
+   "name": "pbr_Clay001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rebar_reinforced_concrete",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Clay001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 19
   },
