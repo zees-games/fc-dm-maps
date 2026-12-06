@@ -33,3 +33,7 @@ jobs:
             - run: python3 -P tools/texture_gate.py
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
+            # every lib/ prop's model is in the store its world names; CI has no store, so it checks the names agree and each prop has a row
+            - run: python3 -P tools/check_model_store.py
+              env:
+                  GS_MAP_CONVERT_PATH: gs-map-convert-src
