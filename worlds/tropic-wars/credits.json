@@ -157,16 +157,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalPlates012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -277,11 +267,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones067",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_08",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones067",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_08",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -324,6 +314,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
   },
   {
    "kind": "texture",
@@ -437,13 +437,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_102x42x140_8a9aa8",
+   "name": "lib/own_box_140x42x102_8a9aa8",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "TMC generated model",
    "attribution": false,
-   "uses": 1
+   "uses": 5
   },
   {
    "kind": "model",
@@ -654,16 +654,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "plant",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "sound",

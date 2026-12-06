@@ -107,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
+   "name": "pbr_Concrete013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
+   "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -607,11 +607,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
@@ -634,26 +634,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "cabinet",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "factory/pipe",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 13
   },
   {
    "kind": "model",
@@ -797,13 +777,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_41x35x34_a0a4a4",
+   "name": "lib/own_box_22x8x18_7a6a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 10
+   "uses": 26
   },
   {
    "kind": "model",
@@ -1134,16 +1114,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "space/machine_generator",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/space-kit",
-   "source": "Kenney Space Kit",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "sound",

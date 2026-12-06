@@ -147,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles070",
+   "name": "pbr_MetalWalkway012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles070",
+   "url": "https://ambientcg.com/view?id=MetalWalkway012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -417,16 +417,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway012",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -487,26 +477,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/window",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 34
-  },
-  {
-   "kind": "model",
-   "name": "fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_chainlinkfence",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -547,6 +517,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_factory-kit_conveyor-bars-fence",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_furniture-kit_cabinetTelevision",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -567,13 +547,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_cyl_200x400x200_505860",
+   "name": "lib/kenney_nature-kit_fence_gate",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_156x344x112_8a8a88",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 4
+   "uses": 20
   },
   {
    "kind": "model",

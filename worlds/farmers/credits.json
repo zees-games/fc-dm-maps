@@ -107,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_ThatchedRoof002A",
+   "name": "pbr_RoofingTiles013A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=ThatchedRoof002A",
+   "url": "https://ambientcg.com/view?id=RoofingTiles013A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -223,7 +223,27 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 52
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_building-kit_barricade-window-c",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 43
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -253,7 +273,7 @@
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 4
   }
  ]
 }

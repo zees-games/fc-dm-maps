@@ -5,14 +5,14 @@
  "sha256": "de3a8e96a194afd58512e590501c714b04f581285b3883399ed62cc4639c1ddb",
  "textures": {
   "looked_up": 144,
-  "drawn": 143,
+  "drawn": 144,
   "by_tier": {
    "addon": 12,
    "default": 111,
    "fallback": 21
   },
   "free_by_tier": {
-   "addon": 134,
+   "addon": 135,
    "default": 9
   },
   "nearest_photo": [
@@ -107,6 +107,7 @@
    "nature/dirtground001",
    "nature/gravelground001",
    "officecouch/officecouch",
+   "officecouch_b",
    "posters/tf2motivation",
    "props/computer_panel_004b",
    "props/map_1",

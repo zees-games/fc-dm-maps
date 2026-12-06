@@ -5,20 +5,25 @@
  "sha256": "dcb5fd14c7983f666cbdb9a531262e594823646f02aa7f5bdd221abceb099770",
  "textures": {
   "looked_up": 71,
-  "drawn": 86,
+  "drawn": 91,
   "by_tier": {
    "addon": 25,
    "default": 43,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 84,
+   "addon": 89,
    "default": 2
   },
   "nearest_photo": [
    "brick/brickwall007a",
    "concrete/pcon2trim",
    "crate_64x64",
+   "crate_64x64a",
+   "crate_64x64d",
+   "crate_64x64g",
+   "crate_64x64i",
+   "crate_64x64j",
    "cs_italy/marketwall04a",
    "cs_italy/marketwall04b",
    "de_dust/door05",
@@ -284,10 +289,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "unmeasured": 418,
-  "rescaled": 169,
-  "boxed": 11,
-  "fits": 335,
-  "fitted_in": 13
+  "rescaled": 534,
+  "boxed": 27,
+  "fitted_in": 26,
+  "fits": 509,
+  "unmeasured": 23
  }
 }

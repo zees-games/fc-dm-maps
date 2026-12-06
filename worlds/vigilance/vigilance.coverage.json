@@ -7,16 +7,17 @@
   "looked_up": 135,
   "drawn": 149,
   "by_tier": {
-   "addon": 55,
-   "default": 69,
+   "addon": 54,
+   "default": 70,
    "fallback": 11
   },
   "free_by_tier": {
    "addon": 145,
-   "default": 4
+   "default": 3
   },
   "nearest_photo": [
    "brick/brickwall007a",
+   "citroen_war",
    "custom/vigilance/blendbrickdestruction",
    "custom/vigilance/blendbrickdestruction2",
    "custom/vigilance/blendcobblesnow01",
@@ -34,6 +35,11 @@
    "kalt/snowy_treeline001",
    "mapdesc/credits",
    "matsys_regressiontest/background",
+   "models/bone1/beercart_2_1",
+   "models/props_vehicles/jeep_us_destroyed1",
+   "models/ricochet/rc_stumpaxe",
+   "models/surgeon/citroen",
+   "models/surgeon/citroen_int",
    "nature/argentan_blendrubbledirt",
    "nature/blendsandweed005a",
    "plaster/marketwall06a",
@@ -49,6 +55,10 @@
    "plaster/wallpaper004",
    "plaster/wallpaper005a",
    "plaster/wallpaper006",
+   "ranson/flak18a",
+   "ranson/flak18b",
+   "ranson/flak18c",
+   "ranson/flakbox",
    "rubble/ava_edge1",
    "rubble/ava_edge4",
    "rubble/blend_donner_rubble1_dirtfloor013a",
@@ -281,9 +291,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "kalt/mountain001"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:game_ragdoll_manager"
   ]
@@ -297,14 +305,14 @@
   "keys_unmapped": 40,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 718,
-  "rescaled": 133,
-  "fits": 117,
-  "boxed": 21,
-  "fitted_in": 4
+  "rescaled": 714,
+  "boxed": 131,
+  "fits": 488,
+  "fitted_in": 8,
+  "unmeasured": 9
  }
 }

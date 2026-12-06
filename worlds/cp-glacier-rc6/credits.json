@@ -143,7 +143,7 @@
    "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 29
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -153,7 +153,7 @@
    "url": "https://ambientcg.com/view?id=Ground094A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -197,23 +197,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 22
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 21
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -527,6 +537,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_gravel_concrete_04",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/gravel_concrete_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_slab_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -577,13 +597,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Gravel031",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Gravel031",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "texture",

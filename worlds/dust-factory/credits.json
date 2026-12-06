@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground059",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground059",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 18
+   "uses": 54
   },
   {
    "kind": "texture",
@@ -34,16 +34,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 40
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground059",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground059",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 36
   },
   {
    "kind": "texture",
@@ -297,10 +287,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_pavers",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete",
+   "url": "https://polyhaven.com/a/concrete_pavers",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
@@ -587,6 +577,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_indoorbin",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_latticetower",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -667,16 +667,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_traincar",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_trashcluster",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -684,6 +674,16 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_watertower",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -763,7 +763,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 21
+   "uses": 24
   },
   {
    "kind": "model",
@@ -773,7 +773,7 @@
    "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "model",
@@ -824,16 +824,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_korean_fire_extinguisher_01",
-   "author": "UM JOORIN",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",
@@ -927,16 +917,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_plastic_jerrycan",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastic_jerrycan",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_portable_searchlight",
    "author": "Elijah Cragg",
    "licence": "CC0-1.0",
@@ -981,16 +961,6 @@
    "author": "Josh Dean",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/street_lamp_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_trashbag",
-   "author": "Benny Weimer",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/trashbag",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

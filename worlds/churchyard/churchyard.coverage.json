@@ -7,12 +7,12 @@
   "looked_up": 91,
   "drawn": 96,
   "by_tier": {
-   "addon": 37,
-   "default": 52,
+   "addon": 36,
+   "default": 53,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 94,
+   "addon": 93,
    "default": 2
   },
   "nearest_photo": [
@@ -20,6 +20,7 @@
    "concrete/concrete_sidewalk001a",
    "concrete/concrete_sidewalk001b",
    "ground/blendcobblesnow01",
+   "models/props/de_inferno/monument",
    "nature/anzio_grass_blend",
    "nature/blenddirtgrass001a",
    "nature/blenddirtgrass008a",
@@ -250,11 +251,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 470,
-  "rescaled": 77,
-  "fits": 141,
-  "fitted_in": 17,
-  "boxed": 5,
-  "rescaled_upright": 9
+  "rescaled": 471,
+  "fits": 350,
+  "fitted_in": 29,
+  "boxed": 62,
+  "rescaled_upright": 9,
+  "unmeasured": 10
  }
 }

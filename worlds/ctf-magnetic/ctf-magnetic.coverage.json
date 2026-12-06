@@ -26,7 +26,6 @@
    "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor007b",
-   "concrete/concretewall008",
    "concrete/concretewall011a",
    "concrete/floor_carpet001",
    "concrete/floor_carpet002",
@@ -202,10 +201,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 69,
-  "boxed": 6,
-  "fitted_in": 9,
-  "fits": 39,
-  "unmeasured": 50
+  "rescaled": 77,
+  "boxed": 8,
+  "fitted_in": 15,
+  "fits": 74,
+  "unmeasured": 35
  }
 }

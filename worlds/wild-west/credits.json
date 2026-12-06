@@ -207,16 +207,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/window",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 20
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_basin_unit",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -287,6 +277,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/own_box_106x113x13_8a8a88",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 23
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_ClassicConsole_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -354,16 +354,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/truck",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 3
   }
  ]
 }

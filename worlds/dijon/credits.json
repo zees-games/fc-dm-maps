@@ -93,7 +93,7 @@
    "url": "https://ambientcg.com/view?id=Ground045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -143,7 +143,7 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 20
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -343,7 +343,7 @@
    "url": "https://polyhaven.com/a/concrete_slab_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -717,16 +717,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PaintedPlaster012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -784,6 +774,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete013",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete013",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -1177,10 +1177,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_rock_tiles",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_worn_tile_floor",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_rock_tiles",
+   "url": "https://polyhaven.com/a/worn_tile_floor",
    "source": "polyhaven",
    "attribution": false,
    "uses": 15
@@ -1263,7 +1263,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 313
+   "uses": 131
   },
   {
    "kind": "model",
@@ -1273,7 +1273,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 60
+   "uses": 9
   },
   {
    "kind": "model",
@@ -1283,7 +1283,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 201
+   "uses": 158
   },
   {
    "kind": "model",
@@ -1293,17 +1293,17 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 550
+   "uses": 216
   },
   {
    "kind": "model",
-   "name": "lib/dm_awningwide",
+   "name": "lib/dm_awningsmall",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fork_station.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 11
   },
   {
    "kind": "model",
@@ -1377,23 +1377,43 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_windowpane",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
    "source": "Gamespice map Blender remodel",
    "attribution": false,
-   "uses": 10
+   "uses": 16
   },
   {
    "kind": "model",
-   "name": "lib/kenney_building-kit_column-thin",
+   "name": "lib/fxfountain",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_building-kit_barricade-window-c",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 368
   },
   {
    "kind": "model",
@@ -1413,7 +1433,7 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1433,17 +1453,27 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 55
+   "uses": 63
   },
   {
    "kind": "model",
-   "name": "lib/own_box_25x30x50_202020",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
    "attribution": false,
-   "uses": 11
+   "uses": 39
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Chandelier_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Chandelier_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "model",
@@ -1517,6 +1547,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_electric_stove",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/electric_stove",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_gallinera_chair",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/gallinera_chair",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 49
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_grass_medium_02",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -1534,6 +1584,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 52
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_sconce",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_sconce",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "model",
@@ -1603,7 +1663,7 @@
    "url": "https://polyhaven.com/a/potted_plant_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 15
   },
   {
    "kind": "model",
@@ -1643,7 +1703,7 @@
    "url": "https://polyhaven.com/a/sofa_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 17
+   "uses": 29
   },
   {
    "kind": "model",
@@ -1667,6 +1727,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_display_shelves_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_display_shelves_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 31
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_ladder_02",
    "author": "JN_3DPRINTINGNERD",
    "licence": "CC0-1.0",
@@ -1674,6 +1744,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wooden_table_02",
+   "author": "Serhii Khromov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_table_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "model",
@@ -1727,6 +1807,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_file_cabinet_f07427",
+   "author": "Siberia",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
    "author": "poala",
    "licence": "CC-BY-4.0",
@@ -1754,6 +1844,26 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_low_poly_cargo_container_27a114",
+   "author": "yxungsauce2",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-27a114c8a5a7476fb28c54a0177ee6c7",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_oil_drum_61b602",
+   "author": "kubassa",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 9
   },
   {
    "kind": "model",

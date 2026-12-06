@@ -7,12 +7,12 @@
   "looked_up": 32,
   "drawn": 35,
   "by_tier": {
-   "addon": 6,
-   "default": 24,
+   "addon": 5,
+   "default": 25,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 32,
+   "addon": 31,
    "default": 2
   },
   "nearest_photo": [
@@ -185,8 +185,8 @@
  "prop_fit": {
   "rescaled": 227,
   "rescaled_upright": 24,
-  "fits": 201,
+  "fits": 219,
   "fitted_in": 32,
-  "unmeasured": 7
+  "unmeasured": 38
  }
 }

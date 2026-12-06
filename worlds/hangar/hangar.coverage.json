@@ -5,14 +5,14 @@
  "sha256": "82e17083fe53cc256075248afefe2747b8dbb4be423774028cc73993594eca6f",
  "textures": {
   "looked_up": 196,
-  "drawn": 224,
+  "drawn": 229,
   "by_tier": {
-   "addon": 132,
-   "default": 62,
+   "addon": 131,
+   "default": 63,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 211,
+   "addon": 215,
    "default": 13
   },
   "nearest_photo": [
@@ -51,6 +51,7 @@
    "de_train/train_roofgreebles_03",
    "de_train/train_roofgreebles_04",
    "de_train/train_window_blinds_03",
+   "file_box",
    "mapspeciality/cs_seizure/cargo_silhouette",
    "metal/metaldoor035a",
    "metal/metaldoor066a",
@@ -60,22 +61,44 @@
    "metal/metalwall065b",
    "metal/metalwall070a",
    "metal/prodibeama",
+   "models/cscgroupe/injustrial/big_shelves02",
+   "models/cscgroupe/injustrial/big_shelves_stuff",
+   "models/cscgroupe/injustrial/cardboard/cardboard01a",
+   "models/cscgroupe/injustrial/cardboard/cardboard01b",
+   "models/cscgroupe/injustrial/cardboard/cardboard01c",
+   "models/cscgroupe/injustrial/cardboard/cardboard01d",
+   "models/cscgroupe/injustrial/cardboard/cardboard03",
+   "models/cscgroupe/injustrial/cardboard/cardboard04",
+   "models/cscgroupe/injustrial/fireextinguisher01",
+   "models/cscgroupe/misc_outside/barrier_police01",
+   "models/cscgroupe/office/copymachine",
+   "models/cscgroupe/vehicles/police_car01",
+   "models/cscgroupe/vehicles/police_car01_lightbar",
+   "models/cscgroupe/vehicles/police_car01_lightbarb",
+   "models/cscgroupe/vehicles/police_car01_lightbarc",
+   "models/cscgroupe/vehicles/police_car01b",
+   "models/joheskiller_prop/industrial/trafficworksign01/worksign01",
+   "models/joheskiller_prop/industrial/trafficworksign01/worksign01b",
+   "models/props/cs_office/file_box",
+   "models/props/cs_office/paperbox_01",
+   "models/props/cs_office/shelves_stuff",
    "models/props_foliage/foliage1",
    "models/props_foliage/vines01",
    "nature/blendmuddirt001a",
    "nature/dirtfloor013a",
-   "nature/gravelfloor002a",
+   "paperbox_01",
    "props/metalcrate001a",
    "props/metalcrate001b",
-   "props/metalcrate001d"
+   "props/metalcrate001d",
+   "shelves_stuff"
   ]
  },
  "models": {
-  "looked_up": 311,
+  "looked_up": 310,
   "by_tier": {
-   "category": 40,
-   "default": 264,
-   "fallback": 3,
+   "category": 41,
+   "default": 263,
+   "fallback": 2,
    "skybox": 4
   }
  },
@@ -123,7 +146,6 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "cscgroupe/misc_outside/barrier_city01.mdl",
    "props/cs_assault/stoplight.mdl",
    "props_wasteland/tugtop001.mdl"
   ],
@@ -157,7 +179,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 2,
   "sounds_unmapped": 1,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -167,11 +189,11 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "unmeasured": 438,
-  "rescaled": 556,
-  "boxed": 51,
-  "fits": 640,
-  "fitted_in": 29,
-  "rescaled_upright": 1
+  "rescaled": 856,
+  "boxed": 120,
+  "fitted_in": 58,
+  "fits": 786,
+  "rescaled_upright": 1,
+  "unmeasured": 66
  }
 }

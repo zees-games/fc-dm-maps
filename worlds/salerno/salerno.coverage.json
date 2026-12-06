@@ -7,12 +7,12 @@
   "looked_up": 131,
   "drawn": 134,
   "by_tier": {
-   "addon": 25,
-   "default": 102,
+   "addon": 24,
+   "default": 103,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 128,
+   "addon": 127,
    "default": 6
   },
   "nearest_photo": [
@@ -121,9 +121,9 @@
   ]
  },
  "models": {
-  "looked_up": 173,
+  "looked_up": 172,
   "by_tier": {
-   "category": 20,
+   "category": 19,
    "default": 135,
    "fallback": 13,
    "skybox": 5
@@ -305,11 +305,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "unmeasured": 537,
-  "rescaled": 105,
-  "fits": 103,
-  "fitted_in": 30,
+  "fits": 371,
+  "rescaled": 688,
+  "fitted_in": 60,
+  "boxed": 38,
   "rescaled_upright": 2,
-  "boxed": 3
+  "unmeasured": 32
  }
 }

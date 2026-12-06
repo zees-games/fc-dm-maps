@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grass_path_3",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 21
   },
@@ -157,33 +157,13 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "factory/pipe",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_boxtruck",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 10
   },
   {
    "kind": "model",
@@ -214,6 +194,16 @@
    "source": "Gamespice map Blender remodel",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_16x52x36_7a6a58",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 24
   },
   {
    "kind": "model",
@@ -274,6 +264,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_trash_can_3836ff",
+   "author": "bazz4r",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-3836ff67877248c2a820e6a969984aac",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
   },
   {
    "kind": "model",

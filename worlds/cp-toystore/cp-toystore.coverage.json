@@ -5,14 +5,14 @@
  "sha256": "7abd0bc4ec44a143d08e72e2d499ae7c4be1db85b6416396ce59c46abaa7a743",
  "textures": {
   "looked_up": 71,
-  "drawn": 181,
+  "drawn": 188,
   "by_tier": {
    "addon": 2,
    "default": 52,
    "fallback": 17
   },
   "free_by_tier": {
-   "addon": 177,
+   "addon": 184,
    "default": 4
   },
   "nearest_photo": [
@@ -27,7 +27,6 @@
    "concrete/concretefloor007",
    "concrete/concretewall001e",
    "concrete/concretewall006",
-   "concrete/concretewall014",
    "concrete/floor_carpet001",
    "concrete/floor_carpet002",
    "metal/metalchrome001",
@@ -65,6 +64,8 @@
    "toystore_materials/models/bed_uvw",
    "toystore_materials/models/bedside_table_uvw",
    "toystore_materials/models/bill_1dollar_uvw",
+   "toystore_materials/models/bill_2dollars_uvw",
+   "toystore_materials/models/bill_5dollars_uvw",
    "toystore_materials/models/blender_uvw",
    "toystore_materials/models/bookcase_books_uvw",
    "toystore_materials/models/bookcase_light_uvw",
@@ -78,6 +79,10 @@
    "toystore_materials/models/christian_emblem_moses_uvw",
    "toystore_materials/models/christian_p_uvw",
    "toystore_materials/models/christmas_ball_blue_uvw",
+   "toystore_materials/models/christmas_ball_green_uvw",
+   "toystore_materials/models/christmas_ball_pink_uvw",
+   "toystore_materials/models/christmas_ball_red_uvw",
+   "toystore_materials/models/christmas_ball_yellow_uvw",
    "toystore_materials/models/christmas_card_heavy_uvw",
    "toystore_materials/models/christmas_card_joe_uvw",
    "toystore_materials/models/christmas_card_outerlight_uvw",
@@ -98,6 +103,7 @@
    "toystore_materials/models/christmas_tree_uvw",
    "toystore_materials/models/coat_hanger_dress_uvw",
    "toystore_materials/models/coat_hanger_jeans_uvw",
+   "toystore_materials/models/coat_hanger_plastic_uvw",
    "toystore_materials/models/coca_cola_bottle_uvw",
    "toystore_materials/models/coca_cola_clock_uvw",
    "toystore_materials/models/coffee_machine_uvw",
@@ -195,11 +201,11 @@
   ]
  },
  "models": {
-  "looked_up": 187,
+  "looked_up": 181,
   "by_tier": {
-   "category": 35,
-   "default": 99,
-   "fallback": 38,
+   "category": 50,
+   "default": 93,
+   "fallback": 23,
    "skybox": 15
   }
  },
@@ -288,31 +294,16 @@
    "props_spytech/radar001.mdl",
    "toystore_models/barcalounger.mdl",
    "toystore_models/bill.mdl",
-   "toystore_models/blender.mdl",
-   "toystore_models/christian_emblem.mdl",
-   "toystore_models/christian_p.mdl",
-   "toystore_models/christmas_card.mdl",
    "toystore_models/christmas_fringe_living.mdl",
-   "toystore_models/coat_hanger.mdl",
    "toystore_models/coat_hanger_dress.mdl",
    "toystore_models/coat_hanger_jeans.mdl",
-   "toystore_models/coffee_machine.mdl",
    "toystore_models/coin.mdl",
-   "toystore_models/dentures.mdl",
    "toystore_models/fire_0.mdl",
    "toystore_models/fire_1.mdl",
    "toystore_models/fire_2.mdl",
-   "toystore_models/glasses.mdl",
-   "toystore_models/health_bag.mdl",
    "toystore_models/kitchen_curtains.mdl",
    "toystore_models/locomotive_front.mdl",
-   "toystore_models/medal_hanging.mdl",
-   "toystore_models/medals.mdl",
    "toystore_models/ornamental_tong.mdl",
-   "toystore_models/ottoman.mdl",
-   "toystore_models/outlet.mdl",
-   "toystore_models/papyrus_scroll.mdl",
-   "toystore_models/stocking.mdl",
    "toystore_models/volumetric_light.mdl"
   ],
   "sounds_unmapped": [
@@ -375,7 +366,7 @@
  "counts": {
   "textures_unmapped": 17,
   "textures_flat": 0,
-  "models_unmapped": 38,
+  "models_unmapped": 23,
   "sounds_unmapped": 13,
   "classes_unmapped": 4,
   "keys_unmapped": 3,
@@ -386,9 +377,9 @@
  },
  "prop_fit": {
   "rescaled": 325,
-  "fits": 95,
+  "fits": 118,
   "fitted_in": 28,
   "boxed": 71,
-  "unmeasured": 56
+  "unmeasured": 312
  }
 }

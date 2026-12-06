@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_Rock046L",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Rock046L",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 28
+   "uses": 74
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 28
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 46
   },
   {
    "kind": "texture",

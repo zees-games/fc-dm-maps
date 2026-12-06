@@ -317,11 +317,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_corrugated_iron",
+   "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/corrugated_iron",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -394,36 +394,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "bathtub",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 47
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 392
   },
   {
    "kind": "model",
@@ -527,6 +497,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_building-kit_door-rotate-square-c",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_conveyor-bars-stripe-fence",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_graveyard-kit_fence-damaged",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -557,6 +547,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/own_box_107x129x94_7a6a58",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 442
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_compost_bag_02",
    "author": "Satyaki Mandal",
    "licence": "CC0-1.0",
@@ -564,16 +564,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 30
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_concrete_road_barrier_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_road_barrier_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",

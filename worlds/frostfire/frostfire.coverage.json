@@ -30,10 +30,10 @@
   ]
  },
  "models": {
-  "looked_up": 47,
+  "looked_up": 46,
   "by_tier": {
    "category": 3,
-   "default": 44
+   "default": 43
   }
  },
  "sounds": {
@@ -101,10 +101,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 251,
-  "unmeasured": 190,
-  "fits": 496,
-  "boxed": 19,
-  "fitted_in": 18
+  "rescaled": 371,
+  "fits": 606,
+  "boxed": 30,
+  "fitted_in": 46,
+  "unmeasured": 8
  }
 }

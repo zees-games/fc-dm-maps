@@ -30,6 +30,7 @@
    "pirate_ship/napoleon_picture2",
    "pirate_ship/pirate_map",
    "pirate_ship/pirate_ship_skull",
+   "props/carpetfloor008a",
    "test/color_blue",
    "test/color_red",
    "wood/fake_wood001",
@@ -156,9 +157,9 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 253,
-  "fits": 142,
+  "rescaled": 238,
+  "fits": 138,
   "boxed": 10,
-  "unmeasured": 8
+  "unmeasured": 108
  }
 }

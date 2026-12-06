@@ -5,13 +5,13 @@
  "sha256": "2e1ecd2f73386818062e4edc173a08988cf7192fd119af063a13db1dece7421b",
  "textures": {
   "looked_up": 128,
-  "drawn": 134,
+  "drawn": 129,
   "by_tier": {
    "addon": 101,
    "default": 27
   },
   "free_by_tier": {
-   "addon": 123,
+   "addon": 118,
    "default": 11
   },
   "nearest_photo": [
@@ -34,10 +34,6 @@
    "de_dust/dusandwllbroken",
    "metal/metalwall061h",
    "metal/metalwall065b",
-   "metal/standin_car",
-   "metal/standin_fence",
-   "metal/standin_rail",
-   "models/props_wasteland/rockcliff_standin",
    "nature/blenddirtgrass001b",
    "nature/blendgrassgrass001a_wvt_patch",
    "nature/blendgrassgravel003a_wvt_patch",
@@ -122,10 +118,11 @@
   "links_dangling": 1
  },
  "prop_fit": {
-  "unmeasured": 674,
-  "rescaled": 393,
-  "fits": 583,
-  "boxed": 54,
-  "rescaled_upright": 55
+  "rescaled": 785,
+  "rescaled_upright": 56,
+  "fits": 866,
+  "fitted_in": 23,
+  "boxed": 115,
+  "unmeasured": 35
  }
 }

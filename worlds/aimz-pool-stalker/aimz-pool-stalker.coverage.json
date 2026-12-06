@@ -70,9 +70,9 @@
  "models": {
   "looked_up": 54,
   "by_tier": {
-   "category": 12,
+   "category": 30,
    "default": 22,
-   "fallback": 20
+   "fallback": 2
   }
  },
  "sounds": {
@@ -115,26 +115,8 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "z-o-m-b-i-e/metro_2033/wood_nastil/m33_wood_nastil_02.mdl",
-   "z-o-m-b-i-e/metro_2033/wood_nastil/m33_wood_nastil_03.mdl",
-   "z-o-m-b-i-e/metro_2033/wood_nastil/m33_wood_nastil_04.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_betoncilindr_celka_01.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_01_1.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_01_2.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_03_1.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_03_2.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_04_1.mdl",
-   "z-o-m-b-i-e/st/concrete_slab/st_plita_kusok_04_2.mdl",
    "z-o-m-b-i-e/st/nastil/st_nastil_wood_proper_01.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_kucha_01.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_umivalnik_01.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_umivalnik_02.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_umivalnik_03_2.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_unitaz_01.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_unitaz_02.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_unitaz_03.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_unitaz_04.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_vannoe_zerkalo_01.mdl"
+   "z-o-m-b-i-e/st/santechnika/st_umivalnik_03_2.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -152,7 +134,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 20,
+  "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -162,10 +144,10 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 48,
-  "fits": 41,
-  "boxed": 8,
+  "rescaled": 58,
+  "fits": 30,
+  "boxed": 10,
   "fitted_in": 2,
-  "unmeasured": 1
+  "unmeasured": 70
  }
 }

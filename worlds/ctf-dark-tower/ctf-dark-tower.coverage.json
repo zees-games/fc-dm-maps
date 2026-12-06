@@ -7,18 +7,23 @@
   "looked_up": 8,
   "drawn": 12,
   "by_tier": {
-   "addon": 2,
+   "addon": 1,
+   "default": 1,
    "fallback": 6
   },
   "free_by_tier": {
-   "addon": 10,
+   "addon": 9,
    "default": 1
   },
   "nearest_photo": [
+   "ammo_box1",
+   "ammo_box2",
    "blacknwhite/square",
    "blacknwhite/white",
    "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red"
+   "customdev/dev_measuregeneric01red",
+   "medkit",
+   "models/props_gameplay/resupply_darker"
   ]
  },
  "models": {

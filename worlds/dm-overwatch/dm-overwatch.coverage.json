@@ -5,13 +5,13 @@
  "sha256": "e62fdb022feece3842f46120aa2bb6304bc6194732c1359e2160808f1c94181d",
  "textures": {
   "looked_up": 77,
-  "drawn": 79,
+  "drawn": 77,
   "by_tier": {
    "addon": 52,
    "default": 25
   },
   "free_by_tier": {
-   "addon": 78,
+   "addon": 76,
    "default": 1
   },
   "nearest_photo": [
@@ -31,9 +31,7 @@
    "building_template/building_template021a",
    "building_template/building_template021c",
    "building_template/building_template024a",
-   "concrete/standin_block",
    "metal/metalwall012b",
-   "metal/standin_pole",
    "plaster/plasterwall030a",
    "plaster/plasterwallpaper005a",
    "props/sign_hotel01a",
@@ -115,10 +113,10 @@
   "links_dangling": 1
  },
  "prop_fit": {
-  "unmeasured": 191,
-  "rescaled": 93,
-  "boxed": 2,
-  "fits": 133,
-  "fitted_in": 2
+  "rescaled": 221,
+  "fits": 195,
+  "boxed": 17,
+  "fitted_in": 26,
+  "unmeasured": 5
  }
 }

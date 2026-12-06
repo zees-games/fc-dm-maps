@@ -47,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 33
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -63,7 +63,27 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 102
+   "uses": 116
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_path_3",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 43
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground037",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground037",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -94,16 +114,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 139
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 23
   },
   {
    "kind": "texture",
@@ -144,16 +154,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_grass_path_3",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_path_3",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 11
   },
   {
    "kind": "texture",
@@ -243,7 +243,7 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -497,33 +497,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -607,53 +587,13 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 93
-  },
-  {
-   "kind": "model",
-   "name": "bucket",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "model",
    "name": "bush",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 58
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 28
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 14
+   "uses": 29
   },
   {
    "kind": "model",
@@ -667,13 +607,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_exitsign",
+   "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 51
+   "uses": 89
   },
   {
    "kind": "model",
@@ -707,6 +647,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_food-kit_soda-can",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -717,13 +667,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_200x300x30_6a6e70",
+   "name": "lib/own_box_101x117x91_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 21
+   "uses": 148
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_book_encyclopedia_set_01",
+   "author": "John Malcolm",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "model",
@@ -797,6 +757,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_propane_tank",
+   "author": "Slinc",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/propane_tank",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_quiver_tree_01",
    "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -854,6 +824,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
+   "author": "Libau Media",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -957,13 +937,13 @@
   },
   {
    "kind": "model",
-   "name": "vehicles/cone",
+   "name": "radio",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 8
+   "uses": 2
   },
   {
    "kind": "sound",

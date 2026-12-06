@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -37,16 +37,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_damp_beach_sand_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/damp_beach_sand_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -57,13 +47,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_Rock060",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Rock060",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rock_tile_floor_02",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_tile_floor_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -204,16 +204,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

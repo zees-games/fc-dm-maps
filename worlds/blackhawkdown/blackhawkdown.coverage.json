@@ -5,13 +5,13 @@
  "sha256": "3f8d841944858d22199458f4fac257ef4c696f866c70e40fc0f83b01da8d369f",
  "textures": {
   "looked_up": 81,
-  "drawn": 85,
+  "drawn": 81,
   "by_tier": {
    "addon": 51,
    "default": 30
   },
   "free_by_tier": {
-   "addon": 83,
+   "addon": 79,
    "default": 2
   },
   "nearest_photo": [
@@ -32,7 +32,6 @@
    "building_template/courtyard_template006h",
    "composite/buildingset041a",
    "concrete/concretewall042b",
-   "concrete/standin_block",
    "cs_havana/bldc",
    "cs_havana/blde",
    "cs_havana/bldf",
@@ -42,9 +41,6 @@
    "cs_italy/cxcrptb",
    "cs_italy/tileroof01trim",
    "de_chateau/brickfbrkn01",
-   "metal/standin_car",
-   "metal/standin_pole",
-   "metal/standin_rail",
    "nature/blendproddirtgrass",
    "plaster/plasterwall045d",
    "wood/milflr004"
@@ -123,10 +119,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 130,
-  "unmeasured": 109,
-  "fits": 164,
-  "fitted_in": 3,
-  "boxed": 2
+  "rescaled": 213,
+  "fits": 187,
+  "boxed": 8,
+  "fitted_in": 18,
+  "rescaled_upright": 3,
+  "unmeasured": 55
  }
 }

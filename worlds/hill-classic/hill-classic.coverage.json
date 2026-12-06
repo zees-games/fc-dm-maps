@@ -5,14 +5,14 @@
  "sha256": "d9d4b0929189f618c22ba06a14dc00baba9d95cf3768854aa84f22a5c1c95070",
  "textures": {
   "looked_up": 56,
-  "drawn": 70,
+  "drawn": 72,
   "by_tier": {
    "addon": 22,
    "default": 30,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 69,
+   "addon": 71,
    "default": 1
   },
   "nearest_photo": [
@@ -29,7 +29,9 @@
    "models/player/american/american_gear",
    "models/player/german/german_dead1",
    "models/player/german/german_gear",
+   "models/props_farm/cow_blackwhite",
    "models/props_farm/cow_brown",
+   "models/props_farm/cow_grey",
    "models/props_fortifications/trench_support",
    "models/props_fortifications/trenchwall002a",
    "models/props_urban/wood_fence",
@@ -265,11 +267,11 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "unmeasured": 191,
-  "fits": 137,
-  "rescaled": 121,
-  "fitted_in": 67,
-  "rescaled_upright": 9,
-  "boxed": 13
+  "rescaled": 273,
+  "fits": 188,
+  "fitted_in": 81,
+  "rescaled_upright": 24,
+  "boxed": 23,
+  "unmeasured": 3
  }
 }

@@ -5,13 +5,13 @@
  "sha256": "65695f7b207bd23a74e16bb90490ac68c50e19e8b5117012155d07d5b4bc123b",
  "textures": {
   "looked_up": 87,
-  "drawn": 89,
+  "drawn": 88,
   "by_tier": {
    "addon": 11,
    "default": 76
   },
   "free_by_tier": {
-   "addon": 86,
+   "addon": 85,
    "default": 3
   },
   "nearest_photo": [
@@ -30,10 +30,12 @@
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall013",
+   "concrete/concretewall013a",
    "concrete/concretewall013b",
    "concrete/concretewall014",
    "concrete/concretewall014a",
    "concrete/concretewall014c",
+   "concrete/concretewall015a",
    "concrete/wall010",
    "concrete/wall011",
    "concrete/wall024",
@@ -197,10 +199,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 245,
-  "unmeasured": 89,
-  "boxed": 6,
-  "fitted_in": 20,
-  "fits": 135
+  "rescaled": 257,
+  "fits": 196,
+  "boxed": 7,
+  "fitted_in": 25,
+  "unmeasured": 157
  }
 }

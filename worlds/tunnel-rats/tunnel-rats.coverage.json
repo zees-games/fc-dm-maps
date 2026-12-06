@@ -16,7 +16,6 @@
   },
   "nearest_photo": [
    "concrete/concreteceiling003a",
-   "concrete/concretewall013d",
    "concrete/concretewall013m",
    "cs_assault/assault_vent_decal01",
    "de_prodigy/tunnelplaster01",
@@ -83,9 +82,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 29,
+  "rescaled": 31,
   "boxed": 4,
-  "fits": 35,
-  "unmeasured": 2
+  "fits": 35
  }
 }

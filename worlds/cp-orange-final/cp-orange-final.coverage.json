@@ -5,14 +5,14 @@
  "sha256": "abc3c0d2745a410a9f0f12f0fdcfbadd003a4e766cc7f57f8aa54069d4bc59b5",
  "textures": {
   "looked_up": 46,
-  "drawn": 49,
+  "drawn": 51,
   "by_tier": {
-   "addon": 7,
-   "default": 36,
+   "addon": 8,
+   "default": 35,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 46,
+   "addon": 48,
    "default": 2
   },
   "nearest_photo": [
@@ -42,6 +42,8 @@
    "metal/officedoor002",
    "metal/steeldoor001",
    "models/j_theory/car01",
+   "models/j_theory/car01b",
+   "models/j_theory/car01cp",
    "models/j_theory/policecar",
    "models/props_spytech/raygun001_b",
    "nature/blenddirtmud003a",

@@ -7,12 +7,11 @@
   "looked_up": 153,
   "drawn": 153,
   "by_tier": {
-   "addon": 1,
-   "default": 9,
+   "default": 10,
    "fallback": 143
   },
   "free_by_tier": {
-   "addon": 143,
+   "addon": 142,
    "default": 9
   },
   "nearest_photo": [
@@ -157,8 +156,7 @@
    "franticfactory/portal_dk",
    "franticfactory/static",
    "lights/white_fill",
-   "metal/floorplate01",
-   "tools/toolsblack"
+   "metal/floorplate01"
   ]
  },
  "models": {

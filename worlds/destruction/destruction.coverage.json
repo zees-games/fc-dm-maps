@@ -7,12 +7,12 @@
   "looked_up": 80,
   "drawn": 80,
   "by_tier": {
-   "addon": 62,
-   "default": 16,
+   "addon": 61,
+   "default": 17,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 77,
+   "addon": 76,
    "default": 3
   },
   "nearest_photo": [
@@ -30,6 +30,7 @@
    "realworldtextures/newer/0/bricks_0_18",
    "realworldtextures/newer/0/bricks_0_19",
    "realworldtextures/newer/1/grass_1_11",
+   "tile/tileroof002a",
    "wood/infflra",
    "wood/milbeams001",
    "wood/wooddoor026a"
@@ -104,8 +105,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 62,
-  "rescaled": 41,
-  "fits": 85
+  "rescaled": 73,
+  "fits": 115,
+  "boxed": 2,
+  "unmeasured": 2
  }
 }

@@ -47,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_slate_floor_03",
-   "author": "Dimitrios Savva",
+   "name": "pbr_rock_tile_floor_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/slate_floor_03",
+   "url": "https://polyhaven.com/a/rock_tile_floor_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 54
@@ -87,11 +87,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_corrugated_iron",
+   "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/corrugated_iron",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 20
   },
@@ -127,10 +127,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -397,26 +397,6 @@
   },
   {
    "kind": "model",
-   "name": "cardboard_box",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_antenna",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -557,6 +537,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_utilitypole",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -597,13 +587,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_102x42x140_8a9aa8",
+   "name": "lib/own_box_140x42x102_8a9aa8",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "TMC generated model",
    "attribution": false,
-   "uses": 4
+   "uses": 11
   },
   {
    "kind": "model",

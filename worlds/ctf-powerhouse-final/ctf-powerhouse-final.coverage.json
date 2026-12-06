@@ -7,12 +7,12 @@
   "looked_up": 119,
   "drawn": 119,
   "by_tier": {
-   "addon": 32,
-   "default": 71,
+   "addon": 31,
+   "default": 72,
    "fallback": 16
   },
   "free_by_tier": {
-   "addon": 105,
+   "addon": 104,
    "default": 14
   },
   "nearest_photo": [
@@ -37,6 +37,7 @@
    "concrete/concretewall003",
    "concrete/concretewall011a",
    "concrete/concretewall012b",
+   "concrete/concretewall013a",
    "concrete/concretewall014",
    "concrete/concretewall014a",
    "concrete/concretewall014b",
@@ -268,11 +269,11 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 172,
+  "rescaled": 313,
   "rescaled_upright": 8,
-  "unmeasured": 249,
-  "boxed": 13,
-  "fits": 73,
-  "fitted_in": 2
+  "fits": 130,
+  "boxed": 32,
+  "fitted_in": 16,
+  "unmeasured": 155
  }
 }

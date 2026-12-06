@@ -234,7 +234,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "/RAIN",
    "DART/DART_TIMBER1",
    "DART/DART_TIMBER2",
    "DART/IT_WALL04B",
@@ -242,6 +241,7 @@
    "DART/MARKETWALL06B",
    "MODELS/PROPS_DEBRIS/AVA_EDGE1",
    "NATURE/HAY001",
+   "RAIN",
    "RUBBLE/AVA_EDGE1",
    "RUBBLE/AVA_EDGE3",
    "RUBBLE/DEBRISEDGE001",
@@ -339,10 +339,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 639,
-  "rescaled": 91,
-  "fits": 140,
-  "boxed": 8,
-  "fitted_in": 16
+  "rescaled": 727,
+  "fits": 501,
+  "boxed": 87,
+  "fitted_in": 22,
+  "rescaled_upright": 1,
+  "unmeasured": 7
  }
 }

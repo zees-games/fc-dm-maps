@@ -47,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_slate_floor_03",
-   "author": "Dimitrios Savva",
+   "name": "pbr_rock_tile_floor_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/slate_floor_03",
+   "url": "https://polyhaven.com/a/rock_tile_floor_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
@@ -357,16 +357,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/pipe",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_basin_unit",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -464,6 +454,16 @@
    "source": "Kenney Mini Arcade",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_cyl_152x118x243_6a6a68",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",

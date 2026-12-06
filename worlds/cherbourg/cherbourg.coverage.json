@@ -5,17 +5,23 @@
  "sha256": "fdb4c46ba3e0ee5cafa8420d0bd1de61cebd9ca8621f0acc14df94004b3b112e",
  "textures": {
   "looked_up": 201,
-  "drawn": 227,
+  "drawn": 234,
   "by_tier": {
-   "addon": 48,
-   "default": 139,
+   "addon": 47,
+   "default": 140,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 215,
+   "addon": 221,
    "default": 12
   },
   "nearest_photo": [
+   "baum01a",
+   "baum01b",
+   "baum01c",
+   "baum01e",
+   "baum01f",
+   "baum01g",
    "brick/brickwall002",
    "brick/brickwall002a",
    "brick/brickwall002b",
@@ -35,10 +41,24 @@
    "ground/cobble04",
    "ground/flash_ground_blend",
    "ground/skybox_ground01_blend",
+   "lostcoast/models/props_monastery/altar",
+   "lostcoast/models/props_monastery/candlestick",
+   "mill_hanger",
    "models/brg_foliage/brg_alder_brk",
    "models/brg_foliage/brg_alder_brk2",
    "models/brg_foliage/brg_alder_brn",
    "models/brg_foliage/brg_eik_brn2",
+   "models/monumentmorts_texture",
+   "models/props_normandy/mill_hanger",
+   "models/surgeon/barbedwire",
+   "models/surgeon/belgiangate",
+   "models/surgeon/bullets",
+   "models/surgeon/citroen_int",
+   "models/surgeon/hotelposts",
+   "models/surgeon/mgammo",
+   "models/surgeon/mortar34",
+   "models/surgeon/ramp",
+   "models/surgeon/van3",
    "nature/argentan_blendgrassdirt",
    "nature/cobblegrass001",
    "nature/nature_dirt_flash001",
@@ -140,6 +160,11 @@
    "surgeon/wood0004",
    "surgeon/woodpost1",
    "tile/tilefloor001a",
+   "tree_deciduous_01a_trunk",
+   "van1",
+   "van2",
+   "van4",
+   "van5",
    "wood/blend_shingles001_snow",
    "wood/pi_wood3",
    "wood/roof_broken2",
@@ -379,10 +404,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 994,
-  "fits": 266,
-  "rescaled": 243,
-  "fitted_in": 41,
-  "boxed": 22
+  "rescaled": 1356,
+  "fits": 741,
+  "boxed": 91,
+  "fitted_in": 62,
+  "unmeasured": 38
  }
 }

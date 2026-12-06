@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Concrete011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -73,7 +73,7 @@
    "url": "https://polyhaven.com/a/wood_trunk_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 6
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -157,13 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo017",
+   "name": "pbr_Metal061A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo017",
+   "url": "https://ambientcg.com/view?id=Metal061A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 29
+   "uses": 42
   },
   {
    "kind": "texture",
@@ -207,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo008",
+   "name": "pbr_CorrugatedSteel003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo008",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 43
+   "uses": 71
   },
   {
    "kind": "texture",
@@ -224,16 +224,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 27
   },
   {
    "kind": "texture",
@@ -277,6 +267,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_PaintedMetal010",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedMetal010",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "texture",
    "name": "pbr_SheetMetal002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -284,16 +284,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 66
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_CorrugatedSteel003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 41
   },
   {
    "kind": "texture",
@@ -317,26 +307,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal061A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal061A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
    "name": "pbr_WoodFloor068",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -357,16 +327,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_roofvent",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -374,6 +334,16 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_door-wide-half",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -387,13 +357,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_6x47x134_c8a020",
+   "name": "lib/own_box_134x47x6_c8a020",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 4
+   "uses": 9
   },
   {
    "kind": "model",
@@ -454,16 +424,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "monitor",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 5
   }
  ]
 }

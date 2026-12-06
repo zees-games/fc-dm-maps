@@ -13,17 +13,17 @@
    "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 65
+   "uses": 113
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 78
+   "uses": 77
   },
   {
    "kind": "texture",
@@ -73,7 +73,7 @@
    "url": "https://polyhaven.com/a/damp_beach_sand_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 82
+   "uses": 34
   },
   {
    "kind": "texture",
@@ -84,6 +84,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 31
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_path_3",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -197,16 +207,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -287,27 +287,27 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
    "attribution": false,
-   "uses": 20
+   "uses": 1
   },
   {
    "kind": "model",
-   "name": "factory/door",
+   "name": "lib/kenney_factory-kit_door-wide-half",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
@@ -317,13 +317,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_83x193x375_5a6a7a",
+   "name": "lib/own_box_184x104x36_d8d8c8",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 2
+   "uses": 21
   },
   {
    "kind": "model",
@@ -363,7 +363,7 @@
    "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "model",
@@ -407,13 +407,13 @@
   },
   {
    "kind": "model",
-   "name": "log",
+   "name": "rock",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 23
+   "uses": 22
   }
  ]
 }

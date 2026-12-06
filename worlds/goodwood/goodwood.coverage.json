@@ -5,14 +5,14 @@
  "sha256": "ab5a29e0382d091562f58da139baf952240db4858a51ef64045acc21e3fa823b",
  "textures": {
   "looked_up": 328,
-  "drawn": 338,
+  "drawn": 336,
   "by_tier": {
-   "addon": 120,
-   "default": 176,
+   "addon": 119,
+   "default": 177,
    "fallback": 32
   },
   "free_by_tier": {
-   "addon": 328,
+   "addon": 325,
    "default": 10
   },
   "nearest_photo": [
@@ -51,6 +51,7 @@
    "models/brg_foliage/brg_eik_brn2",
    "models/brg_foliage/oak_brk",
    "models/mapmodels/barbed_wire/wood1",
+   "models/msc/e_zaun",
    "models/props_debris/woodfloor_composite",
    "models/props_foliage/driftwood_01a",
    "models/props_pipes/guttermetal01a",
@@ -461,10 +462,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 805,
-  "rescaled": 136,
-  "fits": 151,
-  "boxed": 3,
-  "fitted_in": 10
+  "rescaled": 995,
+  "fits": 484,
+  "boxed": 95,
+  "fitted_in": 18,
+  "unmeasured": 14
  }
 }

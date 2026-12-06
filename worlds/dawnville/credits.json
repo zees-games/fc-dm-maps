@@ -353,7 +353,17 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 62
+   "uses": 59
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_50x50x50_7a6a58",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",

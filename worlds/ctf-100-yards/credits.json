@@ -127,10 +127,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
+   "name": "pbr_Concrete013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
+   "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
    "uses": 36
@@ -437,13 +437,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground100",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground100",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 18
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -493,7 +493,7 @@
    "url": "https://ambientcg.com/view?id=Ground077",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -657,43 +657,13 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
+   "name": "lib/dm_ceilinglantern",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 183
-  },
-  {
-   "kind": "model",
-   "name": "bucket",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 37
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 94
-  },
-  {
-   "kind": "model",
-   "name": "fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 74
+   "uses": 20
   },
   {
    "kind": "model",
@@ -704,16 +674,6 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_industriallamp",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 10
   },
   {
    "kind": "model",
@@ -733,7 +693,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/weapons.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 30
+   "uses": 3
   },
   {
    "kind": "model",
@@ -747,6 +707,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_door-wide-half",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_food-kit_can",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -757,13 +737,53 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_200x100x20_8a6a40",
+   "name": "lib/own_box_101x117x91_7a7a78",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 8
+   "uses": 306
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_CoffeeCart_01",
+   "author": "Joe Seabuhr",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/CoffeeCart_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_book_encyclopedia_set_01",
+   "author": "John Malcolm",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hand_truck",
+   "author": "Mutanzom3D",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hand_truck",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 23
   },
   {
    "kind": "model",
@@ -804,6 +824,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 20
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rollershutter_door",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rollershutter_door",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "model",
@@ -877,6 +907,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
+   "author": "Libau Media",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_fallout_4_nuka_cola_bottle_17cd00",
    "author": "Aike",
    "licence": "CC-BY-4.0",
@@ -914,6 +954,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 21
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -957,23 +1007,23 @@
   },
   {
    "kind": "model",
-   "name": "pirate/bottle",
+   "name": "radio",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/pirate-kit",
-   "source": "Kenney Pirate Kit",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 4
+   "uses": 1
   },
   {
    "kind": "model",
-   "name": "vehicles/garbage-truck",
+   "name": "tree",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 39
   },
   {
    "kind": "sound",

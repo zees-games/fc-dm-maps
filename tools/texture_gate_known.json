@@ -1,0 +1,2184 @@
+{
+ "3houses": {
+  "unmapped": [
+   "3houses/easter",
+   "nature/milmountains003"
+  ]
+ },
+ "abandoned-house": {
+  "unmapped": [
+   "simianbanner"
+  ]
+ },
+ "adanti": {
+  "unmapped": [
+   "adanti/credits",
+   "adanti/cthulhu"
+  ],
+  "wrong": [
+   "stone/base_wall003",
+   "stone/pi_road"
+  ]
+ },
+ "aim-forts": {
+  "wrong": [
+   "props/carpetfloor008a"
+  ]
+ },
+ "aimz-pool-stalker": {
+  "unmapped": [
+   "z-o-m-b-i-e/stalker/crete_podval",
+   "z-o-m-b-i-e/stalker/prop/prop_bayda_wall2"
+  ],
+  "wrong": [
+   "z-o-m-b-i-e/stalker/prop/prop_bayda_wall2"
+  ]
+ },
+ "alley": {
+  "opaque": [
+   "shadertest/unlitalphatestedtexturedetail"
+  ],
+  "unmapped": [
+   "models/de_dust/crates/crate_128x128b"
+  ]
+ },
+ "anvil": {
+  "unmapped": [
+   "nature/anvilcliffface001a",
+   "nature/hay001",
+   "rubble/anvil_blend2",
+   "rubble/anvil_blend3",
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/debrisedge001"
+  ],
+  "wrong": [
+   "nature/blenddirtgrass006a",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "wood/wooddoor014b"
+  ]
+ },
+ "backyard": {
+  "wrong": [
+   "dev/dev_measuregeneric01",
+   "nature/blendproddirtgrass"
+  ]
+ },
+ "blackhawkdown": {
+  "wrong": [
+   "nature/blendproddirtgrass"
+  ]
+ },
+ "caen-b07": {
+  "opaque": [
+   "rain"
+  ],
+  "unmapped": [
+   "ninja/made",
+   "rain",
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/ava_edge4",
+   "rubble/blend_donner_rubble1_rubble001",
+   "rubble/debrisedge001",
+   "rubble/donner_rubble1",
+   "rubble/k_rubble1",
+   "rubble/rubble001",
+   "rubble/rubble002",
+   "spineroyal/bunkerz/bunkerzcamo1_spi",
+   "spineroyal/destruction/destruct_brokend1_spi",
+   "spineroyal/destruction/destruct_brokend2_spi",
+   "spineroyal/destruction/destruct_brokend3_spi",
+   "spineroyal/destruction/destruct_brokend4_spi",
+   "spineroyal/destruction/destruct_rubble1_spi",
+   "spineroyal/destruction/destruct_wallb1_spi",
+   "spineroyal/destruction/destruct_walld1_spi",
+   "spineroyal/destruction/destruct_wallf1_spi",
+   "spineroyal/destruction/destruct_wallpr1_spi",
+   "spineroyal/tudor/tudora1_spi",
+   "spineroyal/tudor/tudora2_spi",
+   "spineroyal/tudor/tudora3_spi",
+   "spineroyal/tudor/tudora4_spi",
+   "spineroyal/tudor/tudora5_spi",
+   "spineroyal/tudor/tudorb1_spi",
+   "spineroyal/tudor/tudorb2_spi",
+   "spineroyal/tudor/tudorb4_spi",
+   "spineroyal/tudor/tudorc1_spi",
+   "spineroyal/tudor/tudorc2_spi",
+   "spineroyal/tudor/tudord1_spi",
+   "spineroyal/tudor/tudord2_spi",
+   "spineroyal/tudor/tudore1_spi"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "dev/dev_measuregeneric01",
+   "nature/argentan_blendrubbledirt",
+   "nature/blenddirtgrass001a",
+   "nature/blenddirtgrass006a",
+   "plaster/stuccowall01",
+   "plaster/stuccowall_italy01",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "spineroyal/wallpaper/wallpaper05_spi",
+   "spineroyal/wallpaper/wallpaper09_spi",
+   "spineroyal/wallpaper/wallpaper11_spi",
+   "spineroyal/wallpaper/wallpaper13_spi",
+   "spineroyal/wallpaper/wallpaper15_spi",
+   "spineroyal/wallpaper/wallpaper16_spi",
+   "stone/stonewall002a",
+   "wood/wooddoor014b"
+  ]
+ },
+ "cartersville-highschool": {
+  "flat": [
+   "models/weapons/rifle_shell/black",
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "cs_havana/elev1",
+   "cs_italy/castflt",
+   "models/props_junk/trashdumpster01a",
+   "models/weapons/rifle_shell/black"
+  ],
+  "wrong": [
+   "ground/blendsnow_conc",
+   "models/props_pipes/pipemetal004b"
+  ]
+ },
+ "cherbourg": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/ava_edge4",
+   "rubble/blend_donner_rubble1_rubble001",
+   "spineroyal/bunkerz/bunkerzcamo1_spi",
+   "spineroyal/destruction/destruct_brokend1_spi",
+   "spineroyal/tudor/tudora1_spi",
+   "spineroyal/tudor/tudora2_spi",
+   "spineroyal/tudor/tudora3_spi",
+   "spineroyal/tudor/tudora4_spi",
+   "surgeon/alliedbanner",
+   "surgeon/axisbanner",
+   "surgeon/hedge2",
+   "surgeon/logos"
+  ],
+  "wrong": [
+   "spineroyal/wallpaper/wallpaper09_spi",
+   "stone/base_wall003",
+   "stone/stonewall002a",
+   "wood/roof_broken2"
+  ]
+ },
+ "chupong-mountain": {},
+ "churchyard": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "nature/hay001",
+   "rubble/k_rubble1"
+  ],
+  "wrong": [
+   "nature/blenddirtgrass001a",
+   "nature/blenddirtgrass008a",
+   "stone/base_wall003",
+   "stone/stonewall002a",
+   "wood/roof_broken2"
+  ]
+ },
+ "cloud-factory": {
+  "opaque": [
+   "building_template/building_trainstation_template003b",
+   "wood/woodwall019a"
+  ]
+ },
+ "coire-rc3": {
+  "opaque": [
+   "rain",
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "dart/dart_timber1",
+   "dart/dart_timber2",
+   "dart/it_wall04b",
+   "dart/marketwall05b",
+   "dart/marketwall06b",
+   "models/props_debris/ava_edge1",
+   "nature/hay001",
+   "rain",
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/debrisedge001",
+   "rubble/k_rubble1"
+  ],
+  "wrong": [
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "stone/base_wall003",
+   "wood/roof_broken2",
+   "wood/wooddoor014b"
+  ]
+ },
+ "cp-2skyscraper": {
+  "unmapped": [
+   "custom/signs/painting_escher",
+   "custom/signs/painting_escher2",
+   "custom/signs/painting_last_supper",
+   "custom/signs/painting_murakami",
+   "custom/signs/painting_murakami2",
+   "custom/signs/painting_seuss",
+   "custom/signs/painting_vitruvian",
+   "models/props_farm/toolsblack",
+   "props/screen001a",
+   "props/screen001b",
+   "props/screen001c",
+   "props/screen002a",
+   "props/screen002b",
+   "props/screen002c",
+   "signs/frame",
+   "signs/hazard_yellow001",
+   "signs/marija_wedding",
+   "signs/painting_alleycat",
+   "signs/poster_avatar",
+   "signs/poster_founder_red",
+   "signs/poster_futility",
+   "signs/poster_motivation_blue"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/computerwall003",
+   "concrete/computerwall003b",
+   "concrete/computerwall005d",
+   "concrete/concretefloor002b",
+   "concrete/concretewall006",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "custom/signs/painting_escher",
+   "custom/signs/painting_escher2",
+   "custom/signs/painting_last_supper",
+   "custom/signs/painting_murakami",
+   "custom/signs/painting_murakami2",
+   "custom/signs/painting_seuss",
+   "custom/signs/painting_vitruvian",
+   "metal/wall013",
+   "signs/painting_alleycat",
+   "tile/tile_ceiling_001a",
+   "wood/wall004",
+   "wood/wall023"
+  ]
+ },
+ "cp-artpass-ym": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "props/cobweb001",
+   "props/cobweb002",
+   "props/cobweb004"
+  ],
+  "unmapped": [
+   "halloween/ash_01",
+   "halloween/baseboards_01",
+   "halloween/brass",
+   "halloween/burnt_beam",
+   "halloween/burnt_beam02",
+   "props/cobweb001",
+   "props/cobweb002",
+   "props/cobweb004",
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "halloween/carpet_01",
+   "halloween/carpet_02",
+   "halloween/wallpaper_02",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "wood/wall007",
+   "wood/wall020b"
+  ]
+ },
+ "cp-balloon-race": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "test/color001",
+   "test/color_blue",
+   "test/color_red"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/computerwall005d",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "metal/ibeam002",
+   "metal/wall013",
+   "test/color_blue",
+   "test/color_red"
+  ]
+ },
+ "cp-beach-invasion": {
+  "wrong": [
+   "models/props_pipes/pipeset_metal"
+  ]
+ },
+ "cp-box-killer": {
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall005d"
+  ]
+ },
+ "cp-corporation-b3": {
+  "unmapped": [
+   "apple2/applecomp",
+   "apple2/applecomp_ot",
+   "battleship/battleship",
+   "battleship/battleshipbrush",
+   "models/props_farm/toolsblack",
+   "officecouch/officecouch",
+   "posters/tf2motivation",
+   "props/computer_panel_004b",
+   "props/map_1",
+   "props/map_2",
+   "props/monitor_world_blue",
+   "props/monitor_world_red",
+   "props/plasticwall002a",
+   "props/screen001a",
+   "props/screen001b",
+   "props/screen001c",
+   "props/screen002a",
+   "props/screen002c",
+   "signs/world_map001a",
+   "test/color003",
+   "vaseplant/vaseplant"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/computerwall003",
+   "concrete/concretefloor002b",
+   "concrete/concretewall002c",
+   "concrete/concretewall011c",
+   "concrete/concretewall013a",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "concrete/wall010",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "nature/dirtground001",
+   "tile/tile_ceiling_001a",
+   "wood/wall020b"
+  ]
+ },
+ "cp-degrootkeep-v2": {
+  "flat": [
+   "overlays/black_gradient",
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "overlays/black_gradient"
+  ],
+  "unmapped": [
+   "overlays/black_gradient"
+  ]
+ },
+ "cp-frantic-factory": {
+  "flat": [
+   "franticfactory/51d47225",
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "franticfactory/portal_dk"
+  ],
+  "unmapped": [
+   "franticfactory/106486a",
+   "franticfactory/111295ce",
+   "franticfactory/113a2296",
+   "franticfactory/115dc0b8",
+   "franticfactory/11621710",
+   "franticfactory/1205eac3",
+   "franticfactory/137c50fc",
+   "franticfactory/148b2423",
+   "franticfactory/14d25381",
+   "franticfactory/15ab2f8d",
+   "franticfactory/15e38575",
+   "franticfactory/15f22e49",
+   "franticfactory/18a21fd3",
+   "franticfactory/19718534",
+   "franticfactory/1a1ceeb8",
+   "franticfactory/1cf20299",
+   "franticfactory/1e472ef1",
+   "franticfactory/1f12272c",
+   "franticfactory/2037a155",
+   "franticfactory/20d770a4",
+   "franticfactory/22a4f825",
+   "franticfactory/24eed320",
+   "franticfactory/25ed1aba",
+   "franticfactory/260918e0",
+   "franticfactory/270bf0f9",
+   "franticfactory/2818d5a9",
+   "franticfactory/28fee86c",
+   "franticfactory/2926e233",
+   "franticfactory/29f80352",
+   "franticfactory/2c943512",
+   "franticfactory/2d64d226",
+   "franticfactory/2e69428f",
+   "franticfactory/2ea3b801",
+   "franticfactory/2ec75189",
+   "franticfactory/2f5f9b55",
+   "franticfactory/30668518",
+   "franticfactory/32e3fc55",
+   "franticfactory/33e4177b",
+   "franticfactory/3471509",
+   "franticfactory/35ce2605",
+   "franticfactory/36726646",
+   "franticfactory/36fabe15",
+   "franticfactory/37969e58",
+   "franticfactory/37b20951",
+   "franticfactory/37f49c9d",
+   "franticfactory/390aa48f_blue",
+   "franticfactory/392c59f1",
+   "franticfactory/399a9fcc",
+   "franticfactory/39db1b83",
+   "franticfactory/39ff2474",
+   "franticfactory/3a3bea6",
+   "franticfactory/3bc1ced1",
+   "franticfactory/3bd809ec",
+   "franticfactory/3be697b8",
+   "franticfactory/3d63b849",
+   "franticfactory/3e683b45",
+   "franticfactory/4036bfff",
+   "franticfactory/414fd767",
+   "franticfactory/41a93464",
+   "franticfactory/41dddc65",
+   "franticfactory/42147374",
+   "franticfactory/42cf8037",
+   "franticfactory/45d50997",
+   "franticfactory/46bdcf78",
+   "franticfactory/46d0389f",
+   "franticfactory/46d3975a",
+   "franticfactory/472cd5a9",
+   "franticfactory/47c4a0d0",
+   "franticfactory/4842e9d6",
+   "franticfactory/4953cf01",
+   "franticfactory/4a0b21b0",
+   "franticfactory/4a90506f",
+   "franticfactory/4c9b938f",
+   "franticfactory/4ce8a2bd",
+   "franticfactory/4d36a3b9",
+   "franticfactory/4d3e6d9b",
+   "franticfactory/4f2ffdb2",
+   "franticfactory/4f654ee6",
+   "franticfactory/4f9fced",
+   "franticfactory/4fab8c3",
+   "franticfactory/502b4176",
+   "franticfactory/50b3e5ab",
+   "franticfactory/510503b1",
+   "franticfactory/510d29c7",
+   "franticfactory/519491b2",
+   "franticfactory/51d47225",
+   "franticfactory/540d52f5",
+   "franticfactory/544b5a8d",
+   "franticfactory/54729549",
+   "franticfactory/54e4941b",
+   "franticfactory/550be238",
+   "franticfactory/55a9380f",
+   "franticfactory/56159d90",
+   "franticfactory/5ac92cd5",
+   "franticfactory/5c07759c",
+   "franticfactory/5c1d3599",
+   "franticfactory/5c2a1103",
+   "franticfactory/5d40dc45",
+   "franticfactory/5db5313e",
+   "franticfactory/5e1059ee",
+   "franticfactory/5e9c9ee7",
+   "franticfactory/6015af04",
+   "franticfactory/616fb389",
+   "franticfactory/617555e2",
+   "franticfactory/64bca467",
+   "franticfactory/64f5f745",
+   "franticfactory/6522b39",
+   "franticfactory/656db958",
+   "franticfactory/66bedd14",
+   "franticfactory/674c7991",
+   "franticfactory/679a2422",
+   "franticfactory/6928feca",
+   "franticfactory/695c4af1",
+   "franticfactory/6ad2f5b6",
+   "franticfactory/6b798ecf",
+   "franticfactory/6d41bcb8",
+   "franticfactory/6e582c51",
+   "franticfactory/6f9099cd",
+   "franticfactory/730e689c",
+   "franticfactory/73f4b839",
+   "franticfactory/7525d086",
+   "franticfactory/76764d3c",
+   "franticfactory/768fe0bd",
+   "franticfactory/7768067b",
+   "franticfactory/7823c935",
+   "franticfactory/7ad80016",
+   "franticfactory/7bbd5378",
+   "franticfactory/7bf88195",
+   "franticfactory/7d9b9ffa",
+   "franticfactory/7fc6d113",
+   "franticfactory/809a7a3",
+   "franticfactory/84512",
+   "franticfactory/8a45764",
+   "franticfactory/a7fb473",
+   "franticfactory/ceae8aa",
+   "franticfactory/e9e8b50",
+   "franticfactory/efffba",
+   "franticfactory/fan_01",
+   "franticfactory/light_volume",
+   "franticfactory/numbers",
+   "franticfactory/portal_boss",
+   "franticfactory/portal_dk",
+   "franticfactory/static"
+  ]
+ },
+ "cp-gallery-b1": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "wrong": [
+   "concrete/computerwall003"
+  ]
+ },
+ "cp-glacier-rc6": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "cp_glacier/glaciersign2",
+   "cp_glacier/glaciersignchangelog",
+   "props/plasticwall003a",
+   "props/plasticwall003b",
+   "signs/hazard_yellow001",
+   "winter/ice_002",
+   "winter/icewall001",
+   "winter/icewall001_expensive",
+   "winter/icewall002",
+   "winter/icicles",
+   "winter/wall031",
+   "winter/wall031a"
+  ],
+  "wrong": [
+   "concrete/concretewall006",
+   "concrete/concretewall008b",
+   "concrete/concretewall013a",
+   "concrete/concretewall015",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "nature/blendgrassground001",
+   "winter/blendsmsnowtogravel002",
+   "winter/blendsmsnowtomud",
+   "winter/blendsmsnowtomud_wvt_patch",
+   "winter/blendsnowtorock001",
+   "wood/wall020b"
+  ]
+ },
+ "cp-gold-rush": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "props/cobweb001"
+  ],
+  "unmapped": [
+   "props/cobweb001",
+   "props/monitor_world_red",
+   "props/plasticwall003b",
+   "signs/hazard_yellow001",
+   "test/color003"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/concretewall002b",
+   "concrete/concretewall008b",
+   "concrete/concretewall011c",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "wood/wall020b"
+  ]
+ },
+ "cp-lost": {
+  "wrong": [
+   "concrete/floor_carpet001",
+   "tile/tile_ceiling_001a"
+  ]
+ },
+ "cp-orange-final": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "test/color012",
+   "test/color_blue",
+   "test/color_red"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall003b",
+   "concrete/computerwall005d",
+   "concretewall_orange2",
+   "nature/blenddirtmud003a",
+   "test/color_blue",
+   "test/color_red",
+   "water/water_well_beneath.vmt"
+  ]
+ },
+ "cp-orange-horizon": {
+  "unmapped": [
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red",
+   "test/color003"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall005d",
+   "dev/dev_measuregeneric01",
+   "water/water_well_beneath.vmt"
+  ]
+ },
+ "cp-orange-superfort-tbr": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "oj/dev_measuregeneric01blu",
+   "oj/dev_measuregeneric01red"
+  ],
+  "wrong": [
+   "dev/dev_measuregeneric01"
+  ]
+ },
+ "cp-orange-vertical": {
+  "unmapped": [
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "dev/dev_measuregeneric01"
+  ]
+ },
+ "cp-orange-x3": {
+  "devgrid": [
+   "brick/brickwall002",
+   "brick/brickwall003",
+   "concrete/computerwall003",
+   "concrete/computerwall003d",
+   "concrete/computerwall005d",
+   "concrete/computerwall006",
+   "concrete/concretefloor005",
+   "concrete/concretefloor007b",
+   "concrete/concretewall002d",
+   "concrete/concretewall002e",
+   "concrete/concretewall004",
+   "concrete/concretewall005",
+   "dev/dev_measuregeneric01",
+   "dev/dev_measuregeneric01b",
+   "tfcustoms/color_grey",
+   "tfcustoms/color_orange"
+  ],
+  "wrong": [
+   "brick/brickwall002",
+   "brick/brickwall003",
+   "concrete/computerwall003",
+   "concrete/computerwall003d",
+   "concrete/computerwall005d",
+   "concrete/computerwall006",
+   "concrete/concretefloor005",
+   "concrete/concretefloor007b",
+   "concrete/concretewall002d",
+   "concrete/concretewall002e",
+   "concrete/concretewall004",
+   "dev/dev_measuregeneric01b",
+   "models/props_2fort/building_farm01_wall",
+   "models/props_badlands/buildings_redwood_walls01"
+  ]
+ },
+ "cp-orange-z7": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "dev/dev_prisontvoverlay003"
+  ],
+  "unmapped": [
+   "coalmines/red_wall3_middle",
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red",
+   "customdev/dev_measurewall01blu",
+   "customdev/dev_measurewall01red",
+   "egypt/noflat_wall_02",
+   "props/combine_display01b",
+   "props/combine_display01c",
+   "props/plasticwall001a",
+   "props/plasticwall002a",
+   "signs/hazard_blue001",
+   "signs/hazard_red001",
+   "test/color005",
+   "test/color006",
+   "test/color008",
+   "test/color011",
+   "test/color012",
+   "test/color_blue",
+   "test/color_green",
+   "test/color_red"
+  ],
+  "wrong": [
+   "composite/citymap001d",
+   "concrete/computerwall003",
+   "concrete/computerwall005d",
+   "concrete/floor_carpet002",
+   "dev/dev_measuregeneric01",
+   "metal/citadel_metalwall063a",
+   "metal/citadel_metalwall077a",
+   "test/color_green",
+   "tile/tile_ceiling_001a",
+   "water/water_2fort_beneath.vmt"
+  ]
+ },
+ "cp-overflow-v4": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "shadertest/translucentspecularsphericalenvmapwithmaskedbase"
+  ],
+  "unmapped": [
+   "cp_floodway_b1/bsod",
+   "cp_floodway_b1/camera1",
+   "cp_floodway_b1/camera3",
+   "cp_floodway_b1/camera4",
+   "cp_floodway_b1/tvimages",
+   "cp_overflow/overflow_credits2048",
+   "cp_overflow/overflow_sealcredits1",
+   "cp_overflow/river01",
+   "cp_overflow/river02",
+   "de_prodigy/prodmapd",
+   "models/props_lab/cornerunit_cloud",
+   "shadertest/translucentspecularsphericalenvmapwithmaskedbase",
+   "signs/hazard_yellow001",
+   "signs/world_map001a"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/computerwall003",
+   "concrete/computerwall005d",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "nature/blendgrassground001",
+   "nature/blendgrassground002",
+   "nature/blendgrassground002_wvt_patch",
+   "nature/dirtground001",
+   "skybox/card001",
+   "skybox/foliage_card01",
+   "wood/wall004"
+  ]
+ },
+ "cp-process": {
+  "unmapped": [
+   "props/monitor_world_blue",
+   "props/monitor_world_red",
+   "props/plasticwall002a",
+   "props/plasticwall003a"
+  ],
+  "wrong": [
+   "concrete/computerwall005d",
+   "concrete/concretewall002b",
+   "concrete/concretewall002c",
+   "concrete/concretewall004c",
+   "concrete/concretewall008b",
+   "concrete/concretewall015",
+   "concrete/wall011",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a"
+  ]
+ },
+ "cp-redfort-b3": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "mrmof/banner01",
+   "mrmof/banner02"
+  ],
+  "wrong": [
+   "metal/ibeam001",
+   "metal/ibeam002"
+  ]
+ },
+ "cp-science2": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "props/plasticwall002a",
+   "props/plasticwall003a",
+   "shmitz/lab/lab_map_blu",
+   "shmitz/lab/lab_map_red",
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/concretefloor002b",
+   "concrete/concretewall002c",
+   "concrete/concretewall015",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a",
+   "water/water_well_beneath.vmt"
+  ]
+ },
+ "cp-shock": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "props/cobweb001"
+  ],
+  "unmapped": [
+   "props/cobweb001",
+   "props/computer_panel_002b"
+  ],
+  "wrong": [
+   "concrete/concretewall008b",
+   "tile/tile_ceiling_001a",
+   "wood/wall001",
+   "wood/wall020",
+   "wood/wall020b"
+  ]
+ },
+ "cp-station": {
+  "wrong": [
+   "concrete/computerwall005d",
+   "concrete/concretefloor002b",
+   "concrete/concretewall002b",
+   "concrete/concretewall002c",
+   "concrete/concretewall004c",
+   "metal/ibeam002",
+   "metal/wall013",
+   "nature/dirtground001",
+   "wood/wall015",
+   "wood/wall023"
+  ]
+ },
+ "cp-towerbridge": {
+  "opaque": [
+   "tb/tb1",
+   "tb/tb2",
+   "tb/tb3",
+   "tb/tb4",
+   "tb/tb5"
+  ],
+  "unmapped": [
+   "props/computer_panel_001b",
+   "props/computer_panel_004b",
+   "signs/hazard_yellow001",
+   "tb/tb1",
+   "tb/tb2",
+   "tb/tb3",
+   "tb/tb4",
+   "tb/tb5"
+  ],
+  "wrong": [
+   "metal/ibeam002"
+  ]
+ },
+ "cp-toystore": {
+  "opaque": [
+   "toystore_materials/fringe"
+  ],
+  "unmapped": [
+   "toystore_materials/brewster_bedroom_wavy",
+   "toystore_materials/brewster_hall_tricolour_2",
+   "toystore_materials/brewster_hall_trim_yellow",
+   "toystore_materials/brewster_kitchen_trim_brown",
+   "toystore_materials/brewster_kitchen_trim_green",
+   "toystore_materials/brewster_living_trim_green",
+   "toystore_materials/fringe",
+   "toystore_materials/kev_boy_lyrics",
+   "toystore_materials/kev_boy_v_robot",
+   "toystore_materials/kitchen_counter",
+   "toystore_materials/muskatli_living_floor",
+   "toystore_materials/office_building",
+   "toystore_materials/office_building_2",
+   "toystore_materials/office_building_3",
+   "toystore_materials/office_building_4",
+   "toystore_materials/office_building_5",
+   "toystore_materials/pin_up_december"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/concretewall006",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "tile/tile_ceiling_001a",
+   "toystore_materials/muskatli_bedroom_carpet",
+   "toystore_materials/office_building_5",
+   "toystore_materials/road_mat",
+   "toystore_materials/shawfloors_living_carpet",
+   "wood/wall001"
+  ]
+ },
+ "cp-train": {
+  "unmapped": [
+   "2train/tracks",
+   "props/plasticwall003a"
+  ],
+  "wrong": [
+   "2train/sand",
+   "metal/wall013"
+  ]
+ },
+ "cp-treehouse": {
+  "flat": [
+   "tools/toolsblack"
+  ]
+ },
+ "cp-warpath2": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/concretewall004c",
+   "concrete/concretewall011b",
+   "concrete/concretewall011c",
+   "concrete/concretewall013a",
+   "metal/ibeam002",
+   "wood/wall003"
+  ]
+ },
+ "cp-whitebase-v1": {
+  "flat": [
+   "effects/tp_eyefx/tp_black",
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "models/props_spytech/computer_radar"
+  ],
+  "unmapped": [
+   "models/props_farm/silo002",
+   "models/props_gameplay/cap_point_base_blue",
+   "models/props_lab/computer_disp",
+   "models/props_lab/eyescanner_disp",
+   "models/props_lab/generatorconsole_disp",
+   "models/props_lab/hevcharger_faceplate",
+   "models/props_spytech/computer_radar",
+   "props/combine_display01a",
+   "props/combine_display01b",
+   "props/combine_display01c",
+   "props/computer_panel_001b",
+   "props/computer_panel_002b",
+   "props/monitor_world_blue",
+   "test/color013"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/computerwall003b",
+   "concrete/concretewall006",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "nature/grass_02",
+   "nature/sewer_water001_bottom",
+   "wood/wall020b"
+  ]
+ },
+ "cp-wolf": {
+  "unmapped": [
+   "props/plasticwall003a",
+   "props/plasticwall003b"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/concretefloor002b",
+   "concrete/concretewall004c",
+   "concrete/concretewall008b",
+   "concrete/concretewall008c",
+   "concrete/concretewall013a",
+   "concrete/floor_carpet001",
+   "concrete/wall011",
+   "dev/dev_measuregeneric01",
+   "metal/wall013",
+   "wood/wall020"
+  ]
+ },
+ "crackhouse": {},
+ "ctf-100-yards": {
+  "unmapped": [
+   "models/props_mining/computer_industrial01",
+   "props/computer_panel_005b",
+   "props/computer_panel_006b",
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/computerwall001",
+   "concrete/computerwall003",
+   "concrete/concretewall008b",
+   "tile/tile_ceiling_001a",
+   "water/water_2fort_beneath.vmt"
+  ]
+ },
+ "ctf-aerospace-b4": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "boards/aerospace_bluboard",
+   "boards/aerospace_redboard",
+   "complex/blindsnight",
+   "signs/world_map001a",
+   "signs/world_map002a",
+   "vines/vines",
+   "vines/vines2"
+  ],
+  "wrong": [
+   "boards/aerospace_bluboard",
+   "concrete/computerwall003",
+   "concrete/concretefloor002b",
+   "concrete/concretewall015",
+   "concrete/floor_carpet001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a"
+  ]
+ },
+ "ctf-atrophy": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "egypt/flat_wall_02",
+   "egypt/flat_wall_03",
+   "egypt/flat_wall_skinny_01",
+   "egypt/hyro_03",
+   "egypt/hyro_border_bump_new",
+   "egypt/smaller_flat_edge_border_01",
+   "swamp/nature/vine002"
+  ],
+  "wrong": [
+   "metal/ibeam002",
+   "stone/stone_floor_01"
+  ]
+ },
+ "ctf-bank-job": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "signs/world_map001",
+   "signs/world_map002"
+  ],
+  "unmapped": [
+   "custom_textures/blackprojector",
+   "custom_textures/bluecloth",
+   "custom_textures/blueclothlogo",
+   "custom_textures/blueshirt",
+   "custom_textures/computerblack",
+   "custom_textures/computersilver",
+   "custom_textures/crimscene",
+   "custom_textures/graybuilding",
+   "custom_textures/grayshirt",
+   "custom_textures/keyboardblack",
+   "custom_textures/keyboardsilver",
+   "custom_textures/parkingspot",
+   "custom_textures/pyrowall",
+   "custom_textures/redcloth",
+   "custom_textures/redclothlogo",
+   "custom_textures/redcomputerwall",
+   "custom_textures/redshirt",
+   "custom_textures/safedeposit",
+   "custom_textures/silverprojector",
+   "props/monitor_world_blue",
+   "props/monitor_world_red",
+   "props/plasticwall002a",
+   "props/plasticwall003a",
+   "props/screen001a",
+   "props/screen001c",
+   "props/screen002b",
+   "props/screen002c",
+   "signs/hazard_yellow001",
+   "signs/world_map001",
+   "signs/world_map002"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall005d",
+   "concrete/concretewall013a",
+   "concrete/concretewall015",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "custom_textures/parkingstone",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "nature/dirtground001",
+   "tile/tile_ceiling_001a",
+   "wood/wall004"
+  ]
+ },
+ "ctf-barn": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/concretewall013a",
+   "skybox/foliage_card01"
+  ]
+ },
+ "ctf-canyon-final": {
+  "unmapped": [
+   "props/plasticwall002a"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall003b",
+   "concrete/computerwall005d",
+   "concrete/concretefloor002b",
+   "concrete/concretewall002b",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "concrete/wall010",
+   "concrete/wall011",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a",
+   "wood/wall003"
+  ]
+ },
+ "ctf-convoy": {
+  "unmapped": [
+   "tire_convoy"
+  ],
+  "wrong": [
+   "metal/ibeam001",
+   "metal/ibeam002"
+  ]
+ },
+ "ctf-convoy-v2": {
+  "unmapped": [
+   "tire_convoy"
+  ],
+  "wrong": [
+   "metal/ibeam001",
+   "metal/ibeam002"
+  ]
+ },
+ "ctf-cruise-b3a": {
+  "unmapped": [
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall003b",
+   "concrete/concretewall015",
+   "ctf_cruise/metal_hull_02",
+   "dev/dev_measuregeneric01",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a",
+   "wood/wall019"
+  ]
+ },
+ "ctf-dark-tower": {
+  "flat": [
+   "blacknwhite/black",
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "blacknwhite/black",
+   "blacknwhite/circle",
+   "blacknwhite/square",
+   "blacknwhite/white",
+   "customdev/dev_measuregeneric01blu",
+   "customdev/dev_measuregeneric01red"
+  ]
+ },
+ "ctf-freezers-v2": {
+  "wrong": [
+   "concrete/concretefloor002b",
+   "concrete/concretewall002b",
+   "concrete/concretewall002c",
+   "concrete/concretewall004c",
+   "concrete/concretewall013a",
+   "concrete/wall010",
+   "concrete/wall011",
+   "concrete/wall024",
+   "metal/wall013",
+   "nature/blendgrassground001",
+   "tile/tile_ceiling_001a",
+   "wood/wall015a",
+   "wood/wall020"
+  ]
+ },
+ "ctf-hall-of-death": {
+  "wrong": [
+   "concrete/concretewall002b",
+   "concrete/concretewall006",
+   "concrete/concretewall008c",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a",
+   "wood/wall020"
+  ]
+ },
+ "ctf-installation-v2": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "props/plasticwall001a",
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/computerwall005d",
+   "concrete/concretefloor002b",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "nature/blendrockgroundwall002",
+   "wood/wall007"
+  ]
+ },
+ "ctf-magnetic": {
+  "unmapped": [
+   "models/props_farm/toolsblack",
+   "signs/hazard_blue001",
+   "signs/hazard_red001",
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "concrete/computerwall003",
+   "concrete/concretefloor002b",
+   "concrete/concretewall008b",
+   "concrete/concretewall013a",
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a"
+  ]
+ },
+ "ctf-operative": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "props/monitor_world_blue",
+   "props/monitor_world_red",
+   "rintel/bchrome01",
+   "rintel/bchrome02",
+   "rintel/bcomputerwall01",
+   "rintel/bluelight01",
+   "rintel/bluescroll",
+   "rintel/dchrome02",
+   "rintel/electronicsbkgb",
+   "rintel/electronicsbkgr",
+   "rintel/gchrome02",
+   "rintel/gchrometransition01",
+   "rintel/operativehazard01b",
+   "rintel/operativehazard01r",
+   "rintel/rchrome01",
+   "rintel/rchrome02",
+   "rintel/rcomputerwall01",
+   "rintel/redlight01",
+   "rintel/redscroll",
+   "rintel/spawnwall01",
+   "rintel/spawnwall02",
+   "rintel/wchrome01",
+   "rintel/whitelight01",
+   "rintel/whitelight02"
+  ],
+  "wrong": [
+   "metal/ibeam001",
+   "metal/ibeam002"
+  ]
+ },
+ "ctf-outset": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "linktexts/greycliff1",
+   "linktexts/greycliff2",
+   "linktexts/numbers",
+   "linktexts/thatch1"
+  ],
+  "wrong": [
+   "concrete/computerwall003b",
+   "linktexts/thatch1",
+   "wood/wall001"
+  ]
+ },
+ "ctf-pirate-ship": {
+  "unmapped": [
+   "pirate_ship/17th_century_war_soldier_book",
+   "pirate_ship/blackbeard_poster1",
+   "pirate_ship/goldcoins",
+   "pirate_ship/napoleon_book",
+   "pirate_ship/napoleon_picture1",
+   "pirate_ship/napoleon_picture2",
+   "pirate_ship/pirate_map",
+   "pirate_ship/pirate_ship_skull",
+   "test/color_blue",
+   "test/color_red"
+  ],
+  "wrong": [
+   "concrete/floor_carpet001",
+   "concrete/floor_carpet002",
+   "props/carpetfloor008a",
+   "test/color_blue",
+   "test/color_red",
+   "wood/wall015",
+   "wood/wall020b"
+  ]
+ },
+ "ctf-powerhouse-final": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "overlays/drain001"
+  ],
+  "unmapped": [
+   "ctf_powerhouse/blue_shield",
+   "ctf_powerhouse/building_template003",
+   "ctf_powerhouse/building_template003c",
+   "ctf_powerhouse/building_template003g",
+   "ctf_powerhouse/building_template011b",
+   "ctf_powerhouse/building_template011c",
+   "ctf_powerhouse/building_template011g",
+   "ctf_powerhouse/cap_point_base_blue",
+   "ctf_powerhouse/cap_point_base_red",
+   "ctf_powerhouse/powerhouse_map_yellow",
+   "ctf_powerhouse/red_shield",
+   "ctf_powerhouse/sign_lt_blue_base",
+   "ctf_powerhouse/sign_no_power",
+   "ctf_powerhouse/sign_rt_red_base",
+   "ctf_powerhouse/yellow_gradient",
+   "overlays/drain001"
+  ],
+  "wrong": [
+   "concrete/computerwall005d",
+   "concrete/concretewall013a",
+   "ctf_powerhouse/brickwall002e_blu",
+   "metal/ibeam001",
+   "metal/ibeam002"
+  ]
+ },
+ "ctf-royal-b3": {
+  "wrong": [
+   "concrete/computerwall003"
+  ]
+ },
+ "ctf-skating-rink": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "beetle/beetle_blu_2",
+   "beetle/beetle_blu_5",
+   "beetle/beetle_red_2",
+   "beetle/beetle_red_5",
+   "beetle/lapsremaining",
+   "beetle/lapsremaining2",
+   "signs/hazard_blue001",
+   "signs/hazard_red001",
+   "test/color_blue",
+   "test/color_red"
+  ],
+  "wrong": [
+   "agent/woodfloor",
+   "beetle/beetle_red_2",
+   "beetle/beetle_red_5",
+   "beetle/lapsremaining",
+   "metal/ibeam001",
+   "test/color_blue",
+   "test/color_red",
+   "tile/tile_ceiling_001a",
+   "wood/wall003"
+  ]
+ },
+ "ctf-well2": {
+  "unmapped": [
+   "signs/hazard_yellow001"
+  ],
+  "wrong": [
+   "metal/ibeam001",
+   "metal/ibeam002",
+   "tile/tile_ceiling_001a"
+  ]
+ },
+ "dawnville": {},
+ "daybreak": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "overlays/donner_rubble01",
+   "overlays/gravelpath01b",
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "mcjewels/falaisepainting",
+   "mcjewels/falaisepainting2",
+   "mcjewels/naptapestry1",
+   "mcjewels/naptapestry2",
+   "mcjewels/narrowred",
+   "mcjewels/starcrate",
+   "mcjewels/vincrate1",
+   "mcjewels/vincrate2",
+   "models/props_urban/railing04a",
+   "nature/hay001",
+   "overlays/donner_rubble01",
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/ava_edge4",
+   "rubble/blend_donner_rubble1_rubble001",
+   "rubble/debrisedge001",
+   "rubble/izunorubble3",
+   "rubble/rubble002"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "nature/argentan_blendrubbledirt",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "stone/stonewall002a",
+   "wood/roof_broken2",
+   "wood/wooddoor014b"
+  ]
+ },
+ "deserted": {},
+ "destruction": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "destruction/barb_001",
+   "destruction/light_01"
+  ]
+ },
+ "devtown": {},
+ "dijon": {
+  "opaque": [
+   "models/effects/vol_light001",
+   "wood/woodwall042a"
+  ],
+  "unmapped": [
+   "dod_dijon/general/books",
+   "dod_dijon/general/station1",
+   "dod_dijon/general/station10",
+   "dod_dijon/general/station11",
+   "dod_dijon/general/station12",
+   "dod_dijon/general/station13",
+   "dod_dijon/general/station14",
+   "dod_dijon/general/station2",
+   "dod_dijon/general/station3",
+   "dod_dijon/general/station4",
+   "dod_dijon/general/station5",
+   "dod_dijon/general/station6",
+   "dod_dijon/general/station7",
+   "dod_dijon/general/station8",
+   "dod_dijon/general/station9",
+   "dod_dijon/rues/braisne",
+   "dod_dijon/rues/chouette",
+   "dod_dijon/rues/forges",
+   "dod_dijon/rues/jeux",
+   "dod_dijon/rues/musette",
+   "dod_dijon/rues/parc",
+   "dod_dijon/rues/placeducs",
+   "dod_dijon/rues/placenotredame",
+   "dod_dijon/rues/prefecture",
+   "dod_dijon/rues/rabot",
+   "dod_dijon/services/arrivees",
+   "dod_dijon/services/departs",
+   "dod_dijon/services/halles",
+   "dod_dijon/services/hopital",
+   "dod_dijon/services/hotel",
+   "dod_dijon/services/hotel3",
+   "dod_dijon/services/hotelprivate",
+   "dod_dijon/services/moulins",
+   "dod_dijon/shops/cordonnerie2",
+   "dod_dijon/shops/cordonnier",
+   "dod_dijon/shops/fruits2",
+   "dod_dijon/shops/livres2",
+   "dod_dijon/shops/vins2",
+   "lostcoast/monastery/monastery_floor001a",
+   "lostcoast/monastery/monastery_floor001b",
+   "lostcoast/monastery/monastery_floor001c",
+   "lostcoast/monastery/monastery_fresco001h",
+   "lostcoast/monastery/monastery_fresco001o",
+   "lostcoast/monastery/monastery_wall004a",
+   "rubble/ava_edge4"
+  ],
+  "wrong": [
+   "stone/stonewall004a"
+  ]
+ },
+ "dm-hot-cn-v1": {
+  "flat": [
+   "mustafar/extcable_d"
+  ],
+  "wrong": [
+   "mustafar/concretetest_s"
+  ]
+ },
+ "dm-industrial-gamma": {
+  "flat": [
+   "tools/toolsblack"
+  ]
+ },
+ "dm-moron": {},
+ "dm-morpheus": {
+  "wrong": [
+   "dev/dev_measuregeneric01"
+  ]
+ },
+ "dm-overwatch": {},
+ "dm-scarletdevilmansion": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "wrong": [
+   "concrete/floor_carpet002",
+   "decals/sdm/boom1",
+   "decals/sdm/newh",
+   "decals/sdm/newi",
+   "decals/sdm/rumi",
+   "sdm/batiments/slateroof",
+   "sdm/mansion_inside/wall4",
+   "tile/tile_ceiling_001a",
+   "wood/wall003"
+  ]
+ },
+ "dust-factory": {
+  "wrong": [
+   "dev/valuesand10"
+  ]
+ },
+ "factory-secrets": {
+  "wrong": [
+   "nature/blenddirtdirt001a"
+  ]
+ },
+ "farmers": {},
+ "frostfire": {
+  "opaque": [
+   "metal/metalladder001a"
+  ],
+  "unmapped": [
+   "frostfire/crate10",
+   "frostfire/offdesktop"
+  ],
+  "wrong": [
+   "concrete/metalwall001b_cheap"
+  ]
+ },
+ "gg-canyon": {
+  "wrong": [
+   "dev/dev_waterbeneath2"
+  ]
+ },
+ "gg-fy-snow": {},
+ "gg-garage": {},
+ "gg-krusty-krab": {
+  "wrong": [
+   "cs_havana/white"
+  ]
+ },
+ "gg-lego-arena": {
+  "wrong": [
+   "my_lego1/orange_wall3d",
+   "my_lego1/red",
+   "my_lego1/red_block",
+   "my_lego1/red_wall3d",
+   "my_lego1/white_wall3d"
+  ]
+ },
+ "gg-punishment": {
+  "wrong": [
+   "customs/texweiss_1",
+   "dev/dev_measuregeneric01"
+  ]
+ },
+ "gg-simpsons-x": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "wrong": [
+   "simpsons/aztec",
+   "simpsons/bowlroof",
+   "simpsons/burns",
+   "simpsons/burnsdoorb",
+   "simpsons/bus",
+   "simpsons/bushs",
+   "simpsons/car",
+   "simpsons/car_front",
+   "simpsons/door",
+   "simpsons/duffmachineside",
+   "simpsons/flanderroof",
+   "simpsons/flandersdoor2",
+   "simpsons/flandersgarage",
+   "simpsons/flandersroof",
+   "simpsons/flanderswindow2",
+   "simpsons/garage",
+   "simpsons/grass",
+   "simpsons/homer",
+   "simpsons/homerroof2",
+   "simpsons/kwikimartside",
+   "simpsons/moesw",
+   "simpsons/nukecan",
+   "simpsons/pipes",
+   "simpsons/plex",
+   "simpsons/plexband",
+   "simpsons/plexband2",
+   "simpsons/purple",
+   "simpsons/rug",
+   "simpsons/sodaside",
+   "simpsons/stucco",
+   "simpsons/trailer",
+   "simpsons/window",
+   "simpsons/window1"
+  ]
+ },
+ "gg-woods": {},
+ "goodwood": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "fachwerk1/b3",
+   "fachwerk1/b5",
+   "fachwerk1/gb6",
+   "fachwerk1/j7",
+   "nature/hay001",
+   "rubble/anvil_blend3",
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/ava_edge4",
+   "rubble/blend_donner_rubble1_rubble001",
+   "rubble/debrisedge001",
+   "rubble/donner_rubble1",
+   "rubble/rubble001",
+   "spineroyal/destruction/destruct_brokend3_spi",
+   "spineroyal/destruction/destruct_rubble1_spi",
+   "spineroyal/destruction/destruct_walla1_spi",
+   "spineroyal/destruction/destruct_wallb1_spi",
+   "spineroyal/destruction/destruct_wallb2_spi",
+   "spineroyal/destruction/destruct_walld1_spi",
+   "spineroyal/destruction/destruct_walle1_spi",
+   "spineroyal/destruction/destruct_walle2_spi",
+   "spineroyal/destruction/destruct_walle3_spi",
+   "spineroyal/destruction/destruct_wallf1_spi",
+   "spineroyal/destruction/destruct_wallh1_spi",
+   "spineroyal/destruction/destruct_wallpr1_spi",
+   "spineroyal/tudor/tudora1_spi",
+   "spineroyal/tudor/tudorc2_spi",
+   "spineroyal/tudor/tudord1_spi",
+   "spineroyal/tudor/tudord2_spi",
+   "spineroyal/tudor/tudore1_spi",
+   "spineroyal/tudor/tudorf1_spi",
+   "spineroyal/tudor/tudorf2_spi"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "metal/citadel_tilefloor016a_cheap",
+   "plaster/stuccowall_italy01",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "stone/base_wall003",
+   "stone/stonewall002a",
+   "wood/roof_broken2",
+   "wood/wooddoor014b"
+  ]
+ },
+ "hangar": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "de_nuke/nukskylighta"
+  ],
+  "unmapped": [
+   "custom/adsmap/bus_slides01",
+   "mapspeciality/cs_seizure/cargo_silhouette"
+  ],
+  "wrong": [
+   "cs_italy/white",
+   "de_train/train_roofgreebles_02",
+   "de_train/train_roofgreebles_03",
+   "de_train/train_roofgreebles_04"
+  ]
+ },
+ "hangumhigh": {
+  "wrong": [
+   "cs_havana/white"
+  ]
+ },
+ "harrington": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "rubble/ava_edge1"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "metal/ironmetal01",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "wood/wooddoor014b"
+  ]
+ },
+ "hill-classic": {
+  "unmapped": [
+   "nature/cloud002",
+   "nature/mountain001",
+   "rubble/ava_edge1",
+   "rubble/debrisedge001"
+  ],
+  "wrong": [
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "rubble/blendrubbledirt001a_avalanche"
+  ]
+ },
+ "industrial-beta": {
+  "unmapped": [
+   "black_hawk_maps/dwarf"
+  ]
+ },
+ "karnak": {},
+ "kolsch": {
+  "opaque": [
+   "dod_kolsch/credits"
+  ],
+  "unmapped": [
+   "dod_kolsch/canal03",
+   "dod_kolsch/credits",
+   "dod_kolsch/rails01",
+   "dod_kolsch/rubble01",
+   "dod_kolsch/sky_river_detials",
+   "dod_kolsch/stairs01",
+   "dod_kolsch/trim01",
+   "dod_kolsch/trim02",
+   "dod_kolsch/trim03",
+   "dod_kolsch/wall01a",
+   "dod_kolsch/wall01b",
+   "dod_kolsch/wall03a",
+   "dod_kolsch/wall03b",
+   "dod_kolsch/wall04a",
+   "dod_kolsch/wall04b",
+   "dod_kolsch/wall05a",
+   "dod_kolsch/wall05b",
+   "dod_kolsch/wall07",
+   "dod_kolsch/wall07b",
+   "dod_kolsch/wall07c",
+   "dod_kolsch/wall08a",
+   "dod_kolsch/wall09a",
+   "dod_kolsch/wall10a",
+   "dod_kolsch/wall10c",
+   "dod_kolsch/wall12a",
+   "dod_kolsch/wall12c",
+   "dod_kolsch/wall13"
+  ],
+  "wrong": [
+   "dod_kolsch/roof01",
+   "dod_kolsch/roofdownside",
+   "dod_kolsch/rooftrim01"
+  ]
+ },
+ "lennon": {
+  "unmapped": [
+   "rubble/ava_edge1",
+   "rubble/ava_edge3",
+   "rubble/ava_edge4",
+   "rubble/blend_donner_rubble1_rubble001",
+   "rubble/rubble001"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "plaster/plasterwall008a",
+   "plaster/stuccowall01",
+   "rubble/blend_donner_rubble1_dirtfloor013a"
+  ]
+ },
+ "mansion": {
+  "wrong": [
+   "source_studios/wallplaster01a",
+   "source_studios/wallplaster01b",
+   "source_studios/wallplaster01c"
+  ]
+ },
+ "marseilles": {
+  "opaque": [
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "my_textures/wall2",
+   "my_textures/wall3",
+   "rubble/ava_edge1"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "my_textures/wall2",
+   "my_textures/wall3",
+   "plaster/plasterwall008a",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "stone/base_wall003",
+   "stone/stonewall002a",
+   "stone/stonewall004a",
+   "wood/roof_broken2",
+   "wood/wooddoor014b"
+  ]
+ },
+ "mendrion": {},
+ "militia-anticover": {
+  "unmapped": [
+   "nature/milmountains003",
+   "nature/milmountains004"
+  ],
+  "wrong": [
+   "liquids/militiawaterbeneath"
+  ]
+ },
+ "modern-shootout": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "cs_havana/offtrima",
+   "shadertest/sphericalenvmap"
+  ]
+ },
+ "nature-survival": {
+  "unmapped": [
+   "less/strawbrown"
+  ],
+  "wrong": [
+   "nature/water_dx70_beneath"
+  ]
+ },
+ "omaha-v2": {
+  "opaque": [
+   "decals/decalmetalspeaker002a"
+  ],
+  "unmapped": [
+   "models/mapmodels/flags/axisflag",
+   "pharaon"
+  ],
+  "wrong": [
+   "nature/blenddirtgrass008b"
+  ]
+ },
+ "operation-925": {
+  "unmapped": [
+   "cs_office/cs_whiteboard_01",
+   "overlays/urban_paintswatch_01a",
+   "realworldtextures/new/bigrug4",
+   "realworldtextures/new/wall_b04",
+   "realworldtextures/newer/1/building_1_03",
+   "realworldtextures/newer/1/building_1_04",
+   "realworldtextures/newer/1/floor_1_04",
+   "realworldtextures/newer/1/rollup_1_01"
+  ],
+  "wrong": [
+   "realworldtextures/new/wall_b04",
+   "realworldtextures/walls/mysticblack"
+  ]
+ },
+ "oxe-battleground": {},
+ "pacific-b1": {
+  "unmapped": [
+   "dod_pacific/cs_cliff01",
+   "dod_pacific/shermanclip",
+   "dod_pacific/treeclip",
+   "nature/hay001"
+  ]
+ },
+ "poolhouse": {},
+ "radiactivno": {
+  "unmapped": [
+   "stalker/crete_floor_linol",
+   "stalker/crete_podval",
+   "stalker/crete_schiffer2",
+   "stalker/ston_ros_wall_03",
+   "stalker/ston_zabor_02"
+  ],
+  "wrong": [
+   "stalker/crete_dirty1_gr"
+  ]
+ },
+ "salerno": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "opaque": [
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "dod_salerno/wndc_w",
+   "rubble/ava_edge1",
+   "rubble/blend_donner_rubble1_rubble001",
+   "rubble/rubble001"
+  ],
+  "wrong": [
+   "metal/ironmetal01",
+   "nature/argentan_blendrubbledirt",
+   "plaster/plasterwall008a",
+   "plaster/stuccowall01",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "stone/stonewall002a",
+   "wood/roof_broken2"
+  ]
+ },
+ "seine-crossing": {},
+ "snowbridge-explode": {
+  "wrong": [
+   "ground/blenddirtsnow01"
+  ]
+ },
+ "steamlab-fix": {
+  "wrong": [
+   "models/props_pipes/pipeset_metal"
+  ]
+ },
+ "strand": {
+  "flat": [
+   "models/mapmodels/barbed_wire/wire2",
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "models/mapmodels/barbed_wire/wire2",
+   "nature/cloud001d",
+   "rubble/k_rubble1",
+   "strand/sign_arrow",
+   "strand/sign_beach",
+   "strand/sign_biggun",
+   "strand/sign_bunker",
+   "strand/sign_ladder",
+   "strand/strand_camo_ltbrown2",
+   "strand/strand_charliemap",
+   "strand/strand_hedge",
+   "strand/strand_trench_support",
+   "strand/strand_trenchwall002a"
+  ],
+  "wrong": [
+   "metal/ironmetal01",
+   "strand/sign_beach"
+  ]
+ },
+ "sturm": {
+  "opaque": [
+   "dev/dev_measureladder01",
+   "dod_sturm/wooden_gate"
+  ],
+  "unmapped": [
+   "rubble/anvil_blend3",
+   "rubble/anvil_blend3_wvt_patch",
+   "rubble/ava_edge3",
+   "rubble/debrisedge001"
+  ],
+  "wrong": [
+   "brick/brickwall004a",
+   "ground/pi_road",
+   "nature/blenddirtgrass001a",
+   "wwii/roof/rooftile_02_diffuse",
+   "wwii/wallpaper/wallpaper03"
+  ]
+ },
+ "stuttgart": {
+  "opaque": [
+   "wood/roof_broken2"
+  ],
+  "unmapped": [
+   "fachwerk1/blend_cblrubble",
+   "fachwerk1/cbl1",
+   "fachwerk1/church2",
+   "fachwerk1/church3",
+   "fachwerk1/clk1a",
+   "fachwerk1/gb6",
+   "fachwerk1/lagerlu4",
+   "fachwerk1/lagerlu5",
+   "rubble/ava_edge1",
+   "rubble/ava_edge4",
+   "spineroyal/destruction/destruct_walle1_spi",
+   "spineroyal/destruction/destruct_walle3_spi",
+   "spineroyal/destruction/destruct_wallh1_spi",
+   "spineroyal/tudor/tudora1_spi",
+   "spineroyal/tudor/tudord1_spi",
+   "spineroyal/tudor/tudord2_spi"
+  ],
+  "wrong": [
+   "stone/pi_road",
+   "wood/roof_broken2",
+   "wood/wooddoor014b"
+  ]
+ },
+ "tension": {},
+ "texture-crazy-run": {
+  "opaque": [
+   "dev/dev_measureladder01"
+  ],
+  "wrong": [
+   "dev/dev_measuregeneric01"
+  ]
+ },
+ "tropic-wars": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "de_prodigy/floor05"
+  ]
+ },
+ "tunisia": {
+  "opaque": [
+   "models/effects/vol_light001"
+  ],
+  "unmapped": [
+   "jake/tunis_inlay",
+   "jake/tunisia_sign",
+   "rubble/ava_edge1"
+  ],
+  "wrong": [
+   "jake/mysandblendgrass",
+   "nature/argentan_blendrubbledirt"
+  ]
+ },
+ "tunnel-rats": {},
+ "vigilance": {
+  "flat": [
+   "tools/toolsblack"
+  ],
+  "unmapped": [
+   "custom/vigilance/blendicetunnel",
+   "custom/watchtower/wt_tudor",
+   "custom/watchtower/wt_tudor2",
+   "custom/watchtower/wt_tudor3",
+   "custom/watchtower/wt_tudor4",
+   "custom/watchtower/wt_tudor6",
+   "kalt/mountain001",
+   "mapdesc/credits",
+   "rubble/ava_edge1",
+   "rubble/ava_edge4",
+   "rubble/donner_rubble1"
+  ],
+  "wrong": [
+   "nature/argentan_blendrubbledirt",
+   "plaster/stuccowall01",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
+   "stone/stonewall002a",
+   "wood/wooddoor014b"
+  ]
+ },
+ "ware": {},
+ "warehouse-atx": {
+  "unmapped": [
+   "ama/my",
+   "ama/nasta",
+   "ama/shot",
+   "ama/starcraft2_1",
+   "ama/sud_atk",
+   "de_chateau/booksa",
+   "ware_house/3map_step_wall",
+   "ware_house/barbwire",
+   "ware_house/block",
+   "ware_house/box",
+   "ware_house/container",
+   "ware_house/container_inner",
+   "ware_house/container_s",
+   "ware_house/exit",
+   "ware_house/exit_1",
+   "ware_house/gane",
+   "ware_house/gdo",
+   "ware_house/harbor_f",
+   "ware_house/new_top_wall",
+   "ware_house/new_wall",
+   "ware_house/new_wallout",
+   "ware_house/new_wallouta",
+   "ware_house/office_celling",
+   "ware_house/office_wall_block",
+   "ware_house/office_wall_pole",
+   "ware_house/out_building",
+   "ware_house/out_light",
+   "ware_house/paper_box",
+   "ware_house/paper_box_t",
+   "ware_house/rdc",
+   "ware_house/rdo",
+   "ware_house/rdot",
+   "ware_house/shotter",
+   "ware_house/skne",
+   "ware_house/walf",
+   "ware_house/wall",
+   "ware_house/walld",
+   "ware_house/wger",
+   "ware_house/win"
+  ],
+  "wrong": [
+   "dev/dev_measuregeneric01",
+   "ware_house/air_road",
+   "ware_house/air_road_top",
+   "ware_house/new_top_wall",
+   "ware_house/roof"
+  ]
+ },
+ "welcometomexicov6": {
+  "wrong": [
+   "dev/dev_waterbeneath2",
+   "nature/blenddirtgrass001b",
+   "nature/sewer_water001_bottom"
+  ]
+ },
+ "whitehouse": {
+  "unmapped": [
+   "de_prodigy/floor05",
+   "models/props/de_train/barrel0008"
+  ]
+ },
+ "wild-west": {
+  "wrong": [
+   "dev/valuesand10"
+  ]
+ },
+ "wn71": {
+  "opaque": [
+   "spineroyal/bunkerz/bunkerzhatch2_spi"
+  ],
+  "unmapped": [
+   "nature/cloud001d_slow",
+   "rubble/debrisedge001",
+   "spineroyal/bunkerz/bunkerzhatch2_spi",
+   "wicked_custom/facade/blimp_facade_1",
+   "wicked_custom/facade/hedgehog_facade_1",
+   "wicked_custom/facade/lcvp_facade_1",
+   "wicked_custom/facade/lcvp_facade_3",
+   "wicked_custom/facade/sherman_facade_1",
+   "wicked_custom/facade/ship_facade_1",
+   "wicked_custom/facade/tanktrap_facade_1"
+  ],
+  "wrong": [
+   "wicked_custom/facade/sherman_facade_1",
+   "wicked_custom/terrain/blend_dirtgrass_5",
+   "wicked_custom/terrain/blend_dirtgrass_5_wvt_patch",
+   "wicked_custom/terrain/dirt_2"
+  ]
+ }
+}

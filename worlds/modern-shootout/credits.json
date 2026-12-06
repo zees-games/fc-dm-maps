@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_PavingStones067",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_08",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones067",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_08",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete044C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -173,7 +163,7 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -187,23 +177,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 24
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Concrete008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -567,11 +547,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock062",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_tiles",
+   "author": "Christopher Melani",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock062",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_tiles",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 19
   },
@@ -674,6 +654,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -787,16 +777,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -897,11 +877,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones052",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones052",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
@@ -1157,11 +1137,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground059",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground059",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -1323,7 +1303,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 16
+   "uses": 18
   },
   {
    "kind": "model",
@@ -1343,7 +1323,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 16
+   "uses": 15
   },
   {
    "kind": "model",

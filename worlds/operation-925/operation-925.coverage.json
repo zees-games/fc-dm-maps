@@ -5,14 +5,14 @@
  "sha256": "f04feadb3a87a57397a16a094f7a76d090a29be48ad366b0dc3aa20bb138e414",
  "textures": {
   "looked_up": 89,
-  "drawn": 173,
+  "drawn": 180,
   "by_tier": {
    "addon": 21,
    "default": 60,
    "fallback": 8
   },
   "free_by_tier": {
-   "addon": 164,
+   "addon": 171,
    "default": 9
   },
   "nearest_photo": [
@@ -40,10 +40,13 @@
    "models/props/cs_office/cabinet_overhead",
    "models/props/cs_office/chair_office",
    "models/props/cs_office/coffee_mug",
+   "models/props/cs_office/coffee_mug2",
+   "models/props/cs_office/coffee_mug3",
    "models/props/cs_office/computer",
    "models/props/cs_office/computer_case",
    "models/props/cs_office/file_box",
    "models/props/cs_office/fire_extinguisher",
+   "models/props/cs_office/fire_extinguisher_de",
    "models/props/cs_office/ladder_office",
    "models/props/cs_office/light_inset",
    "models/props/cs_office/microwave",
@@ -61,6 +64,7 @@
    "models/props/cs_office/trash_can",
    "models/props/cs_office/tv_plasma",
    "models/props/cs_office/vending_machine",
+   "models/props/cs_office/vending_machine_off",
    "models/props/de_boathouse/cart_utility_01",
    "models/props/de_house/swat_van_generic",
    "models/props/de_inferno/cinderblock",
@@ -83,12 +87,14 @@
    "models/props/props_utilities/electric_cables01",
    "models/props_equipment/firepipe02",
    "models/props_foliage/ivy01",
+   "models/props_foliage/ivy01a",
    "models/props_foliage/mall_trees_branches01",
    "models/props_foliage/urban_trees_barks01",
    "models/props_foliage/urban_trees_barks01_medium",
    "models/props_foliage/urban_trees_branches03",
    "models/props_foliage/urban_trees_branches03_medium",
    "models/props_fortifications/police_barrier001",
+   "models/props_fortifications/police_barrier001b",
    "models/props_fortifications/traffic_barrier001",
    "models/props_industrial/warehouse_shelves",
    "models/props_interiors/bucket_tools",
@@ -97,6 +103,7 @@
    "models/props_interiors/chairlobby01",
    "models/props_interiors/copymachine01",
    "models/props_interiors/lamps_off",
+   "models/props_interiors/lamps_on",
    "models/props_interiors/paper_tray",
    "models/props_interiors/printer",
    "models/props_interiors/sconce02a",
@@ -163,11 +170,11 @@
   ]
  },
  "models": {
-  "looked_up": 129,
+  "looked_up": 127,
   "by_tier": {
-   "category": 10,
-   "default": 113,
-   "fallback": 6
+   "category": 15,
+   "default": 111,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -217,11 +224,6 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props/cs_italy/paint_roller.mdl",
-   "props/de_vertigo/cementmixer.mdl",
-   "props/de_vertigo/construction_stack_plywood_01.mdl",
-   "props_fortifications/traffic_barrier001.mdl",
-   "props_urban/garden_hose001.mdl",
    "props_urban/hotel_ceiling_firealarm001.mdl"
   ],
   "sounds_unmapped": [
@@ -241,7 +243,7 @@
  "counts": {
   "textures_unmapped": 8,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 1,
   "sounds_unmapped": 3,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -251,10 +253,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 825,
-  "rescaled": 390,
-  "fitted_in": 35,
+  "fits": 813,
+  "rescaled": 402,
+  "fitted_in": 33,
   "boxed": 22,
-  "unmeasured": 2
+  "unmeasured": 131
  }
 }

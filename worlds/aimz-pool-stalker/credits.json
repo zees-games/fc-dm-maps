@@ -227,27 +227,7 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 36
-  },
-  {
-   "kind": "model",
-   "name": "chest",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
+   "name": "lib/kenney_factory-kit_door-wide-half",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
@@ -257,13 +237,33 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_124x150x45_7a6a50",
+   "name": "lib/kenney_furniture-kit_kitchenCabinetUpperCorner",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_107x6x123_7a7a70",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 1
+   "uses": 70
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_concrete_road_barrier",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_road_barrier",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -274,6 +274,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_pastic_container",
+   "author": "Galo Benivegna",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_pastic_container",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -317,13 +327,33 @@
   },
   {
    "kind": "model",
-   "name": "rock",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 5
+   "name": "lib/sf_low_poly_cargo_container_27a114",
+   "author": "yxungsauce2",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-27a114c8a5a7476fb28c54a0177ee6c7",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_modern_bench_1_caa451",
+   "author": "Elasta Kristya",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_trash_can_3836ff",
+   "author": "bazz4r",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-3836ff67877248c2a820e6a969984aac",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
   }
  ]
 }

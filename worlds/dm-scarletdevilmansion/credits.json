@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground094A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground094A",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 97
+   "uses": 115
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 93
+   "uses": 91
   },
   {
    "kind": "texture",
@@ -133,7 +133,7 @@
    "url": "https://ambientcg.com/view?id=Gravel021",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 54
+   "uses": 59
   },
   {
    "kind": "texture",
@@ -147,16 +147,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 184
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_inlaid_concrete_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -164,16 +154,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 36
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -287,13 +267,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground094A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground094A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 24
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -383,7 +363,7 @@
    "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 21
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -514,6 +494,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock060",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock060",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -737,36 +727,6 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 33
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_bookpile",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -774,6 +734,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_exitsign",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -787,13 +757,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_factory-kit_box-large",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_graveyard-kit_candle-multiple",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 100
+   "uses": 103
   },
   {
    "kind": "model",
@@ -803,7 +783,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 6
   },
   {
    "kind": "model",
@@ -817,13 +797,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_100x5x100_8a6a40",
+   "name": "lib/own_box_100x92x99_d8d8c8",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 165
+   "uses": 226
   },
   {
    "kind": "model",
@@ -944,6 +924,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_sofa_03",
+   "author": "Fran Calvente",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/sofa_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1074,16 +1064,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 207
-  },
-  {
-   "kind": "model",
-   "name": "log",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 17
   },
   {
    "kind": "sound",

@@ -5,14 +5,14 @@
  "sha256": "034b78c57e172ac4d7b9302fc40f023444d8a21eee1b8fdb56f609e3175eef72",
  "textures": {
   "looked_up": 92,
-  "drawn": 105,
+  "drawn": 110,
   "by_tier": {
    "addon": 13,
    "default": 72,
    "fallback": 7
   },
   "free_by_tier": {
-   "addon": 93,
+   "addon": 98,
    "default": 11
   },
   "nearest_photo": [
@@ -61,6 +61,7 @@
    "metal/wall027b",
    "metal/wall028",
    "models/aerospace/cavecrystal/cavecrystal",
+   "models/aerospace/cavecrystal/cavecrystalred",
    "nature/blendgroundtograss007_wvt_patch",
    "rockwall/blendrockgroundwallforest01",
    "rockwall/blendrockgroundwallforest01_wvt_patch",

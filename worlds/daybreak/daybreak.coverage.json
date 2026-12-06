@@ -5,14 +5,14 @@
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
   "looked_up": 285,
-  "drawn": 302,
+  "drawn": 299,
   "by_tier": {
-   "addon": 115,
-   "default": 152,
+   "addon": 114,
+   "default": 153,
    "fallback": 18
   },
   "free_by_tier": {
-   "addon": 291,
+   "addon": 287,
    "default": 11
   },
   "nearest_photo": [
@@ -40,13 +40,13 @@
    "ground/flash_ground_skybox",
    "ground/flash_ground_skyboxtrees",
    "mcjewels/blendcobblegrasstwilight",
-   "mcjewels/falaisepainting",
    "mcjewels/falaisepainting2",
    "mcjewels/mcjwallpaper1",
    "mcjewels/starcrate",
    "mcjewels/vincrate1",
    "mcjewels/vincrate2",
    "metal/metaldoor066a",
+   "models/mcjewels/bottleskin",
    "models/props/cs_office/sofa",
    "models/props/cs_office/sofa_chair",
    "models/props_animated_breakable/smokestack/brickwall002a",
@@ -56,6 +56,7 @@
    "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_urban/railing04a",
    "models/props_wasteland/wood_fence01a",
+   "models/ricochet/well_skin1024",
    "nature/argentan_blendcliffgrass",
    "nature/argentan_blendgrassdirt",
    "nature/argentan_blendrubbledirt",
@@ -66,6 +67,7 @@
    "plaster/marketwall06a",
    "plaster/plaster003wall40",
    "plaster/plaster007wall10",
+   "plaster/plasterceiling005b",
    "plaster/plasterwall004",
    "plaster/plasterwall004a",
    "plaster/plasterwall004b",
@@ -135,6 +137,8 @@
    "tile/tilefloor002b",
    "tile/tilewall006c",
    "tile/walltrim01",
+   "tree_deciduous_01a_branches",
+   "tree_deciduous_01a_trunk",
    "wood/blend_shingles003_snow",
    "wood/blend_shingles006_snow",
    "wood/pwtrim1",
@@ -384,11 +388,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 666,
-  "rescaled": 120,
-  "fits": 158,
-  "fitted_in": 29,
-  "boxed": 9,
-  "rescaled_upright": 3
+  "fits": 462,
+  "rescaled": 742,
+  "boxed": 41,
+  "fitted_in": 40,
+  "rescaled_upright": 3,
+  "unmeasured": 25
  }
 }

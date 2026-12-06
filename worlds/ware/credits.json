@@ -397,13 +397,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_pavers",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete",
+   "url": "https://polyhaven.com/a/concrete_pavers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -434,16 +434,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_pavers",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavers",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -637,16 +627,6 @@
   },
   {
    "kind": "model",
-   "name": "cardboard_box",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_armouredcarrier",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -827,13 +807,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_34x488x8_707070",
+   "name": "lib/own_box_107x129x94_7a6a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 1
+   "uses": 10
   },
   {
    "kind": "model",
@@ -871,16 +851,6 @@
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/brass_vase_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_concrete_road_barrier_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_road_barrier_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -1013,7 +983,7 @@
    "url": "https://polyhaven.com/a/street_lamp_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 3
   },
   {
    "kind": "model",

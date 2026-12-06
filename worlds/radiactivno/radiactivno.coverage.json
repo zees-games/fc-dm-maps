@@ -70,9 +70,9 @@
  "models": {
   "looked_up": 31,
   "by_tier": {
-   "category": 2,
+   "category": 12,
    "default": 16,
-   "fallback": 13
+   "fallback": 3
   }
  },
  "sounds": {
@@ -120,17 +120,7 @@
   "models_unmapped": [
    "enemy/nogapka.mdl",
    "power3d/zver.mdl",
-   "purvisdavid2/vehicles/stalker/moskovitch.mdl",
-   "purvisdavid2/vehicles/stalker/niva.mdl",
-   "purvisdavid2/vehicles/stalker/uaz.mdl",
-   "razor/balon_nponah.mdl",
-   "razor/bo4ka01.mdl",
-   "razor/bo4ka02.mdl",
-   "razor/buldozer.mdl",
-   "razor/ecscovater.mdl",
-   "razor/kahuctpa.mdl",
-   "razor/mycopka01.mdl",
-   "razor/mycopka02.mdl"
+   "razor/ecscovater.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -145,7 +135,7 @@
  "counts": {
   "textures_unmapped": 5,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 3,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -155,10 +145,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 24,
+  "rescaled": 39,
   "fitted_in": 1,
-  "unmeasured": 60,
-  "fits": 95,
-  "boxed": 1
+  "fits": 133,
+  "boxed": 3,
+  "unmeasured": 24
  }
 }

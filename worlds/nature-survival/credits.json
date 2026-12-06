@@ -27,11 +27,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rock_wall_12",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rock_wall_12",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 32
   },
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock062",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rock_tile_floor_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock062",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rock_tile_floor_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -117,16 +117,6 @@
   },
   {
    "kind": "model",
-   "name": "barrel",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_carsedanblack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -164,6 +154,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_40x50x30_7a6a58",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "model",

@@ -5,13 +5,13 @@
  "sha256": "49b2af29e89c790e6da80e1af748e3b4ddd3677a02fd4ba125a423b0797c02f2",
  "textures": {
   "looked_up": 142,
-  "drawn": 147,
+  "drawn": 143,
   "by_tier": {
-   "addon": 95,
-   "default": 47
+   "addon": 94,
+   "default": 48
   },
   "free_by_tier": {
-   "addon": 130,
+   "addon": 125,
    "default": 17
   },
   "nearest_photo": [
@@ -34,6 +34,7 @@
    "ground/blendsnow_asphault",
    "ground/blendsnow_conc",
    "ground/offterrain",
+   "ground/snow01",
    "metal/metalcombine001",
    "metal/metaldoor028b",
    "metal/metalroof008a_cheap",
@@ -51,10 +52,10 @@
   ]
  },
  "models": {
-  "looked_up": 167,
+  "looked_up": 166,
   "by_tier": {
    "category": 18,
-   "default": 144,
+   "default": 143,
    "skybox": 5
   }
  },
@@ -116,10 +117,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 369,
-  "boxed": 53,
-  "fits": 330,
-  "unmeasured": 280,
-  "fitted_in": 14
+  "rescaled": 602,
+  "boxed": 81,
+  "fits": 362,
+  "fitted_in": 31,
+  "unmeasured": 29
  }
 }

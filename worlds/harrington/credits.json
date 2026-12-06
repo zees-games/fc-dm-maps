@@ -37,13 +37,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground047",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground047",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 53
+   "uses": 31
   },
   {
    "kind": "texture",
@@ -113,7 +113,7 @@
    "url": "https://polyhaven.com/a/cobblestone_pavement",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 37
   },
   {
    "kind": "texture",
@@ -397,6 +397,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 26
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Wood071",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -557,16 +567,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground047",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground047",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_stone_wall",
    "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -624,16 +624,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones067",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones067",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 10
   },
   {
    "kind": "texture",
@@ -1097,7 +1087,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_100x60x200_6a4a30",
+   "name": "lib/own_box_128x69x214_6a4a30",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

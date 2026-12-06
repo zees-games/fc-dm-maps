@@ -337,10 +337,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric053",
+   "name": "pbr_Fabric063",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric053",
+   "url": "https://ambientcg.com/view?id=Fabric063",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -477,10 +477,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo001",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo001",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -607,36 +607,6 @@
   },
   {
    "kind": "model",
-   "name": "bin",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 62
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "model",
-   "name": "fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 42
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_appliancebox",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -644,6 +614,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_carhatch",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -727,13 +707,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxcooler",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_car-kit_box",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 21
+   "uses": 3
   },
   {
    "kind": "model",
@@ -744,6 +734,16 @@
    "source": "Kenney Food Kit",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_computerMouse",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 17
   },
   {
    "kind": "model",
@@ -777,13 +777,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_121x114x59_b0b0a8",
+   "name": "lib/own_box_107x95x93_7a6a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
+   "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 9
+   "uses": 131
   },
   {
    "kind": "model",
@@ -957,6 +957,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_large_castle_door",
+   "author": "Tina",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/large_castle_door",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_metal_stool_03",
    "author": "Flo Tasser",
    "licence": "CC0-1.0",
@@ -1107,6 +1117,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tool_cart",
+   "author": "Savva Zakharov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tool_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wall_clock",
    "author": "PierreB3D",
    "licence": "CC0-1.0",
@@ -1173,6 +1193,26 @@
    "url": "https://polyhaven.com/a/wooden_picnic_table",
    "source": "Poly Haven",
    "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
+   "author": "Libau Media",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_classic_bicycle_lowpoly_game_ready_da6507",
+   "author": "by__Rx",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-da6507928c0c4a5c8776008cdb9f747e",
+   "source": "Sketchfab",
+   "attribution": true,
    "uses": 1
   },
   {
@@ -1333,17 +1373,17 @@
    "url": "https://sketchfab.com/3d-models/none-a4ca1a1764e841cc9ce9259e699aebd9",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 3
+   "uses": 4
   },
   {
    "kind": "model",
-   "name": "pirate/boat",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/pirate-kit",
-   "source": "Kenney Pirate Kit",
-   "attribution": false,
-   "uses": 1
+   "name": "lib/sf_wooden_door_8726b6",
+   "author": "HASSAN",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
   },
   {
    "kind": "sound",

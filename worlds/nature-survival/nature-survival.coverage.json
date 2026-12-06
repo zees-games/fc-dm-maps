@@ -5,14 +5,14 @@
  "sha256": "d1d9162d92028068b962c8647c5b57d05a8604ca45ed4f01fc2f45ad3a28d14e",
  "textures": {
   "looked_up": 16,
-  "drawn": 21,
+  "drawn": 27,
   "by_tier": {
    "addon": 8,
    "default": 7,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 15,
+   "addon": 21,
    "default": 6
   },
   "nearest_photo": [
@@ -25,8 +25,9 @@
  "models": {
   "looked_up": 29,
   "by_tier": {
+   "category": 4,
    "default": 22,
-   "fallback": 7
+   "fallback": 3
   }
  },
  "sounds": {
@@ -71,11 +72,7 @@
   "models_unmapped": [
    "gm_forest/growth_a.mdl",
    "gm_forest/growth_b.mdl",
-   "gm_forest/growth_c.mdl",
-   "gm_forest/wood_a.mdl",
-   "gm_forest/wood_b.mdl",
-   "gm_forest/wood_c.mdl",
-   "lduke/chicken/chicken3.mdl"
+   "gm_forest/growth_c.mdl"
   ],
   "sounds_unmapped": [
    "ambient/animal/bird10.wav",
@@ -93,7 +90,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 3,
   "sounds_unmapped": 2,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -103,9 +100,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 203,
-  "fitted_in": 104,
-  "unmeasured": 11,
-  "rescaled": 90
+  "fits": 206,
+  "fitted_in": 106,
+  "rescaled": 97,
+  "boxed": 4,
+  "unmeasured": 5
  }
 }

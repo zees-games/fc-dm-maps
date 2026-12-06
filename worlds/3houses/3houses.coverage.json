@@ -27,9 +27,8 @@
   ]
  },
  "models": {
-  "looked_up": 12,
+  "looked_up": 11,
   "by_tier": {
-   "category": 1,
    "default": 11
   }
  },
@@ -104,10 +103,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 23,
+  "rescaled": 25,
   "rescaled_upright": 7,
-  "fits": 56,
-  "unmeasured": 5,
+  "fits": 58,
   "boxed": 2
  }
 }

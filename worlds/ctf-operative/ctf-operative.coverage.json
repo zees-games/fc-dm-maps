@@ -7,12 +7,12 @@
   "looked_up": 56,
   "drawn": 62,
   "by_tier": {
-   "addon": 6,
-   "default": 26,
+   "addon": 5,
+   "default": 27,
    "fallback": 24
   },
   "free_by_tier": {
-   "addon": 54,
+   "addon": 53,
    "default": 8
   },
   "nearest_photo": [
@@ -28,6 +28,11 @@
    "metal/metalchrome002",
    "metal/metaldoor001",
    "metal/officedoor001",
+   "models/operativemodels/operative_tube_bodyb",
+   "models/operativemodels/operative_tube_bodyr",
+   "models/operativemodels/operativebeam01",
+   "models/operativemodels/operativebeam02",
+   "models/operativemodels/operativebeam03",
    "nature/blendrockgroundwallforest002",
    "props/monitor_world_blue",
    "props/monitor_world_red",
@@ -185,10 +190,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 333,
-  "fitted_in": 4,
+  "rescaled": 367,
+  "fitted_in": 22,
   "boxed": 6,
-  "fits": 224,
-  "unmeasured": 520
+  "fits": 176,
+  "unmeasured": 731
  }
 }

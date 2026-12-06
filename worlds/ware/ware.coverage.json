@@ -22,6 +22,7 @@
    "cs_havana/curb04",
    "cs_havana/offroofa",
    "de_tides/blend_concrete_dirt",
+   "de_tides/blend_concrete_dirt_wvt_patch",
    "de_train/train_cement_step_04",
    "metal/metalpipe006a",
    "metal/metalpipe007a",
@@ -99,10 +100,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 190,
-  "unmeasured": 75,
+  "rescaled": 243,
   "fitted_in": 2,
-  "fits": 172,
-  "boxed": 23
+  "fits": 190,
+  "boxed": 31,
+  "unmeasured": 10
  }
 }

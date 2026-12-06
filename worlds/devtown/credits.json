@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_curly_teddy_checkered",
-   "author": "colormass, Rico Cilliers",
+   "name": "pbr_PavingStones144",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/curly_teddy_checkered",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PavingStones144",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

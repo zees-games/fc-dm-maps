@@ -33,7 +33,7 @@
    "url": "https://polyhaven.com/a/rock_wall_06",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 115
+   "uses": 129
   },
   {
    "kind": "texture",
@@ -134,16 +134,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 35
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 14
   },
   {
    "kind": "texture",

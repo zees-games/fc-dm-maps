@@ -257,13 +257,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rock_tile_floor_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rock_tile_floor_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 17
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -284,16 +284,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -827,10 +817,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
+   "name": "pbr_leaf_scattered_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "url": "https://polyhaven.com/a/leaf_scattered_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
@@ -1077,7 +1067,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_cyl_305x254x398_b0b4b8",
+   "name": "lib/own_cyl_220x267x47_5a5a58",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

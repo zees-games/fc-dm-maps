@@ -27,10 +27,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo002",
+   "name": "pbr_Concrete013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo002",
+   "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -287,6 +287,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_sofa_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/sofa_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_sofa_03",
+   "author": "Fran Calvente",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/sofa_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
    "author": "AllQuad",
    "licence": "CC-BY-4.0",
@@ -304,16 +324,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "sofa",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 8
   }
  ]
 }

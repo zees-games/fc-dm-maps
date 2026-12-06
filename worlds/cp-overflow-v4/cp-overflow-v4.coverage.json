@@ -5,14 +5,14 @@
  "sha256": "e1563a4f607327cb9e5dd7180d214237b2512e2265ae367202ce1f14f63679ee",
  "textures": {
   "looked_up": 87,
-  "drawn": 89,
+  "drawn": 88,
   "by_tier": {
-   "addon": 15,
-   "default": 58,
+   "addon": 14,
+   "default": 59,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 83,
+   "addon": 81,
    "default": 6
   },
   "nearest_photo": [
@@ -75,7 +75,6 @@
    "signs/world_map001a",
    "skybox/card001",
    "skybox/foliage_card01",
-   "tools/toolsblack",
    "wood/grain_elevator_facade_03",
    "wood/grain_elevator_facade_14a",
    "wood/offdesktop",
@@ -255,11 +254,11 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "rescaled": 453,
-  "unmeasured": 513,
-  "fitted_in": 36,
-  "fits": 318,
+  "rescaled": 681,
+  "fits": 633,
+  "fitted_in": 72,
   "boxed": 27,
+  "unmeasured": 157,
   "rescaled_upright": 6
  }
 }

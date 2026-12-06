@@ -7,22 +7,40 @@
   "looked_up": 41,
   "drawn": 59,
   "by_tier": {
-   "addon": 4,
-   "default": 27,
+   "addon": 3,
+   "default": 28,
    "fallback": 10
   },
   "free_by_tier": {
-   "addon": 57,
+   "addon": 56,
    "default": 2
   },
   "nearest_photo": [
    "agent/woodfloor",
+   "beetle/beetle_blu_0",
+   "beetle/beetle_blu_1",
    "beetle/beetle_blu_2",
+   "beetle/beetle_blu_3",
+   "beetle/beetle_blu_4",
    "beetle/beetle_blu_5",
+   "beetle/beetle_blu_6",
+   "beetle/beetle_blu_7",
+   "beetle/beetle_blu_8",
+   "beetle/beetle_blu_9",
+   "beetle/beetle_red_0",
+   "beetle/beetle_red_1",
    "beetle/beetle_red_2",
+   "beetle/beetle_red_3",
+   "beetle/beetle_red_4",
    "beetle/beetle_red_5",
+   "beetle/beetle_red_6",
+   "beetle/beetle_red_7",
+   "beetle/beetle_red_8",
+   "beetle/beetle_red_9",
+   "beetle/bluewins",
    "beetle/lapsremaining",
    "beetle/lapsremaining2",
+   "beetle/redwins",
    "brick/brickwall004",
    "concrete/computerwall004trim",
    "concrete/computerwall006b",
@@ -214,10 +232,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 206,
+  "rescaled": 220,
   "boxed": 86,
-  "fitted_in": 10,
-  "fits": 90,
-  "unmeasured": 36
+  "fitted_in": 20,
+  "fits": 122,
+  "unmeasured": 100
  }
 }

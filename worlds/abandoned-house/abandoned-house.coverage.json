@@ -67,7 +67,7 @@
  },
  "lists": {
   "textures_unmapped": [
-   "/SIMIANBANNER"
+   "SIMIANBANNER"
   ],
   "textures_flat": [],
   "models_unmapped": [],
@@ -94,11 +94,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 143,
-  "unmeasured": 37,
-  "fits": 131,
-  "boxed": 1,
+  "rescaled": 164,
+  "fits": 147,
+  "boxed": 3,
   "fitted_in": 3,
-  "rescaled_upright": 1
+  "rescaled_upright": 1,
+  "unmeasured": 1
  }
 }

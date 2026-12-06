@@ -83,7 +83,7 @@
    "url": "https://polyhaven.com/a/flower_scattered_dirt",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 52
+   "uses": 51
   },
   {
    "kind": "texture",
@@ -93,7 +93,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 47
+   "uses": 46
   },
   {
    "kind": "texture",
@@ -323,7 +323,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 92
+   "uses": 49
   },
   {
    "kind": "model",
@@ -333,7 +333,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 62
+   "uses": 55
   },
   {
    "kind": "model",
@@ -343,7 +343,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 70
+   "uses": 68
   },
   {
    "kind": "model",
@@ -383,7 +383,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
    "source": "Gamespice map Blender remodel",
    "attribution": false,
-   "uses": 8
+   "uses": 30
   },
   {
    "kind": "model",
@@ -393,7 +393,7 @@
    "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 14
   },
   {
    "kind": "model",
@@ -463,7 +463,7 @@
    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 7
   },
   {
    "kind": "model",
@@ -513,7 +513,7 @@
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 12
   },
   {
    "kind": "model",
@@ -554,6 +554,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 11
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_low_poly_cargo_container_27a114",
+   "author": "yxungsauce2",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-27a114c8a5a7476fb28c54a0177ee6c7",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 8
   },
   {
    "kind": "model",

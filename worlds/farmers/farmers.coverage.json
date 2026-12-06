@@ -5,15 +5,22 @@
  "sha256": "15f607c08c6437b3803041fa4a9490d838c93742f01998bef9a4fb55ab788aa1",
  "textures": {
   "looked_up": 16,
-  "drawn": 29,
+  "drawn": 36,
   "by_tier": {
    "addon": 4,
    "default": 12
   },
   "free_by_tier": {
-   "addon": 29
+   "addon": 36
   },
   "nearest_photo": [
+   "baum01a",
+   "baum01b",
+   "baum01c",
+   "baum01e",
+   "baum01f",
+   "baum01g",
+   "citroen_war",
    "models/pedroleum/majorcornsack_v1",
    "models/pedroleum/oberstweizensack_v1",
    "models/props_foliage/corn_long_v1",
@@ -192,9 +199,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 66,
-  "fits": 1091,
-  "fitted_in": 1,
-  "rescaled": 11
+  "rescaled": 86,
+  "fits": 1126,
+  "fitted_in": 1
  }
 }

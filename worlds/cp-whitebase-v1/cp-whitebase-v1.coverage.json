@@ -7,12 +7,12 @@
   "looked_up": 93,
   "drawn": 95,
   "by_tier": {
-   "addon": 32,
-   "default": 47,
+   "addon": 31,
+   "default": 48,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 88,
+   "addon": 87,
    "default": 6
   },
   "nearest_photo": [
@@ -76,9 +76,9 @@
  "models": {
   "looked_up": 86,
   "by_tier": {
-   "category": 9,
+   "category": 11,
    "default": 55,
-   "fallback": 10,
+   "fallback": 8,
    "skybox": 12
   }
  },
@@ -161,13 +161,11 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "douga/tutorial.mdl",
    "props_2fort/chimney008.mdl",
    "props_farm/welding_machine01.mdl",
    "props_granary/grain_machinery_set1.mdl",
    "props_granary/grain_machinery_set3.mdl",
    "props_hydro/cap_point_arrow.mdl",
-   "props_spytech/outlet.mdl",
    "props_well/brewing_vat.mdl",
    "props_well/distillery_still.mdl",
    "props_well/overhead_crane.mdl"
@@ -232,7 +230,7 @@
  "counts": {
   "textures_unmapped": 14,
   "textures_flat": 0,
-  "models_unmapped": 10,
+  "models_unmapped": 8,
   "sounds_unmapped": 2,
   "classes_unmapped": 7,
   "keys_unmapped": 6,
@@ -242,10 +240,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 415,
-  "boxed": 64,
-  "fitted_in": 47,
-  "fits": 153,
-  "unmeasured": 110
+  "rescaled": 584,
+  "boxed": 93,
+  "fitted_in": 120,
+  "fits": 210,
+  "unmeasured": 242
  }
 }

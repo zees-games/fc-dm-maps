@@ -37,10 +37,10 @@
   ]
  },
  "models": {
-  "looked_up": 48,
+  "looked_up": 45,
   "by_tier": {
    "category": 4,
-   "default": 40,
+   "default": 37,
    "fallback": 4
   }
  },
@@ -133,8 +133,8 @@
  },
  "lists": {
   "textures_unmapped": [
-   "/PHARAON",
-   "MODELS/MAPMODELS/FLAGS/AXISFLAG"
+   "MODELS/MAPMODELS/FLAGS/AXISFLAG",
+   "PHARAON"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -220,10 +220,11 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "unmeasured": 242,
-  "rescaled": 34,
-  "fits": 36,
+  "rescaled": 173,
+  "boxed": 4,
+  "fits": 42,
   "fitted_in": 1,
-  "rescaled_upright": 1
+  "rescaled_upright": 3,
+  "unmeasured": 104
  }
 }

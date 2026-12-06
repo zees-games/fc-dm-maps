@@ -7,12 +7,12 @@
   "looked_up": 162,
   "drawn": 164,
   "by_tier": {
-   "addon": 123,
-   "default": 37,
+   "addon": 122,
+   "default": 38,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 154,
+   "addon": 153,
    "default": 10
   },
   "nearest_photo": [
@@ -54,9 +54,8 @@
  "models": {
   "looked_up": 108,
   "by_tier": {
-   "category": 9,
-   "default": 98,
-   "fallback": 1
+   "category": 10,
+   "default": 98
   }
  },
  "sounds": {
@@ -103,9 +102,7 @@
    "SHADERTEST/SPHERICALENVMAP"
   ],
   "textures_flat": [],
-  "models_unmapped": [
-   "props/cs_assault/water_tower.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [
    "ambient/animal/bird1.wav",
    "ambient/animal/bird10.wav",
@@ -127,7 +124,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 1,
+  "models_unmapped": 0,
   "sounds_unmapped": 5,
   "classes_unmapped": 0,
   "keys_unmapped": 1,
@@ -137,11 +134,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 219,
-  "unmeasured": 243,
-  "boxed": 28,
-  "fits": 223,
-  "fitted_in": 18,
-  "rescaled_upright": 9
+  "rescaled": 386,
+  "boxed": 50,
+  "fits": 274,
+  "fitted_in": 43,
+  "rescaled_upright": 11,
+  "unmeasured": 17
  }
 }

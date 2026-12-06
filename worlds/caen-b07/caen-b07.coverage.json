@@ -22,7 +22,6 @@
    "brick/brickwall007a",
    "brick/brickwall049b",
    "brick/brickwall056b",
-   "brick/brickwall056c",
    "building_template/building_skybridge_template001b",
    "building_template/building_template004b",
    "building_template/building_template004d",
@@ -35,6 +34,7 @@
    "concrete/concretewall008a",
    "concrete/concretewall026f",
    "concrete/concretewall026h",
+   "concrete/concretewall054a",
    "concrete/pcurb2",
    "dev/dev_measuregeneric01b",
    "dev/dev_plasterwall001c",
@@ -54,6 +54,7 @@
    "nature/rockfloor003a",
    "nature/rockwall011d",
    "nature/rockwall021b",
+   "nature/rockwall021e",
    "ninja/blend_donner_rocks",
    "ninja/made",
    "plaster/cellarwall01b",
@@ -383,8 +384,8 @@
  },
  "lists": {
   "textures_unmapped": [
-   "/RAIN",
    "NINJA/MADE",
+   "RAIN",
    "RUBBLE/AVA_EDGE1",
    "RUBBLE/AVA_EDGE3",
    "RUBBLE/AVA_EDGE4",
@@ -541,11 +542,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "unmeasured": 971,
-  "rescaled": 104,
-  "fits": 135,
-  "boxed": 20,
-  "fitted_in": 14,
-  "rescaled_upright": 4
+  "rescaled": 1120,
+  "fits": 489,
+  "boxed": 100,
+  "fitted_in": 68,
+  "rescaled_upright": 4,
+  "unmeasured": 18
  }
 }

@@ -5,17 +5,18 @@
  "sha256": "7b8282701d84186f40638f02f83131be83f68236c0a5c44ae67cbe0fe39b73a8",
  "textures": {
   "looked_up": 219,
-  "drawn": 236,
+  "drawn": 241,
   "by_tier": {
-   "addon": 91,
-   "default": 124,
+   "addon": 95,
+   "default": 120,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 231,
+   "addon": 236,
    "default": 5
   },
   "nearest_photo": [
+   "blitz3",
    "brick/brickwall002",
    "brick/brickwall056c",
    "brick/brickwall057a",
@@ -37,10 +38,14 @@
    "ground/pi_road",
    "models/props_fields/scarecrow_v1",
    "models/props_vehicles/gmc_cckw_armygreen",
+   "models/surgeon/blitzdesert",
    "models/surgeon/blitzgrey",
    "models/surgeon/citroen",
    "models/surgeon/citroen_int",
+   "models/surgeon/citroen_war",
    "models/ww2/balconies/balcony1_diffuse",
+   "models/ww2/balconies/balcony2_diffuse",
+   "models/ww2/balconies/balcony3_diffuse",
    "models/ww2/balconies/balcony_01_diff",
    "models/ww2/crate_winchester/winchesterbox",
    "models/ww2/fountain_texture",
@@ -141,9 +146,6 @@
    "wood/woodwall044a",
    "wood/woodwall045a",
    "wwii/roof/roof01",
-   "wwii/roof/roof1_diffuse",
-   "wwii/roof/roof2_black_diffuse",
-   "wwii/roof/rooftile_02_diffuse",
    "wwii/wallpaper/wallpaper",
    "wwii/wallpaper/wallpaper03",
    "wwii/wallpaper/wallpaper04",
@@ -323,11 +325,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 283,
-  "unmeasured": 758,
-  "fits": 267,
-  "boxed": 38,
-  "fitted_in": 43,
+  "rescaled": 832,
+  "fits": 460,
+  "boxed": 80,
+  "unmeasured": 29,
+  "fitted_in": 64,
   "rescaled_upright": 1
  }
 }

@@ -47,16 +47,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock050",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -66,13 +56,23 @@
    "uses": 4
   },
   {
-   "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
    "attribution": false,
+   "uses": 0
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_6k_subscriptors_starvending_tokyo_7602be",
+   "author": "Raiz",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-7602bef4b19742ddabb68a1231414ce1",
+   "source": "Sketchfab",
+   "attribution": true,
    "uses": 2
   }
  ]

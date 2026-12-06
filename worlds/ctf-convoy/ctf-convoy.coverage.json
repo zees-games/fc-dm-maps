@@ -89,7 +89,7 @@
  },
  "lists": {
   "textures_unmapped": [
-   "/TIRE_CONVOY"
+   "TIRE_CONVOY"
   ],
   "textures_flat": [],
   "models_unmapped": [],
@@ -144,10 +144,10 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 675,
-  "fitted_in": 100,
-  "boxed": 208,
-  "unmeasured": 68,
-  "fits": 201
+  "rescaled": 821,
+  "fitted_in": 194,
+  "boxed": 256,
+  "fits": 263,
+  "unmeasured": 460
  }
 }

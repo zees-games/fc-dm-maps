@@ -29,3 +29,7 @@ jobs:
             - run: python3 tools/check_credits.py
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
+            # the texture ratchet over the committed world manifests: a regen may only shrink tools/texture_gate_known.json
+            - run: python3 -P tools/texture_gate.py
+              env:
+                  GS_MAP_CONVERT_PATH: gs-map-convert-src

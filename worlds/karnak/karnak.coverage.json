@@ -77,9 +77,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 55,
-  "unmeasured": 54,
-  "fitted_in": 31,
-  "fits": 27
+  "rescaled": 102,
+  "fitted_in": 46,
+  "fits": 34
  }
 }

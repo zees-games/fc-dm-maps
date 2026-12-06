@@ -7,12 +7,12 @@
   "looked_up": 42,
   "drawn": 50,
   "by_tier": {
-   "addon": 3,
-   "default": 35,
+   "addon": 2,
+   "default": 36,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 48,
+   "addon": 47,
    "default": 2
   },
   "nearest_photo": [
@@ -37,6 +37,10 @@
    "linktexts/thatch1",
    "linktexts/zeldoor2",
    "metal/wall027",
+   "models/de_dust/objects/palm_tree_branches",
+   "models/de_dust/objects/palm_tree_trunk",
+   "models/palmahoja",
+   "models/palmaleaf",
    "models/plantspike",
    "models/plantspiketronco",
    "wood/fake_wood001",
@@ -140,10 +144,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 133,
-  "fits": 139,
-  "fitted_in": 3,
+  "rescaled": 139,
+  "fits": 140,
+  "fitted_in": 4,
   "boxed": 23,
-  "unmeasured": 2
+  "unmeasured": 21
  }
 }

@@ -177,11 +177,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock062",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_embedded_asphalt",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock062",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 62
   },

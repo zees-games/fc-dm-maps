@@ -72,6 +72,7 @@
    "rubble/rubble001",
    "shelf-2",
    "standard_crates",
+   "standard_crates_ger",
    "stone/castle01a",
    "stone/castle01e",
    "stone/cobble04",
@@ -294,10 +295,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 499,
-  "rescaled": 135,
-  "fits": 131,
-  "fitted_in": 43,
-  "rescaled_upright": 5
+  "fits": 465,
+  "rescaled": 649,
+  "boxed": 77,
+  "fitted_in": 53,
+  "rescaled_upright": 5,
+  "unmeasured": 28
  }
 }

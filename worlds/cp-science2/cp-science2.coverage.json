@@ -5,14 +5,14 @@
  "sha256": "86d16a9c02438333b36721caf3e23de3a5ba6a1f65a7adb3d0178b0796651941",
  "textures": {
   "looked_up": 113,
-  "drawn": 116,
+  "drawn": 117,
   "by_tier": {
    "addon": 21,
-   "default": 86,
-   "fallback": 6
+   "default": 87,
+   "fallback": 5
   },
   "free_by_tier": {
-   "addon": 107,
+   "addon": 108,
    "default": 8
   },
   "nearest_photo": [
@@ -84,7 +84,6 @@
    "metal/wall029",
    "metal/wall029a",
    "metal/wall030",
-   "models/effects/vol_lightmask02",
    "nature/blendrockground005",
    "nature/dirtground003",
    "nature/ground_01",
@@ -95,8 +94,11 @@
    "props/plasticwall002a",
    "props/plasticwall003a",
    "shmitz/lab/laser_top",
+   "shmitz/lab/laser_top_red",
    "shmitz/lab/strut_horizontal",
+   "shmitz/lab/strut_horizontal_red",
    "shmitz/lab/strut_vertical",
+   "shmitz/lab/strut_vertical_red",
    "signs/hazard_yellow001",
    "tile/floor_tile_007a",
    "tile/tile_ceiling_001a",
@@ -177,7 +179,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "MODELS/EFFECTS/VOL_LIGHTMASK02",
    "PROPS/PLASTICWALL002A",
    "PROPS/PLASTICWALL003A",
    "SHMITZ/LAB/LAB_MAP_BLU",
@@ -231,9 +232,7 @@
    "game_text_tf.Display",
    "team_round_timer.AddTime"
   ],
-  "surfaces_opaque": [
-   "models/effects/vol_lightmask02"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -255,7 +254,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 6,
+  "textures_unmapped": 5,
   "textures_flat": 0,
   "models_unmapped": 12,
   "sounds_unmapped": 1,
@@ -263,7 +262,7 @@
   "keys_unmapped": 7,
   "links_unresolved": 1,
   "inputs_unimplemented": 7,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 17
  },
  "prop_fit": {

@@ -5,14 +5,14 @@
  "sha256": "331d2cdb12b26d1f5bcf4f20d1af5444aad996f5422246450707079213ebc048",
  "textures": {
   "looked_up": 19,
-  "drawn": 38,
+  "drawn": 39,
   "by_tier": {
    "addon": 10,
    "default": 5,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 35,
+   "addon": 36,
    "default": 3
   },
   "nearest_photo": [
@@ -38,15 +38,16 @@
    "models/cherokemodels/palmy/tree_2meterpalmtrunk",
    "models/lduke/chicken/chicken2",
    "models/props/cs_office/clouds",
+   "models/props/cs_office/clouds2",
    "nature/hay001"
   ]
  },
  "models": {
   "looked_up": 33,
   "by_tier": {
-   "category": 2,
+   "category": 3,
    "default": 27,
-   "fallback": 2,
+   "fallback": 1,
    "skybox": 2
   }
  },
@@ -127,8 +128,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "cherokemodels/letadla/sbd.mdl",
-   "lduke/chicken/chicken3.mdl"
+   "cherokemodels/letadla/sbd.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -173,7 +173,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 24,
@@ -183,9 +183,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 435,
-  "rescaled": 41,
-  "unmeasured": 23,
-  "fitted_in": 4
+  "fits": 440,
+  "rescaled": 64,
+  "fitted_in": 4,
+  "unmeasured": 1
  }
 }

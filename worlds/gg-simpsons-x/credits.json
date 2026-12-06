@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
+   "name": "pbr_Concrete013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
+   "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo001",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo001",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 38
   },
   {
    "kind": "texture",
@@ -137,16 +137,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 20
-  },
-  {
-   "kind": "texture",
    "name": "pbr_RoofingTiles007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -204,16 +194,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Terrazzo017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "texture",
@@ -377,6 +357,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -407,11 +397,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_quatrefoil_jacquard_fabric",
-   "author": "colormass, Rico Cilliers",
+   "name": "pbr_Carpet015",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Carpet015",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

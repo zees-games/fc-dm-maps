@@ -5,13 +5,13 @@
  "sha256": "a8f6bad467ad601f623d404096247ca0536cea342446deaa930b68623fab5186",
  "textures": {
   "looked_up": 15,
-  "drawn": 16,
+  "drawn": 15,
   "by_tier": {
    "addon": 12,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 16
+   "addon": 15
   },
   "nearest_photo": [
    "concrete/curbreda"
@@ -75,10 +75,9 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 76,
-  "fits": 96,
-  "rescaled": 113,
-  "boxed": 4,
+  "rescaled": 154,
+  "fits": 131,
+  "boxed": 26,
   "fitted_in": 2
  }
 }

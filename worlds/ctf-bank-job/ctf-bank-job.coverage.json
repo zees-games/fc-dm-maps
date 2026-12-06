@@ -5,14 +5,14 @@
  "sha256": "8c1f76bcaea8e1378bd079c45c4b0f958e6c58f4c7e8645fb986d4959cb5374d",
  "textures": {
   "looked_up": 134,
-  "drawn": 144,
+  "drawn": 146,
   "by_tier": {
    "addon": 12,
    "default": 92,
    "fallback": 30
   },
   "free_by_tier": {
-   "addon": 133,
+   "addon": 135,
    "default": 10
   },
   "nearest_photo": [
@@ -118,6 +118,8 @@
    "models/blackclops/sentryshack_texturemap",
    "models/blackclops/tennisball_texturemap",
    "models/j_theory/car01",
+   "models/j_theory/car01b",
+   "models/j_theory/car01cp",
    "nature/dirtground001",
    "nature/dirtground002",
    "props/monitor_world_blue",
