@@ -63,17 +63,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_ladder_02",
-   "author": "JN_3DPRINTINGNERD",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_ladder_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
+   "uses": 8
   }
  ]
 }

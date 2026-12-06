@@ -307,13 +307,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_furniture-kit_cabinetTelevision",
+   "name": "lib/kenney_furniture-kit_televisionModern",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 9
+   "uses": 6
   },
   {
    "kind": "model",
@@ -363,7 +363,7 @@
    "url": "https://polyhaven.com/a/television_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 6
   },
   {
    "kind": "model",

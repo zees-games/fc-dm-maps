@@ -1173,7 +1173,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 85
+   "uses": 68
   },
   {
    "kind": "model",
@@ -1183,7 +1183,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 134
+   "uses": 141
   },
   {
    "kind": "model",
@@ -1193,7 +1193,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 136
+   "uses": 98
   },
   {
    "kind": "model",
@@ -1243,7 +1243,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 14
+   "uses": 12
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1253,7 +1263,17 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 8
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_piperunflatlong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -1273,7 +1293,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 57
+   "uses": 80
   },
   {
    "kind": "model",
@@ -1283,17 +1303,17 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
    "source": "Gamespice map Blender remodel",
    "attribution": false,
-   "uses": 91
+   "uses": 86
   },
   {
    "kind": "model",
    "name": "lib/dm_woodfence",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/fences.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1313,7 +1333,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 39
+   "uses": 44
   },
   {
    "kind": "model",
@@ -1324,6 +1344,26 @@
    "source": "Kenney Building Kit",
    "attribution": false,
    "uses": 371
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_car-kit_garbage-truck",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_graveyard-kit_fence",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/graveyard-kit",
+   "source": "Kenney Graveyard Kit",
+   "attribution": false,
+   "uses": 11
   },
   {
    "kind": "model",
@@ -1357,6 +1397,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_Chandelier_03",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Chandelier_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_WoodenTable_03",
    "author": "Gabriel Radi\u0107",
    "licence": "CC0-1.0",
@@ -1364,6 +1414,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_ammo_box",
+   "author": "DanKit",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/ammo_box",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1577,13 +1637,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_crate_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_display_shelves_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 13
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1593,7 +1663,17 @@
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 8
+   "uses": 13
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1627,6 +1707,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_locker_ed00cf",
+   "author": "Lo\u00efc",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_oil_drum_61b602",
    "author": "kubassa",
    "licence": "CC-BY-4.0",
@@ -1634,26 +1724,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_toilet_132a8e",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-132a8ee2af3a40d39d270fbed3d3666c",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "sound",

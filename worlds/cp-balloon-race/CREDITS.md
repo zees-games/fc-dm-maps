@@ -55,6 +55,7 @@ Every texture of this map is a free replacement; the original map's textures and
 # Model stand-ins
 
 - bush: Kenney Nature Kit, Kenney, CC0-1.0, https://kenney.nl/assets/nature-kit
+- lib/dm_handraillong: Gamespice map Blender model, Gamespice (modelled for map), CC0-1.0, https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py
 - lib/dm_lightdisc: dot-map Blender model, TMC (modelled for dot-map), CC0-1.0, https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py
 - lib/dm_securityfence512: Gamespice map Blender model, Gamespice (modelled for map), CC0-1.0, https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py
 - lib/kenney_factory-kit_door-wide-half: Kenney Factory Kit, Kenney, CC0-1.0, https://kenney.nl/assets/factory-kit
@@ -75,6 +76,7 @@ Every texture of this map is a free replacement; the original map's textures and
 - lib/own_box_706x2888x776_303030: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_box_8x216x206_7a7a78: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_box_8x83x260_7a7a78: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
+- lib/own_box_91x127x98_e8e8d0: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_cyl_122x206x78_604030: TMC generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_cyl_135x172x133_7a5a3a: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_cyl_387x15x387_6a6a6a: TMC generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
@@ -94,7 +96,6 @@ Every texture of this map is a free replacement; the original map's textures and
 - lib/ph_wooden_bucket_02: Poly Haven, James Ray Cock, CC0-1.0, https://polyhaven.com/a/wooden_bucket_02
 - lib/sf_metal_cabinet_low_poly_105372: Sketchfab, Berk Gedik, CC-BY-4.0, https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb
 - lib/sf_modern_bench_1_caa451: Sketchfab, Elasta Kristya, CC-BY-4.0, https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1
-- lib/sf_modular_chain_link_fence_set_bd85a8: Sketchfab, FrodoUndead, CC-BY-4.0, https://sketchfab.com/3d-models/none-bd85a8005ff0403cab2f1e9845016b8f
 - lib/sf_oak_tree_6468dd: Sketchfab, evolveduk, CC-BY-4.0, https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606
 - lib/sf_oil_drum_61b602: Sketchfab, kubassa, CC-BY-4.0, https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7
 - lib/sf_pine_tree_d45218: Sketchfab, evolveduk, CC-BY-4.0, https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9

@@ -118,11 +118,11 @@
   "links_dangling": 1
  },
  "prop_fit": {
-  "rescaled": 785,
+  "rescaled": 783,
   "rescaled_upright": 56,
   "fits": 866,
   "fitted_in": 23,
-  "boxed": 115,
-  "unmeasured": 35
+  "boxed": 74,
+  "unmeasured": 73
  }
 }

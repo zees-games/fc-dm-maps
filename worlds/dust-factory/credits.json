@@ -607,6 +607,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_litterflat",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 19
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_moneypallet",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -637,16 +647,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_rubbish_pile",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/rubbish_pile.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_securityguard",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -662,16 +662,6 @@
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/props.py",
    "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_trashcluster",
-   "author": "TMC (modelled for gs-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/clutter.py",
-   "source": "gs-map Blender model",
    "attribution": false,
    "uses": 8
   },
@@ -717,16 +707,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_conveyor-bars-stripe-fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_graveyard-kit_iron-fence-border-gate",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -753,17 +733,17 @@
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 7
+   "uses": 6
   },
   {
    "kind": "model",
-   "name": "lib/own_box_171x169x65_3a3836",
+   "name": "lib/own_box_10x407x17_707060",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 24
+   "uses": 27
   },
   {
    "kind": "model",
@@ -833,7 +813,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 15
+   "uses": 17
   },
   {
    "kind": "model",
@@ -993,7 +973,7 @@
    "url": "https://polyhaven.com/a/wooden_ladder_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1024,6 +1004,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
   },
   {
    "kind": "model",

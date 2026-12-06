@@ -78,9 +78,9 @@
  "models": {
   "looked_up": 143,
   "by_tier": {
-   "category": 16,
+   "category": 18,
    "default": 106,
-   "fallback": 13,
+   "fallback": 11,
    "skybox": 8
   }
  },
@@ -175,8 +175,6 @@
    "props_exteriors/chimney1.mdl",
    "props_exteriors/chimney5.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_exteriors/dormer2.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_fortifications/dragonsteeth_small.mdl",
    "props_furniture/church_pew.mdl",
    "props_italian/anzio_bell.mdl",
@@ -241,7 +239,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 11,
   "sounds_unmapped": 1,
   "classes_unmapped": 4,
   "keys_unmapped": 34,
@@ -252,10 +250,10 @@
  },
  "prop_fit": {
   "rescaled": 471,
-  "fits": 350,
+  "fits": 364,
   "fitted_in": 29,
-  "boxed": 62,
+  "boxed": 58,
   "rescaled_upright": 9,
-  "unmeasured": 10
+  "unmeasured": 14
  }
 }

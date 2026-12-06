@@ -1913,7 +1913,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 68
+   "uses": 67
   },
   {
    "kind": "model",
@@ -1923,7 +1923,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 120
+   "uses": 116
   },
   {
    "kind": "model",
@@ -1943,7 +1943,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 306
+   "uses": 238
   },
   {
    "kind": "model",
@@ -1983,7 +1983,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/handrail.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 55
   },
   {
    "kind": "model",
@@ -2017,13 +2017,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_toilethightank",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_windowpane",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 34
+   "uses": 57
   },
   {
    "kind": "model",
@@ -2034,6 +2044,16 @@
    "source": "Gamespice map Blender remodel",
    "attribution": false,
    "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_woodfence",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -2063,7 +2083,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 18
+   "uses": 32
   },
   {
    "kind": "model",
@@ -2273,7 +2293,7 @@
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 3
   },
   {
    "kind": "model",
@@ -2284,6 +2304,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_concrete_barriers_96f1e7",
+   "author": "Arsen Ismailov",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-96f1e7a248a44137b5943c0fb57c36a8",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",

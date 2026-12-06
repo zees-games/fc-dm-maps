@@ -467,13 +467,33 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_pipestraight",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_railtrack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 38
+   "uses": 32
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_railtrackarc",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -533,7 +553,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 21
+   "uses": 15
   },
   {
    "kind": "model",

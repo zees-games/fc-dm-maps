@@ -353,7 +353,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -521,16 +521,6 @@
    "author": "sergeilihandristov",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_toilet_132a8e",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-132a8ee2af3a40d39d270fbed3d3666c",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1

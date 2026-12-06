@@ -903,7 +903,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 74
+   "uses": 70
   },
   {
    "kind": "model",
@@ -953,7 +953,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 6
   },
   {
    "kind": "model",

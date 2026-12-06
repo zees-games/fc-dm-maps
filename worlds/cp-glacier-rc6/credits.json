@@ -807,6 +807,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_airintake",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -823,7 +833,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 14
+   "uses": 11
   },
   {
    "kind": "model",
@@ -833,7 +843,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 18
+   "uses": 17
   },
   {
    "kind": "model",
@@ -1023,7 +1033,7 @@
    "url": "https://polyhaven.com/a/large_iron_gate",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1033,7 +1043,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 10
+   "uses": 9
   },
   {
    "kind": "model",
@@ -1104,16 +1114,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 14
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_propane_tank",
-   "author": "Slinc",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/propane_tank",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",

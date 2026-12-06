@@ -737,6 +737,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handraillong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 23
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -763,7 +773,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 11
   },
   {
    "kind": "model",
@@ -887,16 +897,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_television_02",
-   "author": "Benny Weimer",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/television_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_wooden_crate_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -914,16 +914,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modular_chain_link_fence_set_bd85a8",
-   "author": "FrodoUndead",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-bd85a8005ff0403cab2f1e9845016b8f",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 23
   },
   {
    "kind": "model",

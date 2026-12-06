@@ -617,16 +617,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_antenna",
-   "author": "TMC (modelled for gs-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/clutter.py",
-   "source": "gs-map Blender model",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_carhatch",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -667,6 +657,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_litterflat",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_milcrate",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -694,16 +694,6 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_rubbish_pile",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/rubbish_pile.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -743,11 +733,11 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 56
+   "uses": 58
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_diagonal_rock",
+   "name": "lib/kenney_nature-kit_cliff_blockQuarter_rock",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",

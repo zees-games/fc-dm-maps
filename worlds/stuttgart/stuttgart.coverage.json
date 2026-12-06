@@ -82,9 +82,9 @@
  "models": {
   "looked_up": 119,
   "by_tier": {
-   "category": 23,
+   "category": 24,
    "default": 90,
-   "fallback": 6
+   "fallback": 5
   }
  },
  "sounds": {
@@ -196,7 +196,6 @@
   "models_unmapped": [
    "props_exteriors/chimney1.mdl",
    "props_exteriors/chimney2.mdl",
-   "props_exteriors/dormer1.mdl",
    "props_exteriors/dormer1b.mdl",
    "props_furniture/cafe_bar1.mdl",
    "ranson/ranson_flak18.mdl"
@@ -265,7 +264,7 @@
  "counts": {
   "textures_unmapped": 16,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 5,
   "sounds_unmapped": 3,
   "classes_unmapped": 5,
   "keys_unmapped": 34,
@@ -276,7 +275,7 @@
  },
  "prop_fit": {
   "rescaled": 639,
-  "fits": 310,
+  "fits": 314,
   "unmeasured": 3,
   "boxed": 10,
   "fitted_in": 37

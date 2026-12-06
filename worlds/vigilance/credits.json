@@ -993,7 +993,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 39
+   "uses": 33
   },
   {
    "kind": "model",
@@ -1003,7 +1003,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 126
+   "uses": 109
   },
   {
    "kind": "model",
@@ -1013,7 +1013,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 131
+   "uses": 80
   },
   {
    "kind": "model",
@@ -1053,7 +1053,17 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 14
+   "uses": 12
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_piperunflatlong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1093,7 +1103,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 65
+   "uses": 116
   },
   {
    "kind": "model",
@@ -1107,6 +1117,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_woodfence",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_barricade-window-c",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -1117,13 +1137,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_food-kit_mug",
+   "name": "lib/kenney_food-kit_cooking-knife",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/food-kit",
    "source": "Kenney Food Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1163,7 +1183,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 9
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1253,7 +1273,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 12
+   "uses": 14
   },
   {
    "kind": "model",
@@ -1393,17 +1413,7 @@
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_ladder_02",
-   "author": "JN_3DPRINTINGNERD",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_ladder_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
+   "uses": 15
   },
   {
    "kind": "model",
@@ -1413,7 +1423,7 @@
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 10
+   "uses": 8
   },
   {
    "kind": "model",
@@ -1444,6 +1454,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 16
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_locker_ed00cf",
+   "author": "Lo\u00efc",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",

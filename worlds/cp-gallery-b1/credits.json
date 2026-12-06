@@ -337,6 +337,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_piperunflat",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_railtrack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -453,7 +463,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 12
+   "uses": 8
   },
   {
    "kind": "model",

@@ -84,7 +84,7 @@
  },
  "prop_fit": {
   "rescaled": 14,
-  "boxed": 14,
+  "boxed": 8,
   "fits": 2
  }
 }

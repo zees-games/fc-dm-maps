@@ -266,9 +266,9 @@
  "models": {
   "looked_up": 271,
   "by_tier": {
-   "category": 34,
+   "category": 37,
    "default": 209,
-   "fallback": 14,
+   "fallback": 11,
    "skybox": 14
   }
  },
@@ -428,10 +428,7 @@
    "props_exteriors/chimney3.mdl",
    "props_exteriors/chimney4.mdl",
    "props_exteriors/chimneytop_64by48.mdl",
-   "props_exteriors/dormer1.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_exteriors/dormer2.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_furniture/cafe_bar1.mdl",
    "props_furniture/church_pew.mdl",
    "props_urban/donner_wall_160.mdl"
@@ -532,7 +529,7 @@
  "counts": {
   "textures_unmapped": 34,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 11,
   "sounds_unmapped": 12,
   "classes_unmapped": 7,
   "keys_unmapped": 50,
@@ -542,11 +539,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 1120,
-  "fits": 489,
-  "boxed": 100,
+  "rescaled": 1113,
+  "fits": 542,
+  "boxed": 52,
   "fitted_in": 68,
   "rescaled_upright": 4,
-  "unmeasured": 18
+  "unmeasured": 32
  }
 }

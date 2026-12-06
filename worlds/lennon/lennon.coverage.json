@@ -5,14 +5,14 @@
  "sha256": "94b8b2c09947a28497afcd7f4447550ea1e03ec3b47034be6913b0511f8cb6c7",
  "textures": {
   "looked_up": 119,
-  "drawn": 151,
+  "drawn": 140,
   "by_tier": {
    "addon": 41,
    "default": 73,
    "fallback": 5
   },
   "free_by_tier": {
-   "addon": 145,
+   "addon": 134,
    "default": 6
   },
   "nearest_photo": [
@@ -32,17 +32,6 @@
    "inn_frontdesk1",
    "lamp-1",
    "metal/ironmetal01",
-   "models/mapmodels/barbed_wire/wire2",
-   "models/props_crates/standard_crates",
-   "models/props_crates/standard_crates_ger",
-   "models/props_exteriors/chimney1",
-   "models/props_exteriors/chimney4",
-   "models/props_exteriors/dormersheet01",
-   "models/props_furniture/fireplace2",
-   "models/props_furniture/inn_frontdesk1",
-   "models/props_italian/winerack_small",
-   "models/props_misc/shelf-2",
-   "models/props_urban/phonepole1a",
    "models/props_vehicles/tiger_tank",
    "nature/nature_dirt_flash001",
    "pepper_grinder-2",
@@ -129,9 +118,9 @@
  "models": {
   "looked_up": 176,
   "by_tier": {
-   "category": 26,
+   "category": 29,
    "default": 132,
-   "fallback": 18
+   "fallback": 15
   }
  },
  "sounds": {
@@ -224,9 +213,6 @@
    "props_exteriors/chimney4.mdl",
    "props_exteriors/chimney5.mdl",
    "props_exteriors/chimneytop_64by24.mdl",
-   "props_exteriors/dormer1.mdl",
-   "props_exteriors/dormer2.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_fortifications/dragonsteeth_small.mdl",
    "props_furniture/cafe_bar1.mdl",
    "props_italian/ava_church_tower.mdl",
@@ -285,7 +271,7 @@
  "counts": {
   "textures_unmapped": 5,
   "textures_flat": 0,
-  "models_unmapped": 18,
+  "models_unmapped": 15,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 32,
@@ -295,11 +281,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "fits": 465,
-  "rescaled": 649,
-  "boxed": 77,
+  "fits": 496,
+  "rescaled": 668,
+  "boxed": 37,
   "fitted_in": 53,
   "rescaled_upright": 5,
-  "unmeasured": 28
+  "unmeasured": 40
  }
 }

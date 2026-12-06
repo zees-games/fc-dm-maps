@@ -663,7 +663,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 6
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_railtrackarc",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -723,7 +733,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 312
+   "uses": 313
   },
   {
    "kind": "model",
@@ -1001,16 +1011,6 @@
    "author": "Tom Seddon",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-e938241a182a4229ad48a1fc589e676e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_soviet_fridge_zil_moskva_ea1ea4",
-   "author": "crazyshroomz",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-ea1ea4d5847b4550bc58ef4107df6f94",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1

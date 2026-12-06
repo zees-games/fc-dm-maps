@@ -267,23 +267,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_pallet-small",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/retro-urban-kit",
-   "source": "Kenney Retro Urban Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/own_box_106x113x13_8a8a88",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 23
+   "uses": 24
   },
   {
    "kind": "model",

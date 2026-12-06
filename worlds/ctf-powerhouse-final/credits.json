@@ -783,7 +783,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 39
+   "uses": 36
   },
   {
    "kind": "model",
@@ -823,7 +823,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 158
+   "uses": 161
   },
   {
    "kind": "model",

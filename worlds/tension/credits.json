@@ -467,6 +467,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_conduitswitch",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_cratestack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -493,7 +503,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 30
+   "uses": 21
   },
   {
    "kind": "model",
@@ -527,13 +537,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_trashcluster",
+   "name": "lib/dm_truss",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/clutter.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 24
+   "uses": 23
   },
   {
    "kind": "model",
@@ -633,7 +643,7 @@
    "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 13
+   "uses": 8
   },
   {
    "kind": "model",

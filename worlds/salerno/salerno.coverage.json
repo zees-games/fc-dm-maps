@@ -123,9 +123,9 @@
  "models": {
   "looked_up": 172,
   "by_tier": {
-   "category": 19,
+   "category": 20,
    "default": 135,
-   "fallback": 13,
+   "fallback": 12,
    "skybox": 5
   }
  },
@@ -229,7 +229,6 @@
    "props_exteriors/chimney5.mdl",
    "props_exteriors/chimneytop_64by24.mdl",
    "props_exteriors/chimneytop_64by48.mdl",
-   "props_exteriors/dormer2.mdl",
    "props_furniture/cafe_bar1.mdl",
    "props_misc/sewer_entrance-1b.mdl",
    "props_misc/well-1.mdl"
@@ -295,7 +294,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 12,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 32,
@@ -305,10 +304,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 371,
-  "rescaled": 688,
+  "fits": 396,
+  "rescaled": 686,
   "fitted_in": 60,
-  "boxed": 38,
+  "boxed": 7,
   "rescaled_upright": 2,
   "unmeasured": 32
  }

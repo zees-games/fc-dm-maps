@@ -1263,7 +1263,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 131
+   "uses": 120
   },
   {
    "kind": "model",
@@ -1283,7 +1283,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 158
+   "uses": 160
   },
   {
    "kind": "model",
@@ -1293,7 +1293,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 216
+   "uses": 173
   },
   {
    "kind": "model",
@@ -1313,7 +1313,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/playground.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1323,7 +1323,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1333,7 +1333,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/handrail.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 11
+   "uses": 38
   },
   {
    "kind": "model",
@@ -1367,6 +1367,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_toilethightank",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_watermelon",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -1383,7 +1393,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 4
+   "uses": 10
   },
   {
    "kind": "model",
@@ -1397,13 +1407,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_woodfence",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/fxfountain",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 22
+   "uses": 26
   },
   {
    "kind": "model",
@@ -1413,7 +1433,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 368
+   "uses": 367
   },
   {
    "kind": "model",
@@ -1474,6 +1494,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Chandelier_03",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Chandelier_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1594,6 +1624,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_ladder_sectioned_01",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/ladder_sectioned_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1733,17 +1773,7 @@
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 31
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_ladder_02",
-   "author": "JN_3DPRINTINGNERD",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_ladder_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
+   "uses": 33
   },
   {
    "kind": "model",
@@ -1807,6 +1837,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_file_cabinet_f07427",
    "author": "Siberia",
    "licence": "CC-BY-4.0",
@@ -1844,6 +1884,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_locker_ed00cf",
+   "author": "Lo\u00efc",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 6
   },
   {
    "kind": "model",

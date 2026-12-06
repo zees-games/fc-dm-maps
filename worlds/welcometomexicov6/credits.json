@@ -1063,7 +1063,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/playground.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 5
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1243,7 +1243,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 36
+   "uses": 74
   },
   {
    "kind": "model",
@@ -1254,16 +1254,6 @@
    "source": "Kenney Building Kit",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_factory-kit_pipe-large-bump",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 30
   },
   {
    "kind": "model",
@@ -1513,7 +1503,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 9
   },
   {
    "kind": "model",
@@ -1737,16 +1727,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_wooden_ladder_02",
-   "author": "JN_3DPRINTINGNERD",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_ladder_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
    "author": "Berk Gedik",
    "licence": "CC-BY-4.0",
@@ -1773,7 +1753,7 @@
    "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 15
+   "uses": 9
   },
   {
    "kind": "model",

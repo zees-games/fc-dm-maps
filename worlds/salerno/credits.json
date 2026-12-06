@@ -733,7 +733,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 26
+   "uses": 24
   },
   {
    "kind": "model",
@@ -743,7 +743,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 65
+   "uses": 64
   },
   {
    "kind": "model",
@@ -753,7 +753,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 110
+   "uses": 80
   },
   {
    "kind": "model",
@@ -784,6 +784,26 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_piperunflatlong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -823,7 +843,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
    "source": "Gamespice map Blender remodel",
    "attribution": false,
-   "uses": 21
+   "uses": 20
   },
   {
    "kind": "model",
@@ -837,13 +857,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_lantern-glass",
+   "name": "lib/kenney_graveyard-kit_fence",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1077,13 +1097,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_crate_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_display_shelves_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "model",
@@ -1107,6 +1137,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_light_ceiling_lamp_15mb_eaaab0",
    "author": "Mehdi Shahsavan",
    "licence": "CC-BY-4.0",
@@ -1114,6 +1154,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 22
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_locker_ed00cf",
+   "author": "Lo\u00efc",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",

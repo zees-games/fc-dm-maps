@@ -5,14 +5,14 @@
  "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
  "textures": {
   "looked_up": 82,
-  "drawn": 168,
+  "drawn": 167,
   "by_tier": {
    "addon": 5,
    "default": 68,
    "fallback": 9
   },
   "free_by_tier": {
-   "addon": 163,
+   "addon": 162,
    "default": 4
   },
   "nearest_photo": [
@@ -69,7 +69,6 @@
    "metal/wall027b",
    "metal/wall028",
    "metal/wall030",
-   "models/props_foliage/deadtree01",
    "models/props_forest/huge_cliff_01",
    "models/props_halloween/all_domination_hat",
    "models/props_halloween/baby_grand_01",
@@ -343,10 +342,10 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 598,
-  "boxed": 108,
-  "fits": 526,
+  "rescaled": 604,
+  "boxed": 93,
+  "fits": 527,
   "fitted_in": 32,
-  "unmeasured": 621
+  "unmeasured": 624
  }
 }

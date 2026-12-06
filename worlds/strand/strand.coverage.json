@@ -5,14 +5,14 @@
  "sha256": "a82e36635ffc17922d269277b95a11dbc0c9f29704fb7664634185966d0ac1b9",
  "textures": {
   "looked_up": 95,
-  "drawn": 123,
+  "drawn": 121,
   "by_tier": {
    "addon": 46,
    "default": 36,
    "fallback": 13
   },
   "free_by_tier": {
-   "addon": 111,
+   "addon": 109,
    "default": 10
   },
   "nearest_photo": [
@@ -32,8 +32,6 @@
    "models/diamond/wire2",
    "models/props_bunkers/blanket_gray",
    "models/props_bunkers/cloth_tan",
-   "models/props_crates/tnt_dump",
-   "models/props_fortifications/hedgehog",
    "models/surgeon/150mm",
    "models/surgeon/barrel",
    "models/surgeon/case",
@@ -343,10 +341,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "fits": 507,
-  "rescaled": 513,
-  "boxed": 94,
+  "fits": 513,
+  "rescaled": 508,
+  "boxed": 69,
   "fitted_in": 23,
-  "unmeasured": 9
+  "unmeasured": 27
  }
 }

@@ -1003,7 +1003,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 46
+   "uses": 44
   },
   {
    "kind": "model",
@@ -1013,7 +1013,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 58
+   "uses": 61
   },
   {
    "kind": "model",
@@ -1023,7 +1023,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 133
+   "uses": 65
   },
   {
    "kind": "model",
@@ -1057,6 +1057,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_rooftophvac",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -1087,13 +1097,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_toilethightank",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_windowpane",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 84
+   "uses": 134
   },
   {
    "kind": "model",
@@ -1103,7 +1123,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
    "source": "Gamespice map Blender remodel",
    "attribution": false,
-   "uses": 27
+   "uses": 26
   },
   {
    "kind": "model",
@@ -1157,13 +1177,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_128x69x214_6a4a30",
+   "name": "lib/own_box_104x160x204_6a5a48",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 7
+   "uses": 23
   },
   {
    "kind": "model",
@@ -1397,13 +1417,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_crate_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_display_shelves_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 12
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1433,7 +1463,17 @@
    "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 2
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",

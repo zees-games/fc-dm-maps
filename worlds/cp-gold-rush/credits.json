@@ -583,7 +583,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 189
+   "uses": 162
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_railtrackarc",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 27
   },
   {
    "kind": "model",
@@ -643,7 +653,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 4
+   "uses": 3
   },
   {
    "kind": "model",
@@ -653,7 +663,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 626
+   "uses": 627
   },
   {
    "kind": "model",

@@ -231,9 +231,9 @@
  "models": {
   "looked_up": 189,
   "by_tier": {
-   "category": 20,
+   "category": 23,
    "default": 152,
-   "fallback": 17
+   "fallback": 14
   }
  },
  "sounds": {
@@ -373,10 +373,7 @@
    "props_exteriors/chimney4.mdl",
    "props_exteriors/chimney5.mdl",
    "props_exteriors/chimneytop_64by48.mdl",
-   "props_exteriors/dormer1.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_exteriors/dormer2.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_fortifications/dragonsteeth_large.mdl",
    "props_fortifications/dragonsteeth_small.mdl",
    "props_furniture/cafe_bar1.mdl",
@@ -452,7 +449,7 @@
  "counts": {
   "textures_unmapped": 32,
   "textures_flat": 0,
-  "models_unmapped": 17,
+  "models_unmapped": 14,
   "sounds_unmapped": 1,
   "classes_unmapped": 7,
   "keys_unmapped": 42,
@@ -462,10 +459,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 995,
-  "fits": 484,
-  "boxed": 95,
+  "rescaled": 998,
+  "fits": 568,
+  "boxed": 77,
   "fitted_in": 18,
-  "unmeasured": 14
+  "unmeasured": 16
  }
 }

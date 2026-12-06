@@ -573,7 +573,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 19
+   "uses": 18
   },
   {
    "kind": "model",
@@ -594,6 +594,16 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_piperunflatlong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -673,7 +683,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "model",
@@ -727,13 +737,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_metal_jerrycan",
+   "author": "Sean Buckley",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_jerrycan",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_metal_jerrycan_green",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/metal_jerrycan_green",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -787,16 +807,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_propane_tank",
-   "author": "Slinc",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/propane_tank",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_street_lamp_01",
    "author": "Josh Dean",
    "licence": "CC0-1.0",
@@ -833,7 +843,7 @@
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "model",

@@ -933,7 +933,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 66
+   "uses": 68
   },
   {
    "kind": "model",
@@ -943,7 +943,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 26
+   "uses": 8
   },
   {
    "kind": "model",
@@ -967,6 +967,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_kitchensink",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -977,10 +987,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_pipecluster",
+   "name": "lib/dm_piperunflat",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 1
@@ -1043,7 +1053,17 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
    "source": "Gamespice map Blender remodel",
    "attribution": false,
-   "uses": 64
+   "uses": 63
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_woodfence",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1057,23 +1077,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_furniture-kit_bookcaseClosedWide",
+   "name": "lib/kenney_furniture-kit_kitchenCabinetUpper",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 7
+   "uses": 6
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_lantern-glass",
+   "name": "lib/kenney_graveyard-kit_fence",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1087,13 +1107,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_128x69x214_6a4a30",
+   "name": "lib/own_box_104x160x204_6a5a48",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 37
+   "uses": 68
   },
   {
    "kind": "model",
@@ -1337,6 +1357,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_street_lamp_01",
    "author": "Josh Dean",
    "licence": "CC0-1.0",
@@ -1361,6 +1391,16 @@
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wooden_bucket_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wooden_crate_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -1404,6 +1444,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 13
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
   },
   {
    "kind": "model",

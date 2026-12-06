@@ -567,13 +567,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
+   "name": "lib/dm_pipestraight",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 8
+   "uses": 44
   },
   {
    "kind": "model",
@@ -584,6 +584,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 12
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ventgrille",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -603,7 +613,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 122
+   "uses": 78
   },
   {
    "kind": "model",

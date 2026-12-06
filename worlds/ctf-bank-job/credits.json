@@ -857,6 +857,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_airintake",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -873,7 +883,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 19
+   "uses": 17
   },
   {
    "kind": "model",
@@ -1084,16 +1094,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_propane_tank",
-   "author": "Slinc",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/propane_tank",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",

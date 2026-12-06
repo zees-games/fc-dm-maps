@@ -117,9 +117,9 @@
  "models": {
   "looked_up": 195,
   "by_tier": {
-   "category": 29,
+   "category": 30,
    "default": 149,
-   "fallback": 16,
+   "fallback": 15,
    "skybox": 1
   }
  },
@@ -204,7 +204,6 @@
    "props_exteriors/chimney5.mdl",
    "props_exteriors/chimneytop_64by24.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_fortifications/dragonsteeth_small.mdl",
    "props_furniture/church_pew.mdl",
    "props_italian/anzio_church_pulpit.mdl",
@@ -259,7 +258,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 15,
   "sounds_unmapped": 1,
   "classes_unmapped": 4,
   "keys_unmapped": 27,
@@ -269,10 +268,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 729,
-  "fits": 619,
-  "boxed": 45,
+  "rescaled": 723,
+  "fits": 633,
+  "boxed": 23,
   "fitted_in": 49,
-  "unmeasured": 37
+  "unmeasured": 68
  }
 }

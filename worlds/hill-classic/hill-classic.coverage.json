@@ -5,14 +5,14 @@
  "sha256": "d9d4b0929189f618c22ba06a14dc00baba9d95cf3768854aa84f22a5c1c95070",
  "textures": {
   "looked_up": 56,
-  "drawn": 72,
+  "drawn": 70,
   "by_tier": {
    "addon": 22,
    "default": 30,
    "fallback": 4
   },
   "free_by_tier": {
-   "addon": 71,
+   "addon": 69,
    "default": 1
   },
   "nearest_photo": [
@@ -26,9 +26,7 @@
    "ground/cobble_flash001",
    "models/mapmodels/barbed_wire/wood1",
    "models/player/american/american_dead1",
-   "models/player/american/american_gear",
    "models/player/german/german_dead1",
-   "models/player/german/german_gear",
    "models/props_farm/cow_blackwhite",
    "models/props_farm/cow_brown",
    "models/props_farm/cow_grey",
@@ -267,11 +265,11 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 273,
+  "rescaled": 271,
   "fits": 188,
   "fitted_in": 81,
   "rescaled_upright": 24,
-  "boxed": 23,
-  "unmeasured": 3
+  "boxed": 20,
+  "unmeasured": 5
  }
 }

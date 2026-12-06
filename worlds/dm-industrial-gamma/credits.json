@@ -937,6 +937,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_conduitswitch",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_cratestack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -963,7 +973,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/clutter.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 10
   },
   {
    "kind": "model",
@@ -1023,7 +1033,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 58
+   "uses": 54
   },
   {
    "kind": "model",
@@ -1213,7 +1223,7 @@
    "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 16
+   "uses": 15
   },
   {
    "kind": "model",
@@ -1507,10 +1517,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_fence_pack_low_poly_game_ready_f2ed9f",
-   "author": "TampaJoey",
+   "name": "lib/sf_fence_door_metal_protection_2part_40mb_82227d",
+   "author": "Mehdi Shahsavan",
    "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f2ed9f555ff64eae95b408409cbff602",
+   "url": "https://sketchfab.com/3d-models/none-82227d60e9484b958feb856a2c8f4d33",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 11

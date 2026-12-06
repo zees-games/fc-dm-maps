@@ -156,9 +156,9 @@
  "models": {
   "looked_up": 253,
   "by_tier": {
-   "category": 25,
+   "category": 27,
    "default": 207,
-   "fallback": 16,
+   "fallback": 14,
    "skybox": 5
   }
  },
@@ -250,8 +250,6 @@
    "props_exteriors/chimney2.mdl",
    "props_exteriors/chimney3.mdl",
    "props_exteriors/chimney5.mdl",
-   "props_exteriors/dormer1.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_fields/scarecrow_v1.mdl",
    "props_fortifications/dragonsteeth_large.mdl",
    "props_fortifications/dragonsteeth_small.mdl",
@@ -315,7 +313,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 14,
   "sounds_unmapped": 2,
   "classes_unmapped": 5,
   "keys_unmapped": 27,
@@ -325,10 +323,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 832,
-  "fits": 460,
-  "boxed": 80,
-  "unmeasured": 29,
+  "rescaled": 818,
+  "fits": 483,
+  "boxed": 42,
+  "unmeasured": 51,
   "fitted_in": 64,
   "rescaled_upright": 1
  }

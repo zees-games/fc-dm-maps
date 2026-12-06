@@ -407,6 +407,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_airintake",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_exitsign",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -423,7 +433,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 6
+   "uses": 5
   },
   {
    "kind": "model",
@@ -433,7 +443,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 7
   },
   {
    "kind": "model",
@@ -513,7 +523,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 16
+   "uses": 13
   },
   {
    "kind": "model",

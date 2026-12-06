@@ -1586,16 +1586,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "barrel",
    "author": "Kenney",
@@ -1613,7 +1603,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 80
+   "uses": 71
   },
   {
    "kind": "model",
@@ -1623,7 +1613,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 126
+   "uses": 121
   },
   {
    "kind": "model",
@@ -1633,7 +1623,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 59
+   "uses": 51
   },
   {
    "kind": "model",
@@ -1697,6 +1687,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_litterflat",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_rooftophvac",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -1714,16 +1724,6 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_trashcluster",
-   "author": "TMC (modelled for gs-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/clutter.py",
-   "source": "gs-map Blender model",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -1754,6 +1754,16 @@
    "source": "Gamespice map Blender remodel",
    "attribution": false,
    "uses": 56
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_woodfence",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1807,13 +1817,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_128x69x214_6a4a30",
+   "name": "lib/own_box_104x160x204_6a5a48",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 25
+   "uses": 31
   },
   {
    "kind": "model",
@@ -2153,7 +2163,7 @@
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 10
   },
   {
    "kind": "model",
@@ -2187,13 +2197,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_concrete_barriers_96f1e7",
+   "author": "Arsen Ismailov",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-96f1e7a248a44137b5943c0fb57c36a8",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_file_cabinet_f07427",
    "author": "Siberia",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 3
+   "uses": 1
   },
   {
    "kind": "model",
@@ -2214,6 +2234,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_locker_ed00cf",
+   "author": "Lo\u00efc",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 5
   },
   {
    "kind": "model",

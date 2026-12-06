@@ -477,13 +477,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handraillong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_lightdisc",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 8
   },
   {
    "kind": "model",
@@ -513,7 +523,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 91
+   "uses": 93
   },
   {
    "kind": "model",
@@ -671,16 +681,6 @@
    "author": "Elasta Kristya",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modular_chain_link_fence_set_bd85a8",
-   "author": "FrodoUndead",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-bd85a8005ff0403cab2f1e9845016b8f",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2

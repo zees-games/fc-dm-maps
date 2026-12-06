@@ -5,14 +5,14 @@
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
   "looked_up": 285,
-  "drawn": 299,
+  "drawn": 297,
   "by_tier": {
    "addon": 114,
    "default": 153,
    "fallback": 18
   },
   "free_by_tier": {
-   "addon": 287,
+   "addon": 285,
    "default": 11
   },
   "nearest_photo": [
@@ -52,8 +52,6 @@
    "models/props_animated_breakable/smokestack/brickwall002a",
    "models/props_debris/woodfloor_composite",
    "models/props_foliage/leaf_ncweeping02de_de",
-   "models/props_foliage/tree_deciduous_01a_branches",
-   "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_urban/railing04a",
    "models/props_wasteland/wood_fence01a",
    "models/ricochet/well_skin1024",
@@ -188,9 +186,9 @@
  "models": {
   "looked_up": 279,
   "by_tier": {
-   "category": 30,
+   "category": 33,
    "default": 222,
-   "fallback": 18,
+   "fallback": 15,
    "skybox": 9
   }
  },
@@ -307,9 +305,6 @@
    "props_exteriors/chimney5.mdl",
    "props_exteriors/chimneytop_64by24.mdl",
    "props_exteriors/chimneytop_64by48.mdl",
-   "props_exteriors/dormer1.mdl",
-   "props_exteriors/dormer2.mdl",
-   "props_exteriors/dormer3.mdl",
    "props_fortifications/dragonsteeth_large.mdl",
    "props_misc/barn_crane.mdl",
    "props_misc/pan-3.mdl",
@@ -378,7 +373,7 @@
  "counts": {
   "textures_unmapped": 18,
   "textures_flat": 0,
-  "models_unmapped": 18,
+  "models_unmapped": 15,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 34,
@@ -388,11 +383,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 462,
-  "rescaled": 742,
-  "boxed": 41,
+  "fits": 474,
+  "rescaled": 743,
+  "boxed": 22,
   "fitted_in": 40,
   "rescaled_upright": 3,
-  "unmeasured": 25
+  "unmeasured": 31
  }
 }

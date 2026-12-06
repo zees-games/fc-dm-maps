@@ -503,7 +503,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 6
+   "uses": 4
   },
   {
    "kind": "model",
@@ -637,13 +637,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_173x84x156_6a4a30",
+   "name": "lib/own_box_112x15x276_6a5a48",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 3
+   "uses": 5
   },
   {
    "kind": "model",
