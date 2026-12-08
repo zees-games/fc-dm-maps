@@ -59,6 +59,14 @@ Capture the flag needs room: each base needs its own spawns and a flag home, and
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
 
+## Status
+
+This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
+
+- Maps are imported and converted progressively, so some are rough (geometry, textures, entities) and quality keeps improving; see the quality note above.
+- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
+- Report problems on the [issue tracker](https://github.com/zees-games/fc-dm-maps/issues).
+
 ## Credits
 
 The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.0, except where the table says otherwise. They are published under the credited-community-map exception in `licence.json`, with this credit, the source link and the removal offer.
@@ -200,11 +208,3 @@ The maps are GameBanana uploads under the site's default licence, CC BY-NC-ND 4.
 | `ctf-convoy` | jahrain | https://gamebanana.com/mods/70634 | CC BY-NC-ND 4.0 |
 
 If you made one of these maps and want it removed, open an issue at https://github.com/zees-games/fc-dm-maps/issues.
-
-## Status: work in progress
-
-This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
-
-- Maps are imported and converted progressively, so some are rough (geometry, textures, entities) and quality keeps improving; see the quality note above.
-- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
-- Report problems on the [issue tracker](https://github.com/zees-games/fc-dm-maps/issues).
