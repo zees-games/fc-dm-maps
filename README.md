@@ -4,6 +4,26 @@ Deathmatch and gun game maps for [Fatal Contact](https://github.com/zees-games/g
 
 Every map is somebody else's work, imported so it can be played again. Each one is credited below, in `maps.json`, and on screen when a server changes to it. If you made one of these maps and want it credited differently or taken down, open an issue and it will be done.
 
+## Download / Getting started
+
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd gs-bootstrap
+./bootstrap.sh
+```
+
+The large content files are not in git: `./fetch-content.sh` here (or bootstrap) fetches them as pinned in `content.lock.json`.
+
+A ready-to-play bundle is not available yet; it is planned with the games' next release.
+
+## What's in it
+
+| What | Count | Which |
+| --- | --- | --- |
+| Maps (`maps.json`) | 133 |  |
+
 ## What is in it
 
 | Path | Contents |
