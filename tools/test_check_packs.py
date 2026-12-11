@@ -67,6 +67,7 @@ class StagePacks(unittest.TestCase):
             put(os.path.join(conv, "bsp.py"),
                 "import shutil, sys, os\nw = sys.argv[2]\nout = sys.argv[sys.argv.index('--out') + 1]\n"
                 "shutil.copytree(w, os.path.join(out, os.path.basename(w)))\n")
+            put(os.path.join(conv, "tools", "models", "texture_flat.py"), "pass\n")  # stage_packs.sh also runs the converter's texture_flat.py on the pack copy
             out = os.path.join(tmp, "out")
             env = dict(os.environ, GS_MAP_CONVERT=conv, GS_MAP_CONVERT_PATH=gate, GS_PY=sys.executable)
             r = subprocess.run(["bash", os.path.join(repo, "tools", "stage_packs.sh"), out, "m1"], env=env, capture_output=True, text=True)
