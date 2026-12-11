@@ -19,6 +19,8 @@ jobs:
             - uses: actions/setup-python@v5
               with:
                   python-version: '3.12'
+            # gsbsp (texture_gate, check_model_store) imports numpy
+            - run: python3 -m pip install numpy
             - run: python3 tools/build_provides.py --check
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
