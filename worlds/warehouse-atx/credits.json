@@ -97,11 +97,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_debris",
-   "author": "Amal Kumar",
+   "name": "pbr_Planks026A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_debris",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Planks026A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 51
   },

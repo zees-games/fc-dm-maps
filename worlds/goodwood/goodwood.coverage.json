@@ -7,9 +7,10 @@
   "looked_up": 328,
   "drawn": 336,
   "by_tier": {
-   "addon": 119,
-   "default": 177,
-   "fallback": 32
+   "addon": 118,
+   "default": 176,
+   "fallback": 31,
+   "map": 3
   },
   "free_by_tier": {
    "addon": 325,
@@ -121,7 +122,6 @@
    "rubble/blend_muddyrubble001",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/debrisedge001",
-   "rubble/donner_rubble1",
    "rubble/rubble001",
    "spineroyal/destruction/destruct_brokend3_spi",
    "spineroyal/destruction/destruct_sandstonea1_spi",
@@ -161,6 +161,7 @@
    "stone/stairoutdoor01",
    "stone/stairoutdoor02",
    "stone/stone_trimv",
+   "stone/stonefloor001",
    "stone/stonefloor002",
    "stone/stonefloor002b",
    "stone/stonefloor002b_snow",
@@ -199,7 +200,6 @@
    "wood/pwtrim2",
    "wood/roof_broken2",
    "wood/shingles001",
-   "wood/shingles001a",
    "wood/shingles002a",
    "wood/shingles003",
    "wood/shingles003a",
@@ -342,7 +342,6 @@
    "RUBBLE/AVA_EDGE4",
    "RUBBLE/BLEND_DONNER_RUBBLE1_RUBBLE001",
    "RUBBLE/DEBRISEDGE001",
-   "RUBBLE/DONNER_RUBBLE1",
    "RUBBLE/RUBBLE001",
    "SPINEROYAL/DESTRUCTION/DESTRUCT_BROKEND3_SPI",
    "SPINEROYAL/DESTRUCTION/DESTRUCT_RUBBLE1_SPI",
@@ -447,7 +446,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 32,
+  "textures_unmapped": 31,
   "textures_flat": 0,
   "models_unmapped": 14,
   "sounds_unmapped": 1,

@@ -9,7 +9,8 @@
   "by_tier": {
    "addon": 10,
    "default": 16,
-   "fallback": 39
+   "fallback": 38,
+   "map": 1
   },
   "free_by_tier": {
    "addon": 60,
@@ -30,7 +31,6 @@
    "ware_house/background_building",
    "ware_house/barbwire",
    "ware_house/block",
-   "ware_house/box",
    "ware_house/container",
    "ware_house/container_door",
    "ware_house/container_inner",
@@ -120,7 +120,6 @@
    "WARE_HOUSE/3MAP_STEP_WALL",
    "WARE_HOUSE/BARBWIRE",
    "WARE_HOUSE/BLOCK",
-   "WARE_HOUSE/BOX",
    "WARE_HOUSE/CONTAINER",
    "WARE_HOUSE/CONTAINER_INNER",
    "WARE_HOUSE/CONTAINER_S",
@@ -164,7 +163,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 39,
+  "textures_unmapped": 38,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,

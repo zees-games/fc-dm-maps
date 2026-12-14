@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks022",
+   "name": "pbr_Concrete036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks022",
+   "url": "https://ambientcg.com/view?id=Concrete036",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -207,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_OfficeCeiling001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=OfficeCeiling001",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 43
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -734,6 +734,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 42
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_tile_wall",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_tile_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",

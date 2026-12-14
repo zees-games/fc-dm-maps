@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 62
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -263,7 +263,7 @@
    "url": "https://polyhaven.com/a/rock_tile_floor_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 22
+   "uses": 58
   },
   {
    "kind": "texture",
@@ -383,7 +383,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -417,13 +417,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_black_painted_planks",
-   "author": "Dimitrios Savva",
+   "name": "pbr_RoofingTiles009",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/black_painted_planks",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=RoofingTiles009",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 31
+   "uses": 34
   },
   {
    "kind": "texture",
@@ -994,6 +994,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Gravel029",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Gravel029",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -1574,16 +1584,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_RoofingTiles009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",

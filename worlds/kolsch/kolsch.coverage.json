@@ -9,7 +9,8 @@
   "by_tier": {
    "addon": 4,
    "default": 25,
-   "fallback": 27
+   "fallback": 26,
+   "map": 1
   },
   "free_by_tier": {
    "addon": 50,
@@ -36,7 +37,6 @@
    "dod_kolsch/roof01",
    "dod_kolsch/roofdownside",
    "dod_kolsch/rooftrim01",
-   "dod_kolsch/rubble01",
    "dod_kolsch/sky_river_detials",
    "dod_kolsch/stairs01",
    "dod_kolsch/tiles01",
@@ -160,7 +160,6 @@
    "DOD_KOLSCH/CANAL03",
    "DOD_KOLSCH/CREDITS",
    "DOD_KOLSCH/RAILS01",
-   "DOD_KOLSCH/RUBBLE01",
    "DOD_KOLSCH/SKY_RIVER_DETIALS",
    "DOD_KOLSCH/STAIRS01",
    "DOD_KOLSCH/TRIM01",
@@ -264,7 +263,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 27,
+  "textures_unmapped": 26,
   "textures_flat": 0,
   "models_unmapped": 22,
   "sounds_unmapped": 2,

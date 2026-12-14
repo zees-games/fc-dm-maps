@@ -8,15 +8,14 @@
   "drawn": 6,
   "by_tier": {
    "addon": 2,
-   "default": 3,
-   "map": 2
+   "default": 2,
+   "map": 3
   },
   "free_by_tier": {
    "addon": 5,
    "default": 1
   },
   "nearest_photo": [
-   "dev/dev_blendmeasure2_wvt_patch",
    "sprites/store/trails/retroegg"
   ]
  },

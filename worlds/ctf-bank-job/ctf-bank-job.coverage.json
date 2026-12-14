@@ -8,8 +8,9 @@
   "drawn": 146,
   "by_tier": {
    "addon": 12,
-   "default": 92,
-   "fallback": 30
+   "default": 91,
+   "fallback": 29,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 135,
@@ -63,7 +64,6 @@
    "custom_textures/computerblack",
    "custom_textures/computersilver",
    "custom_textures/grass",
-   "custom_textures/graybuilding",
    "custom_textures/keyboardblack",
    "custom_textures/keyboardsilver",
    "custom_textures/orangebrick",
@@ -135,7 +135,6 @@
    "signs/world_map002",
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
-   "tile/tile_ceiling_001a",
    "wood/grain_elevator_silo_09",
    "wood/wall004",
    "wood/wood_beam01",
@@ -202,7 +201,6 @@
    "CUSTOM_TEXTURES/COMPUTERBLACK",
    "CUSTOM_TEXTURES/COMPUTERSILVER",
    "CUSTOM_TEXTURES/CRIMSCENE",
-   "CUSTOM_TEXTURES/GRAYBUILDING",
    "CUSTOM_TEXTURES/GRAYSHIRT",
    "CUSTOM_TEXTURES/KEYBOARDBLACK",
    "CUSTOM_TEXTURES/KEYBOARDSILVER",
@@ -265,7 +263,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 30,
+  "textures_unmapped": 29,
   "textures_flat": 0,
   "models_unmapped": 13,
   "sounds_unmapped": 0,

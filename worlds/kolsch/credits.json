@@ -137,11 +137,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Gravel029",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Gravel029",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 30
   },

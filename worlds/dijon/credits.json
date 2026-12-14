@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_black_painted_planks",
-   "author": "Dimitrios Savva",
+   "name": "pbr_RoofingTiles009",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/black_painted_planks",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=RoofingTiles009",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 21
   },
@@ -107,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_rock_tile_floor",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall",
+   "url": "https://polyhaven.com/a/rock_tile_floor",
    "source": "polyhaven",
    "attribution": false,
    "uses": 13
