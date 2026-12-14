@@ -623,7 +623,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 11
+   "uses": 8
   },
   {
    "kind": "model",
@@ -804,6 +804,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",

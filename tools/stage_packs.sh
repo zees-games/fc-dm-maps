@@ -41,4 +41,6 @@ done
 [ ${#STAGED[@]} -eq 0 ] || python3 -I "$HERE/tools/check_packs.py" "$OUT" "${STAGED[@]}"
 # A staged manifest whose credit differs from maps.json is a map that was re-credited but never re-imported.
 [ ${#STAGED[@]} -eq 0 ] || python3 -I "$HERE/tools/check_credits.py" "$OUT"
+# No floating, lifted or off-size prop, and no world left unchecked because its .bin is stale (tools/check_props.py).
+[ ${#STAGED[@]} -eq 0 ] || python3 -P "$HERE/tools/check_props.py" "${STAGED[@]}"
 # provides.json is what tools/build_provides.py writes; a hand edit would be overwritten by the next build, so say so first.

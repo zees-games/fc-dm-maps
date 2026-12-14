@@ -193,7 +193,6 @@
  },
  "prop_fit": {
   "rescaled": 3,
-  "unmeasured": 5,
-  "fits": 3
+  "unmeasured": 5
  }
 }

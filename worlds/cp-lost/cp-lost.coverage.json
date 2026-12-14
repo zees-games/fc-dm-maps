@@ -126,7 +126,7 @@
  "prop_fit": {
   "rescaled": 48,
   "boxed": 16,
-  "fits": 16,
+  "fits": 8,
   "unmeasured": 5
  }
 }

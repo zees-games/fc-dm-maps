@@ -627,6 +627,16 @@
   },
   {
    "kind": "model",
+   "name": "bookcase",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "model",
    "name": "factory/window",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -704,16 +714,6 @@
    "source": "Modelled for dot-map",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_furniture-kit_stairs",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "model",
@@ -1024,16 +1024,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 23
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_metal_cabinet_low_poly_105372",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",

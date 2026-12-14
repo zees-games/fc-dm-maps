@@ -316,14 +316,14 @@
    "uses": 5
   },
   {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
+   "kind": "model",
+   "name": "bookcase",
+   "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 0
+   "uses": 70
   },
   {
    "kind": "model",
@@ -394,16 +394,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_metal_cabinet_low_poly_105372",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 70
   },
   {
    "kind": "model",

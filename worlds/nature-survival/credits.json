@@ -117,16 +117,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_carsedanblack",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_driftwood2",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -184,6 +174,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 14
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",

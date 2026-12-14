@@ -1,0 +1,7 @@
+{
+  "_why": "Held bounds_off counts (a ratchet: the count may only fall). The converter's tilt/shape-fitted collide box differs from the model's box by more than 2%: operation-925 phone and cinder blocks, lennon furniture, farmers hedge, tunisia stone block. See nightly item fc-video-1214-maps.",
+  "farmers": 1,
+  "lennon": 43,
+  "operation-925": 30,
+  "tunisia": 1
+}

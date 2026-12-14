@@ -657,6 +657,16 @@
   },
   {
    "kind": "model",
+   "name": "bookcase",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_airintake",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -957,16 +967,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_metal_cabinet_low_poly_105372",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-1053729ad9d24d71a578622251f76deb",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 21
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_modern_bench_1_caa451",
    "author": "Elasta Kristya",
    "licence": "CC-BY-4.0",
@@ -1014,16 +1014,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "radio",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
