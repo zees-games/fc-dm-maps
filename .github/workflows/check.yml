@@ -35,6 +35,8 @@ jobs:
             - run: python3 -P tools/texture_gate.py
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
+            # a map-tier texture rule (rules/<id>/textures.tsv) must show in the committed world
+            - run: python3 -P tools/check_map_rules.py
             # every lib/ prop's model is in the store its world names; CI has no store, so it checks the names agree and each prop has a row
             - run: python3 -P tools/check_model_store.py
               env:
