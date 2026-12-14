@@ -669,37 +669,10 @@
   ]
  },
  "cp-orange-x3": {
-  "devgrid": [
-   "brick/brickwall002",
-   "brick/brickwall003",
-   "concrete/computerwall003",
-   "concrete/computerwall003d",
-   "concrete/computerwall005d",
-   "concrete/computerwall006",
-   "concrete/concretefloor005",
-   "concrete/concretefloor007b",
-   "concrete/concretewall002d",
-   "concrete/concretewall002e",
-   "concrete/concretewall004",
-   "concrete/concretewall005",
-   "dev/dev_measuregeneric01",
-   "dev/dev_measuregeneric01b",
-   "tfcustoms/color_grey",
-   "tfcustoms/color_orange"
-  ],
   "wrong": [
-   "brick/brickwall002",
-   "brick/brickwall003",
    "concrete/computerwall003",
-   "concrete/computerwall003d",
    "concrete/computerwall005d",
-   "concrete/computerwall006",
-   "concrete/concretefloor005",
-   "concrete/concretefloor007b",
-   "concrete/concretewall002d",
-   "concrete/concretewall002e",
-   "concrete/concretewall004",
-   "dev/dev_measuregeneric01b",
+   "dev/dev_measuregeneric01",
    "models/props_2fort/building_farm01_wall",
    "models/props_badlands/buildings_redwood_walls01"
   ]
