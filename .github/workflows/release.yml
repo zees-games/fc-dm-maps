@@ -11,7 +11,43 @@ on:
     workflow_dispatch:
 
 jobs:
+    # The maps are CDN-only (heavy files are not in git, CLAUDE.md): maps/ holds .gitkeep and the
+    # packs are staged by tools/stage_packs.sh and published through the store. The shared
+    # release-maps.yml packs maps/<id>/ directories, finds none and fails "0 packed". So a tag
+    # first looks at the layout: CDN-only -> the `cdn-only` job below checks the manifest and
+    # passes; any map directory in git -> the shared workflow runs with every one of its gates.
+    layout:
+        runs-on: ubuntu-latest
+        outputs:
+            cdn_only: ${{ steps.l.outputs.cdn_only }}
+        steps:
+            - uses: actions/checkout@v4
+            - id: l
+              run: |
+                  n=$(find maps -mindepth 1 -maxdepth 1 -type d | wc -l)
+                  if [ "$n" = 0 ]; then echo "cdn_only=true" >> "$GITHUB_OUTPUT"; else echo "cdn_only=false" >> "$GITHUB_OUTPUT"; fi
+    cdn-only:
+        needs: layout
+        if: needs.layout.outputs.cdn_only == 'true'
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - name: The CDN manifest is complete
+              run: |
+                  set -euo pipefail
+                  python3 - <<'PY'
+                  import json
+                  lock = json.load(open("content.lock.json"))
+                  maps = json.load(open("maps.json"))["maps"]
+                  ids = {p["id"].split("/")[-1] for p in lock["packs"]}
+                  missing = sorted(m["id"] for m in maps if m["id"] not in ids)
+                  assert lock["packs"], "content.lock.json lists no packs"
+                  assert not missing, "maps.json maps with no content.lock.json pack: %s" % missing
+                  print("CDN-only layout: %d packs in content.lock.json cover %d maps; nothing to attach" % (len(lock["packs"]), len(maps)))
+                  PY
     release:
+        needs: layout
+        if: needs.layout.outputs.cdn_only != 'true'
         uses: gamespice-platform/ci/.github/workflows/release-maps.yml@v1.4.9
         permissions:
             contents: write
