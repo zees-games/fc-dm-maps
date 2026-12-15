@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_kenney_prototype_orange_03",
-   "author": "Kenney",
+   "name": "pbr_WoodFloor068",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/prototype-textures",
-   "source": "Kenney",
+   "url": "https://ambientcg.com/view?id=WoodFloor068",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 33
   },
@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks026A",
+   "name": "pbr_Concrete029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks026A",
+   "url": "https://ambientcg.com/view?id=Concrete029",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

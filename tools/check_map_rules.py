@@ -39,6 +39,10 @@ def main(ids):
         if not os.path.isfile(tsv) or not os.path.isfile(world):
             continue
         want = pins(tsv)
+        for m, free in sorted(want.items()):
+            if norm(free).startswith("kenney_"):    # the texture gate counts a Kenney pick as devgrid (gs-map-convert PIN_ONLY): a pin must name a real material set
+                print("%s: rules/%s/textures.tsv pins %s to a Kenney prototype set (devgrid)" % (mid, mid, m))
+                bad += 1
         seen = {}
         for s in json.load(open(world, encoding="utf-8")).get("surfaces", []):
             m = str(s.get("material", "")).lower()

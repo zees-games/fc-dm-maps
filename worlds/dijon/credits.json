@@ -107,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_tile_floor",
+   "name": "pbr_concrete_tiles_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor",
+   "url": "https://polyhaven.com/a/concrete_tiles_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 13

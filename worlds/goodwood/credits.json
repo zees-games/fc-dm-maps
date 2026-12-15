@@ -263,7 +263,7 @@
    "url": "https://polyhaven.com/a/rock_tile_floor_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 58
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -647,6 +647,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_cobblestone_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/cobblestone_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 41
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PavingStones046",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -704,16 +714,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_cobblestone_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -997,10 +997,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Gravel029",
+   "name": "pbr_Rocks003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel029",
+   "url": "https://ambientcg.com/view?id=Rocks003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 11

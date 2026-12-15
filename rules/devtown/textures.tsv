@@ -1,4 +1,4 @@
 # Map tier for devtown: a dev-texture block-out map (the orange measure grids). The name words (hall, wall) picked a parquet floor and diamond plate; the CC0 Kenney prototype grids are the look of the original.
-dev/dev_measurehall01	pbr_kenney_prototype_orange_03	
-dev/dev_measurewall01a	pbr_kenney_prototype_orange_03	
-dev/dev_blendmeasure2_wvt_patch	pbr_Planks026A	
+dev/dev_measurehall01	pbr_WoodFloor068	
+dev/dev_measurewall01a	pbr_WoodFloor068	
+dev/dev_blendmeasure2_wvt_patch	pbr_Concrete029	
