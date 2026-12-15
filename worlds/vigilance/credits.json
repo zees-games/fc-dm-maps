@@ -1003,7 +1003,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 109
+   "uses": 104
   },
   {
    "kind": "model",
@@ -1484,6 +1484,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_pine_tree_d45218",
+   "author": "evolveduk",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 5
   },
   {
    "kind": "model",

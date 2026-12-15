@@ -43,4 +43,6 @@ done
 [ ${#STAGED[@]} -eq 0 ] || python3 -I "$HERE/tools/check_credits.py" "$OUT"
 # No floating, lifted or off-size prop, and no world left unchecked because its .bin is stale (tools/check_props.py).
 [ ${#STAGED[@]} -eq 0 ] || python3 -P "$HERE/tools/check_props.py" "${STAGED[@]}"
+# No keyword stand-in (a flat Kenney model) where the model library has a pick, beyond the count held in tools/wants_pick_known.json.
+[ ${#STAGED[@]} -eq 0 ] || GS_MAP_CONVERT_PATH="${GS_MAP_CONVERT_PATH:-$CONVERT}" python3 -P "$HERE/tools/check_wants_pick.py" "${STAGED[@]}"
 # provides.json is what tools/build_provides.py writes; a hand edit would be overwritten by the next build, so say so first.
