@@ -797,16 +797,6 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/own_cyl_387x15x387_6a6a6a",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
@@ -814,6 +804,16 @@
    "source": "TMC generated model",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "sound",

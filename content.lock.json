@@ -191,9 +191,9 @@
 			"id": "gamemann/cp-frantic-factory",
 			"into": "maps/cp-frantic-factory",
 			"kind": "store",
-			"manifest_sha256": "656687d30c4c68b3d33898a2c6efbb6dcc0e52025e2093ef3bac9e28c99cb8da",
+			"manifest_sha256": "0d0ff0369304b5ff1bcf007164040435c516c28cba83ad3b7f8718b941330bc6",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-gallery-b1",
@@ -223,9 +223,9 @@
 			"id": "gamemann/cp-lost",
 			"into": "maps/cp-lost",
 			"kind": "store",
-			"manifest_sha256": "27cf25e8a5430a7094d8e9b1e8e1289ddb27803e5dcbbff7645e5db2568f754e",
+			"manifest_sha256": "c7f5384d37a10e06744780528e7d21140f3ca004cfbad9c785eaf659e454d492",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-orange-final",
@@ -279,9 +279,9 @@
 			"id": "gamemann/cp-overflow-v4",
 			"into": "maps/cp-overflow-v4",
 			"kind": "store",
-			"manifest_sha256": "3d0ff0b026ad4a633f32f24fb3a0beb13f7cad520f43e75344e09f6a4b8f1083",
+			"manifest_sha256": "14bf96267f4aa61b959f74f52738c955534995761bee196d6e35fe2d76bcf7fe",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-process",
@@ -303,17 +303,17 @@
 			"id": "gamemann/cp-science2",
 			"into": "maps/cp-science2",
 			"kind": "store",
-			"manifest_sha256": "1e14d6fc274f0931c56daa9456bdb9971e93cf52f9d8371bd361bce4540a5ce9",
+			"manifest_sha256": "0605cacca2eba3c98a649142bab2c8fd181a95bf3440bc4485e3a341cdf25a7b",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-shock",
 			"into": "maps/cp-shock",
 			"kind": "store",
-			"manifest_sha256": "6d2c4075b667a1e6f1aa3e3543664a07a923c554f55fefced03cf7d20f0e95a5",
+			"manifest_sha256": "4f9cf5c4a091dd4bb0b91a76dd3032a9afb2a1006ab44254927c0592855ec041",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-station",
@@ -351,9 +351,9 @@
 			"id": "gamemann/cp-treehouse",
 			"into": "maps/cp-treehouse",
 			"kind": "store",
-			"manifest_sha256": "8eb4e252fa94a749ca976837b81af8f22c988232c376465f7792a75b17526a37",
+			"manifest_sha256": "1a74408e77e1289d710350f5a53e34a96b454302a2af01c78b7ec292d5f63405",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/cp-warpath2",
@@ -399,9 +399,9 @@
 			"id": "gamemann/ctf-aerospace-b4",
 			"into": "maps/ctf-aerospace-b4",
 			"kind": "store",
-			"manifest_sha256": "c9bcb93eef781747b0ea883a47447e6e64b9ff68f0415d398aece39d874663d2",
+			"manifest_sha256": "61147a9e542cd14637737a0a44c53a0686c10b0994aa92cf7dd2b1587229bd01",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-atrophy",
@@ -415,9 +415,9 @@
 			"id": "gamemann/ctf-bank-job",
 			"into": "maps/ctf-bank-job",
 			"kind": "store",
-			"manifest_sha256": "75672c5fe18b5a5019738a6da8e43f848d12ac5fa47a097f26a0e56f73e237a3",
+			"manifest_sha256": "83fdc07fcd6e8ea37680c8f9250136aa90815f303a8aceb2c867b565cb513f2c",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-barn",
@@ -439,17 +439,17 @@
 			"id": "gamemann/ctf-convoy",
 			"into": "maps/ctf-convoy",
 			"kind": "store",
-			"manifest_sha256": "645bf4c673d6e026f4c7739758b98dae7140dc1e55fca73ae66c18508655b553",
+			"manifest_sha256": "ffe11cffb0a31e45597cd9f7f94564a6fa63d9e350ce08a33011e5fbbefc35b9",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-convoy-v2",
 			"into": "maps/ctf-convoy-v2",
 			"kind": "store",
-			"manifest_sha256": "0aee794bfc34bc7aee1dd9a149f777ae25867b5c935761442463666e0d63499d",
+			"manifest_sha256": "8ef04a13b13f4980cc6ddc51aebe3a4edbee88ba931a0ebd19d4d57c421ef33e",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-cruise-b3a",
@@ -487,9 +487,9 @@
 			"id": "gamemann/ctf-installation-v2",
 			"into": "maps/ctf-installation-v2",
 			"kind": "store",
-			"manifest_sha256": "cbd897d7f96c1af90f8d9f2d4d5e2b9e9b3f3daf8301d3fc01e1f1717ac39e77",
+			"manifest_sha256": "f4ef97d6d0b08208843992bd1146538fb51b8f1bfa6e1eba552a9365f592c028",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-magnetic",
@@ -511,9 +511,9 @@
 			"id": "gamemann/ctf-outset",
 			"into": "maps/ctf-outset",
 			"kind": "store",
-			"manifest_sha256": "ad13a497fde76017f39ef211a4100b8977fa7b857163fff9e54a424bcf840afe",
+			"manifest_sha256": "950f2c0c55b56e43e78879a5ee804d25d5568be8e1204dd5b11dacdb16859796",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-pirate-ship",
@@ -527,17 +527,17 @@
 			"id": "gamemann/ctf-powerhouse-final",
 			"into": "maps/ctf-powerhouse-final",
 			"kind": "store",
-			"manifest_sha256": "597fc491886fae156b0e14208087d9b05e0e31770f40db08ac3845b83de6f77c",
+			"manifest_sha256": "eebef1666b3ab9419026aa2b8a068a4f6975a8133870a9e30c97213f885e7647",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-royal-b3",
 			"into": "maps/ctf-royal-b3",
 			"kind": "store",
-			"manifest_sha256": "a5fbf4ee8aa08b838ad9d8569c8773caf2398696a333fc82036e05598e9a3965",
+			"manifest_sha256": "ad2d313b9bc827c5d18342cddfcb82458d69c38dc0741ddd4538b087c95238b2",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/ctf-skating-rink",
@@ -551,9 +551,9 @@
 			"id": "gamemann/ctf-well2",
 			"into": "maps/ctf-well2",
 			"kind": "store",
-			"manifest_sha256": "2ba94e11a66e7d065ea782bc330f851e1f4f5fa7861816bf63095efe1d3e0031",
+			"manifest_sha256": "7d714fef3a72bc7f279a032ebe46ceaf0d5fd65d8a834b7798fcd866bf17704f",
 			"optional": true,
-			"version": "1.0.14"
+			"version": "1.0.15"
 		},
 		{
 			"id": "gamemann/dawnville",
