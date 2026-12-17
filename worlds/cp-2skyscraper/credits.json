@@ -657,13 +657,13 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
+   "name": "bench",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 9
+   "uses": 11
   },
   {
    "kind": "model",
@@ -854,16 +854,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modern_bench_1_caa451",
-   "author": "Elasta Kristya",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",

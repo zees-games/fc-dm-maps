@@ -5,7 +5,7 @@
  "sha256": "a82ed7c0e24119b843102c0ab2d42601c010010d2c6ba0887ae902542caa9e60",
  "textures": {
   "looked_up": 54,
-  "drawn": 53,
+  "drawn": 52,
   "by_tier": {
    "addon": 40,
    "default": 12,
@@ -13,7 +13,7 @@
   },
   "free_by_tier": {
    "addon": 49,
-   "default": 4
+   "default": 3
   },
   "nearest_photo": [
    "concrete/concretewall015e",

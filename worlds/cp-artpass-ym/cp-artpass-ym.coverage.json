@@ -5,14 +5,14 @@
  "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
  "textures": {
   "looked_up": 82,
-  "drawn": 167,
+  "drawn": 168,
   "by_tier": {
    "addon": 5,
    "default": 68,
    "fallback": 9
   },
   "free_by_tier": {
-   "addon": 162,
+   "addon": 163,
    "default": 4
   },
   "nearest_photo": [
@@ -69,6 +69,7 @@
    "metal/wall027b",
    "metal/wall028",
    "metal/wall030",
+   "models/props_foliage/deadtree01",
    "models/props_forest/huge_cliff_01",
    "models/props_halloween/all_domination_hat",
    "models/props_halloween/baby_grand_01",

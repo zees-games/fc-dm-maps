@@ -17,16 +17,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_aerial_ground_rock",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -377,13 +367,13 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
+   "name": "bench",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 14
+   "uses": 16
   },
   {
    "kind": "model",
@@ -754,16 +744,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modern_bench_1_caa451",
-   "author": "Elasta Kristya",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",

@@ -5,14 +5,14 @@
  "sha256": "82e17083fe53cc256075248afefe2747b8dbb4be423774028cc73993594eca6f",
  "textures": {
   "looked_up": 196,
-  "drawn": 226,
+  "drawn": 229,
   "by_tier": {
    "addon": 131,
    "default": 63,
    "fallback": 2
   },
   "free_by_tier": {
-   "addon": 212,
+   "addon": 215,
    "default": 13
   },
   "nearest_photo": [
@@ -79,6 +79,9 @@
    "models/cscgroupe/vehicles/police_car01b",
    "models/joheskiller_prop/industrial/trafficworksign01/worksign01",
    "models/joheskiller_prop/industrial/trafficworksign01/worksign01b",
+   "models/props/cs_office/file_box",
+   "models/props/cs_office/paperbox_01",
+   "models/props/cs_office/shelves_stuff",
    "models/props_foliage/foliage1",
    "models/props_foliage/vines01",
    "nature/blendmuddirt001a",

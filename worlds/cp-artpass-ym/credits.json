@@ -457,6 +457,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 0
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PavingStones001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

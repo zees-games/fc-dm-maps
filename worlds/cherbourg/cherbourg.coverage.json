@@ -5,14 +5,14 @@
  "sha256": "fdb4c46ba3e0ee5cafa8420d0bd1de61cebd9ca8621f0acc14df94004b3b112e",
  "textures": {
   "looked_up": 201,
-  "drawn": 233,
+  "drawn": 234,
   "by_tier": {
    "addon": 47,
    "default": 140,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 220,
+   "addon": 221,
    "default": 12
   },
   "nearest_photo": [
@@ -49,6 +49,7 @@
    "models/brg_foliage/brg_alder_brn",
    "models/brg_foliage/brg_eik_brn2",
    "models/monumentmorts_texture",
+   "models/props_normandy/mill_hanger",
    "models/surgeon/barbedwire",
    "models/surgeon/belgiangate",
    "models/surgeon/bullets",
