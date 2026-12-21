@@ -467,16 +467,8 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "signs/hazard_yellow001"
-  ],
   "wrong": [
-   "concrete/concretewall004c",
-   "concrete/concretewall011b",
-   "concrete/concretewall011c",
-   "concrete/concretewall013a",
-   "metal/ibeam002",
-   "wood/wall003"
+   "concrete/concretewall004c"
   ]
  },
  "cp-whitebase-v1": {

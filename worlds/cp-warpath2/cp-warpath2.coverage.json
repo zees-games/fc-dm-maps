@@ -7,9 +7,9 @@
   "looked_up": 85,
   "drawn": 85,
   "by_tier": {
-   "addon": 16,
-   "default": 68,
-   "fallback": 1
+   "addon": 12,
+   "default": 67,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 84
@@ -24,6 +24,7 @@
    "concrete/computerwall005b",
    "concrete/computerwall006b",
    "concrete/computerwall007",
+   "concrete/computerwall008",
    "concrete/computerwall009",
    "concrete/computerwall011",
    "concrete/concretefloor002",
@@ -32,12 +33,17 @@
    "concrete/concretefloor007b",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
+   "concrete/concretewall002",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
    "concrete/concretewall003b",
    "concrete/concretewall004",
+   "concrete/concretewall007",
    "concrete/concretewall011",
+   "concrete/concretewall011b",
+   "concrete/concretewall011c",
    "concrete/concretewall013",
+   "concrete/concretewall013a",
    "concrete/concretewall013b",
    "concrete/concretewall039a",
    "lights/fluorescentcool001a",
@@ -70,12 +76,10 @@
    "nature/snowrockwall005",
    "plaster/plasterwall041a",
    "props/metaldoor01_96",
-   "signs/hazard_yellow001",
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_silo_05",
    "wood/grain_elevator_silo_10a",
-   "wood/wall003",
    "wood/wood_beam03",
    "wood/wood_bridge001",
    "wood/wood_bridge002"
@@ -148,9 +152,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/pick001.mdl",
@@ -201,7 +203,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 6,
   "sounds_unmapped": 1,
@@ -214,7 +216,7 @@
  },
  "prop_fit": {
   "rescaled": 196,
-  "fits": 48,
+  "fits": 53,
   "fitted_in": 6,
   "boxed": 34,
   "unmeasured": 151
