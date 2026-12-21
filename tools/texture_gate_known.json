@@ -219,51 +219,9 @@
   ]
  },
  "cp-2skyscraper": {
-  "unmapped": [
-   "custom/signs/painting_escher",
-   "custom/signs/painting_escher2",
-   "custom/signs/painting_last_supper",
-   "custom/signs/painting_murakami",
-   "custom/signs/painting_murakami2",
-   "custom/signs/painting_seuss",
-   "custom/signs/painting_vitruvian",
-   "models/props_farm/toolsblack",
-   "props/screen001a",
-   "props/screen001b",
-   "props/screen001c",
-   "props/screen002a",
-   "props/screen002b",
-   "props/screen002c",
-   "signs/frame",
-   "signs/hazard_yellow001",
-   "signs/marija_wedding",
-   "signs/painting_alleycat",
-   "signs/poster_avatar",
-   "signs/poster_founder_red",
-   "signs/poster_futility",
-   "signs/poster_motivation_blue"
-  ],
   "wrong": [
-   "concrete/computerwall001",
    "concrete/computerwall003",
-   "concrete/computerwall003b",
-   "concrete/computerwall005d",
-   "concrete/concretefloor002b",
-   "concrete/concretewall006",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "custom/signs/painting_escher",
-   "custom/signs/painting_escher2",
-   "custom/signs/painting_last_supper",
-   "custom/signs/painting_murakami",
-   "custom/signs/painting_murakami2",
-   "custom/signs/painting_seuss",
-   "custom/signs/painting_vitruvian",
-   "metal/wall013",
-   "signs/painting_alleycat",
-   "tile/tile_ceiling_001a",
-   "wood/wall004",
-   "wood/wall023"
+   "concrete/computerwall003b"
   ]
  },
  "cp-artpass-ym": {
