@@ -988,40 +988,6 @@
  "kolsch": {
   "opaque": [
    "dod_kolsch/credits"
-  ],
-  "unmapped": [
-   "dod_kolsch/canal03",
-   "dod_kolsch/credits",
-   "dod_kolsch/rails01",
-   "dod_kolsch/rubble01",
-   "dod_kolsch/sky_river_detials",
-   "dod_kolsch/stairs01",
-   "dod_kolsch/trim01",
-   "dod_kolsch/trim02",
-   "dod_kolsch/trim03",
-   "dod_kolsch/wall01a",
-   "dod_kolsch/wall01b",
-   "dod_kolsch/wall03a",
-   "dod_kolsch/wall03b",
-   "dod_kolsch/wall04a",
-   "dod_kolsch/wall04b",
-   "dod_kolsch/wall05a",
-   "dod_kolsch/wall05b",
-   "dod_kolsch/wall07",
-   "dod_kolsch/wall07b",
-   "dod_kolsch/wall07c",
-   "dod_kolsch/wall08a",
-   "dod_kolsch/wall09a",
-   "dod_kolsch/wall10a",
-   "dod_kolsch/wall10c",
-   "dod_kolsch/wall12a",
-   "dod_kolsch/wall12c",
-   "dod_kolsch/wall13"
-  ],
-  "wrong": [
-   "dod_kolsch/roof01",
-   "dod_kolsch/roofdownside",
-   "dod_kolsch/rooftrim01"
   ]
  },
  "lennon": {

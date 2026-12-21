@@ -1,2 +1,32 @@
-# Map tier for kolsch: rubble is loose gravel, not a herringbone tile.
+# Map tier for kolsch: rubble is loose gravel, not a herringbone tile. Cologne greys matched to each
+# original's average colour; walls varied so neighbouring buildings differ, facade photos avoided.
 dod_kolsch/rubble01	pbr_Gravel029	
+dod_kolsch/canal03	pbr_PavingStones004	
+dod_kolsch/credits	pbr_plastered_wall_05	
+dod_kolsch/rails01	pbr_Metal038	
+dod_kolsch/roof01	pbr_grey_roof_tiles	
+dod_kolsch/roofdownside	pbr_wood_plank_wall	
+dod_kolsch/rooftrim01	pbr_concrete_wall_001	
+dod_kolsch/sky_river_detials	pbr_stone_wall_05	
+dod_kolsch/stairs01	pbr_rough_plaster_brick_02	
+dod_kolsch/trim01	pbr_plastered_wall_04	
+dod_kolsch/trim02	pbr_concrete_wall_005	
+dod_kolsch/trim03	pbr_ribbed_concrete_wall	
+dod_kolsch/wall01a	pbr_concrete_wall_004	
+dod_kolsch/wall01b	pbr_concrete_wall_005	
+dod_kolsch/wall03a	pbr_plastered_wall_04	
+dod_kolsch/wall03b	pbr_white_plaster_02	
+dod_kolsch/wall04a	pbr_PaintedPlaster015	
+dod_kolsch/wall04b	pbr_plastered_wall_04	
+dod_kolsch/wall05a	pbr_Plaster006	
+dod_kolsch/wall05b	pbr_Plaster004	
+dod_kolsch/wall07	pbr_PaintedPlaster016	
+dod_kolsch/wall07b	pbr_worn_plaster_wall	
+dod_kolsch/wall07c	pbr_concrete_wall_005	
+dod_kolsch/wall08a	pbr_worn_plaster_wall	
+dod_kolsch/wall09a	pbr_concrete_wall_005	
+dod_kolsch/wall10a	pbr_concrete_wall_004	
+dod_kolsch/wall10c	pbr_worn_plaster_wall	
+dod_kolsch/wall12a	pbr_concrete_wall_001	
+dod_kolsch/wall12c	pbr_white_rough_plaster	
+dod_kolsch/wall13	pbr_plaster_grey_04	
