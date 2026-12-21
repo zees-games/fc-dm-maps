@@ -1,0 +1,19 @@
+# Map tier for stuttgart: custom fachwerk/tudor textures not in the pak took road, rail, corrugated steel and wallpaper sets; pin the kinds the names and average colours say.
+fachwerk1/cbl1	pbr_cobblestone_floor_07	
+fachwerk1/blend_cblrubble	pbr_cobblestone_floor_08	
+stone/pi_road	pbr_patterned_cobblestone_02	
+fachwerk1/church2	pbr_Bricks040	
+fachwerk1/church3	pbr_stone_wall_05	
+fachwerk1/lagerlu4	pbr_old_planks_02	
+fachwerk1/gb6	pbr_Plaster003	
+spineroyal/tudor/tudora1_spi	pbr_Plaster004	
+spineroyal/tudor/tudord1_spi	pbr_plastered_wall_03	
+spineroyal/tudor/tudord2_spi	pbr_plastered_wall_03	
+rubble/ava_edge1	pbr_brown_planks_03	
+rubble/ava_edge4	pbr_dark_wooden_planks	
+wood/wooddoor014b	pbr_dark_wooden_planks	
+wood/roof_broken2	pbr_grey_roof_tiles	
+fachwerk1/lagerlu5	pbr_WoodFloor035	
+spineroyal/destruction/destruct_walle1_spi	pbr_worn_plaster_wall	
+spineroyal/destruction/destruct_walle3_spi	pbr_worn_plaster_wall	
+spineroyal/destruction/destruct_wallh1_spi	pbr_plaster_stone_wall_01	

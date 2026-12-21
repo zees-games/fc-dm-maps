@@ -1815,27 +1815,10 @@
    "wood/roof_broken2"
   ],
   "unmapped": [
-   "fachwerk1/blend_cblrubble",
-   "fachwerk1/cbl1",
-   "fachwerk1/church2",
-   "fachwerk1/church3",
-   "fachwerk1/clk1a",
-   "fachwerk1/gb6",
-   "fachwerk1/lagerlu4",
-   "fachwerk1/lagerlu5",
-   "rubble/ava_edge1",
-   "rubble/ava_edge4",
-   "spineroyal/destruction/destruct_walle1_spi",
-   "spineroyal/destruction/destruct_walle3_spi",
-   "spineroyal/destruction/destruct_wallh1_spi",
-   "spineroyal/tudor/tudora1_spi",
-   "spineroyal/tudor/tudord1_spi",
-   "spineroyal/tudor/tudord2_spi"
+   "fachwerk1/clk1a"
   ],
   "wrong": [
-   "stone/pi_road",
-   "wood/roof_broken2",
-   "wood/wooddoor014b"
+   "wood/roof_broken2"
   ]
  },
  "tension": {},
