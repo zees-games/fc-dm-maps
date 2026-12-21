@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Snow006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 131
+   "uses": 138
   },
   {
    "kind": "texture",
@@ -37,21 +37,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_embedded_asphalt",
-   "author": "Amal Kumar",
+   "name": "pbr_Rock060",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock060",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 52
   },
   {
    "kind": "texture",
-   "name": "pbr_exterior_wall_cladding_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete034",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete034",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 55
   },
@@ -114,16 +114,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 36
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Gravel023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",

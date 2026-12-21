@@ -1,0 +1,4 @@
+# Map tier for snowbridge-explode: the flat snow patch was drawn as gravel, a rock cliff as cobbled paving, smooth concrete as lap siding.
+ground/blenddirtsnow01_wvt_patch	pbr_Snow006	
+nature/rockwall015a	pbr_Rock060	
+concrete/concretewall001a	pbr_Concrete034	
