@@ -1,2 +1,45 @@
 # Map tier for warehouse-atx: ware_house/box is a wooden crate, not concrete debris.
 ware_house/box	pbr_Planks026A	
+# Originals are not in the store: picks go by name and the recorded average colour.
+# Roof is weathered rusty sheet, not terracotta tiles; the air road is light concrete, not dark asphalt; containers are ribbed steel.
+ware_house/roof	pbr_rusty_metal_02	
+ware_house/air_road	pbr_Concrete025	
+ware_house/air_road_top	pbr_Concrete025	
+ware_house/container	pbr_corrugated_iron	
+ware_house/container_inner	pbr_corrugated_iron	
+ware_house/container_s	pbr_corrugated_iron	
+ware_house/new_top_wall	pbr_white_stucco	
+ware_house/new_wall	pbr_painted_plaster_wall	
+ware_house/wall	pbr_painted_plaster_wall	
+ware_house/new_wallout	pbr_painted_plaster_wall	
+ware_house/new_wallouta	pbr_painted_plaster_wall	
+ware_house/walld	pbr_painted_plaster_wall	
+ware_house/office_wall_block	pbr_painted_plaster_wall	
+ware_house/office_wall_pole	pbr_painted_plaster_wall	
+ware_house/3map_step_wall	pbr_painted_plaster_wall	
+ware_house/walf	pbr_plastered_wall	
+ware_house/office_celling	pbr_white_stucco	
+ware_house/shotter	pbr_corrugated_iron	
+ware_house/out_building	pbr_plaster_grey_04	
+ware_house/block	pbr_concrete_slab_wall	
+ware_house/paper_box	pbr_PaintedPlaster006	
+ware_house/paper_box_t	pbr_PaintedPlaster006	
+ware_house/win	pbr_Concrete013	
+ware_house/harbor_f	pbr_Concrete013	
+ware_house/exit	pbr_PaintedPlaster006	
+ware_house/exit_1	pbr_PaintedPlaster017	
+ware_house/gane	pbr_Concrete025	
+ware_house/gdo	pbr_white_stucco	
+ware_house/barbwire	pbr_Metal019	
+ware_house/wger	pbr_worn_corrugated_iron	
+ware_house/skne	pbr_Concrete035	
+ware_house/rdc	pbr_herringbone_concrete_tile_03	
+ware_house/rdo	pbr_Tiles135D	
+ware_house/rdot	pbr_Tiles135D	
+ware_house/out_light	pbr_OfficeCeiling005	
+ama/my	pbr_PavingStones058	
+ama/nasta	pbr_Gravel038	
+ama/shot	pbr_Concrete012	
+ama/starcraft2_1	pbr_CorrugatedSteel007B	
+ama/sud_atk	pbr_Concrete008	
+de_chateau/booksa	pbr_patterned_clay_wall	

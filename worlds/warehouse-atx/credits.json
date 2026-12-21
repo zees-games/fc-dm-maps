@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Ground061",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 25
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://polyhaven.com/a/painted_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 138
+   "uses": 128
   },
   {
    "kind": "texture",
@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_roof_tiles_03",
-   "author": "Amal Kumar",
+   "name": "pbr_rusty_metal_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_roof_tiles_03",
+   "url": "https://polyhaven.com/a/rusty_metal_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 32
@@ -113,7 +113,17 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 32
+   "uses": 28
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -133,7 +143,7 @@
    "url": "https://polyhaven.com/a/white_stucco",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -277,23 +287,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Road008A",
+   "name": "pbr_Concrete025",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Road008A",
+   "url": "https://ambientcg.com/view?id=Concrete025",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 29
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 44
+   "uses": 37
   },
   {
    "kind": "texture",
@@ -303,25 +303,15 @@
    "url": "https://polyhaven.com/a/corrugated_iron",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 38
+   "uses": 86
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete025",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plastered_wall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete025",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Gravel014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plastered_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 11
   },
