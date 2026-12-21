@@ -607,18 +607,9 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "props/plasticwall001a",
-   "signs/hazard_yellow001"
-  ],
+  "unmapped": [],
   "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall005d",
-   "concrete/concretefloor002b",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "nature/blendrockgroundwall002",
-   "wood/wall007"
+   "nature/blendrockgroundwall002"
   ]
  },
  "ctf-magnetic": {

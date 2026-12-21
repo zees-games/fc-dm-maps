@@ -1,0 +1,9 @@
+# Map tier for ctf-installation-v2: set colour against the original's (texture_gate 'wrong' and unmapped).
+concrete/concretefloor002b	pbr_concrete_wall_009	
+concrete/computerwall005d	pbr_concrete_wall_001	
+wood/wall007	pbr_Plaster003	
+concrete/computerwall003	pbr_Clay001	
+metal/ibeam001	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+props/plasticwall001a	pbr_plastered_wall	
+signs/hazard_yellow001	pbr_yellow_plaster	

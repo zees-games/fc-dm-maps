@@ -7,9 +7,9 @@
   "looked_up": 68,
   "drawn": 68,
   "by_tier": {
-   "addon": 12,
-   "default": 54,
-   "fallback": 2
+   "addon": 7,
+   "default": 53,
+   "map": 8
   },
   "free_by_tier": {
    "addon": 64,
@@ -27,6 +27,7 @@
    "concrete/computerwall010",
    "concrete/concretewall002",
    "concrete/concretewall002e",
+   "concrete/concretewall004",
    "concrete/wall011b",
    "metal/floorplate01",
    "metal/ibeam001b",
@@ -52,8 +53,6 @@
    "nature/rockwall004",
    "props/metaldoor01_192",
    "props/metaldoor01_192_noentry",
-   "props/plasticwall001a",
-   "signs/hazard_yellow001",
    "tile/floor_tile_004a",
    "tile/floor_tile_004b",
    "tile/floor_tile_005a",
@@ -63,7 +62,6 @@
    "wood/grain_elevator_facade_12",
    "wood/grain_elevator_silo_08",
    "wood/grain_elevator_silo_09",
-   "wood/wall007",
    "wood/wood_beam02",
    "wood/wood_wall002",
    "wood/wood_wall002b"
@@ -117,10 +115,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/PLASTICWALL001A",
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_hydro/wall_map.mdl",
@@ -151,7 +146,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 6,
   "sounds_unmapped": 0,
