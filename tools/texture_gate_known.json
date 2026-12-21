@@ -449,27 +449,12 @@
   ]
  },
  "cp-gold-rush": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "opaque": [
    "props/cobweb001"
   ],
   "unmapped": [
    "props/cobweb001",
-   "props/monitor_world_red",
-   "props/plasticwall003b",
-   "signs/hazard_yellow001",
-   "test/color003"
-  ],
-  "wrong": [
-   "concrete/computerwall003",
-   "concrete/concretewall002b",
-   "concrete/concretewall008b",
-   "concrete/concretewall011c",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "wood/wall020b"
+   "props/monitor_world_red"
   ]
  },
  "cp-lost": {

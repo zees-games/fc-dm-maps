@@ -7,12 +7,13 @@
   "looked_up": 96,
   "drawn": 98,
   "by_tier": {
-   "addon": 10,
-   "default": 81,
-   "fallback": 5
+   "addon": 4,
+   "default": 79,
+   "fallback": 2,
+   "map": 11
   },
   "free_by_tier": {
-   "addon": 94,
+   "addon": 95,
    "default": 3
   },
   "nearest_photo": [
@@ -24,8 +25,11 @@
    "concrete/concrete_track001",
    "concrete/concretefloor003",
    "concrete/concretewall001c",
+   "concrete/concretewall002b",
    "concrete/concretewall008",
+   "concrete/concretewall008b",
    "concrete/concretewall011a",
+   "concrete/concretewall011c",
    "concrete/concretewall013b",
    "concrete/concretewall014a",
    "metal/chicken_wire001",
@@ -74,9 +78,6 @@
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
    "props/monitor_world_red",
-   "props/plasticwall003b",
-   "signs/hazard_yellow001",
-   "test/color003",
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tile_006a",
@@ -87,7 +88,6 @@
    "wood/grain_elevator_silo_10c",
    "wood/grain_elevator_silo_10d",
    "wood/wall015b",
-   "wood/wall020b",
    "wood/wood_beam03",
    "wood/wood_bridge001",
    "wood/wood_floor001",
@@ -161,10 +161,7 @@
  "lists": {
   "textures_unmapped": [
    "PROPS/COBWEB001",
-   "PROPS/MONITOR_WORLD_RED",
-   "PROPS/PLASTICWALL003B",
-   "SIGNS/HAZARD_YELLOW001",
-   "TEST/COLOR003"
+   "PROPS/MONITOR_WORLD_RED"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -287,7 +284,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 2,
   "textures_flat": 0,
   "models_unmapped": 38,
   "sounds_unmapped": 5,
@@ -301,7 +298,7 @@
  "prop_fit": {
   "rescaled": 1291,
   "fitted_in": 143,
-  "fits": 803,
+  "fits": 809,
   "boxed": 108,
   "unmeasured": 627
  }
