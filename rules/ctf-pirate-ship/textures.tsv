@@ -1,0 +1,20 @@
+# Map tier for ctf-pirate-ship: ship wood drew as inlaid stone and worn plaster, red carpets as orange, and the cabin items had no rule; sets picked by name and average colour.
+wood/wood_beam02	pbr_Planks011	
+wood/wood_wall004	pbr_Wood042	
+wood/wall007a	pbr_brown_planks_04	
+wood/wall015	pbr_WoodFloor039	
+wood/wall015a	pbr_WoodFloor039	
+wood/wall020b	pbr_Planks012	
+concrete/floor_carpet001	pbr_Fabric063	
+concrete/floor_carpet002	pbr_Fabric009	
+props/carpetfloor008a	pbr_Fabric054	
+pirate_ship/pirate_ship_skull	pbr_Carpet001	
+pirate_ship/pirate_map	pbr_Wood091B	
+pirate_ship/goldcoins	pbr_Metal007	
+pirate_ship/blackbeard_poster1	pbr_Fabric044	
+pirate_ship/napoleon_picture1	pbr_Wood046	
+pirate_ship/napoleon_picture2	pbr_Fabric044	
+pirate_ship/napoleon_book	pbr_Wood046	
+pirate_ship/17th_century_war_soldier_book	pbr_Fabric044	
+test/color_blue	pbr_PaintedWood001	
+test/color_red	pbr_PaintedWood003	

@@ -737,26 +737,9 @@
   ]
  },
  "ctf-pirate-ship": {
-  "unmapped": [
-   "pirate_ship/17th_century_war_soldier_book",
-   "pirate_ship/blackbeard_poster1",
-   "pirate_ship/goldcoins",
-   "pirate_ship/napoleon_book",
-   "pirate_ship/napoleon_picture1",
-   "pirate_ship/napoleon_picture2",
-   "pirate_ship/pirate_map",
-   "pirate_ship/pirate_ship_skull",
+  "wrong": [
    "test/color_blue",
    "test/color_red"
-  ],
-  "wrong": [
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "props/carpetfloor008a",
-   "test/color_blue",
-   "test/color_red",
-   "wood/wall015",
-   "wood/wall020b"
   ]
  },
  "ctf-powerhouse-final": {

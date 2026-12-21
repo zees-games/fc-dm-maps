@@ -7,32 +7,19 @@
   "looked_up": 49,
   "drawn": 54,
   "by_tier": {
-   "addon": 10,
-   "default": 29,
-   "fallback": 10
+   "addon": 9,
+   "default": 21,
+   "map": 19
   },
   "free_by_tier": {
    "addon": 53,
    "default": 1
   },
   "nearest_photo": [
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
    "halflife/c3a2b_reac",
    "metal/metalchrome002",
    "metal/metaldoor001",
    "models/props_c17/paper01",
-   "pirate_ship/17th_century_war_soldier_book",
-   "pirate_ship/blackbeard_poster1",
-   "pirate_ship/goldcoins",
-   "pirate_ship/napoleon_book",
-   "pirate_ship/napoleon_picture1",
-   "pirate_ship/napoleon_picture2",
-   "pirate_ship/pirate_map",
-   "pirate_ship/pirate_ship_skull",
-   "props/carpetfloor008a",
-   "test/color_blue",
-   "test/color_red",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_08",
    "wood/grain_elevator_facade_12",
@@ -40,19 +27,13 @@
    "wood/grain_elevator_silo_08",
    "wood/grain_elevator_silo_10b",
    "wood/redwood_badlands_01",
-   "wood/wall007a",
-   "wood/wall015",
-   "wood/wall015a",
-   "wood/wall020b",
    "wood/wood_beam01",
-   "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",
    "wood/wood_floor001",
    "wood/wood_wall001",
    "wood/wood_wall002",
    "wood/wood_wall003",
-   "wood/wood_wall004",
    "wood/wood_wall006"
   ]
  },
@@ -103,18 +84,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PIRATE_SHIP/17TH_CENTURY_WAR_SOLDIER_BOOK",
-   "PIRATE_SHIP/BLACKBEARD_POSTER1",
-   "PIRATE_SHIP/GOLDCOINS",
-   "PIRATE_SHIP/NAPOLEON_BOOK",
-   "PIRATE_SHIP/NAPOLEON_PICTURE1",
-   "PIRATE_SHIP/NAPOLEON_PICTURE2",
-   "PIRATE_SHIP/PIRATE_MAP",
-   "PIRATE_SHIP/PIRATE_SHIP_SKULL",
-   "TEST/COLOR_BLUE",
-   "TEST/COLOR_RED"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -145,7 +115,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 10,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 0,
@@ -158,7 +128,7 @@
  },
  "prop_fit": {
   "rescaled": 238,
-  "fits": 134,
+  "fits": 138,
   "boxed": 10,
   "unmeasured": 108
  }
