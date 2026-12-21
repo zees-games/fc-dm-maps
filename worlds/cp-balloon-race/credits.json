@@ -117,20 +117,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_painted_plaster_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_plaster_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 20
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_concrete_wall_001",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
+   "url": "https://polyhaven.com/a/concrete_wall_001",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
@@ -167,23 +167,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Carpet015",
+   "name": "pbr_Fabric009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet015",
+   "url": "https://ambientcg.com/view?id=Fabric009",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric029",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric029",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -224,6 +234,26 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_painted_plaster_wall",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_plaster_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric049",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric049",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -407,11 +437,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rebar_reinforced_concrete",
-   "author": "Amal Kumar",
+   "name": "pbr_PaintedPlaster001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rebar_reinforced_concrete",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -467,7 +497,7 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
+   "name": "bench",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
@@ -607,6 +637,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_potted_plant_01",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -674,16 +714,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modern_bench_1_caa451",
-   "author": "Elasta Kristya",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",

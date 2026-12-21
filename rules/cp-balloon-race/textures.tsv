@@ -1,0 +1,11 @@
+# Map tier for cp-balloon-race: nearest-colour CC0 sets for the walls, carpets, beam and black backdrop the shared tables drew in another colour, and pins for its flat test colours.
+metal/wall013	pbr_PaintedPlaster017	
+concrete/computerwall001	pbr_PaintedPlaster001	
+concrete/computerwall005d	pbr_concrete_wall_001	
+concrete/floor_carpet001	pbr_Fabric049	
+concrete/floor_carpet002	pbr_Fabric009	
+metal/ibeam002	pbr_Metal038	
+tools/toolsblack	pbr_Fabric029	
+test/color_red	pbr_PaintedWood003	
+test/color_blue	pbr_PaintedWood001	
+test/color001	pbr_WoodFloor029	

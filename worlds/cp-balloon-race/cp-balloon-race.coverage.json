@@ -7,18 +7,17 @@
   "looked_up": 58,
   "drawn": 61,
   "by_tier": {
-   "addon": 8,
-   "default": 47,
-   "fallback": 3
+   "addon": 6,
+   "default": 42,
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 57,
+   "addon": 58,
    "default": 3
   },
   "nearest_photo": [
    "balloon_race_v2/blendgravelrockwall001",
    "brick/brickwall004e",
-   "concrete/computerwall001",
    "concrete/computerwall003a",
    "concrete/computerwall005",
    "concrete/computerwall005a",
@@ -26,8 +25,6 @@
    "concrete/concretefloor005",
    "concrete/concretefloor006",
    "concrete/concretewall011",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
    "metal/chicken_wire001",
    "metal/ibeam003",
    "metal/metaldoor001",
@@ -35,7 +32,6 @@
    "metal/metaltrim01",
    "metal/metalwall001",
    "metal/wall012",
-   "metal/wall013",
    "metal/wall014d",
    "metal/wall016d",
    "metal/wall019b",
@@ -46,9 +42,6 @@
    "nature/blendrockgroundwall004",
    "nature/goldground001",
    "nature/rockwall001",
-   "test/color001",
-   "test/color_blue",
-   "test/color_red",
    "tile/floor_tileblue01",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_14a",
@@ -125,11 +118,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "TEST/COLOR001",
-   "TEST/COLOR_BLUE",
-   "TEST/COLOR_RED"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -186,7 +175,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 3,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 9,
   "sounds_unmapped": 0,
@@ -198,11 +187,11 @@
   "gameplay_lost": 14
  },
  "prop_fit": {
-  "rescaled": 195,
+  "rescaled": 193,
   "boxed": 25,
   "rescaled_upright": 6,
-  "fits": 159,
+  "fits": 161,
   "unmeasured": 100,
-  "fitted_in": 25
+  "fitted_in": 23
  }
 }

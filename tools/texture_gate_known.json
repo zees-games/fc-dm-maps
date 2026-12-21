@@ -195,21 +195,7 @@
   ]
  },
  "cp-balloon-race": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "unmapped": [
-   "test/color001",
-   "test/color_blue",
-   "test/color_red"
-  ],
   "wrong": [
-   "concrete/computerwall001",
-   "concrete/computerwall005d",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "metal/ibeam002",
-   "metal/wall013",
    "test/color_blue",
    "test/color_red"
   ]
