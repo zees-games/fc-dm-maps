@@ -391,26 +391,6 @@
    "skybox/foliage_card01"
   ]
  },
- "cp-process": {
-  "unmapped": [
-   "props/monitor_world_blue",
-   "props/monitor_world_red",
-   "props/plasticwall002a",
-   "props/plasticwall003a"
-  ],
-  "wrong": [
-   "concrete/computerwall005d",
-   "concrete/concretewall002b",
-   "concrete/concretewall002c",
-   "concrete/concretewall004c",
-   "concrete/concretewall008b",
-   "concrete/concretewall015",
-   "concrete/wall011",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a"
-  ]
- },
  "cp-redfort-b3": {
   "flat": [
    "tools/toolsblack"

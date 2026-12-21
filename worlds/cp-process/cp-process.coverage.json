@@ -7,9 +7,9 @@
   "looked_up": 86,
   "drawn": 88,
   "by_tier": {
-   "addon": 15,
-   "default": 67,
-   "fallback": 4
+   "addon": 8,
+   "default": 64,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 83,
@@ -32,20 +32,12 @@
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall001d",
+   "concrete/concretewall002b",
+   "concrete/concretewall002c",
    "concrete/concretewall002d",
-   "concrete/concretewall008",
-   "concrete/concretewall012",
-   "concrete/concretewall012a",
-   "concrete/concretewall012b",
    "concrete/concretewall012c",
    "concrete/concretewall012d",
    "concrete/concretewall012z",
-   "concrete/concretewall014",
-   "concrete/concretewall014a",
-   "concrete/concretewall014b",
-   "concrete/concretewall015",
-   "concrete/concretewall015a",
-   "concrete/wall011",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -58,6 +50,7 @@
    "metal/metaldoor001",
    "metal/metalgrate011a",
    "metal/metalpanel02",
+   "metal/metaltrack001",
    "metal/metaltrim01",
    "metal/metaltrim02",
    "metal/metaltruss001",
@@ -74,15 +67,10 @@
    "props/hazardstrip001a",
    "props/metaldoor01_192",
    "props/metaldoor01_96_noentry",
-   "props/monitor_world_blue",
-   "props/monitor_world_red",
-   "props/plasticwall002a",
-   "props/plasticwall003a",
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
-   "tile/tile_ceiling_001a",
    "wood/wood_bridge001"
   ]
  },
@@ -138,12 +126,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/MONITOR_WORLD_BLUE",
-   "PROPS/MONITOR_WORLD_RED",
-   "PROPS/PLASTICWALL002A",
-   "PROPS/PLASTICWALL003A"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/chimney006.mdl",
@@ -190,7 +173,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 10,
   "sounds_unmapped": 0,
@@ -205,7 +188,7 @@
   "rescaled": 969,
   "boxed": 320,
   "fitted_in": 121,
-  "fits": 345,
+  "fits": 349,
   "rescaled_upright": 4,
   "unmeasured": 660
  }

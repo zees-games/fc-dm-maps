@@ -1,0 +1,15 @@
+# Map tier for cp-process: poured concrete, plaster and steel had darker or other-kind sets; team monitors and plastic walls were unmapped.
+metal/ibeam001	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+concrete/concretewall002b	pbr_concrete_slab_wall	
+concrete/concretewall002c	pbr_concrete_slab_wall	
+concrete/concretewall004c	pbr_Concrete017	
+concrete/concretewall008b	pbr_Concrete034	
+concrete/concretewall015	pbr_Plaster002	
+concrete/wall011	pbr_Plaster003	
+concrete/computerwall005d	pbr_concrete_wall_001	
+tile/tile_ceiling_001a	pbr_plastered_wall_02	
+props/plasticwall002a	pbr_Plaster004	
+props/plasticwall003a	pbr_plastered_wall_05	
+props/monitor_world_blue	pbr_Metal038	
+props/monitor_world_red	pbr_red_plaster_weathered	
