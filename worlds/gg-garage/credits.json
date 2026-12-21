@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Bricks065",
+   "name": "pbr_Bricks019",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks065",
+   "url": "https://ambientcg.com/view?id=Bricks019",
    "source": "ambientCG",
    "attribution": false,
    "uses": 89
@@ -27,10 +27,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rebar_reinforced_concrete",
+   "name": "pbr_red_plaster_weathered",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rebar_reinforced_concrete",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
@@ -143,7 +143,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 19
+   "uses": 11
   },
   {
    "kind": "model",
@@ -264,6 +264,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
