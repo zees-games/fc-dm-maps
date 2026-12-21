@@ -7,22 +7,20 @@
   "looked_up": 119,
   "drawn": 119,
   "by_tier": {
-   "addon": 31,
-   "default": 72,
-   "fallback": 16
+   "addon": 28,
+   "default": 69,
+   "fallback": 9,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 104,
    "default": 14
   },
   "nearest_photo": [
-   "brick/brickwall001",
-   "brick/brickwall001b",
    "brick/brickwall001c",
    "brick/brickwall001d",
    "brick/brickwall003",
    "brick/brickwall004d",
-   "brick/brickwall004e",
    "brick/wall028",
    "building_template/building_template012l",
    "concrete/computerwall004",
@@ -47,8 +45,6 @@
    "ctf_powerhouse/brickwall001c_brown",
    "ctf_powerhouse/brickwall002e_blu",
    "ctf_powerhouse/brickwall003",
-   "ctf_powerhouse/building_template011b",
-   "ctf_powerhouse/building_template011c",
    "ctf_powerhouse/building_template011g",
    "ctf_powerhouse/cap_point_base_blue",
    "ctf_powerhouse/cap_point_base_red",
@@ -72,7 +68,6 @@
    "metal/officedoor002",
    "metal/steeldoor001",
    "nature/dirtground002",
-   "overlays/drain001",
    "props/sign_hotel01a",
    "props/sign_pharmacy01a",
    "stone/stonewall006c",
@@ -176,12 +171,6 @@
  "lists": {
   "textures_unmapped": [
    "CTF_POWERHOUSE/BLUE_SHIELD",
-   "CTF_POWERHOUSE/BUILDING_TEMPLATE003",
-   "CTF_POWERHOUSE/BUILDING_TEMPLATE003C",
-   "CTF_POWERHOUSE/BUILDING_TEMPLATE003G",
-   "CTF_POWERHOUSE/BUILDING_TEMPLATE011B",
-   "CTF_POWERHOUSE/BUILDING_TEMPLATE011C",
-   "CTF_POWERHOUSE/BUILDING_TEMPLATE011G",
    "CTF_POWERHOUSE/CAP_POINT_BASE_BLUE",
    "CTF_POWERHOUSE/CAP_POINT_BASE_RED",
    "CTF_POWERHOUSE/POWERHOUSE_MAP_YELLOW",
@@ -189,8 +178,7 @@
    "CTF_POWERHOUSE/SIGN_LT_BLUE_BASE",
    "CTF_POWERHOUSE/SIGN_NO_POWER",
    "CTF_POWERHOUSE/SIGN_RT_RED_BASE",
-   "CTF_POWERHOUSE/YELLOW_GRADIENT",
-   "OVERLAYS/DRAIN001"
+   "CTF_POWERHOUSE/YELLOW_GRADIENT"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -257,7 +245,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 16,
+  "textures_unmapped": 9,
   "textures_flat": 0,
   "models_unmapped": 5,
   "sounds_unmapped": 3,

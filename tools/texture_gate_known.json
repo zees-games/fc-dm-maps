@@ -699,12 +699,6 @@
   ],
   "unmapped": [
    "ctf_powerhouse/blue_shield",
-   "ctf_powerhouse/building_template003",
-   "ctf_powerhouse/building_template003c",
-   "ctf_powerhouse/building_template003g",
-   "ctf_powerhouse/building_template011b",
-   "ctf_powerhouse/building_template011c",
-   "ctf_powerhouse/building_template011g",
    "ctf_powerhouse/cap_point_base_blue",
    "ctf_powerhouse/cap_point_base_red",
    "ctf_powerhouse/powerhouse_map_yellow",
@@ -712,8 +706,7 @@
    "ctf_powerhouse/sign_lt_blue_base",
    "ctf_powerhouse/sign_no_power",
    "ctf_powerhouse/sign_rt_red_base",
-   "ctf_powerhouse/yellow_gradient",
-   "overlays/drain001"
+   "ctf_powerhouse/yellow_gradient"
   ],
   "wrong": [
    "concrete/computerwall005d",

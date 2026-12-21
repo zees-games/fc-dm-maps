@@ -1,0 +1,16 @@
+# Map tier for ctf-powerhouse-final: red brick was drawn as tan rubble, a tiled roof as granite squares, a mossy olive wall as planks, a dark roof as a blue-streaked shutter.
+brick/brickwall001	pbr_Bricks082B	
+brick/brickwall001b	pbr_Bricks082B	
+brick/brickwall004e	pbr_Bricks082B	
+tile/tileroof003a	pbr_clay_roof_tiles_03	
+concrete/concretewall051a	pbr_mossy_sandstone	
+metal/metalroof006a	pbr_RoofingTiles013A	
+# the mapper's own facades (no original in the pak): keep the plaster and brick picks, now as stated choices
+ctf_powerhouse/building_template003	pbr_PaintedPlaster014	
+ctf_powerhouse/building_template003c	pbr_PaintedPlaster016	
+ctf_powerhouse/building_template003g	pbr_PaintedPlaster016	
+ctf_powerhouse/building_template011b	pbr_red_brick_plaster_patch_02	
+ctf_powerhouse/building_template011c	pbr_red_brick_plaster_patch_02	
+ctf_powerhouse/building_template011g	pbr_rough_plaster_brick_02	
+# the only drain decal was drawn as a wood floor
+overlays/drain001	pbr_metal_grate_rusty	
