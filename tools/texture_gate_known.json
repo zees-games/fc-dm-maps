@@ -1609,48 +1609,12 @@
    "wood/roof_broken2"
   ],
   "unmapped": [
-   "fachwerk1/b3",
-   "fachwerk1/b5",
-   "fachwerk1/gb6",
-   "fachwerk1/j7",
-   "nature/hay001",
-   "rubble/anvil_blend3",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
-   "rubble/blend_donner_rubble1_rubble001",
-   "rubble/debrisedge001",
-   "rubble/donner_rubble1",
-   "rubble/rubble001",
-   "spineroyal/destruction/destruct_brokend3_spi",
-   "spineroyal/destruction/destruct_rubble1_spi",
-   "spineroyal/destruction/destruct_walla1_spi",
-   "spineroyal/destruction/destruct_wallb1_spi",
-   "spineroyal/destruction/destruct_wallb2_spi",
-   "spineroyal/destruction/destruct_walld1_spi",
-   "spineroyal/destruction/destruct_walle1_spi",
-   "spineroyal/destruction/destruct_walle2_spi",
-   "spineroyal/destruction/destruct_walle3_spi",
-   "spineroyal/destruction/destruct_wallf1_spi",
-   "spineroyal/destruction/destruct_wallh1_spi",
-   "spineroyal/destruction/destruct_wallpr1_spi",
-   "spineroyal/tudor/tudora1_spi",
-   "spineroyal/tudor/tudorc2_spi",
-   "spineroyal/tudor/tudord1_spi",
-   "spineroyal/tudor/tudord2_spi",
-   "spineroyal/tudor/tudore1_spi",
-   "spineroyal/tudor/tudorf1_spi",
-   "spineroyal/tudor/tudorf2_spi"
+   "fachwerk1/gb6"
   ],
   "wrong": [
    "brick/brickwall004a",
-   "metal/citadel_tilefloor016a_cheap",
-   "plaster/stuccowall_italy01",
    "rubble/blend_donner_rubble1_dirtfloor013a",
-   "stone/base_wall003",
-   "stone/stonewall002a",
-   "wood/roof_broken2",
-   "wood/wooddoor014b"
+   "wood/roof_broken2"
   ]
  },
  "hangar": {
