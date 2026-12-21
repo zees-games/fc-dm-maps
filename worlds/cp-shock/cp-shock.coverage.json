@@ -7,9 +7,10 @@
   "looked_up": 59,
   "drawn": 59,
   "by_tier": {
-   "addon": 4,
-   "default": 53,
-   "fallback": 2
+   "addon": 3,
+   "default": 49,
+   "fallback": 2,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 54,
@@ -52,10 +53,6 @@
    "props/hazardstrip001a",
    "tile/floor_tile_005a",
    "tile/floor_tile_007a",
-   "tile/tile_ceiling_001a",
-   "wood/wall001",
-   "wood/wall020",
-   "wood/wall020b",
    "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",
