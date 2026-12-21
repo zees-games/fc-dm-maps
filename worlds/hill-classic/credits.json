@@ -167,11 +167,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground020",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gray_rocks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground020",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/gray_rocks",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -377,10 +377,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones058",
+   "name": "pbr_Rocks022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones058",
+   "url": "https://ambientcg.com/view?id=Rocks022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3

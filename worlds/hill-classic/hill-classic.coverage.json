@@ -8,8 +8,9 @@
   "drawn": 72,
   "by_tier": {
    "addon": 22,
-   "default": 30,
-   "fallback": 4
+   "default": 28,
+   "fallback": 2,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 71,
@@ -44,7 +45,6 @@
    "rubble/ava_edge1",
    "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendrubbledirt001a_avalanche",
-   "rubble/debrisedge001",
    "stone/pi_archt32b",
    "stone/stairoutdoor02",
    "stone/stonefloor002",
@@ -170,9 +170,7 @@
  "lists": {
   "textures_unmapped": [
    "NATURE/CLOUD002",
-   "NATURE/MOUNTAIN001",
-   "RUBBLE/AVA_EDGE1",
-   "RUBBLE/DEBRISEDGE001"
+   "NATURE/MOUNTAIN001"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -255,7 +253,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 2,
   "textures_flat": 0,
   "models_unmapped": 9,
   "sounds_unmapped": 3,

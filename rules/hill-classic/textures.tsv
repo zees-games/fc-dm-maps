@@ -1,0 +1,7 @@
+# hill-classic texture picks: material, PBR set, tint. Picked on tools/texture_sheet.py against the originals.
+# ava_edge1 keeps the rock it already drew (reviewed). The two blends draw this on flat faces only: blend
+# displacements and nature/cloud002, mountain001 need a converter fix, not a pick.
+rubble/blend_donner_rubble1_dirtfloor013a	pbr_gray_rocks	
+rubble/blendrubbledirt001a_avalanche	pbr_gray_rocks	
+rubble/debrisedge001	pbr_Rocks022	
+rubble/ava_edge1	pbr_Rock038	

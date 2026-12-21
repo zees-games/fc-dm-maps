@@ -1199,9 +1199,7 @@
  "hill-classic": {
   "unmapped": [
    "nature/cloud002",
-   "nature/mountain001",
-   "rubble/ava_edge1",
-   "rubble/debrisedge001"
+   "nature/mountain001"
   ],
   "wrong": [
    "rubble/blend_donner_rubble1_dirtfloor013a",
