@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_CorrugatedSteel008A",
+   "name": "pbr_Paint006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel008A",
+   "url": "https://ambientcg.com/view?id=Paint006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -117,13 +117,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_PaintedWood003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedWood003",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -134,16 +134,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_RoofingTiles007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 9
   },
   {
    "kind": "texture",
@@ -164,16 +154,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 52
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -247,16 +227,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_corrugated_iron",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_corrugated_iron",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PaintedPlaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -313,7 +283,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster004",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -397,16 +367,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Carpet015",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet015",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_corrugated_iron",
    "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -427,16 +387,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_teak_veneer",
-   "author": "Jenelle van Heerden",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/teak_veneer",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalPlates008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -454,6 +404,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_RoofingTiles007",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=RoofingTiles007",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -507,13 +467,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_clay_plaster",
-   "author": "Amal Kumar",
+   "name": "pbr_Fabric046",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_clay_plaster",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Fabric046",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -523,27 +483,7 @@
    "url": "https://polyhaven.com/a/blue_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood008A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood008A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Paint006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -584,6 +524,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedWood008A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedWood008A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -682,6 +632,16 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Pipe001",
    "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
