@@ -213,11 +213,7 @@
  },
  "cp-degrootkeep-v2": {
   "flat": [
-   "overlays/black_gradient",
    "tools/toolsblack"
-  ],
-  "opaque": [
-   "overlays/black_gradient"
   ],
   "unmapped": [
    "overlays/black_gradient"

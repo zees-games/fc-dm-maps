@@ -13,7 +13,7 @@
   },
   "free_by_tier": {
    "addon": 31,
-   "default": 2
+   "default": 3
   },
   "nearest_photo": [
    "brick/brickwall002b",
@@ -106,9 +106,7 @@
    "CUSTOMDEV/DEV_MEASUREWALL01RED",
    "OVERLAYS/BLACK_GRADIENT"
   ],
-  "textures_flat": [
-   "overlays/black_gradient"
-  ],
+  "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
    "props_forest/waterfall001.mdl",
@@ -149,9 +147,7 @@
    "tf_gamerules.SetRedTeamGoalString",
    "tf_gamerules.SetRedTeamRespawnWaveTime"
   ],
-  "surfaces_opaque": [
-   "overlays/black_gradient"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -172,14 +168,14 @@
  },
  "counts": {
   "textures_unmapped": 2,
-  "textures_flat": 1,
+  "textures_flat": 0,
   "models_unmapped": 13,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 4,
   "links_unresolved": 0,
   "inputs_unimplemented": 6,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 15
  },
  "prop_fit": {
