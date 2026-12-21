@@ -1,0 +1,23 @@
+# Map tier for cp-glacier-rc6: blends drew a muddy patch snow and the unmapped walls took name-blind sets; pin clean snow and the kinds the originals' colours say.
+winter/blendsmsnowtomud_wvt_patch	pbr_Snow006	
+winter/blendsmsnowtomud	pbr_Snow006	
+winter/blendsmsnowtogravel002	pbr_Snow006	
+winter/blendsnowtorock001	pbr_Snow014	
+winter/icewall001_expensive	pbr_Snow013	
+winter/icewall001	pbr_Snow013	
+winter/icewall002	pbr_Snow013	
+winter/ice_002	pbr_Snow013	
+winter/wall031	pbr_concrete_wall_004	
+winter/wall031a	pbr_concrete_wall_004	
+concrete/concretewall008b	pbr_Plaster007	
+concrete/concretewall015	pbr_Plaster002	
+concrete/concretewall006	pbr_yellow_plaster	
+wood/wall020b	pbr_WoodSiding004	
+metal/ibeam001	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+props/plasticwall003a	pbr_Metal038	
+props/plasticwall003b	pbr_Metal038	
+signs/hazard_yellow001	pbr_yellow_plaster	
+cp_glacier/glaciersign2	pbr_Metal038	
+cp_glacier/glaciersignchangelog	pbr_Metal046B	
+concrete/concretewall013a	pbr_Concrete009	

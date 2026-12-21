@@ -404,32 +404,15 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "cp_glacier/glaciersign2",
-   "cp_glacier/glaciersignchangelog",
-   "props/plasticwall003a",
-   "props/plasticwall003b",
-   "signs/hazard_yellow001",
-   "winter/ice_002",
-   "winter/icewall001",
-   "winter/icewall001_expensive",
-   "winter/icewall002",
-   "winter/icicles",
-   "winter/wall031",
-   "winter/wall031a"
+   "winter/icicles"
   ],
   "wrong": [
    "concrete/concretewall006",
-   "concrete/concretewall008b",
-   "concrete/concretewall013a",
-   "concrete/concretewall015",
-   "metal/ibeam001",
-   "metal/ibeam002",
    "nature/blendgrassground001",
    "winter/blendsmsnowtogravel002",
    "winter/blendsmsnowtomud",
    "winter/blendsmsnowtomud_wvt_patch",
-   "winter/blendsnowtorock001",
-   "wood/wall020b"
+   "winter/blendsnowtorock001"
   ]
  },
  "cp-gold-rush": {
