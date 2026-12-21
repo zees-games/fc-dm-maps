@@ -7,8 +7,9 @@
   "looked_up": 128,
   "drawn": 129,
   "by_tier": {
-   "addon": 101,
-   "default": 27
+   "addon": 95,
+   "default": 25,
+   "map": 8
   },
   "free_by_tier": {
    "addon": 118,
@@ -26,8 +27,6 @@
    "building_template/building_template005h",
    "building_template/building_template017e",
    "building_template/building_template017n",
-   "cs_havana/floor02",
-   "cs_havana/floor03",
    "customtext/gc textures/wood/wood_unfinished05",
    "customtext/guns",
    "de_chateau/brickhmrtr",
