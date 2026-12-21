@@ -270,12 +270,6 @@
    "props/monitor_world_red"
   ]
  },
- "cp-lost": {
-  "wrong": [
-   "concrete/floor_carpet001",
-   "tile/tile_ceiling_001a"
-  ]
- },
  "cp-orange-final": {
   "flat": [
    "tools/toolsblack"

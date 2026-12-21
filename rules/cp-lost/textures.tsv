@@ -1,0 +1,6 @@
+# Map tier for cp-lost: stock textures with no original, picked by the source's reflectivity colour (texture_sheet): the ceiling was drawn as a stone brick wall, a dark carpet as orange, a tan wall as grass pavement.
+tile/tile_ceiling_001a	pbr_Tiles010	
+concrete/floor_carpet001	pbr_Fabric029	
+concrete/computerwall005a	pbr_concrete_wall_009	
+tile/floor_tileblue01	pbr_Tiles070	
+tile/floor_tile_003a	pbr_patterned_terracotta_tiling	

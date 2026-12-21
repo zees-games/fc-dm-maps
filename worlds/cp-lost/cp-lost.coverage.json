@@ -8,23 +8,19 @@
   "drawn": 11,
   "by_tier": {
    "addon": 2,
-   "default": 10
+   "default": 5,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 11
   },
   "nearest_photo": [
-   "concrete/computerwall005a",
    "concrete/computerwall011",
-   "concrete/floor_carpet001",
    "metal/ibeam001b",
    "metal/metalfloor003a",
    "props/hazardstrip001a",
    "tile/floor_tile_001a",
-   "tile/floor_tile_003a",
-   "tile/floor_tile_005a",
-   "tile/floor_tileblue01",
-   "tile/tile_ceiling_001a"
+   "tile/floor_tile_005a"
   ]
  },
  "models": {
