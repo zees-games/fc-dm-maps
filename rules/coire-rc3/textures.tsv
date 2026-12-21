@@ -1,0 +1,14 @@
+# Map tier for coire-rc3, picked against the originals (dart/* have no source image: by name and average colour). The blend row is not honoured by the converter yet.
+rubble/blend_donner_rubble1_dirtfloor013a	pbr_Gravel022	
+rubble/ava_edge1	pbr_Rocks008	
+rubble/ava_edge3	pbr_Rock062	
+rubble/debrisedge001	pbr_concrete_debris	
+rubble/k_rubble1	pbr_Rocks008	
+stone/base_wall003	pbr_Rocks008	
+dart/dart_timber1	pbr_brown_planks_03	
+dart/dart_timber2	pbr_brown_planks_03	
+dart/marketwall06b	pbr_yellow_plaster	
+dart/marketwall05b	pbr_plastered_wall_03	
+dart/it_wall04b	pbr_plaster_stone_wall_01	
+nature/hay001	pbr_ThatchedRoof002A	
+wood/wooddoor014b	pbr_weathered_planks	

@@ -7,9 +7,10 @@
   "looked_up": 175,
   "drawn": 177,
   "by_tier": {
-   "addon": 45,
-   "default": 118,
-   "fallback": 12
+   "addon": 44,
+   "default": 116,
+   "fallback": 2,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 173,
@@ -23,21 +24,16 @@
    "brick/brickwall037c",
    "brick/brickwall057b",
    "concrete/pcurb1",
-   "dart/dart_timber1",
-   "dart/dart_timber2",
    "dart/dplasterwall04",
    "dart/dplasterwall04b",
    "dart/ground/rubbledart001",
    "dart/it_wall04b",
-   "dart/marketwall05b",
-   "dart/marketwall06b",
    "dart/plaster/plasterwalldart001a",
    "dart/stone/dartstonefloor001",
    "ground/flash_ground_blend",
    "models/props_debris/ava_edge1",
    "nature/blendcliffgrass001a",
    "nature/blendcobbledirt001",
-   "nature/hay001",
    "plaster/cellarwall01b",
    "plaster/it_marketwall03",
    "plaster/it_marketwall03b",
@@ -77,14 +73,9 @@
    "plaster/wallpaper005",
    "plaster/wallpaper006",
    "rain",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
    "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blend_muddyrubble001",
-   "rubble/debrisedge001",
-   "rubble/k_rubble1",
    "stone/base_wall001",
-   "stone/base_wall003",
    "stone/blendcobbledirt001a_argentan",
    "stone/castle01",
    "stone/castle01d",
@@ -234,18 +225,8 @@
  },
  "lists": {
   "textures_unmapped": [
-   "DART/DART_TIMBER1",
-   "DART/DART_TIMBER2",
-   "DART/IT_WALL04B",
-   "DART/MARKETWALL05B",
-   "DART/MARKETWALL06B",
    "MODELS/PROPS_DEBRIS/AVA_EDGE1",
-   "NATURE/HAY001",
-   "RAIN",
-   "RUBBLE/AVA_EDGE1",
-   "RUBBLE/AVA_EDGE3",
-   "RUBBLE/DEBRISEDGE001",
-   "RUBBLE/K_RUBBLE1"
+   "RAIN"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -325,7 +306,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 12,
+  "textures_unmapped": 2,
   "textures_flat": 0,
   "models_unmapped": 14,
   "sounds_unmapped": 2,
