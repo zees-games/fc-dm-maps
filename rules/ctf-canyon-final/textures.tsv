@@ -1,0 +1,15 @@
+# Map tier for ctf-canyon-final: the nearest-colour picks were far off the source colour; pin sets of the named kind.
+tile/tile_ceiling_001a	pbr_PaintedPlaster017	
+concrete/floor_carpet001	pbr_Fabric049	
+concrete/floor_carpet002	pbr_Fabric053	
+concrete/wall011	pbr_Plaster003	
+concrete/wall010	pbr_Plaster002	
+concrete/computerwall005d	pbr_concrete_wall_001	
+concrete/computerwall003	pbr_rusty_painted_metal	
+concrete/computerwall003b	pbr_rusty_painted_metal	
+concrete/concretewall002b	pbr_Concrete013	
+concrete/concretefloor002b	pbr_Concrete008	
+wood/wall003	pbr_Planks028	
+metal/ibeam001	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+props/plasticwall002a	pbr_PaintedMetal013	

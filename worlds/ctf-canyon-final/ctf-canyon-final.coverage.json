@@ -7,9 +7,9 @@
   "looked_up": 76,
   "drawn": 77,
   "by_tier": {
-   "addon": 10,
-   "default": 65,
-   "fallback": 1
+   "addon": 4,
+   "default": 58,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 76,
@@ -19,7 +19,6 @@
    "brick/wall028",
    "brick/wall029",
    "concrete/computerwall002",
-   "concrete/computerwall003b",
    "concrete/computerwall003c",
    "concrete/computerwall004",
    "concrete/computerwall005b",
@@ -27,6 +26,7 @@
    "concrete/computerwall005e",
    "concrete/computerwall006b",
    "concrete/computerwall010",
+   "concrete/concretefloor002b",
    "concrete/concretefloor003",
    "concrete/concretefloor004",
    "concrete/concretefloor005",
@@ -36,13 +36,8 @@
    "concrete/concretewall001e",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
-   "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall012b",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "concrete/wall010",
-   "concrete/wall011",
    "dev/dev_measuregeneric01b",
    "metal/chicken_wire001",
    "metal/floorplate01",
@@ -75,12 +70,10 @@
    "tile/floor_tile_005a",
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
-   "tile/tile_ceiling_001a",
    "wood/grain_elevator_facade_02",
    "wood/grain_elevator_silo_01",
    "wood/grain_elevator_silo_07",
    "wood/grain_elevator_silo_09",
-   "wood/wall003",
    "wood/wall009"
   ]
  },
@@ -133,9 +126,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/PLASTICWALL002A"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -173,7 +164,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 10,
   "sounds_unmapped": 0,
@@ -186,7 +177,7 @@
  },
  "prop_fit": {
   "rescaled": 297,
-  "fits": 238,
+  "fits": 252,
   "boxed": 34,
   "fitted_in": 12,
   "unmeasured": 215

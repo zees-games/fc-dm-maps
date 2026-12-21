@@ -550,26 +550,6 @@
    "skybox/foliage_card01"
   ]
  },
- "ctf-canyon-final": {
-  "unmapped": [
-   "props/plasticwall002a"
-  ],
-  "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall003b",
-   "concrete/computerwall005d",
-   "concrete/concretefloor002b",
-   "concrete/concretewall002b",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "concrete/wall010",
-   "concrete/wall011",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a",
-   "wood/wall003"
-  ]
- },
  "ctf-convoy": {
   "unmapped": [
    "tire_convoy"
