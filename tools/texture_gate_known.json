@@ -1211,17 +1211,8 @@
   ]
  },
  "lennon": {
-  "unmapped": [
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
-   "rubble/blend_donner_rubble1_rubble001",
-   "rubble/rubble001"
-  ],
   "wrong": [
    "brick/brickwall004a",
-   "plaster/plasterwall008a",
-   "plaster/stuccowall01",
    "rubble/blend_donner_rubble1_dirtfloor013a"
   ]
  },

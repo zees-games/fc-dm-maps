@@ -7,9 +7,9 @@
   "looked_up": 119,
   "drawn": 151,
   "by_tier": {
-   "addon": 41,
-   "default": 73,
-   "fallback": 5
+   "addon": 39,
+   "default": 71,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 145,
@@ -63,13 +63,8 @@
    "plaster/plasterwall04b",
    "plaster/stuccowall01",
    "props/rubberroof002a",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
    "rubble/blend_donner_rubble1_dirtfloor013a",
-   "rubble/blend_donner_rubble1_rubble001",
    "rubble/blendrubblegrass001b_avalanche",
-   "rubble/rubble001",
    "shelf-2",
    "standard_crates",
    "standard_crates_ger",
@@ -207,13 +202,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "RUBBLE/AVA_EDGE1",
-   "RUBBLE/AVA_EDGE3",
-   "RUBBLE/AVA_EDGE4",
-   "RUBBLE/BLEND_DONNER_RUBBLE1_RUBBLE001",
-   "RUBBLE/RUBBLE001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_exteriors/blc_med.mdl",
@@ -280,7 +269,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 15,
   "sounds_unmapped": 0,

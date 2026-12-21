@@ -63,7 +63,7 @@
    "url": "https://polyhaven.com/a/patterned_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 9
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -83,7 +83,7 @@
    "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 15
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -93,7 +93,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 30
   },
   {
    "kind": "texture",
@@ -187,11 +187,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks073C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_red_bricks_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks073C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/red_bricks_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },
@@ -201,16 +201,6 @@
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/flower_scattered_dirt",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_white_stucco_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_stucco_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
@@ -297,13 +287,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_decrepit_wallpaper",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_debris",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "url": "https://polyhaven.com/a/concrete_debris",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 15
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -337,6 +327,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "texture",
    "name": "pbr_yellow_plaster",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -367,23 +367,33 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/old_planks_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_dark_wooden_planks",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dark_wooden_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -444,16 +454,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 19
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -727,10 +727,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster012",
+   "name": "pbr_Rocks024L",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster012",
+   "url": "https://ambientcg.com/view?id=Rocks024L",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
