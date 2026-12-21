@@ -7,9 +7,9 @@
   "looked_up": 51,
   "drawn": 51,
   "by_tier": {
-   "addon": 8,
+   "addon": 7,
    "default": 40,
-   "fallback": 3
+   "map": 4
   },
   "free_by_tier": {
    "addon": 46,
@@ -30,8 +30,6 @@
    "concrete/computerwall_red_stained",
    "concrete/concrete_track001",
    "concrete/concretefloor007",
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red",
    "egypt/sand_floor_blend_03",
    "egypt/sand_floor_blend_03_wvt_patch",
    "egypt/sand_grass_blend_01",
@@ -117,11 +115,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
-   "CUSTOMDEV/DEV_MEASUREGENERIC01RED",
-   "TEST/COLOR003"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -196,7 +190,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 3,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 8,
   "sounds_unmapped": 0,
@@ -209,7 +203,7 @@
  },
  "prop_fit": {
   "rescaled": 431,
-  "fits": 176,
+  "fits": 188,
   "unmeasured": 298,
   "boxed": 100,
   "fitted_in": 9,

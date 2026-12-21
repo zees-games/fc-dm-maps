@@ -484,16 +484,9 @@
   ]
  },
  "cp-orange-horizon": {
-  "unmapped": [
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red",
-   "test/color003"
-  ],
   "wrong": [
    "concrete/computerwall003",
-   "concrete/computerwall005d",
-   "dev/dev_measuregeneric01",
-   "water/water_well_beneath.vmt"
+   "concrete/computerwall005d"
   ]
  },
  "cp-orange-superfort-tbr": {

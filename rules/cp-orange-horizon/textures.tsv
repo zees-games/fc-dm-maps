@@ -1,0 +1,5 @@
+# cp-orange-horizon surface pins: material<TAB>pbr set<TAB>tint (sets close to the dev-grid original colours)
+dev/dev_measuregeneric01	pbr_DiamondPlate006B	
+customdev/dev_measuregeneric01red	pbr_red_brick_pavers	
+customdev/dev_measuregeneric01blu	pbr_MetalPlates016B	
+test/color003	pbr_sand_01	
