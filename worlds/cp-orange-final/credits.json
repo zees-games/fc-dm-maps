@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_block_wall_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_hangar_concrete_floor",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_block_wall_02",
+   "url": "https://polyhaven.com/a/hangar_concrete_floor",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 183
+   "uses": 190
   },
   {
    "kind": "texture",
@@ -57,11 +57,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 18
   },
@@ -97,16 +97,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_hangar_concrete_floor",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/hangar_concrete_floor",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal037",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -117,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones126A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_wall_009",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones126A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_wall_009",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 15
   },
@@ -137,23 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brushed_concrete",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_Clay001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brushed_concrete",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Clay001",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -217,10 +197,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Clay001",
+   "name": "pbr_PaintedPlaster004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Clay001",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster004",
    "source": "ambientCG",
    "attribution": false,
    "uses": 19
@@ -273,7 +253,7 @@
    "url": "https://polyhaven.com/a/stone_embedded_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -397,16 +377,6 @@
   },
   {
    "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_airintake",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -474,6 +444,16 @@
    "source": "Kenney Factory Kit",
    "attribution": false,
    "uses": 33
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_stairs",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -637,6 +617,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_plastic_jerrycan",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -717,6 +707,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
+   "author": "Berk Gedik",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_fire_extinguisher_5676b1",
    "author": "Lo\u00efc",
    "licence": "CC-BY-4.0",
@@ -734,16 +734,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modern_bench_1_caa451",
-   "author": "Elasta Kristya",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",

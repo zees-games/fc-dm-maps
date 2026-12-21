@@ -5,25 +5,23 @@
  "sha256": "abc3c0d2745a410a9f0f12f0fdcfbadd003a4e766cc7f57f8aa54069d4bc59b5",
  "textures": {
   "looked_up": 46,
-  "drawn": 51,
+  "drawn": 50,
   "by_tier": {
-   "addon": 8,
-   "default": 35,
-   "fallback": 3
+   "addon": 5,
+   "default": 33,
+   "map": 8
   },
   "free_by_tier": {
-   "addon": 48,
+   "addon": 47,
    "default": 2
   },
   "nearest_photo": [
    "brick/brickwall002",
    "brick/brickwall003",
    "concrete/computerwall003a",
-   "concrete/computerwall003b",
    "concrete/computerwall005a",
    "concrete/concretefloor004",
    "concrete/concretefloor005",
-   "concrete/concretefloor008",
    "concrete/concretewall001e",
    "concrete/concretewall002",
    "concrete/concretewall002d",
@@ -31,7 +29,6 @@
    "concrete/concretewall003",
    "concrete/concretewall004",
    "concrete/concretewall005",
-   "concretefloor_blu",
    "concretefloor_red",
    "cp_bloodstained/metal_door_01",
    "cp_bloodstained/officedoor_03",
@@ -49,9 +46,6 @@
    "nature/blenddirtmud003a",
    "props/metaldoor01_192",
    "props/metaldoor01_96_noentry",
-   "test/color012",
-   "test/color_blue",
-   "test/color_red",
    "winter/blendgrasstograss002",
    "wood/fake_wood001",
    "wood/wood_floor001",
@@ -107,11 +101,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "TEST/COLOR012",
-   "TEST/COLOR_BLUE",
-   "TEST/COLOR_RED"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/frog.mdl",
@@ -162,7 +152,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 3,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 22,
   "sounds_unmapped": 0,
@@ -175,7 +165,7 @@
  },
  "prop_fit": {
   "rescaled": 439,
-  "fits": 310,
+  "fits": 314,
   "boxed": 29,
   "fitted_in": 91,
   "unmeasured": 159,

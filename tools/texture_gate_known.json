@@ -434,20 +434,11 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "test/color012",
-   "test/color_blue",
-   "test/color_red"
-  ],
   "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall003b",
-   "concrete/computerwall005d",
    "concretewall_orange2",
    "nature/blenddirtmud003a",
    "test/color_blue",
-   "test/color_red",
-   "water/water_well_beneath.vmt"
+   "test/color_red"
   ]
  },
  "cp-orange-horizon": {
