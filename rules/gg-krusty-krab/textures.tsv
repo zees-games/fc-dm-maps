@@ -1,0 +1,10 @@
+# Map tier for gg-krusty-krab: colours are the originals' mean colour (no image for the spongebob set).
+# the painted green floor was drawn as dark brown herringbone (dark_planks is within the gate distance; the tint makes it green)
+spongebob/greenwoodfloor	pbr_dark_planks	#a6ffa8
+# brown patty boxes were drawn as rusted and perforated steel
+spongebob/krusty_krab/box	pbr_Wood049	#ffffff
+spongebob/krusty_krab/box_patties	pbr_Wood049	#ffe8c4
+# a weathered beam was drawn as a carved stone wall
+cs_italy/woodbeam01	pbr_rough_wood	#f2ccba
+# plain white was drawn as wallpaper
+cs_havana/white	pbr_white_plaster_02	

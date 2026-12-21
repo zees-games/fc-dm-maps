@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_rough_wood",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
+   "url": "https://polyhaven.com/a/rough_wood",
    "source": "polyhaven",
    "attribution": false,
    "uses": 26
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_plaster_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_plaster_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
@@ -137,11 +137,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_dark_planks",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/dark_planks",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
@@ -217,23 +217,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal056C",
+   "name": "pbr_Wood049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal056C",
+   "url": "https://ambientcg.com/view?id=Wood049",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -261,6 +251,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wallpaper001A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 0

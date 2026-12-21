@@ -7,8 +7,9 @@
   "looked_up": 29,
   "drawn": 42,
   "by_tier": {
-   "addon": 25,
-   "default": 4
+   "addon": 21,
+   "default": 3,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 39,
@@ -26,9 +27,9 @@
    "models/spongebob/lettuce",
    "models/spongebob/meat_side",
    "models/spongebob/red",
+   "models/spongebob/white",
    "models/spongebob/yellow",
-   "silkroad/ground/esteu_twilight_grass_06",
-   "spongebob/krusty_krab/box_patties"
+   "silkroad/ground/esteu_twilight_grass_06"
   ]
  },
  "models": {
