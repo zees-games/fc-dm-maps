@@ -7,9 +7,9 @@
   "looked_up": 89,
   "drawn": 89,
   "by_tier": {
-   "addon": 11,
-   "default": 74,
-   "fallback": 4
+   "addon": 9,
+   "default": 66,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 84,
@@ -18,14 +18,9 @@
   "nearest_photo": [
    "brick/brickwall002",
    "brick/brickwall004",
-   "concrete/computerwall001",
-   "concrete/computerwall002",
-   "concrete/computerwall003a",
    "concrete/computerwall003c",
    "concrete/computerwall004",
    "concrete/computerwall005",
-   "concrete/computerwall005a",
-   "concrete/computerwall005c",
    "concrete/computerwall006b",
    "concrete/computerwall007",
    "concrete/computerwall010",
@@ -54,7 +49,6 @@
    "metal/officedoor001b",
    "metal/officedoor002",
    "metal/wall021",
-   "models/props_mining/computer_industrial01",
    "nature/blendgroundtograss003",
    "nature/blendgroundtograss003_wvt_patch",
    "nature/blendgroundtograss004",
@@ -62,10 +56,7 @@
    "nature/blendrockgroundwall001_wvt_patch",
    "nature/grass_03",
    "nature/ground_04",
-   "props/computer_panel_005b",
-   "props/computer_panel_006b",
    "props/metaldoor01_192",
-   "signs/hazard_yellow001",
    "skybox/cloud001a",
    "skybox/cloud001b",
    "skybox/cloud001c",
@@ -79,7 +70,6 @@
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
    "tile/floor_tileblue01",
-   "tile/tile_ceiling_001a",
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_10",
    "wood/grain_elevator_facade_14a",
@@ -139,12 +129,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MODELS/PROPS_MINING/COMPUTER_INDUSTRIAL01",
-   "PROPS/COMPUTER_PANEL_005B",
-   "PROPS/COMPUTER_PANEL_006B",
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/frog.mdl",
@@ -179,7 +164,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 10,
   "sounds_unmapped": 2,
@@ -192,7 +177,7 @@
  },
  "prop_fit": {
   "rescaled": 526,
-  "fits": 288,
+  "fits": 309,
   "unmeasured": 309,
   "boxed": 82,
   "fitted_in": 34

@@ -489,21 +489,6 @@
   ]
  },
  "crackhouse": {},
- "ctf-100-yards": {
-  "unmapped": [
-   "models/props_mining/computer_industrial01",
-   "props/computer_panel_005b",
-   "props/computer_panel_006b",
-   "signs/hazard_yellow001"
-  ],
-  "wrong": [
-   "concrete/computerwall001",
-   "concrete/computerwall003",
-   "concrete/concretewall008b",
-   "tile/tile_ceiling_001a",
-   "water/water_2fort_beneath.vmt"
-  ]
- },
  "ctf-aerospace-b4": {
   "flat": [
    "tools/toolsblack"

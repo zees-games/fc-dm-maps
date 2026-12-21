@@ -1,0 +1,15 @@
+# Map tier for ctf-100-yards: painted TF2 'computerwall' walls drew as rebar, gravel and grass pavers; unmapped computer panels and the grey ceiling tile drew as drains and brick.
+concrete/computerwall001	pbr_PaintedPlaster001	
+concrete/computerwall003	pbr_Clay001	
+concrete/computerwall004	pbr_clay_plaster	
+concrete/computerwall005	pbr_blue_plaster_wall	
+concrete/computerwall006b	pbr_blue_plaster_wall	
+concrete/computerwall002	pbr_concrete_wall_009	
+concrete/computerwall003a	pbr_concrete_wall_009	
+concrete/computerwall005a	pbr_concrete_wall_009	
+concrete/concretewall008b	pbr_PaintedPlaster017	
+tile/tile_ceiling_001a	pbr_PaintedPlaster017	
+props/computer_panel_005b	pbr_Metal038	
+props/computer_panel_006b	pbr_Plaster004	
+models/props_mining/computer_industrial01	pbr_Metal038	
+signs/hazard_yellow001	pbr_yellow_plaster	
