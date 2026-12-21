@@ -547,22 +547,9 @@
   ]
  },
  "cp-wolf": {
-  "unmapped": [
-   "props/plasticwall003a",
-   "props/plasticwall003b"
-  ],
   "wrong": [
    "concrete/computerwall003",
-   "concrete/concretefloor002b",
-   "concrete/concretewall004c",
-   "concrete/concretewall008b",
-   "concrete/concretewall008c",
-   "concrete/concretewall013a",
-   "concrete/floor_carpet001",
-   "concrete/wall011",
-   "dev/dev_measuregeneric01",
-   "metal/wall013",
-   "wood/wall020"
+   "dev/dev_measuregeneric01"
   ]
  },
  "crackhouse": {},

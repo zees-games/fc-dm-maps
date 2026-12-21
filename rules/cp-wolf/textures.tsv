@@ -1,0 +1,13 @@
+# Map tier for cp-wolf: white painted walls took grey or granular concrete sets (texture gate wrong class); plastic walls had no rule.
+concrete/concretewall008c	pbr_PaintedPlaster017	
+concrete/concretewall008b	pbr_PaintedPlaster017	
+concrete/wall011	pbr_Plaster002	
+wood/wall020	pbr_Wood042	
+concrete/concretefloor002b	pbr_preconcrete_wall_001	
+concrete/concretewall013a	pbr_Concrete009	
+metal/wall013	pbr_Metal061B	
+concrete/floor_carpet001	pbr_Fabric049	
+concrete/concretewall004c	pbr_Concrete017	
+props/plasticwall003a	pbr_Concrete017	
+props/plasticwall003b	pbr_Concrete017	
+nature/rockground007	pbr_aerial_ground_rock	

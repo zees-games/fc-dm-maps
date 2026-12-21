@@ -7,9 +7,9 @@
   "looked_up": 81,
   "drawn": 79,
   "by_tier": {
-   "addon": 12,
-   "default": 67,
-   "fallback": 2
+   "addon": 7,
+   "default": 62,
+   "map": 12
   },
   "free_by_tier": {
    "addon": 74,
@@ -30,6 +30,7 @@
    "concrete/concretefloor006",
    "concrete/concretefloor007b",
    "concrete/concretewall001e",
+   "concrete/concretewall002",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
    "concrete/concretewall003",
@@ -37,10 +38,9 @@
    "concrete/concretewall003c",
    "concrete/concretewall011",
    "concrete/concretewall011a",
-   "concrete/concretewall013",
-   "concrete/concretewall013b",
-   "concrete/floor_carpet001",
-   "concrete/wall011",
+   "concrete/concretewall012",
+   "concrete/concretewall012a",
+   "concrete/concretewall012b",
    "concrete/wall025",
    "metal/ibeam001b",
    "metal/imetal001",
@@ -52,7 +52,6 @@
    "metal/metaltrim01",
    "metal/officedoor002",
    "metal/steeldoor001",
-   "metal/wall013",
    "metal/wall019",
    "metal/wall019e",
    "metal/wall026",
@@ -65,10 +64,7 @@
    "nature/rockwall003",
    "nature/rockwall007",
    "props/hazardstrip001a",
-   "props/plasticwall003a",
-   "props/plasticwall003b",
    "tile/floor_tile_007a",
-   "wood/wall020",
    "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",
@@ -131,10 +127,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/PLASTICWALL003A",
-   "PROPS/PLASTICWALL003B"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -170,7 +163,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 6,
   "sounds_unmapped": 0,
@@ -185,7 +178,7 @@
   "rescaled": 216,
   "boxed": 25,
   "fitted_in": 26,
-  "fits": 139,
+  "fits": 144,
   "unmeasured": 80
  }
 }
