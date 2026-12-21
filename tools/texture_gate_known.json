@@ -227,23 +227,9 @@
   ],
   "unmapped": [
    "halloween/ash_01",
-   "halloween/baseboards_01",
-   "halloween/brass",
-   "halloween/burnt_beam",
-   "halloween/burnt_beam02",
    "props/cobweb001",
    "props/cobweb002",
-   "props/cobweb004",
-   "signs/hazard_yellow001"
-  ],
-  "wrong": [
-   "halloween/carpet_01",
-   "halloween/carpet_02",
-   "halloween/wallpaper_02",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "wood/wall007",
-   "wood/wall020b"
+   "props/cobweb004"
   ]
  },
  "cp-balloon-race": {

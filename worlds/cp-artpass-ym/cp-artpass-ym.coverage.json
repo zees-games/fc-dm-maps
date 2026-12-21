@@ -7,9 +7,10 @@
   "looked_up": 82,
   "drawn": 168,
   "by_tier": {
-   "addon": 5,
-   "default": 68,
-   "fallback": 9
+   "addon": 3,
+   "default": 62,
+   "fallback": 4,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 163,
@@ -31,27 +32,17 @@
    "deadtree01",
    "dev/dev_plasterwall001c",
    "halloween/ash_01",
-   "halloween/baseboards_01",
    "halloween/blendgroundtograss",
    "halloween/blendgroundtograss_nodetail",
-   "halloween/brass",
-   "halloween/burnt_beam",
-   "halloween/burnt_beam02",
-   "halloween/carpet_01",
-   "halloween/carpet_02",
    "halloween/wallpaper_01",
-   "halloween/wallpaper_02",
    "halloween/wallpaper_03",
    "halloween/white_plaster01",
    "halloween/wood_burnt",
-   "halloween/wood_burnt_b",
    "halloween/wood_floor01",
    "halloween/wood_shingles01",
    "metal/bridgebeam001",
    "metal/chicken_wire001",
-   "metal/ibeam001",
    "metal/ibeam001b",
-   "metal/ibeam002",
    "metal/ibeam003",
    "metal/imetal001b",
    "metal/metaltrack001",
@@ -155,7 +146,6 @@
    "props/cobweb001",
    "props/cobweb002",
    "props/cobweb004",
-   "signs/hazard_yellow001",
    "tile/floor_tile_001a",
    "tractor_blue",
    "tractor_neutral",
@@ -163,13 +153,9 @@
    "wood/fake_wood001",
    "wood/grain_elevator_silo_09",
    "wood/grain_elevator_silo_10a",
-   "wood/wall007",
    "wood/wall007a",
    "wood/wall008",
-   "wood/wall020b",
    "wood/wood_beam02",
-   "wood/wood_beam03",
-   "wood/wood_bridge001",
    "wood/wood_bridge002",
    "wood/wood_floor002",
    "wood/wood_wall001",
@@ -250,14 +236,9 @@
  "lists": {
   "textures_unmapped": [
    "HALLOWEEN/ASH_01",
-   "HALLOWEEN/BASEBOARDS_01",
-   "HALLOWEEN/BRASS",
-   "HALLOWEEN/BURNT_BEAM",
-   "HALLOWEEN/BURNT_BEAM02",
    "PROPS/COBWEB001",
    "PROPS/COBWEB002",
-   "PROPS/COBWEB004",
-   "SIGNS/HAZARD_YELLOW001"
+   "PROPS/COBWEB004"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -331,7 +312,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 9,
+  "textures_unmapped": 4,
   "textures_flat": 0,
   "models_unmapped": 25,
   "sounds_unmapped": 0,
@@ -345,7 +326,7 @@
  "prop_fit": {
   "rescaled": 604,
   "boxed": 93,
-  "fits": 524,
+  "fits": 527,
   "fitted_in": 32,
   "unmeasured": 624
  }
