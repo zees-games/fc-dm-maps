@@ -1,0 +1,6 @@
+# Map tier for nature-survival: the cliff took a cobble wall, the grass took brown mud-patched ground, the sealing floor (solid black in the source) took grey ground.
+nature/blendrockdirt008d	pbr_Rock022	
+cs_havana/ground01grass	pbr_Grass004	
+gm_forest/3dm_rockbig_002	pbr_Rock022	
+cs_italy/black	pbr_Rock031	
+less/strawbrown	pbr_thatch_roof_angled	

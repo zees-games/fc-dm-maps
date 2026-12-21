@@ -7,18 +7,26 @@
   "looked_up": 16,
   "drawn": 26,
   "by_tier": {
-   "addon": 8,
-   "default": 7,
-   "fallback": 1
+   "addon": 5,
+   "default": 6,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 20,
    "default": 6
   },
   "nearest_photo": [
-   "gm_forest/3dm_rockbig_002",
+   "gm_forest/3dm_detail_001",
+   "gm_forest/3dm_detail_002",
+   "gm_forest/3dm_detail_003",
+   "gm_forest/3dm_detail_004",
+   "gm_forest/3dm_detail_005",
+   "gm_forest/3dm_detail_006",
+   "gm_forest/3dm_growth_001",
+   "gm_forest/3dm_growth_002",
+   "gm_forest/brg_eik_brn2",
    "gm_forest/oak_brk",
-   "less/strawbrown",
+   "models/lduke/chicken/chicken2",
    "nature/blendrockdirt008d"
   ]
  },
@@ -65,9 +73,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "LESS/STRAWBROWN"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "gm_forest/growth_a.mdl",
@@ -88,7 +94,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 2,
