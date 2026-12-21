@@ -1,0 +1,13 @@
+# Map tier for salerno: picks against the original source textures (texture_sheet).
+dod_salerno/wndc_w	pbr_brown_planks_05	
+metal/ironmetal01	pbr_metal_plate	
+nature/blendcobbledirt001	pbr_cobblestone_floor_08	
+plaster/plasterwall008a	pbr_red_plaster_weathered	
+plaster/stuccowall01	pbr_dirty_concrete	
+rubble/ava_edge1	pbr_old_planks_02	
+rubble/blend_donner_rubble1_rubble001	pbr_rocks_ground_01	
+rubble/rubble001	pbr_concrete_debris	
+stone/stonefloor001	pbr_cobblestone_pavement	
+stone/stonewall002a	pbr_stone_wall	
+wood/roof_broken2	pbr_roof_tiles_14	
+wood/shingles005	pbr_clay_roof_tiles_03	

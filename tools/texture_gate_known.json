@@ -1174,19 +1174,10 @@
   "opaque": [
    "wood/roof_broken2"
   ],
-  "unmapped": [
-   "dod_salerno/wndc_w",
-   "rubble/ava_edge1",
-   "rubble/blend_donner_rubble1_rubble001",
-   "rubble/rubble001"
-  ],
   "wrong": [
    "metal/ironmetal01",
    "nature/argentan_blendrubbledirt",
-   "plaster/plasterwall008a",
-   "plaster/stuccowall01",
    "rubble/blend_donner_rubble1_dirtfloor013a",
-   "stone/stonewall002a",
    "wood/roof_broken2"
   ]
  },
