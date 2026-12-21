@@ -2113,7 +2113,6 @@
   "unmapped": [
    "nature/cloud001d_slow",
    "rubble/debrisedge001",
-   "spineroyal/bunkerz/bunkerzhatch2_spi",
    "wicked_custom/facade/blimp_facade_1",
    "wicked_custom/facade/hedgehog_facade_1",
    "wicked_custom/facade/lcvp_facade_1",
@@ -2124,9 +2123,7 @@
   ],
   "wrong": [
    "wicked_custom/facade/sherman_facade_1",
-   "wicked_custom/terrain/blend_dirtgrass_5",
-   "wicked_custom/terrain/blend_dirtgrass_5_wvt_patch",
-   "wicked_custom/terrain/dirt_2"
+   "wicked_custom/terrain/blend_dirtgrass_5"
   ]
  }
 }

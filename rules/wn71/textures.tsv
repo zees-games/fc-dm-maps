@@ -1,0 +1,5 @@
+# Map tier for wn71: flat dirt brushes took a purple-flower soil; the bunker hatch had no row. (The blend displacements ignore map pins.)
+wicked_custom/terrain/blend_dirtgrass_7_wvt_patch	pbr_grass_path_3	
+wicked_custom/terrain/blend_dirtgrass_5_wvt_patch	pbr_Gravel022	
+wicked_custom/terrain/dirt_2	pbr_Gravel022	
+spineroyal/bunkerz/bunkerzhatch2_spi	pbr_rusty_metal_02	

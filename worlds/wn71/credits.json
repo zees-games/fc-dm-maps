@@ -83,7 +83,7 @@
    "url": "https://polyhaven.com/a/flower_scattered_dirt",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 51
+   "uses": 30
   },
   {
    "kind": "texture",
@@ -104,6 +104,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_path_3",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -147,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rusty_metal_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rusty_metal_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -214,6 +224,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Gravel022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Gravel022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "texture",

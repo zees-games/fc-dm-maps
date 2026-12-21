@@ -8,8 +8,9 @@
   "drawn": 45,
   "by_tier": {
    "addon": 12,
-   "default": 23,
-   "fallback": 10
+   "default": 20,
+   "fallback": 9,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 44,
@@ -20,7 +21,6 @@
    "concrete/concretewall001",
    "nature/cloud001d_slow",
    "rubble/debrisedge001",
-   "spineroyal/bunkerz/bunkerzhatch2_spi",
    "stone/stairoutdoor01",
    "wicked_custom/concrete/concrete_1",
    "wicked_custom/concrete/concrete_11",
@@ -34,14 +34,11 @@
    "wicked_custom/facade/ship_facade_1",
    "wicked_custom/facade/tanktrap_facade_1",
    "wicked_custom/terrain/blend_dirtgrass_5",
-   "wicked_custom/terrain/blend_dirtgrass_5_wvt_patch",
    "wicked_custom/terrain/blend_dirtgrass_7",
-   "wicked_custom/terrain/blend_dirtgrass_7_wvt_patch",
    "wicked_custom/terrain/blend_grassgrass_1",
    "wicked_custom/terrain/blend_grassgrass_1_wvt_patch",
    "wicked_custom/terrain/blend_sanddirt_2",
    "wicked_custom/terrain/blend_sandmud_2",
-   "wicked_custom/terrain/dirt_2",
    "wicked_custom/terrain/mud_2",
    "wicked_custom/terrain/mud_3",
    "wicked_custom/terrain/mud_4",
@@ -170,7 +167,6 @@
   "textures_unmapped": [
    "NATURE/CLOUD001D_SLOW",
    "RUBBLE/DEBRISEDGE001",
-   "SPINEROYAL/BUNKERZ/BUNKERZHATCH2_SPI",
    "WICKED_CUSTOM/FACADE/BLIMP_FACADE_1",
    "WICKED_CUSTOM/FACADE/HEDGEHOG_FACADE_1",
    "WICKED_CUSTOM/FACADE/LCVP_FACADE_1",
@@ -286,7 +282,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 10,
+  "textures_unmapped": 9,
   "textures_flat": 0,
   "models_unmapped": 15,
   "sounds_unmapped": 5,
