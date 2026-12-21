@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -203,7 +203,7 @@
    "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 11
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -287,16 +287,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood033",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -317,21 +307,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_wood_floor",
+   "author": "Guillaume Monsergent",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/old_wood_floor",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 25
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones032",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rough_block_wall",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones032",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rough_block_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 17
   },
@@ -447,6 +437,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Rocks023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rocks023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_plastered_wall_03",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -467,13 +467,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock026",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_tile_wall",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock026",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_tile_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 36
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -597,16 +597,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PavingStones018",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -617,11 +607,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones039",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones039",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },

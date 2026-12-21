@@ -7,10 +7,10 @@
   "looked_up": 203,
   "drawn": 206,
   "by_tier": {
-   "addon": 65,
-   "default": 91,
+   "addon": 59,
+   "default": 90,
    "fallback": 45,
-   "map": 2
+   "map": 9
   },
   "free_by_tier": {
    "addon": 193,
@@ -112,8 +112,6 @@
    "stone/stonefloor001",
    "stone/stonefloor002b",
    "stone/stonewall001",
-   "stone/stonewall004",
-   "stone/stonewall004b",
    "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
@@ -126,6 +124,7 @@
    "stone/stonewall017a",
    "stone/stonewall029b",
    "stone/stonewall036",
+   "stone/stonewall044a",
    "tile/marblefloor01",
    "wood/pi_wood3",
    "wood/pwtrim2",
