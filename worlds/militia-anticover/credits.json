@@ -7,33 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Bricks065",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rock_boulder_dry",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks065",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Plaster004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_debris",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_debris",
+   "url": "https://polyhaven.com/a/rock_boulder_dry",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -177,10 +157,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_wood_snips",
+   "name": "pbr_brown_planks_09",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_wood_snips",
+   "url": "https://polyhaven.com/a/brown_planks_09",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2

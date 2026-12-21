@@ -7,9 +7,9 @@
   "looked_up": 45,
   "drawn": 52,
   "by_tier": {
-   "addon": 24,
+   "addon": 21,
    "default": 19,
-   "fallback": 2
+   "map": 5
   },
   "free_by_tier": {
    "addon": 50,
@@ -41,9 +41,7 @@
    "nature/blendmilrock001_2",
    "nature/blendmilrock001_ground008",
    "nature/milground003",
-   "nature/milground007",
-   "nature/milmountains003",
-   "nature/milmountains004"
+   "nature/milground007"
   ]
  },
  "models": {
@@ -85,10 +83,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "NATURE/MILMOUNTAINS003",
-   "NATURE/MILMOUNTAINS004"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -102,7 +97,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
