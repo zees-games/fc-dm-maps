@@ -534,13 +534,6 @@
  "ctf-barn": {
   "flat": [
    "tools/toolsblack"
-  ],
-  "unmapped": [
-   "signs/hazard_yellow001"
-  ],
-  "wrong": [
-   "concrete/concretewall013a",
-   "skybox/foliage_card01"
   ]
  },
  "ctf-convoy": {

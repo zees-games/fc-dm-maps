@@ -7,9 +7,9 @@
   "looked_up": 79,
   "drawn": 77,
   "by_tier": {
-   "addon": 8,
-   "default": 70,
-   "fallback": 1
+   "addon": 6,
+   "default": 66,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 74,
@@ -17,8 +17,6 @@
   },
   "nearest_photo": [
    "brick/brickwall002c",
-   "brick/brickwall004",
-   "brick/brickwall004c",
    "brick/wall028",
    "concrete/computerwall003a",
    "concrete/computerwall003c",
@@ -31,6 +29,7 @@
    "concrete/concretewall001e",
    "concrete/concretewall002d",
    "concrete/concretewall013",
+   "concrete/concretewall013a",
    "concrete/concretewall013b",
    "metal/chicken_wire001",
    "metal/ibeam001b",
@@ -61,12 +60,8 @@
    "nature/blendrockground004",
    "nature/blendrockground007",
    "nature/rockwall012",
-   "signs/hazard_yellow001",
    "skybox/cloud001a",
    "skybox/cloud001b",
-   "skybox/cloud001c",
-   "skybox/cloud001d",
-   "skybox/foliage_card01",
    "tile/floor_tile_006a",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14c",
@@ -130,9 +125,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -170,7 +163,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 17,
   "sounds_unmapped": 0,
@@ -183,7 +176,7 @@
  },
  "prop_fit": {
   "rescaled": 441,
-  "fits": 324,
+  "fits": 326,
   "boxed": 83,
   "rescaled_upright": 4,
   "fitted_in": 14,
