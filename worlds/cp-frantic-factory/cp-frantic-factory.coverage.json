@@ -7,21 +7,15 @@
   "looked_up": 153,
   "drawn": 153,
   "by_tier": {
-   "default": 10,
-   "fallback": 9,
-   "map": 134
+   "default": 4,
+   "fallback": 8,
+   "map": 141
   },
   "free_by_tier": {
-   "addon": 142,
+   "addon": 143,
    "default": 9
   },
   "nearest_photo": [
-   "franticfactory/door_01",
-   "franticfactory/door_02",
-   "franticfactory/door_productionroom",
-   "franticfactory/door_rd",
-   "franticfactory/door_storageroom",
-   "franticfactory/door_testing",
    "lights/white_fill",
    "metal/floorplate01"
   ]
@@ -111,15 +105,12 @@
    "FRANTICFACTORY/24EED320",
    "FRANTICFACTORY/37B20951",
    "FRANTICFACTORY/41A93464",
-   "FRANTICFACTORY/51D47225",
    "FRANTICFACTORY/550BE238",
    "FRANTICFACTORY/64BCA467",
    "FRANTICFACTORY/6D41BCB8",
    "FRANTICFACTORY/LIGHT_VOLUME"
   ],
-  "textures_flat": [
-   "franticfactory/51d47225"
-  ],
+  "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [
    "ui/tv_static.wav"
@@ -180,8 +171,8 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 9,
-  "textures_flat": 1,
+  "textures_unmapped": 8,
+  "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
