@@ -147,22 +147,14 @@
    "rubble/ava_edge1",
    "rubble/ava_edge3",
    "rubble/ava_edge4",
-   "rubble/blend_donner_rubble1_rubble001",
    "spineroyal/bunkerz/bunkerzcamo1_spi",
    "spineroyal/destruction/destruct_brokend1_spi",
-   "spineroyal/tudor/tudora1_spi",
-   "spineroyal/tudor/tudora2_spi",
-   "spineroyal/tudor/tudora3_spi",
-   "spineroyal/tudor/tudora4_spi",
    "surgeon/alliedbanner",
    "surgeon/axisbanner",
    "surgeon/hedge2",
    "surgeon/logos"
   ],
   "wrong": [
-   "spineroyal/wallpaper/wallpaper09_spi",
-   "stone/base_wall003",
-   "stone/stonewall002a",
    "wood/roof_broken2"
   ]
  },
