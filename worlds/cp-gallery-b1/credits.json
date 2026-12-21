@@ -227,10 +227,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brushed_concrete",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_red_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brushed_concrete",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
    "uses": 53
@@ -284,16 +284,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 0
-  },
-  {
-   "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "model",
@@ -487,6 +477,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_table",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -634,6 +634,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 44
+  },
+  {
+   "kind": "model",
+   "name": "radio",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 1
   }
  ]
 }

@@ -7,8 +7,9 @@
   "looked_up": 35,
   "drawn": 95,
   "by_tier": {
-   "addon": 4,
-   "default": 31
+   "addon": 3,
+   "default": 31,
+   "map": 1
   },
   "free_by_tier": {
    "addon": 92,
@@ -219,7 +220,7 @@
  },
  "prop_fit": {
   "rescaled": 382,
-  "fits": 608,
+  "fits": 612,
   "boxed": 87,
   "rescaled_upright": 4,
   "unmeasured": 93,
