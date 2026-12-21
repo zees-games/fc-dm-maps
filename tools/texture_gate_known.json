@@ -512,17 +512,10 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "egypt/flat_wall_02",
-   "egypt/flat_wall_03",
-   "egypt/flat_wall_skinny_01",
-   "egypt/hyro_03",
-   "egypt/hyro_border_bump_new",
-   "egypt/smaller_flat_edge_border_01",
    "swamp/nature/vine002"
   ],
   "wrong": [
-   "metal/ibeam002",
-   "stone/stone_floor_01"
+   "metal/ibeam002"
   ]
  },
  "ctf-bank-job": {

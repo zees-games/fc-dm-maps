@@ -7,16 +7,16 @@
   "looked_up": 70,
   "drawn": 88,
   "by_tier": {
-   "addon": 6,
+   "addon": 5,
    "default": 57,
-   "fallback": 7
+   "fallback": 1,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 84,
    "default": 3
   },
   "nearest_photo": [
-   "brick/wall028",
    "concrete/computerwall004",
    "concrete/computerwall004trim",
    "concrete/computerwall007trim",
@@ -27,15 +27,7 @@
    "concrete/concretewall012c",
    "concrete/concretewall012d",
    "cp_atrophy/stonewall01",
-   "egypt/bumpy_wall_01",
-   "egypt/flat_wall_02",
-   "egypt/flat_wall_03",
-   "egypt/flat_wall_skinny_01",
    "egypt/ground_brick_01",
-   "egypt/hyro_03",
-   "egypt/hyro_border_bump_new",
-   "egypt/smaller_flat_edge_border_01",
-   "egypt/stone_floor_01",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/metalchrome002",
@@ -55,6 +47,8 @@
    "stone/hyro_border_bump_new_grey",
    "stone/smaller_flat_edge_border_grey_01",
    "stone/stonewall02",
+   "stone/stonewall02_bright",
+   "stone/stonewall02_bright_stained",
    "stone/stonewall02_stained",
    "swamp/concrete/swampcrete001",
    "swamp/nature/blenddirtswampgrass001",
@@ -132,12 +126,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "EGYPT/FLAT_WALL_02",
-   "EGYPT/FLAT_WALL_03",
-   "EGYPT/FLAT_WALL_SKINNY_01",
-   "EGYPT/HYRO_03",
-   "EGYPT/HYRO_BORDER_BUMP_NEW",
-   "EGYPT/SMALLER_FLAT_EDGE_BORDER_01",
    "SWAMP/NATURE/VINE002"
   ],
   "textures_flat": [],
@@ -189,7 +177,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 7,
+  "textures_unmapped": 1,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 0,
@@ -202,7 +190,7 @@
  },
  "prop_fit": {
   "rescaled": 414,
-  "fits": 201,
+  "fits": 203,
   "boxed": 95,
   "fitted_in": 20,
   "unmeasured": 315
