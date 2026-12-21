@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_plaster_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_quatrefoil_jacquard_fabric",
+   "author": "colormass, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_plaster_wall",
+   "url": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 195
+   "uses": 194
   },
   {
    "kind": "texture",
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Carpet015",
+   "name": "pbr_Fabric009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet015",
+   "url": "https://ambientcg.com/view?id=Fabric009",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 84
+   "uses": 85
   },
   {
    "kind": "texture",
@@ -113,7 +113,7 @@
    "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 179
+   "uses": 95
   },
   {
    "kind": "texture",
@@ -217,13 +217,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_slate_tiles",
-   "author": "Dimitrios Savva",
+   "name": "pbr_RoofingTiles007",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_slate_tiles",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=RoofingTiles007",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 73
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Planks028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Planks028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 84
   },
   {
    "kind": "texture",
@@ -253,7 +263,7 @@
    "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -264,6 +274,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_worn_plaster_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/worn_plaster_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -297,13 +317,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_dark_paneled_wood",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/dark_paneled_wood",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -323,7 +343,17 @@
    "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 12
+   "uses": 6
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -344,6 +374,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete030",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete030",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -537,16 +577,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -601,16 +631,6 @@
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/rusty_corrugated_iron",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_dark_paneled_wood",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/dark_paneled_wood",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -722,16 +742,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/medieval_wall_01",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "bookcase",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
    "attribution": false,
    "uses": 1
   },
@@ -911,6 +921,16 @@
    "author": "Jenelle van Heerden, Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

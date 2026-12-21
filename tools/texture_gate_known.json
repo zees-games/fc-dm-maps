@@ -1303,15 +1303,7 @@
    "tools/toolsblack"
   ],
   "wrong": [
-   "concrete/floor_carpet002",
-   "decals/sdm/boom1",
-   "decals/sdm/newh",
-   "decals/sdm/newi",
-   "decals/sdm/rumi",
-   "sdm/batiments/slateroof",
-   "sdm/mansion_inside/wall4",
-   "tile/tile_ceiling_001a",
-   "wood/wall003"
+   "sdm/batiments/slateroof"
   ]
  },
  "dust-factory": {
