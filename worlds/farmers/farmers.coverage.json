@@ -52,7 +52,8 @@
   "by_tier": {
    "category": 5,
    "default": 22,
-   "fallback": 6
+   "fallback": 4,
+   "map": 2
   }
  },
  "sounds": {
@@ -134,9 +135,7 @@
    "pedroleum/graincornsack_v1.mdl",
    "props_exteriors/chimney5.mdl",
    "props_fortifications/dragonsteeth_large.mdl",
-   "props_misc/well-1.mdl",
-   "props_plateau/field_128.mdl",
-   "surgeon/citroen.mdl"
+   "props_misc/well-1.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -189,7 +188,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 4,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 33,
@@ -200,7 +199,7 @@
  },
  "prop_fit": {
   "rescaled": 86,
-  "fits": 1126,
+  "fits": 1127,
   "fitted_in": 1
  }
 }

@@ -1,0 +1,3 @@
+# farmers: the wheat fields drawn as bushes (kit), not as 1042 chests; the citroen as a car. Kit ids only: a lib/ or library id here does not work.
+^props_plateau/field_128\.mdl$	bush	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^surgeon/citroen\.mdl$	vehicles/sedan	Kenney Car Kit	https://kenney.nl/assets/car-kit	Kenney	CC0-1.0
