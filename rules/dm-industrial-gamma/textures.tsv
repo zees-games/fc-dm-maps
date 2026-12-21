@@ -1,0 +1,9 @@
+# Map tier for dm-industrial-gamma: snow terrain took gravel and concrete; windowed skyline facades took bare plaster.
+ground/offterrain	pbr_Snow013
+concrete/offflrasnow	pbr_snow_02
+buildings/gen11	pbr_Facade020A
+buildings/gen12	pbr_Facade018A
+composite/buildingset031a	pbr_Facade006
+composite/buildingset044a	pbr_Facade018A
+composite/buildingset047a	pbr_Facade020A
+composite/buildingset050a	pbr_Facade020A

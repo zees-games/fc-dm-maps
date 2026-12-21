@@ -7,8 +7,9 @@
   "looked_up": 142,
   "drawn": 143,
   "by_tier": {
-   "addon": 94,
-   "default": 48
+   "addon": 89,
+   "default": 45,
+   "map": 8
   },
   "free_by_tier": {
    "addon": 125,
@@ -17,12 +18,9 @@
   "nearest_photo": [
    "brick/offwllb",
    "brick/offwllc",
-   "buildings/gen11",
-   "buildings/gen12",
    "buildings/gen20",
    "buildings/gen23",
    "buildings/gen25",
-   "composite/buildingset031a",
    "concrete/concretewall021b",
    "concrete/concretewall041b",
    "concrete/concretewall041d",
@@ -33,7 +31,6 @@
    "de_train/train_metalceiling_02",
    "ground/blendsnow_asphault",
    "ground/blendsnow_conc",
-   "ground/offterrain",
    "ground/snow01",
    "metal/metalcombine001",
    "metal/metaldoor028b",
