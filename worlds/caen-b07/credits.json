@@ -53,7 +53,7 @@
    "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 58
+   "uses": 43
   },
   {
    "kind": "texture",
@@ -94,6 +94,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rock_wall_06",
+   "author": "Dario Barresi, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_wall_06",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -187,23 +197,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rocks_ground_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster012",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rocks_ground_01",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_debris",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
+   "url": "https://polyhaven.com/a/concrete_debris",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 40
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -267,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_plastered_wall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "url": "https://polyhaven.com/a/plastered_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -303,7 +313,7 @@
    "url": "https://polyhaven.com/a/decrepit_wallpaper",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 95
+   "uses": 90
   },
   {
    "kind": "texture",
@@ -364,16 +374,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -502,16 +502,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=CorrugatedSteel009",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_debris",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_debris",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
@@ -663,7 +653,7 @@
    "url": "https://ambientcg.com/view?id=Bricks073C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -687,13 +677,33 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_dirty_concrete",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dirty_concrete",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 23
+  },
+  {
+   "kind": "texture",
    "name": "pbr_white_stucco_02",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/white_stucco_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 11
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rough_plaster_brick_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 38
   },
   {
    "kind": "texture",
@@ -764,6 +774,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_red_bricks_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/red_bricks_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -873,7 +893,7 @@
    "url": "https://polyhaven.com/a/patterned_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 64
+   "uses": 56
   },
   {
    "kind": "texture",
@@ -1287,16 +1307,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_dirty_concrete",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/dirty_concrete",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 20
-  },
-  {
-   "kind": "texture",
    "name": "pbr_plaster_brick_pattern",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -1397,11 +1407,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_wall_06",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_PaintedPlaster012",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_wall_06",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster012",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -1591,6 +1601,16 @@
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/white_plaster_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
