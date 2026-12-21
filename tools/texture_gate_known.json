@@ -469,15 +469,6 @@
    "dev/dev_measuregeneric01"
   ]
  },
- "cp-orange-x3": {
-  "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall005d",
-   "dev/dev_measuregeneric01",
-   "models/props_2fort/building_farm01_wall",
-   "models/props_badlands/buildings_redwood_walls01"
-  ]
- },
  "cp-orange-z7": {
   "flat": [
    "tools/toolsblack"

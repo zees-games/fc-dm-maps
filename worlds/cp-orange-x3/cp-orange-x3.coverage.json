@@ -7,8 +7,9 @@
   "looked_up": 19,
   "drawn": 19,
   "by_tier": {
-   "addon": 11,
-   "default": 8
+   "addon": 6,
+   "default": 8,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 19
@@ -101,6 +102,6 @@
   "boxed": 12,
   "fitted_in": 2,
   "unmeasured": 15,
-  "fits": 93
+  "fits": 97
  }
 }

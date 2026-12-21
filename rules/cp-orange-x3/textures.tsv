@@ -1,0 +1,6 @@
+# cp-orange-x3 surface pins: material<TAB>pbr set<TAB>tint. No tints: the game does not apply them to PBR sets, so each set is matched to the original average colour on its own.
+dev/dev_measuregeneric01	pbr_DiamondPlate006B	
+models/props_2fort/building_farm01_wall	pbr_Wood085A	
+models/props_badlands/buildings_redwood_walls01	pbr_Wood085B	
+concrete/computerwall003	pbr_Clay001	
+concrete/computerwall005d	pbr_white_plaster_02	
