@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Ground045",
+   "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
+   "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -73,7 +73,7 @@
    "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 53
+   "uses": 37
   },
   {
    "kind": "texture",
@@ -253,7 +253,7 @@
    "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 40
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -327,11 +327,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood049",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_dark_wooden_planks",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood049",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/dark_wooden_planks",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
@@ -397,10 +397,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
+   "name": "pbr_rough_block_wall",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "url": "https://polyhaven.com/a/rough_block_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 26
@@ -437,10 +437,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_corrugated_iron",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_black_painted_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_corrugated_iron",
+   "url": "https://polyhaven.com/a/black_painted_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 13
@@ -474,16 +474,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 28
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks073C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks073C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -537,6 +527,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Bricks073C",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks073C",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 16
+  },
+  {
+   "kind": "texture",
    "name": "pbr_marble_tiles",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -573,7 +573,7 @@
    "url": "https://polyhaven.com/a/stone_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 15
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -754,6 +754,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_tile_wall",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_tile_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "texture",

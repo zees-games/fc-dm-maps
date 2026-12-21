@@ -1168,14 +1168,8 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "rubble/ava_edge1"
-  ],
   "wrong": [
-   "brick/brickwall004a",
-   "metal/ironmetal01",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
-   "wood/wooddoor014b"
+   "rubble/blend_donner_rubble1_dirtfloor013a"
   ]
  },
  "hill-classic": {

@@ -7,9 +7,9 @@
   "looked_up": 153,
   "drawn": 153,
   "by_tier": {
-   "addon": 49,
-   "default": 103,
-   "fallback": 1
+   "addon": 47,
+   "default": 97,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 144,
@@ -24,9 +24,7 @@
    "concrete/concretewall001",
    "concrete/concretewall043a",
    "concrete/concretewall056c",
-   "ground/flash_ground_skyboxtrees",
    "ground/pi_ground_blend",
-   "metal/ironmetal01",
    "metal/metalbox001",
    "nature/nature_dirt_flash001",
    "plaster/it_marketwall03",
@@ -34,7 +32,6 @@
    "plaster/marketwall01e",
    "plaster/marketwall06c",
    "plaster/plasterwall003d",
-   "plaster/plasterwall006c",
    "plaster/plasterwall007",
    "plaster/plasterwall008",
    "plaster/plasterwall008b",
@@ -52,7 +49,6 @@
    "spineroyal/wallpaper/wallpaper17_spi",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt001a_avalanche",
-   "stone/castle01",
    "stone/castle01a",
    "stone/castle01d",
    "stone/castle01e",
@@ -74,7 +70,6 @@
    "stone/stonewall014",
    "stone/stonewall017",
    "stone/stonewall017a",
-   "stone/stonewall036",
    "stone/stonewall053a",
    "stone/stonewall055a",
    "stone/stonewall_kalt01",
@@ -191,9 +186,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "RUBBLE/AVA_EDGE1"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_exteriors/blc_med.mdl",
@@ -256,7 +249,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 15,
   "sounds_unmapped": 1,
