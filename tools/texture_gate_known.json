@@ -253,47 +253,6 @@
    "concrete/computerwall005d"
   ]
  },
- "cp-corporation-b3": {
-  "unmapped": [
-   "apple2/applecomp",
-   "apple2/applecomp_ot",
-   "battleship/battleship",
-   "battleship/battleshipbrush",
-   "models/props_farm/toolsblack",
-   "officecouch/officecouch",
-   "posters/tf2motivation",
-   "props/computer_panel_004b",
-   "props/map_1",
-   "props/map_2",
-   "props/monitor_world_blue",
-   "props/monitor_world_red",
-   "props/plasticwall002a",
-   "props/screen001a",
-   "props/screen001b",
-   "props/screen001c",
-   "props/screen002a",
-   "props/screen002c",
-   "signs/world_map001a",
-   "test/color003",
-   "vaseplant/vaseplant"
-  ],
-  "wrong": [
-   "concrete/computerwall001",
-   "concrete/computerwall003",
-   "concrete/concretefloor002b",
-   "concrete/concretewall002c",
-   "concrete/concretewall011c",
-   "concrete/concretewall013a",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "concrete/wall010",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "nature/dirtground001",
-   "tile/tile_ceiling_001a",
-   "wood/wall020b"
-  ]
- },
  "cp-degrootkeep-v2": {
   "flat": [
    "overlays/black_gradient",
