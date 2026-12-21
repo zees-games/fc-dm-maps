@@ -324,12 +324,7 @@
   ]
  },
  "cp-orange-vertical": {
-  "unmapped": [
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red"
-  ],
   "wrong": [
-   "concrete/computerwall003",
    "dev/dev_measuregeneric01"
   ]
  },

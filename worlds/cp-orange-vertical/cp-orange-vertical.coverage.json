@@ -7,9 +7,9 @@
   "looked_up": 26,
   "drawn": 25,
   "by_tier": {
-   "addon": 4,
-   "default": 20,
-   "fallback": 2
+   "addon": 2,
+   "default": 15,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 22,
@@ -21,8 +21,6 @@
    "concrete/computerwall004",
    "concrete/computerwall005",
    "concrete/wall025",
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red",
    "egypt/sand_floor_blend_03_wvt_patch",
    "nature/blendrockground007",
    "nature/blendrockground007_wvt_patch",
@@ -89,10 +87,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
-   "CUSTOMDEV/DEV_MEASUREGENERIC01RED"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_farm/sewer_cap001a.mdl",
@@ -132,7 +127,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 0,
@@ -148,6 +143,6 @@
   "unmeasured": 104,
   "fitted_in": 4,
   "boxed": 18,
-  "fits": 67
+  "fits": 75
  }
 }
