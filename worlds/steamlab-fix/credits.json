@@ -17,20 +17,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks084",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plaster_brick_pattern",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks084",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plaster_brick_pattern",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 15
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Concrete044D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
    "uses": 17
@@ -47,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Concrete044C",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete044C",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -67,23 +67,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete025",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete025",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway005",
+   "name": "pbr_Metal036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway005",
+   "url": "https://ambientcg.com/view?id=Metal036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 19
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -197,33 +197,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_pavement_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/concrete_pavement_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rusty_metal_sheet",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate009",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rusty_metal_sheet",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 17
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Pipe001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Pipe001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -237,13 +227,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_wall_004",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_wall_004",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 24
+   "uses": 33
   },
   {
    "kind": "texture",
@@ -274,16 +264,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete044D",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete044D",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",
@@ -357,16 +337,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal036",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal036",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -414,6 +384,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_MetalWalkway005",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalWalkway005",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",

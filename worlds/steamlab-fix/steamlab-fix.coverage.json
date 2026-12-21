@@ -7,8 +7,9 @@
   "looked_up": 78,
   "drawn": 79,
   "by_tier": {
-   "addon": 62,
-   "default": 16
+   "addon": 52,
+   "default": 15,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 72,
@@ -19,7 +20,6 @@
    "concrete/concretewall029a",
    "metal/metaldoor018a",
    "metal/metalwall058a",
-   "models/props_pipes/pipeset_metal",
    "nature/blendrockdirt006a",
    "props/papermap002a",
    "props/papermap003a",

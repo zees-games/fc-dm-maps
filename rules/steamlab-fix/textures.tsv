@@ -1,0 +1,12 @@
+# Map tier for steamlab-fix: match the source surface's structure (painted block walls, tiled and mottled concrete, dark pipe metal).
+concrete/concretefloor031a	pbr_Concrete044C	
+concrete/concretefloor016a	pbr_concrete_pavement_02	
+concrete/concretefloor008a	pbr_Concrete044D	
+concrete/concretewall037a	pbr_concrete_wall_004	
+concrete/concretewall037b	pbr_concrete_wall_004	
+concrete/concretewall037c	pbr_concrete_wall_004	
+concrete/concretewall047a	pbr_Concrete034	
+brick/brickwall026f	pbr_plaster_brick_pattern	
+metal/metalpipe003a	pbr_Metal036	
+metal/metalwall062a	pbr_rusty_metal_sheet	
+models/props_pipes/pipeset_metal	pbr_Metal036	

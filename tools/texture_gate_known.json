@@ -1099,11 +1099,6 @@
    "ground/blenddirtsnow01"
   ]
  },
- "steamlab-fix": {
-  "wrong": [
-   "models/props_pipes/pipeset_metal"
-  ]
- },
  "strand": {
   "flat": [
    "tools/toolsblack"
