@@ -621,18 +621,9 @@
  "ctf-freezers-v2": {
   "wrong": [
    "concrete/concretefloor002b",
-   "concrete/concretewall002b",
-   "concrete/concretewall002c",
    "concrete/concretewall004c",
-   "concrete/concretewall013a",
-   "concrete/wall010",
-   "concrete/wall011",
-   "concrete/wall024",
-   "metal/wall013",
    "nature/blendgrassground001",
-   "tile/tile_ceiling_001a",
-   "wood/wall015a",
-   "wood/wall020"
+   "wood/wall015a"
   ]
  },
  "ctf-hall-of-death": {

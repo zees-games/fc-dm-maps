@@ -1,0 +1,13 @@
+# Map tier for ctf-freezers-v2: board-formed and painted concrete, and the coloured walls tinted to the source colour.
+concrete/concretewall002b	pbr_concrete_slab_wall	#a6a7a4
+concrete/concretewall002c	pbr_concrete_slab_wall	#b0afaa
+concrete/concretewall004c	pbr_dirty_concrete	
+concrete/concretefloor002b	pbr_rocks_ground_01	#8a8a90
+concrete/concretewall013a	pbr_whitewashed_brick	
+concrete/wall010	pbr_Plaster003	#f0eee2
+concrete/wall011	pbr_Plaster003	#e0dac8
+concrete/wall024	pbr_Plaster003	#d8e2dc
+wood/wall015a	pbr_Plaster003	#dcc79c
+metal/wall013	pbr_Plaster003	#c0c9d2
+wood/wall020	pbr_Wood042	
+tile/tile_ceiling_001a	pbr_PaintedPlaster017	
