@@ -7,16 +7,15 @@
   "looked_up": 100,
   "drawn": 106,
   "by_tier": {
-   "addon": 36,
-   "default": 62,
-   "fallback": 2
+   "addon": 35,
+   "default": 60,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 99,
    "default": 7
   },
   "nearest_photo": [
-   "adanti/cthulhu",
    "adanti/shingles1",
    "ground/blendcobblesnow01",
    "ground/flash_ground_blend",
@@ -42,7 +41,6 @@
    "ranson/flak18b",
    "ranson/flak18c",
    "stone/base_wall001",
-   "stone/base_wall003",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt002a",
    "stone/blendcobblegrass002a",
@@ -54,14 +52,10 @@
    "stone/cobble_donner001",
    "stone/pi_archt32b",
    "stone/pi_htrim32",
-   "stone/pi_road",
-   "stone/stonefloor001",
    "stone/stonefloor002",
    "stone/stonefloor003a",
    "stone/stonewall005",
-   "stone/stonewall006b",
    "stone/stonewall01",
-   "stone/stonewall010",
    "wood/pwtrim1",
    "wood/pwtrim2",
    "wood/wood_halftimber006e",
@@ -164,10 +158,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "ADANTI/CREDITS",
-   "ADANTI/CTHULHU"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_exteriors/blc_med.mdl",
@@ -240,7 +231,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 10,
   "sounds_unmapped": 0,

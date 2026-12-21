@@ -10,16 +10,6 @@
    "simianbanner"
   ]
  },
- "adanti": {
-  "unmapped": [
-   "adanti/credits",
-   "adanti/cthulhu"
-  ],
-  "wrong": [
-   "stone/base_wall003",
-   "stone/pi_road"
-  ]
- },
  "aim-forts": {
   "wrong": [
    "props/carpetfloor008a"
