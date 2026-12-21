@@ -146,15 +146,9 @@
   "opaque": [
    "wood/roof_broken2"
   ],
-  "unmapped": [
-   "nature/hay001",
-   "rubble/k_rubble1"
-  ],
   "wrong": [
    "nature/blenddirtgrass001a",
    "nature/blenddirtgrass008a",
-   "stone/base_wall003",
-   "stone/stonewall002a",
    "wood/roof_broken2"
   ]
  },

@@ -1,0 +1,12 @@
+# Map tier for churchyard: thatch for hay, rubble, fieldstone and plank walls; pin what the originals show.
+nature/hay001	pbr_ThatchedRoof002A	
+rubble/k_rubble1	pbr_Rocks008	
+stone/base_wall003	pbr_mossy_sandstone	
+stone/stonewall002a	pbr_stone_wall	
+stone/stonewall025a	pbr_stone_wall_04	
+stone/stonewall014	pbr_Bricks075A	
+wood/shingles004	pbr_patterned_slate_tiles	
+wood/woodfence001	pbr_wood_planks_grey	
+wood/woodfloor005a	pbr_old_planks_02	
+wood/woodfloor006b	pbr_old_planks_02	
+wood/roof_broken2	pbr_weathered_planks	

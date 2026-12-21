@@ -7,9 +7,9 @@
   "looked_up": 91,
   "drawn": 96,
   "by_tier": {
-   "addon": 36,
-   "default": 53,
-   "fallback": 2
+   "addon": 32,
+   "default": 48,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 93,
@@ -26,13 +26,10 @@
    "nature/blenddirtgrass008a",
    "nature/gravelfloor001a",
    "nature/gravelfloor004a",
-   "nature/hay001",
    "plaster/plaster004wall30",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "props/tarpaperroof002a",
-   "rubble/k_rubble1",
-   "stone/base_wall003",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt001a_avalanche",
    "stone/cobble_donner001",
@@ -43,24 +40,23 @@
    "stone/stonewall001a",
    "stone/stonewall001b",
    "stone/stonewall002",
+   "stone/stonewall002a",
    "stone/stonewall002b",
    "stone/stonewall003a",
    "stone/stonewall006b",
    "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
-   "stone/stonewall014",
    "stone/stonewall017",
+   "stone/stonewall025a",
    "stone/stonewall029b",
    "stone/stonewall_kalt02",
    "wood/pwtrim1",
    "wood/pwtrim2",
-   "wood/roof_broken2",
    "wood/shingles001",
    "wood/shingles001a",
    "wood/shingles003",
    "wood/shingles003a",
-   "wood/shingles004",
    "wood/shingles004a",
    "wood/wood_fence001a",
    "wood/wood_halftimber001",
@@ -69,7 +65,6 @@
    "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodceiling002a",
-   "wood/woodfence001",
    "wood/woodfloor002",
    "wood/woodwall004b",
    "wood/woodwall028a"
@@ -164,10 +159,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "NATURE/HAY001",
-   "RUBBLE/K_RUBBLE1"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_exteriors/blc_med.mdl",
@@ -237,7 +229,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 11,
   "sounds_unmapped": 1,
