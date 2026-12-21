@@ -795,36 +795,9 @@
   "opaque": [
    "toystore_materials/fringe"
   ],
-  "unmapped": [
-   "toystore_materials/brewster_bedroom_wavy",
-   "toystore_materials/brewster_hall_tricolour_2",
-   "toystore_materials/brewster_hall_trim_yellow",
-   "toystore_materials/brewster_kitchen_trim_brown",
-   "toystore_materials/brewster_kitchen_trim_green",
-   "toystore_materials/brewster_living_trim_green",
-   "toystore_materials/fringe",
-   "toystore_materials/kev_boy_lyrics",
-   "toystore_materials/kev_boy_v_robot",
-   "toystore_materials/kitchen_counter",
-   "toystore_materials/muskatli_living_floor",
-   "toystore_materials/office_building",
-   "toystore_materials/office_building_2",
-   "toystore_materials/office_building_3",
-   "toystore_materials/office_building_4",
-   "toystore_materials/office_building_5",
-   "toystore_materials/pin_up_december"
-  ],
   "wrong": [
-   "concrete/computerwall001",
    "concrete/concretewall006",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "tile/tile_ceiling_001a",
-   "toystore_materials/muskatli_bedroom_carpet",
-   "toystore_materials/office_building_5",
-   "toystore_materials/road_mat",
-   "toystore_materials/shawfloors_living_carpet",
-   "wood/wall001"
+   "toystore_materials/office_building_5"
   ]
  },
  "cp-treehouse": {
