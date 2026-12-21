@@ -7,9 +7,9 @@
   "looked_up": 267,
   "drawn": 275,
   "by_tier": {
-   "addon": 98,
-   "default": 166,
-   "fallback": 3
+   "addon": 92,
+   "default": 160,
+   "map": 15
   },
   "free_by_tier": {
    "addon": 267,
@@ -37,7 +37,7 @@
    "concrete/concretewall056c",
    "dev/dev_stonewall001a",
    "metal/metalbox001",
-   "my_textures/wall3",
+   "my_textures/wall2",
    "nature/anzio_grass_blend002",
    "nature/argentan_blendgrassdirt",
    "nature/blendcobbledirt001",
@@ -52,9 +52,14 @@
    "plaster/plaster004wall30",
    "plaster/plasterceiling006a",
    "plaster/plasterwall003d",
+   "plaster/plasterwall004a",
+   "plaster/plasterwall004b",
    "plaster/plasterwall006",
    "plaster/plasterwall006b",
    "plaster/plasterwall006c",
+   "plaster/plasterwall007",
+   "plaster/plasterwall007a",
+   "plaster/plasterwall007b",
    "plaster/plasterwall007d",
    "plaster/plasterwall009",
    "plaster/plasterwall009a",
@@ -67,7 +72,11 @@
    "plaster/plasterwall011a",
    "plaster/plasterwall011b",
    "plaster/plasterwall013d",
+   "plaster/plasterwall014",
+   "plaster/plasterwall014a",
+   "plaster/plasterwall014b",
    "plaster/plasterwall023a",
+   "plaster/plasterwall048c",
    "plaster/plasterwall048d",
    "plaster/plasterwall050c",
    "plaster/wallpaper003",
@@ -75,7 +84,6 @@
    "plaster/wallpaper004",
    "props/sign_hotel01a",
    "ranson/flak18",
-   "rubble/ava_edge1",
    "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/blendrubblegrass001b_avalanche",
@@ -99,10 +107,10 @@
    "stone/stone_trimv",
    "stone/stonefloor001",
    "stone/stonefloor002",
-   "stone/stonefloor002b",
    "stone/stonefloor003a",
    "stone/stonefloor003b",
    "stone/stonestair001a",
+   "stone/stonewall002a",
    "stone/stonewall002b",
    "stone/stonewall004b",
    "stone/stonewall005",
@@ -145,7 +153,6 @@
    "wood/shingles003",
    "wood/shingles004",
    "wood/shingles004a",
-   "wood/shingles005",
    "wood/shingles005a",
    "wood/shingles006",
    "wood/shingles006a",
@@ -167,8 +174,7 @@
    "wood/woodhalftimber007c",
    "wood/woodhalftimber007d",
    "wood/woodhalftimber007e",
-   "wood/woodtrim001",
-   "wood/woodwall004b"
+   "wood/woodtrim001"
   ]
  },
  "models": {
@@ -262,11 +268,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MY_TEXTURES/WALL2",
-   "MY_TEXTURES/WALL3",
-   "RUBBLE/AVA_EDGE1"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_exteriors/blc_med.mdl",
@@ -343,7 +345,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 3,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 16,
   "sounds_unmapped": 1,
