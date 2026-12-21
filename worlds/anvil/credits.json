@@ -13,17 +13,17 @@
    "url": "https://ambientcg.com/view?id=Wood042",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 69
+   "uses": 68
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground045",
+   "name": "pbr_Ground001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
+   "url": "https://ambientcg.com/view?id=Ground001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -44,6 +44,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_wood_planks_grey",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wood_planks_grey",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -77,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock049",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock049",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 18
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -117,10 +127,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles088",
+   "name": "pbr_Ground047",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles088",
+   "url": "https://ambientcg.com/view?id=Ground047",
    "source": "ambientCG",
    "attribution": false,
    "uses": 22
@@ -167,10 +177,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_dark_wooden_planks",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_02",
+   "url": "https://polyhaven.com/a/dark_wooden_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 20
@@ -207,13 +217,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_weathered_peeling_timber",
-   "author": "Dimitrios Savva",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/weathered_peeling_timber",
+   "url": "https://polyhaven.com/a/old_planks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 59
+   "uses": 64
   },
   {
    "kind": "texture",
@@ -277,16 +287,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_stone_pavers",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -303,7 +303,17 @@
    "url": "https://polyhaven.com/a/weathered_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 32
+   "uses": 34
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rocks_ground_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rocks_ground_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -334,6 +344,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 17
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_cobblestone_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/cobblestone_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -414,16 +434,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 26
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground047",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground047",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
   },
   {
    "kind": "texture",
@@ -537,30 +547,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones058",
+   "name": "pbr_ThatchedRoof002A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones058",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_008",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_008",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wood049",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood049",
+   "url": "https://ambientcg.com/view?id=ThatchedRoof002A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

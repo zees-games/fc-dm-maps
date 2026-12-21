@@ -7,9 +7,9 @@
   "looked_up": 85,
   "drawn": 87,
   "by_tier": {
-   "addon": 25,
-   "default": 53,
-   "fallback": 7
+   "addon": 23,
+   "default": 50,
+   "map": 12
   },
   "free_by_tier": {
    "addon": 82,
@@ -21,12 +21,8 @@
    "building_template/anvilbuilding_template020c",
    "building_template/building_template004f",
    "building_template/building_template015f",
-   "ground/flash_ground_skyboxtrees",
-   "ground/pi_ground",
    "models/flak18/flak18",
-   "nature/anvilcliffface001a",
    "nature/blenddirtgrass006a",
-   "nature/hay001",
    "plaster/cellarwall01b",
    "plaster/marketwall06c",
    "plaster/plasterceiling008a_c17",
@@ -37,12 +33,7 @@
    "plaster/plasterwall047b",
    "plaster/wallpaper004",
    "plaster/wallpaper006",
-   "rubble/anvil_blend2",
-   "rubble/anvil_blend3",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
    "rubble/blend_donner_rubble1_dirtfloor013a",
-   "rubble/debrisedge001",
    "stone/castle01",
    "stone/castle01e",
    "stone/cobble_donner001",
@@ -70,7 +61,6 @@
    "wood/wood_halftimber004",
    "wood/wood_halftimber005",
    "wood/woodbeam001",
-   "wood/woodfence001",
    "wood/woodfloor002",
    "wood/woodstair02"
   ]
@@ -159,15 +149,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "NATURE/ANVILCLIFFFACE001A",
-   "NATURE/HAY001",
-   "RUBBLE/ANVIL_BLEND2",
-   "RUBBLE/ANVIL_BLEND3",
-   "RUBBLE/AVA_EDGE1",
-   "RUBBLE/AVA_EDGE3",
-   "RUBBLE/DEBRISEDGE001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "flak18/flak18.mdl",
@@ -242,7 +224,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 7,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 16,
   "sounds_unmapped": 7,

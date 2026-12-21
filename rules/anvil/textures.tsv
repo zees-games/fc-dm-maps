@@ -1,0 +1,13 @@
+# Map tier for anvil: picks against the original source textures (texture_sheet).
+ground/flash_ground_skyboxtrees	pbr_Ground001	
+ground/pi_ground	pbr_Ground001	
+nature/anvilcliffface001a	pbr_Rock049	
+nature/hay001	pbr_ThatchedRoof002A	
+rubble/anvil_blend2	pbr_Ground047	
+rubble/anvil_blend3	pbr_rocks_ground_04	
+rubble/ava_edge1	pbr_old_planks_02	
+rubble/ava_edge3	pbr_dark_wooden_planks	
+rubble/debrisedge001	pbr_weathered_planks	
+wood/wooddoor014b	pbr_weathered_planks	
+wood/woodfence001	pbr_wood_planks_grey	
+wood/woodwall006a	pbr_old_planks_02	
