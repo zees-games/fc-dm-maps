@@ -1348,27 +1348,12 @@
  },
  "strand": {
   "flat": [
-   "models/mapmodels/barbed_wire/wire2",
    "tools/toolsblack"
   ],
   "unmapped": [
-   "models/mapmodels/barbed_wire/wire2",
    "nature/cloud001d",
-   "rubble/k_rubble1",
-   "strand/sign_arrow",
-   "strand/sign_beach",
-   "strand/sign_biggun",
-   "strand/sign_bunker",
-   "strand/sign_ladder",
    "strand/strand_camo_ltbrown2",
-   "strand/strand_charliemap",
-   "strand/strand_hedge",
-   "strand/strand_trench_support",
-   "strand/strand_trenchwall002a"
-  ],
-  "wrong": [
-   "metal/ironmetal01",
-   "strand/sign_beach"
+   "strand/strand_hedge"
   ]
  },
  "sturm": {

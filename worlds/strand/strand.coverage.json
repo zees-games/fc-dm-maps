@@ -8,11 +8,12 @@
   "drawn": 123,
   "by_tier": {
    "addon": 46,
-   "default": 36,
-   "fallback": 13
+   "default": 32,
+   "fallback": 3,
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 111,
+   "addon": 112,
    "default": 10
   },
   "nearest_photo": [
@@ -26,7 +27,6 @@
    "cow_grey_low",
    "ground/flash_ground_skybox",
    "hedgehog",
-   "metal/ironmetal01",
    "models/diamond/logramp01a",
    "models/diamond/tellermine_small_v2",
    "models/diamond/wire2",
@@ -53,20 +53,13 @@
    "ranson/flak18c",
    "ranson/flakbox",
    "rubble/blend_muddyrubble001",
-   "rubble/k_rubble1",
    "stone/base_wall001",
    "stone/base_wall003",
    "stone/pi_curbb",
    "stone/stonefloor002",
    "stone/stonetrim002",
    "stone/stonewall036",
-   "strand/sign_arrow",
-   "strand/sign_beach",
-   "strand/sign_biggun",
-   "strand/sign_bunker",
-   "strand/sign_ladder",
    "strand/strand_blendcliffgrass",
-   "strand/strand_charliemap",
    "strand/strand_cliffdirt001",
    "strand/strand_grass001gravel004a",
    "strand/strand_grass002dirt001",
@@ -74,10 +67,6 @@
    "strand/strand_sand007bgravel4",
    "strand/strand_sand007sandfloor1",
    "strand/strand_sand007strandsand",
-   "strand/strand_strandsand",
-   "strand/strand_strandsandsandfloor2",
-   "strand/strand_trench_support",
-   "strand/strand_trenchwall002a",
    "strand/strand_woodfloor008a",
    "tellermine_small",
    "tellermine_small_v3",
@@ -203,23 +192,11 @@
  },
  "lists": {
   "textures_unmapped": [
-   "MODELS/MAPMODELS/BARBED_WIRE/WIRE2",
    "NATURE/CLOUD001D",
-   "RUBBLE/K_RUBBLE1",
-   "STRAND/SIGN_ARROW",
-   "STRAND/SIGN_BEACH",
-   "STRAND/SIGN_BIGGUN",
-   "STRAND/SIGN_BUNKER",
-   "STRAND/SIGN_LADDER",
    "STRAND/STRAND_CAMO_LTBROWN2",
-   "STRAND/STRAND_CHARLIEMAP",
-   "STRAND/STRAND_HEDGE",
-   "STRAND/STRAND_TRENCHWALL002A",
-   "STRAND/STRAND_TRENCH_SUPPORT"
+   "STRAND/STRAND_HEDGE"
   ],
-  "textures_flat": [
-   "models/mapmodels/barbed_wire/wire2"
-  ],
+  "textures_flat": [],
   "models_unmapped": [
    "helmets/helmet_german.mdl",
    "props_farm/cow_dead3_hornless.mdl",
@@ -331,8 +308,8 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 13,
-  "textures_flat": 1,
+  "textures_unmapped": 3,
+  "textures_flat": 0,
   "models_unmapped": 16,
   "sounds_unmapped": 6,
   "classes_unmapped": 8,
