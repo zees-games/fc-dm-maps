@@ -23,7 +23,7 @@
    "url": "https://polyhaven.com/a/cobblestone_pavement",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 64
+   "uses": 58
   },
   {
    "kind": "texture",
@@ -167,11 +167,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Road008A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_dirty_concrete",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Road008A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/dirty_concrete",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 11
   },
@@ -347,13 +347,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks073C",
+   "name": "pbr_Bricks082B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks073C",
+   "url": "https://ambientcg.com/view?id=Bricks082B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -483,7 +483,7 @@
    "url": "https://polyhaven.com/a/decrepit_wallpaper",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 23
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -527,10 +527,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones058",
+   "name": "pbr_Planks001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones058",
+   "url": "https://ambientcg.com/view?id=Planks001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 16
@@ -603,7 +603,7 @@
    "url": "https://polyhaven.com/a/weathered_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -624,16 +624,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 14
   },
   {
    "kind": "texture",
@@ -717,6 +707,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_gravel_concrete_04",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/gravel_concrete_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "texture",
    "name": "pbr_whitewashed_brick",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -724,16 +724,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks082B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks082B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 13
   },
   {
    "kind": "texture",
@@ -974,6 +964,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_yellow_plaster",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/yellow_plaster",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",

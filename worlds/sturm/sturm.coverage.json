@@ -7,9 +7,9 @@
   "looked_up": 219,
   "drawn": 241,
   "by_tier": {
-   "addon": 95,
-   "default": 120,
-   "fallback": 4
+   "addon": 94,
+   "default": 118,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 236,
@@ -35,7 +35,6 @@
    "ground/cobble03",
    "ground/flash_ground_skybox",
    "ground/flash_ground_skyboxtrees",
-   "ground/pi_road",
    "models/props_fields/scarecrow_v1",
    "models/props_vehicles/gmc_cckw_armygreen",
    "models/surgeon/blitzdesert",
@@ -77,11 +76,7 @@
    "plaster/wallpaper002",
    "plaster/wallpaper004",
    "plaster/wallpaper006",
-   "rubble/anvil_blend3",
-   "rubble/anvil_blend3_wvt_patch",
-   "rubble/ava_edge3",
    "rubble/blend_muddyrubble001",
-   "rubble/debrisedge001",
    "rubble/k_gravel4",
    "stone/base_wall001",
    "stone/blendcobbledirt001a_argentan",
@@ -147,7 +142,6 @@
    "wood/woodwall045a",
    "wwii/roof/roof01",
    "wwii/wallpaper/wallpaper",
-   "wwii/wallpaper/wallpaper03",
    "wwii/wallpaper/wallpaper04",
    "wwii/wood/wood3",
    "wwii/wood/wood_floor"
@@ -237,12 +231,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "RUBBLE/ANVIL_BLEND3",
-   "RUBBLE/ANVIL_BLEND3_WVT_PATCH",
-   "RUBBLE/AVA_EDGE3",
-   "RUBBLE/DEBRISEDGE001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_exteriors/blc_med.mdl",
@@ -311,7 +300,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 14,
   "sounds_unmapped": 2,

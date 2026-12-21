@@ -1938,18 +1938,9 @@
    "dev/dev_measureladder01",
    "dod_sturm/wooden_gate"
   ],
-  "unmapped": [
-   "rubble/anvil_blend3",
-   "rubble/anvil_blend3_wvt_patch",
-   "rubble/ava_edge3",
-   "rubble/debrisedge001"
-  ],
   "wrong": [
-   "brick/brickwall004a",
-   "ground/pi_road",
    "nature/blenddirtgrass001a",
-   "wwii/roof/rooftile_02_diffuse",
-   "wwii/wallpaper/wallpaper03"
+   "wwii/roof/rooftile_02_diffuse"
   ]
  },
  "stuttgart": {
