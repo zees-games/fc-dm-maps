@@ -557,15 +557,7 @@
    "signs/hazard_yellow001"
   ],
   "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall003b",
-   "concrete/concretewall015",
-   "ctf_cruise/metal_hull_02",
-   "dev/dev_measuregeneric01",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a",
-   "wood/wall019"
+   "dev/dev_measuregeneric01"
   ]
  },
  "ctf-dark-tower": {
