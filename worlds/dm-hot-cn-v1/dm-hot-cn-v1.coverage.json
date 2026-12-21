@@ -8,10 +8,11 @@
   "drawn": 94,
   "by_tier": {
    "addon": 8,
-   "default": 86
+   "default": 83,
+   "map": 3
   },
   "free_by_tier": {
-   "addon": 89,
+   "addon": 90,
    "default": 4
   },
   "nearest_photo": [
@@ -60,10 +61,10 @@
    "mustafar/enwall1a",
    "mustafar/enwall3a",
    "mustafar/ewall2",
+   "mustafar/extcable_d",
    "mustafar/ghopanel1",
    "mustafar/ghotile3",
    "mustafar/gotbwall5",
-   "mustafar/greenrocksbump",
    "mustafar/hall_striplight01l",
    "mustafar/infernum",
    "mustafar/k7_efloor3",
@@ -87,7 +88,6 @@
    "mustafar/reactorfloor2b",
    "mustafar/reactortrim3",
    "mustafar/reactorwalk1a_s",
-   "mustafar/rockwall021c",
    "mustafar/romarmor1",
    "mustafar/romwall14",
    "mustafar/romwall3bump",
