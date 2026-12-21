@@ -7,18 +7,17 @@
   "looked_up": 93,
   "drawn": 95,
   "by_tier": {
-   "addon": 31,
-   "default": 48,
-   "fallback": 14
+   "addon": 27,
+   "default": 42,
+   "fallback": 4,
+   "map": 20
   },
   "free_by_tier": {
    "addon": 87,
    "default": 6
   },
   "nearest_photo": [
-   "concrete/computerwall001",
    "concrete/computerwall003a",
-   "concrete/computerwall003b",
    "concrete/computerwall003c",
    "concrete/computerwall004",
    "concrete/computerwall007",
@@ -26,14 +25,12 @@
    "concrete/concretewall002",
    "concrete/concretewall003",
    "concrete/concretewall003b",
-   "concrete/concretewall006",
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall012",
    "halflife/c1a1_w1",
    "halflife/c3a2b_reac2e4",
    "metal/floorplate01",
-   "metal/ibeam001b",
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001",
@@ -46,29 +43,16 @@
    "metal/metaldoor001",
    "metal/metaldoor018a",
    "metal/metalwall089a",
+   "metal/metalwall090a",
    "metal/officedoor002",
    "metal/wall014d",
    "metal/wall016d",
    "models/props_combine/combine_interface_disp",
-   "models/props_farm/silo002",
-   "models/props_gameplay/cap_point_base_blue",
-   "models/props_lab/computer_disp",
    "models/props_lab/eyescanner_disp",
-   "models/props_lab/generatorconsole_disp",
-   "models/props_lab/hevcharger_faceplate",
-   "models/props_spytech/computer_radar",
-   "nature/grass_02",
    "props/combine_display01a",
    "props/combine_display01b",
    "props/combine_display01c",
-   "props/computer_panel_001b",
-   "props/computer_panel_002b",
-   "props/hazardstrip001a",
    "props/metaldoor01_192",
-   "props/metalfreezerstainless01a",
-   "props/monitor_world_blue",
-   "test/color013",
-   "wood/wall020b",
    "wood/wood_bridge001",
    "wood/wood_wall002"
   ]
@@ -144,20 +128,10 @@
  },
  "lists": {
   "textures_unmapped": [
-   "MODELS/PROPS_FARM/SILO002",
-   "MODELS/PROPS_GAMEPLAY/CAP_POINT_BASE_BLUE",
-   "MODELS/PROPS_LAB/COMPUTER_DISP",
    "MODELS/PROPS_LAB/EYESCANNER_DISP",
-   "MODELS/PROPS_LAB/GENERATORCONSOLE_DISP",
-   "MODELS/PROPS_LAB/HEVCHARGER_FACEPLATE",
-   "MODELS/PROPS_SPYTECH/COMPUTER_RADAR",
    "PROPS/COMBINE_DISPLAY01A",
    "PROPS/COMBINE_DISPLAY01B",
-   "PROPS/COMBINE_DISPLAY01C",
-   "PROPS/COMPUTER_PANEL_001B",
-   "PROPS/COMPUTER_PANEL_002B",
-   "PROPS/MONITOR_WORLD_BLUE",
-   "TEST/COLOR013"
+   "PROPS/COMBINE_DISPLAY01C"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -228,7 +202,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 14,
+  "textures_unmapped": 4,
   "textures_flat": 0,
   "models_unmapped": 8,
   "sounds_unmapped": 2,
@@ -243,7 +217,7 @@
   "rescaled": 555,
   "boxed": 64,
   "fitted_in": 120,
-  "fits": 237,
+  "fits": 239,
   "unmeasured": 242
  }
 }

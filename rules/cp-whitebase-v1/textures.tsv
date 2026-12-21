@@ -1,0 +1,21 @@
+# Map tier for cp-whitebase-v1: no VTF for these, so each is picked by the original's average colour; screens have no free screen set and get a plain painted or dark metal.
+nature/grass_02	pbr_Ground037	
+nature/sewer_water001_bottom	pbr_Ground032	
+wood/wall020b	pbr_weathered_planks	
+concrete/concretewall006	pbr_PaintedWood004	
+concrete/computerwall001	pbr_Paint001	
+concrete/computerwall003b	pbr_rusty_painted_metal	
+metal/ibeam001	pbr_Metal038	
+metal/ibeam001b	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+test/color013	pbr_rusty_metal_04	
+props/monitor_world_blue	pbr_Metal032	
+props/computer_panel_001b	pbr_Metal038	
+props/computer_panel_002b	pbr_Metal038	
+models/props_lab/computer_disp	pbr_Metal032	
+models/props_lab/generatorconsole_disp	pbr_rusty_metal_02	
+models/props_lab/hevcharger_faceplate	pbr_PaintedMetal009	
+models/props_gameplay/cap_point_base_blue	pbr_Metal030	
+models/props_farm/silo002	pbr_MetalPlates005	
+models/props_spytech/computer_radar	pbr_rusty_metal_04	
+concrete/concretewall008c	pbr_PaintedPlaster006	

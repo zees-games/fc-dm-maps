@@ -767,30 +767,10 @@
    "models/props_spytech/computer_radar"
   ],
   "unmapped": [
-   "models/props_farm/silo002",
-   "models/props_gameplay/cap_point_base_blue",
-   "models/props_lab/computer_disp",
    "models/props_lab/eyescanner_disp",
-   "models/props_lab/generatorconsole_disp",
-   "models/props_lab/hevcharger_faceplate",
-   "models/props_spytech/computer_radar",
    "props/combine_display01a",
    "props/combine_display01b",
-   "props/combine_display01c",
-   "props/computer_panel_001b",
-   "props/computer_panel_002b",
-   "props/monitor_world_blue",
-   "test/color013"
-  ],
-  "wrong": [
-   "concrete/computerwall001",
-   "concrete/computerwall003b",
-   "concrete/concretewall006",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "nature/grass_02",
-   "nature/sewer_water001_bottom",
-   "wood/wall020b"
+   "props/combine_display01c"
   ]
  },
  "cp-wolf": {
