@@ -1,0 +1,8 @@
+# Map tier for blackhawkdown: picks against the original source textures (texture_sheet).
+cs_havana/building010	pbr_red_plaster_weathered	
+cs_havana/building06	pbr_grey_plaster_02	
+composite/buildingset041a	pbr_plastered_wall_04	
+concrete/concretefloor008a	pbr_brown_mud	
+cs_havana/building011	pbr_red_plaster_weathered	
+brick/brickwall014a	pbr_Bricks003	
+brick/infwlle	pbr_rough_plaster_brick_02	
