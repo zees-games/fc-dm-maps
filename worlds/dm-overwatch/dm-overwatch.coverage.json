@@ -7,8 +7,9 @@
   "looked_up": 77,
   "drawn": 77,
   "by_tier": {
-   "addon": 52,
-   "default": 25
+   "addon": 46,
+   "default": 25,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 76,
@@ -28,8 +29,6 @@
    "building_template/building_template015i",
    "building_template/building_template019d",
    "building_template/building_template019h",
-   "building_template/building_template021a",
-   "building_template/building_template021c",
    "building_template/building_template024a",
    "metal/metalwall012b",
    "plaster/plasterwall030a",
