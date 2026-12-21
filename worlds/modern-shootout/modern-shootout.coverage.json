@@ -7,9 +7,10 @@
   "looked_up": 162,
   "drawn": 164,
   "by_tier": {
-   "addon": 122,
+   "addon": 118,
    "default": 38,
-   "fallback": 2
+   "fallback": 1,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 153,
@@ -17,10 +18,10 @@
   },
   "nearest_photo": [
    "brick/brickwall040b",
+   "buildings/gen12",
    "concrete/concretetrim001a",
    "concrete/curbredaparking",
    "cs_assault/assault_brick2c",
-   "cs_havana/offtrima",
    "cs_italy/cobble04",
    "cs_italy/pcon2trim",
    "cs_italy/ptilefloor1",
@@ -98,7 +99,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "CS_HAVANA/OFFTRIMA",
    "SHADERTEST/SPHERICALENVMAP"
   ],
   "textures_flat": [],
@@ -122,7 +122,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 1,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 5,

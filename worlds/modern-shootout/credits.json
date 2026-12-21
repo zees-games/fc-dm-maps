@@ -27,23 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_mossy_cobblestone",
-   "author": "S\u01a1n Nguy\u1ec5n",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mossy_cobblestone",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones110",
+   "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones110",
+   "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -103,7 +93,7 @@
    "url": "https://ambientcg.com/view?id=Metal024",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -187,13 +177,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster016",
+   "name": "pbr_Concrete035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
+   "url": "https://ambientcg.com/view?id=Concrete035",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 21
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -274,6 +264,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster016",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -777,6 +777,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Concrete019",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete019",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Wood049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -847,16 +857,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_gray_rocks",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -903,7 +903,7 @@
    "url": "https://ambientcg.com/view?id=Bricks001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 2
   },
   {
    "kind": "texture",

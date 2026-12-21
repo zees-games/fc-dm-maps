@@ -1237,7 +1237,6 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "cs_havana/offtrima",
    "shadertest/sphericalenvmap"
   ]
  },

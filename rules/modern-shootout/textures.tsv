@@ -1,0 +1,7 @@
+# Map tier for modern-shootout: bare rock cliffs were drawn as cobblestone, paving stones and brick.
+nature/rockwall009b	pbr_Rock038	
+nature/rockwall010b	pbr_Rock038	
+nature/portcliff001	pbr_Rock038	
+# Havana boarded concrete ceiling was drawn as peeling brick plaster; the weathered stone moulding as rusty metal.
+cs_havana/ceiling02	pbr_Concrete035	
+cs_havana/offtrima	pbr_Concrete019	
