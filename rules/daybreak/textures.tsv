@@ -1,0 +1,19 @@
+# Map tier for daybreak: rubble read as plaster and flowered dirt, hay as concrete, crates and wooden edges as stone, the tan stone wall as pavers.
+rubble/blend_donner_rubble1_rubble001	pbr_rocks_ground_01	
+overlays/donner_rubble01	pbr_rocks_ground_01	
+rubble/debrisedge001	pbr_rocks_ground_01	
+rubble/rubble002	pbr_rocks_ground_01	
+rubble/izunorubble3	pbr_aerial_ground_rock	
+nature/hay001	pbr_ThatchedRoof002A	
+mcjewels/vincrate1	pbr_brown_planks_03	
+mcjewels/vincrate2	pbr_brown_planks_03	
+mcjewels/starcrate	pbr_brown_planks_03	
+rubble/ava_edge1	pbr_brown_planks_03	
+rubble/ava_edge3	pbr_weathered_planks	
+rubble/ava_edge4	pbr_weathered_planks	
+brick/brickwall004a	pbr_red_bricks_04	
+wood/wooddoor014b	pbr_old_planks_02	
+stone/stonewall002a	pbr_rock_wall_06	
+models/props_urban/railing04a	pbr_Metal027	
+mcjewels/naptapestry1	pbr_Fabric036	
+mcjewels/naptapestry2	pbr_Fabric036	

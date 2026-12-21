@@ -928,30 +928,13 @@
   "unmapped": [
    "mcjewels/falaisepainting",
    "mcjewels/falaisepainting2",
-   "mcjewels/naptapestry1",
-   "mcjewels/naptapestry2",
-   "mcjewels/narrowred",
-   "mcjewels/starcrate",
-   "mcjewels/vincrate1",
-   "mcjewels/vincrate2",
-   "models/props_urban/railing04a",
-   "nature/hay001",
-   "overlays/donner_rubble01",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
-   "rubble/blend_donner_rubble1_rubble001",
-   "rubble/debrisedge001",
-   "rubble/izunorubble3",
-   "rubble/rubble002"
+   "mcjewels/narrowred"
   ],
   "wrong": [
    "brick/brickwall004a",
    "nature/argentan_blendrubbledirt",
    "rubble/blend_donner_rubble1_dirtfloor013a",
-   "stone/stonewall002a",
-   "wood/roof_broken2",
-   "wood/wooddoor014b"
+   "wood/roof_broken2"
   ]
  },
  "deserted": {},
