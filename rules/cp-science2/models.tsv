@@ -1,0 +1,4 @@
+# Skybox twins the shared picks miss, drawn with CC0 models.
+^models/props_gameplay/security_fence512_skybox\.mdl$	dm_securityfence512	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_mining/rock003_skybox\.mdl$	ph_namaqualand_cliff_01	Poly Haven	https://polyhaven.com/a/namaqualand_cliff_01	Jenelle van Heerden, Rico Cilliers	CC0-1.0
+^models/props_mining/rock005_skybox\.mdl$	ph_rock_face_02	Poly Haven	https://polyhaven.com/a/rock_face_02	Dario Barresi, Rico Cilliers	CC0-1.0

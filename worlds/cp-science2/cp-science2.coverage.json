@@ -7,9 +7,9 @@
   "looked_up": 113,
   "drawn": 116,
   "by_tier": {
-   "addon": 21,
-   "default": 87,
-   "fallback": 5
+   "addon": 17,
+   "default": 85,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 107,
@@ -45,7 +45,6 @@
    "concrete/concretewall014a",
    "concrete/concretewall014b",
    "concrete/concretewall014c",
-   "concrete/concretewall015",
    "concrete/concretewall015a",
    "concrete/wall022",
    "concrete/wall025",
@@ -64,6 +63,7 @@
    "metal/metalgrate011b",
    "metal/metalpanel01",
    "metal/metalpanel02",
+   "metal/metaltrack001",
    "metal/metaltrim01",
    "metal/metalwall001",
    "metal/officedoor002",
@@ -91,17 +91,13 @@
    "nature/rockwall004",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
-   "props/plasticwall002a",
-   "props/plasticwall003a",
    "shmitz/lab/laser_top",
    "shmitz/lab/laser_top_red",
    "shmitz/lab/strut_horizontal",
    "shmitz/lab/strut_horizontal_red",
    "shmitz/lab/strut_vertical",
    "shmitz/lab/strut_vertical_red",
-   "signs/hazard_yellow001",
    "tile/floor_tile_007a",
-   "tile/tile_ceiling_001a",
    "vehicle/metaltrain001d"
   ]
  },
@@ -178,13 +174,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/PLASTICWALL002A",
-   "PROPS/PLASTICWALL003A",
-   "SHMITZ/LAB/LAB_MAP_BLU",
-   "SHMITZ/LAB/LAB_MAP_RED",
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/chimney006.mdl",
@@ -254,7 +244,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 12,
   "sounds_unmapped": 1,

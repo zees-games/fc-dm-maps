@@ -408,22 +408,9 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "props/plasticwall002a",
-   "props/plasticwall003a",
-   "shmitz/lab/lab_map_blu",
-   "shmitz/lab/lab_map_red",
-   "signs/hazard_yellow001"
-  ],
   "wrong": [
-   "concrete/computerwall003",
    "concrete/concretefloor002b",
-   "concrete/concretewall002c",
-   "concrete/concretewall015",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a",
-   "water/water_well_beneath.vmt"
+   "concrete/concretewall002c"
   ]
  },
  "cp-shock": {
