@@ -43,7 +43,17 @@
    "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 28
+   "uses": 14
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -67,11 +77,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_stone_wall_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Planks028",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Planks028",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 24
   },
@@ -137,11 +147,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_maple_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_Tiles141",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_maple_veneer",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Tiles141",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -207,10 +217,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -227,23 +237,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow007C",
+   "name": "pbr_Tiles003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow007C",
+   "url": "https://ambientcg.com/view?id=Tiles003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks028",
+   "name": "pbr_PaintedPlaster001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks028",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -257,20 +267,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood034",
+   "name": "pbr_Snow007C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood034",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_WoodFloor039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor039",
+   "url": "https://ambientcg.com/view?id=Snow007C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
@@ -316,14 +316,24 @@
    "uses": 5
   },
   {
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
+  },
+  {
    "kind": "model",
-   "name": "bookcase",
+   "name": "bench",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 70
+   "uses": 10
   },
   {
    "kind": "model",
@@ -367,6 +377,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 70
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_portable_searchlight",
    "author": "Elijah Cragg",
    "licence": "CC0-1.0",
@@ -387,6 +407,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
+   "author": "Berk Gedik",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_fallout_4_nuka_cola_bottle_17cd00",
    "author": "Aike",
    "licence": "CC-BY-4.0",
@@ -394,16 +424,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_modern_bench_1_caa451",
-   "author": "Elasta Kristya",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-caa4515e36444e4c8c100296463e83c1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 14
   }
  ]
 }

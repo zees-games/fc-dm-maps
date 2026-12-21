@@ -5,24 +5,35 @@
  "sha256": "f94c7e4ad4c44a051421a529bdbc500ec2957037c2b641b3a314eba27e40ab73",
  "textures": {
   "looked_up": 41,
-  "drawn": 41,
+  "drawn": 59,
   "by_tier": {
-   "addon": 3,
-   "default": 28,
-   "fallback": 10
+   "addon": 2,
+   "default": 25,
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 38,
+   "addon": 56,
    "default": 2
   },
   "nearest_photo": [
-   "agent/woodfloor",
-   "beetle/beetle_blu_2",
-   "beetle/beetle_blu_5",
-   "beetle/beetle_red_2",
-   "beetle/beetle_red_5",
-   "beetle/lapsremaining",
-   "beetle/lapsremaining2",
+   "beetle/beetle_blu_0",
+   "beetle/beetle_blu_1",
+   "beetle/beetle_blu_3",
+   "beetle/beetle_blu_4",
+   "beetle/beetle_blu_6",
+   "beetle/beetle_blu_7",
+   "beetle/beetle_blu_8",
+   "beetle/beetle_blu_9",
+   "beetle/beetle_red_0",
+   "beetle/beetle_red_1",
+   "beetle/beetle_red_3",
+   "beetle/beetle_red_4",
+   "beetle/beetle_red_6",
+   "beetle/beetle_red_7",
+   "beetle/beetle_red_8",
+   "beetle/beetle_red_9",
+   "beetle/bluewins",
+   "beetle/redwins",
    "brick/brickwall004",
    "concrete/computerwall004trim",
    "concrete/computerwall006b",
@@ -38,13 +49,7 @@
    "metal/imetal005",
    "metal/metalchrome001",
    "metal/officedoor001b",
-   "signs/hazard_blue001",
-   "signs/hazard_red001",
-   "test/color_blue",
-   "test/color_red",
    "tile/floor_tile_006a",
-   "tile/tile_ceiling_001a",
-   "wood/wall003",
    "wood/wall009",
    "wood/wood_beam03",
    "wood/wood_bridge001",
@@ -118,18 +123,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "BEETLE/BEETLE_BLU_2",
-   "BEETLE/BEETLE_BLU_5",
-   "BEETLE/BEETLE_RED_2",
-   "BEETLE/BEETLE_RED_5",
-   "BEETLE/LAPSREMAINING",
-   "BEETLE/LAPSREMAINING2",
-   "SIGNS/HAZARD_BLUE001",
-   "SIGNS/HAZARD_RED001",
-   "TEST/COLOR_BLUE",
-   "TEST/COLOR_RED"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/frog.mdl",
@@ -202,7 +196,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 10,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 15,
@@ -214,10 +208,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 220,
+  "rescaled": 210,
   "boxed": 86,
-  "fitted_in": 20,
-  "fits": 52,
+  "fitted_in": 10,
+  "fits": 122,
   "unmeasured": 100
  }
 }

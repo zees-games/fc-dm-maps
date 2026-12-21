@@ -1145,28 +1145,12 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "beetle/beetle_blu_2",
-   "beetle/beetle_blu_5",
+  "wrong": [
    "beetle/beetle_red_2",
    "beetle/beetle_red_5",
    "beetle/lapsremaining",
-   "beetle/lapsremaining2",
-   "signs/hazard_blue001",
-   "signs/hazard_red001",
    "test/color_blue",
    "test/color_red"
-  ],
-  "wrong": [
-   "agent/woodfloor",
-   "beetle/beetle_red_2",
-   "beetle/beetle_red_5",
-   "beetle/lapsremaining",
-   "metal/ibeam001",
-   "test/color_blue",
-   "test/color_red",
-   "tile/tile_ceiling_001a",
-   "wood/wall003"
   ]
  },
  "ctf-well2": {
