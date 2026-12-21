@@ -7,20 +7,16 @@
   "looked_up": 8,
   "drawn": 8,
   "by_tier": {
-   "default": 6,
-   "fallback": 2
+   "default": 4,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 8
   },
   "nearest_photo": [
    "2train/road",
-   "2train/sand",
-   "2train/tracks",
    "metal/ibeam001b",
    "metal/imetal001b",
-   "metal/wall013",
-   "props/plasticwall003a",
    "wood/wood_wall004"
   ]
  },
@@ -79,10 +75,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "2TRAIN/TRACKS",
-   "PROPS/PLASTICWALL003A"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_farm/welding_machine01.mdl",
@@ -110,7 +103,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 0,
@@ -125,7 +118,7 @@
   "rescaled": 185,
   "fitted_in": 40,
   "boxed": 2,
-  "fits": 101,
+  "fits": 103,
   "unmeasured": 87
  }
 }

@@ -1,0 +1,5 @@
+# Map tier for cp-train: its own sand and track bed, and two stock walls the shared tiers missed, pinned by colour match.
+2train/sand	pbr_Ground026	
+2train/tracks	pbr_Gravel038	
+metal/wall013	pbr_PaintedPlaster017	
+props/plasticwall003a	pbr_Metal030	

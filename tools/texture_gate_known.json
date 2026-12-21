@@ -897,16 +897,6 @@
    "wood/wall001"
   ]
  },
- "cp-train": {
-  "unmapped": [
-   "2train/tracks",
-   "props/plasticwall003a"
-  ],
-  "wrong": [
-   "2train/sand",
-   "metal/wall013"
-  ]
- },
  "cp-treehouse": {
   "flat": [
    "tools/toolsblack"
