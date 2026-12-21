@@ -1,0 +1,19 @@
+# Map tier for vigilance (snow village): picks against the originals (sheet 2026-12-21).
+kalt/mountain001	pbr_Snow012	#c8d0d8
+brick/brickwall020a	pbr_Plaster004
+plaster/wallpaper006	pbr_Plaster007	#d8d0bc
+stone/stonewall002a	pbr_stone_wall
+stone/stonewall005	pbr_stone_wall	#c8c4b8
+stone/stonewall051a	pbr_Bricks032
+wood/woodfloor007a	pbr_old_wood_floor
+wood/wooddoor014b	pbr_dark_wooden_planks
+plaster/stuccowall01	pbr_Concrete012
+rubble/donner_rubble1	pbr_Rocks003
+rubble/ava_edge1	pbr_gray_rocks
+rubble/ava_edge4	pbr_rock_tile_floor_02
+custom/watchtower/wt_tudor	pbr_plastered_wall_03
+custom/watchtower/wt_tudor2	pbr_plastered_wall_03
+custom/watchtower/wt_tudor3	pbr_plastered_wall_03
+custom/watchtower/wt_tudor4	pbr_plastered_wall_03
+custom/watchtower/wt_tudor6	pbr_plastered_wall_03
+custom/vigilance/blendicetunnel	pbr_snow_02

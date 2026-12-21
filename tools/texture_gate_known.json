@@ -1760,24 +1760,11 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "custom/vigilance/blendicetunnel",
-   "custom/watchtower/wt_tudor",
-   "custom/watchtower/wt_tudor2",
-   "custom/watchtower/wt_tudor3",
-   "custom/watchtower/wt_tudor4",
-   "custom/watchtower/wt_tudor6",
-   "kalt/mountain001",
-   "mapdesc/credits",
-   "rubble/ava_edge1",
-   "rubble/ava_edge4",
-   "rubble/donner_rubble1"
+   "mapdesc/credits"
   ],
   "wrong": [
    "nature/argentan_blendrubbledirt",
-   "plaster/stuccowall01",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
-   "stone/stonewall002a",
-   "wood/wooddoor014b"
+   "rubble/blend_donner_rubble1_dirtfloor013a"
   ]
  },
  "ware": {},
