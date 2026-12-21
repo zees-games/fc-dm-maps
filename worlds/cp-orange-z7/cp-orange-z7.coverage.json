@@ -5,18 +5,18 @@
  "sha256": "935255d264c28654d9757396e807295835fa7a0b7d97065111be8d42e24b771a",
  "textures": {
   "looked_up": 98,
-  "drawn": 95,
+  "drawn": 94,
   "by_tier": {
-   "addon": 30,
+   "addon": 28,
    "default": 48,
-   "fallback": 20
+   "fallback": 15,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 85,
+   "addon": 84,
    "default": 9
   },
   "nearest_photo": [
-   "coalmines/red_wall3_middle",
    "composite/citymap001d",
    "composite/citymap002c",
    "concrete/computerwall002",
@@ -34,10 +34,6 @@
    "concrete/concretewall009",
    "concrete/floor_carpet002",
    "cp_manor/wood_floor01",
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red",
-   "customdev/dev_measurewall01blu",
-   "customdev/dev_measurewall01red",
    "dev/dev_prisontvoverlay001",
    "dev/dev_prisontvoverlay003",
    "egypt/noflat_wall_02",
@@ -45,6 +41,7 @@
    "medieval/woodtrim001",
    "metal/floorplate01",
    "metal/imetal001",
+   "metal/imetal002",
    "metal/metalpipe006a",
    "metal/metaltrim01",
    "metal/metaltruss001",
@@ -71,7 +68,8 @@
    "test/color_red",
    "tile/tile_ceiling_001a",
    "wood/redwood_badlands_01",
-   "wood/wall003"
+   "wood/wall003",
+   "wood/wall009"
   ]
  },
  "models": {
@@ -151,11 +149,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "COALMINES/RED_WALL3_MIDDLE",
-   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
-   "CUSTOMDEV/DEV_MEASUREGENERIC01RED",
-   "CUSTOMDEV/DEV_MEASUREWALL01BLU",
-   "CUSTOMDEV/DEV_MEASUREWALL01RED",
    "EGYPT/NOFLAT_WALL_02",
    "PROPS/COMBINE_DISPLAY01B",
    "PROPS/COMBINE_DISPLAY01C",
@@ -215,7 +208,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 20,
+  "textures_unmapped": 15,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 2,
@@ -231,6 +224,6 @@
   "boxed": 37,
   "fitted_in": 38,
   "unmeasured": 114,
-  "fits": 229
+  "fits": 239
  }
 }

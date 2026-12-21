@@ -1,0 +1,8 @@
+# Map tier for cp-orange-z7. The mapper's flat dev walls (red, blue, orange) were drawn as rusty grating, tiled plates and brick; keep their colour.
+customdev/dev_measuregeneric01red	pbr_red_plaster_weathered	
+customdev/dev_measurewall01red	pbr_red_plaster_weathered	
+customdev/dev_measuregeneric01blu	pbr_Metal033	
+customdev/dev_measurewall01blu	pbr_Metal033	
+dev/dev_measuregeneric01	pbr_Paint001	
+coalmines/red_wall3_middle	pbr_red_plaster_weathered	
+metal/citadel_metalwall063a	pbr_Metal046B	

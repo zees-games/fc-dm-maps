@@ -677,11 +677,6 @@
    "dev/dev_prisontvoverlay003"
   ],
   "unmapped": [
-   "coalmines/red_wall3_middle",
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red",
-   "customdev/dev_measurewall01blu",
-   "customdev/dev_measurewall01red",
    "egypt/noflat_wall_02",
    "props/combine_display01b",
    "props/combine_display01c",
@@ -707,8 +702,7 @@
    "metal/citadel_metalwall063a",
    "metal/citadel_metalwall077a",
    "test/color_green",
-   "tile/tile_ceiling_001a",
-   "water/water_2fort_beneath.vmt"
+   "tile/tile_ceiling_001a"
   ]
  },
  "cp-overflow-v4": {
