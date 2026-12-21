@@ -378,35 +378,17 @@
   ],
   "unmapped": [
    "cp_floodway_b1/bsod",
-   "cp_floodway_b1/camera1",
-   "cp_floodway_b1/camera3",
-   "cp_floodway_b1/camera4",
-   "cp_floodway_b1/tvimages",
-   "cp_overflow/overflow_credits2048",
-   "cp_overflow/overflow_sealcredits1",
    "cp_overflow/river01",
    "cp_overflow/river02",
-   "de_prodigy/prodmapd",
    "models/props_lab/cornerunit_cloud",
-   "shadertest/translucentspecularsphericalenvmapwithmaskedbase",
-   "signs/hazard_yellow001",
-   "signs/world_map001a"
+   "shadertest/translucentspecularsphericalenvmapwithmaskedbase"
   ],
   "wrong": [
-   "concrete/computerwall001",
    "concrete/computerwall003",
-   "concrete/computerwall005d",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "metal/ibeam001",
-   "metal/ibeam002",
    "nature/blendgrassground001",
    "nature/blendgrassground002",
-   "nature/blendgrassground002_wvt_patch",
-   "nature/dirtground001",
    "skybox/card001",
-   "skybox/foliage_card01",
-   "wood/wall004"
+   "skybox/foliage_card01"
   ]
  },
  "cp-process": {

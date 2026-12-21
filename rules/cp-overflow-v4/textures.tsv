@@ -1,0 +1,27 @@
+# Map tier for cp-overflow-v4: the source's painted walls (no original in the pak, colour from the BSP reflectivity) were drawn as stone and stained plaster,
+# carpets and screens off-colour; each set is picked for that colour.
+concrete/computerwall001	pbr_PaintedPlaster001	
+concrete/computerwall002	pbr_Metal045A	
+concrete/computerwall003	pbr_PaintedPlaster001	
+concrete/computerwall003a	pbr_Metal045A	
+concrete/computerwall003d	pbr_Metal043B	
+concrete/computerwall005	pbr_Metal032	
+concrete/computerwall005d	pbr_Plaster005	
+concrete/computerwall006	pbr_Metal032	
+concrete/floor_carpet001	pbr_Fabric063	
+concrete/floor_carpet002	pbr_Fabric009	
+metal/ibeam001	pbr_Metal038	
+metal/ibeam001b	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+nature/blendgrassground002_wvt_patch	pbr_Ground077	
+nature/dirtground001	pbr_Gravel031	
+wood/wall004	pbr_WoodFloor039	
+cp_floodway_b1/camera1	pbr_Metal027	
+cp_floodway_b1/camera3	pbr_Metal043B	
+cp_floodway_b1/camera4	pbr_Metal047B	
+cp_floodway_b1/tvimages	pbr_Metal039	
+de_prodigy/prodmapd	pbr_Metal027	
+cp_overflow/overflow_credits2048	pbr_Metal036	
+cp_overflow/overflow_sealcredits1	pbr_Metal063	
+signs/world_map001a	pbr_PaintedPlaster006	
+signs/hazard_yellow001	pbr_PaintedPlaster007	
