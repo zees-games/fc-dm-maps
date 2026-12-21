@@ -27,10 +27,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_dirty_concrete",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_02",
+   "url": "https://polyhaven.com/a/dirty_concrete",
    "source": "polyhaven",
    "attribution": false,
    "uses": 79
@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=Concrete030",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 105
+   "uses": 163
   },
   {
    "kind": "texture",
@@ -97,16 +97,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 58
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete042B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -157,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_brick_wall_08",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/brick_wall_08",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 43
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -227,6 +217,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_climbing_wall_base",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_layers_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -237,11 +237,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brick_wall_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_DiamondPlate006A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brick_wall_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 12
   },

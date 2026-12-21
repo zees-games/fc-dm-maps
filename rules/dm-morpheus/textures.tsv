@@ -1,0 +1,5 @@
+# Map tier for dm-morpheus. The shared table draws the cracked floor and the block wall as climbing walls (holds and all).
+concrete/concretefloor039a	pbr_dirty_concrete	
+concrete/concretewall019a	pbr_brick_wall_08	
+concrete/concretewall011b	pbr_Concrete030	
+dev/dev_measuregeneric01	pbr_DiamondPlate006A	
