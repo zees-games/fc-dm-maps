@@ -604,7 +604,6 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "boards/aerospace_bluboard",
    "boards/aerospace_redboard",
    "complex/blindsnight",
    "signs/world_map001a",

@@ -8,15 +8,15 @@
   "drawn": 110,
   "by_tier": {
    "addon": 13,
-   "default": 72,
-   "fallback": 7
+   "default": 67,
+   "fallback": 6,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 98,
    "default": 11
   },
   "nearest_photo": [
-   "boards/aerospace_bluboard",
    "boards/aerospace_redboard",
    "brick/brickwall002",
    "brick/brickwall004d",
@@ -57,7 +57,6 @@
    "metal/vent001",
    "metal/wall011d",
    "metal/wall012",
-   "metal/wall016d",
    "metal/wall027b",
    "metal/wall028",
    "models/aerospace/cavecrystal/cavecrystal",
@@ -68,10 +67,8 @@
    "rockwall/blendrockgroundwallforest02",
    "signs/world_map001a",
    "signs/world_map002a",
-   "stonecave/stonecave",
    "stonecave/stonecave_musgo1_musgo2",
    "stonecave/stonecave_musgo2_grass",
-   "stonecave/stonecave_rock_musgo1",
    "stonecave/stonecavenewgrass",
    "tile/floor_tile_002a",
    "tile/floor_tile_004a",
@@ -79,10 +76,8 @@
    "tile/floor_tileblue01",
    "tile/tile_ceiling_001a",
    "wood/fake_wood001",
-   "wood/grain_elevator_facade_10",
    "wood/wall007a",
    "wood/wood_beam01",
-   "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",
    "wood/wood_bridge002",
@@ -147,7 +142,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "BOARDS/AEROSPACE_BLUBOARD",
    "BOARDS/AEROSPACE_REDBOARD",
    "COMPLEX/BLINDSNIGHT",
    "SIGNS/WORLD_MAP001A",
@@ -206,7 +200,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 7,
+  "textures_unmapped": 6,
   "textures_flat": 0,
   "models_unmapped": 23,
   "sounds_unmapped": 0,

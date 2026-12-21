@@ -57,21 +57,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_stone_wall_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_CorrugatedSteel005",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 37
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
+   "name": "pbr_Planks037A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Planks037A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 23
   },
@@ -243,7 +243,7 @@
    "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 28
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -347,10 +347,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_maple_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_blue_painted_planks",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_maple_veneer",
+   "url": "https://polyhaven.com/a/blue_painted_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
@@ -407,16 +407,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_CorrugatedSteel005",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 24
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalPlates008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -447,11 +437,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_Wood049",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wood049",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 37
   },
@@ -477,13 +467,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
-   "author": "Amal Kumar",
+   "name": "pbr_Rock050",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock050",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -494,6 +484,26 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rock_boulder_dry",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_boulder_dry",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_wall_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "texture",
