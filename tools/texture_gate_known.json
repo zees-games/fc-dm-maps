@@ -411,15 +411,11 @@
  },
  "cp-station": {
   "wrong": [
-   "concrete/computerwall005d",
    "concrete/concretefloor002b",
    "concrete/concretewall002b",
    "concrete/concretewall002c",
    "concrete/concretewall004c",
-   "metal/ibeam002",
    "metal/wall013",
-   "nature/dirtground001",
-   "wood/wall015",
    "wood/wall023"
   ]
  },

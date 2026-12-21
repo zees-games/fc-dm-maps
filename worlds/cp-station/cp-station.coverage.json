@@ -7,8 +7,9 @@
   "looked_up": 105,
   "drawn": 104,
   "by_tier": {
-   "addon": 12,
-   "default": 93
+   "addon": 6,
+   "default": 90,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 101,
@@ -33,6 +34,7 @@
    "concrete/concretewall001e",
    "concrete/concretewall002e",
    "concrete/concretewall007",
+   "concrete/concretewall009",
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "dev/dev_measurewall01d",
@@ -65,7 +67,6 @@
    "metal/wall028",
    "nature/blendrockground001",
    "nature/blendrockground005",
-   "nature/dirtground001",
    "nature/dirtground003",
    "nature/rockground002",
    "nature/rockwall001",
@@ -87,9 +88,7 @@
    "wood/grain_elevator_silo_10b",
    "wood/grain_elevator_silo_10d",
    "wood/redwood_badlands_01",
-   "wood/wall015",
    "wood/wall015b",
-   "wood/wall023",
    "wood/wood_beam01",
    "wood/wood_beam02",
    "wood/wood_beam03",
@@ -234,7 +233,7 @@
   "rescaled": 437,
   "boxed": 49,
   "fitted_in": 25,
-  "fits": 270,
+  "fits": 278,
   "unmeasured": 209
  }
 }
