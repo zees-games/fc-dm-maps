@@ -7,9 +7,10 @@
   "looked_up": 56,
   "drawn": 62,
   "by_tier": {
-   "addon": 5,
+   "addon": 3,
    "default": 27,
-   "fallback": 24
+   "fallback": 5,
+   "map": 21
   },
   "free_by_tier": {
    "addon": 53,
@@ -20,7 +21,6 @@
    "concrete/computerwall005a",
    "concrete/computerwall005c",
    "concrete/concretewall011",
-   "concrete/concretewall011a",
    "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal002",
@@ -34,30 +34,14 @@
    "models/operativemodels/operativebeam02",
    "models/operativemodels/operativebeam03",
    "nature/blendrockgroundwallforest002",
-   "props/monitor_world_blue",
    "props/monitor_world_red",
-   "rintel/bchrome01",
-   "rintel/bchrome02",
-   "rintel/bcomputerwall01",
-   "rintel/bluelight01",
    "rintel/concretewall011",
-   "rintel/dchrome02",
-   "rintel/electronicsbkgb",
    "rintel/electronicsbkgr",
-   "rintel/gchrome02",
-   "rintel/gchrometransition01",
    "rintel/metaldoor01",
-   "rintel/operativehazard01b",
-   "rintel/operativehazard01r",
    "rintel/rchrome01",
    "rintel/rchrome02",
-   "rintel/rcomputerwall01",
-   "rintel/redlight01",
    "rintel/spawntile01",
-   "rintel/spawnwall01",
-   "rintel/spawnwall02",
    "rintel/wchrome01",
-   "rintel/whitelight01",
    "rintel/whitelight02",
    "tile/floor_tile_004b",
    "tile/floor_tile_004d",
@@ -116,30 +100,11 @@
  },
  "lists": {
   "textures_unmapped": [
-   "PROPS/MONITOR_WORLD_BLUE",
    "PROPS/MONITOR_WORLD_RED",
-   "RINTEL/BCHROME01",
-   "RINTEL/BCHROME02",
-   "RINTEL/BCOMPUTERWALL01",
-   "RINTEL/BLUELIGHT01",
-   "RINTEL/BLUESCROLL",
-   "RINTEL/DCHROME02",
-   "RINTEL/ELECTRONICSBKGB",
    "RINTEL/ELECTRONICSBKGR",
-   "RINTEL/GCHROME02",
-   "RINTEL/GCHROMETRANSITION01",
-   "RINTEL/OPERATIVEHAZARD01B",
-   "RINTEL/OPERATIVEHAZARD01R",
    "RINTEL/RCHROME01",
    "RINTEL/RCHROME02",
-   "RINTEL/RCOMPUTERWALL01",
-   "RINTEL/REDLIGHT01",
-   "RINTEL/REDSCROLL",
-   "RINTEL/SPAWNWALL01",
-   "RINTEL/SPAWNWALL02",
-   "RINTEL/WCHROME01",
-   "RINTEL/WHITELIGHT01",
-   "RINTEL/WHITELIGHT02"
+   "RINTEL/REDSCROLL"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -178,7 +143,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 24,
+  "textures_unmapped": 5,
   "textures_flat": 0,
   "models_unmapped": 5,
   "sounds_unmapped": 0,
@@ -193,7 +158,7 @@
   "rescaled": 367,
   "fitted_in": 22,
   "boxed": 6,
-  "fits": 172,
+  "fits": 176,
   "unmeasured": 731
  }
 }

@@ -753,34 +753,11 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "props/monitor_world_blue",
    "props/monitor_world_red",
-   "rintel/bchrome01",
-   "rintel/bchrome02",
-   "rintel/bcomputerwall01",
-   "rintel/bluelight01",
-   "rintel/bluescroll",
-   "rintel/dchrome02",
-   "rintel/electronicsbkgb",
    "rintel/electronicsbkgr",
-   "rintel/gchrome02",
-   "rintel/gchrometransition01",
-   "rintel/operativehazard01b",
-   "rintel/operativehazard01r",
    "rintel/rchrome01",
    "rintel/rchrome02",
-   "rintel/rcomputerwall01",
-   "rintel/redlight01",
-   "rintel/redscroll",
-   "rintel/spawnwall01",
-   "rintel/spawnwall02",
-   "rintel/wchrome01",
-   "rintel/whitelight01",
-   "rintel/whitelight02"
-  ],
-  "wrong": [
-   "metal/ibeam001",
-   "metal/ibeam002"
+   "rintel/redscroll"
   ]
  },
  "ctf-outset": {
