@@ -19,3 +19,25 @@ props/plasticwall003b	pbr_Metal031
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
 test/color003	pbr_patterned_clay_plaster	
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
+# Pass 2: the sheet-metal walls read as plaster and brick, the elevator boards as flat clay.
+wood/grain_elevator_facade_10	pbr_worn_planks	
+wood/grain_elevator_facade_14a	pbr_worn_planks	
+wood/grain_elevator_facade_14c	pbr_worn_planks	
+metal/wall026	pbr_rusty_metal_shutter	
+metal/wall027	pbr_rusty_metal_04	
+metal/wall028	pbr_rusty_metal_04	
+metal/wall019	pbr_worn_corrugated_iron	
+metal/wall019b	pbr_worn_corrugated_iron	
+metal/wall019d	pbr_worn_corrugated_iron	
+metal/wall011d	pbr_worn_corrugated_iron	
+metal/wall011e	pbr_worn_corrugated_iron	
+metal/wall011g	pbr_worn_corrugated_iron	
+metal/wall025	pbr_worn_corrugated_iron	
+metal/wall015g	pbr_CorrugatedSteel005	
+metal/wall015h	pbr_rusty_metal_shutter	
+metal/wall015i	pbr_rusty_metal_shutter	
+metal/wall016	pbr_worn_corrugated_iron	
+metal/wall016b	pbr_worn_corrugated_iron	
+metal/wall016d	pbr_worn_corrugated_iron	
+metal/imetal005	pbr_Metal063	
+metal/metalstair001a	pbr_DiamondPlate008D	

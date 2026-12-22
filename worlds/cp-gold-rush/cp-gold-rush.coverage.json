@@ -7,10 +7,10 @@
   "looked_up": 96,
   "drawn": 98,
   "by_tier": {
-   "addon": 4,
-   "default": 79,
+   "addon": 3,
+   "default": 60,
    "fallback": 2,
-   "map": 11
+   "map": 31
   },
   "free_by_tier": {
    "addon": 93,
@@ -40,26 +40,11 @@
    "metal/imetal005",
    "metal/metalchrome001",
    "metal/metaldoor001",
+   "metal/metalstair001a",
    "metal/officedoor001b",
    "metal/officedoor002",
    "metal/steeldoor001",
    "metal/vent001",
-   "metal/wall011d",
-   "metal/wall011e",
-   "metal/wall011g",
-   "metal/wall015g",
-   "metal/wall015h",
-   "metal/wall015i",
-   "metal/wall016",
-   "metal/wall016b",
-   "metal/wall016d",
-   "metal/wall019",
-   "metal/wall019b",
-   "metal/wall019d",
-   "metal/wall025",
-   "metal/wall026",
-   "metal/wall027",
-   "metal/wall028",
    "metal/wall029b",
    "nature/blendgroundtograss003",
    "nature/blendgroundtograss005",
@@ -82,9 +67,6 @@
    "tile/floor_tile_002a",
    "tile/floor_tile_006a",
    "tile/floor_tile_007a",
-   "wood/grain_elevator_facade_10",
-   "wood/grain_elevator_facade_14a",
-   "wood/grain_elevator_facade_14c",
    "wood/grain_elevator_silo_10c",
    "wood/grain_elevator_silo_10d",
    "wood/wall015b",
@@ -103,10 +85,11 @@
  "models": {
   "looked_up": 256,
   "by_tier": {
-   "category": 93,
-   "default": 127,
+   "category": 92,
+   "default": 125,
    "detail": 28,
-   "fallback": 8
+   "fallback": 8,
+   "map": 3
   }
  },
  "sounds": {
@@ -267,7 +250,7 @@
   "gameplay_lost": 31
  },
  "prop_fit": {
-  "rescaled": 1291,
+  "rescaled": 1301,
   "fitted_in": 143,
   "fits": 948,
   "boxed": 108,
