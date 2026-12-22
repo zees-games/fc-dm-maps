@@ -7,17 +7,16 @@
   "looked_up": 22,
   "drawn": 22,
   "by_tier": {
-   "addon": 14,
+   "addon": 9,
    "default": 4,
-   "map": 4
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 17,
-   "default": 5
+   "addon": 15,
+   "default": 7
   },
   "nearest_photo": [
    "de_chateau/groundd_blend",
-   "de_chateau/rockf_blend",
    "nature/blendgrassgravel003a"
   ]
  },
