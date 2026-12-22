@@ -386,10 +386,6 @@
   ]
  },
  "ctf-dark-tower": {
-  "flat": [
-   "blacknwhite/black",
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "blacknwhite/black",
    "blacknwhite/circle"

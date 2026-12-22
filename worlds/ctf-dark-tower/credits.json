@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster008",
+   "name": "pbr_Asphalt027A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
+   "url": "https://ambientcg.com/view?id=Asphalt027A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 19
@@ -43,17 +43,7 @@
    "url": "https://ambientcg.com/view?id=Concrete015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock050",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock050",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -67,12 +57,12 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_6k_subscriptors_starvending_tokyo_7602be",
-   "author": "Raiz",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-7602bef4b19742ddabb68a1231414ce1",
-   "source": "Sketchfab",
-   "attribution": true,
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
    "uses": 2
   }
  ]
