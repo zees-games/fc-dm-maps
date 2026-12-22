@@ -33,7 +33,7 @@
    "url": "https://polyhaven.com/a/worn_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 29
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -267,6 +267,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 43
+  },
+  {
+   "kind": "texture",
    "name": "pbr_MetalWalkway002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -274,16 +284,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 40
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rough_plaster_brick_04",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 22
   },
   {
    "kind": "texture",
@@ -843,7 +843,7 @@
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "model",
@@ -867,6 +867,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_furniture-kit_bedBunk",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_crate",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -874,6 +884,26 @@
    "source": "Kenney Pirate Kit",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_survival-kit_tool-shovel",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "source": "Kenney Survival Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_watercraft-pack_ship-cargo-c",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/watercraft-pack",
+   "source": "Kenney Watercraft Pack",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -904,16 +934,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 22
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_bolt_action_rifle_7_62",
-   "author": "Mateusz Sadek",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bolt_action_rifle_7_62",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",
@@ -1037,6 +1057,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_island_tree_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_island_tree_03",
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -1114,16 +1144,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_old_bed_frame",
-   "author": "Luca B",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_bed_frame",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "model",
@@ -1234,16 +1254,6 @@
    "source": "Sketchfab",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
   },
   {
    "kind": "model",
