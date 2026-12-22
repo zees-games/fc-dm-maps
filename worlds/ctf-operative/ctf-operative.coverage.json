@@ -7,10 +7,9 @@
   "looked_up": 56,
   "drawn": 62,
   "by_tier": {
-   "addon": 3,
-   "default": 27,
-   "fallback": 5,
-   "map": 21
+   "addon": 2,
+   "default": 23,
+   "map": 31
   },
   "free_by_tier": {
    "addon": 53,
@@ -21,12 +20,11 @@
    "concrete/computerwall005a",
    "concrete/computerwall005c",
    "concrete/concretewall011",
+   "concrete/concretewall011a",
    "metal/floorplate01",
    "metal/imetal001",
-   "metal/imetal002",
    "metal/metalchrome001",
    "metal/metalchrome002",
-   "metal/metaldoor001",
    "metal/officedoor001",
    "models/operativemodels/operative_tube_bodyb",
    "models/operativemodels/operative_tube_bodyr",
@@ -34,28 +32,24 @@
    "models/operativemodels/operativebeam02",
    "models/operativemodels/operativebeam03",
    "nature/blendrockgroundwallforest002",
-   "props/monitor_world_red",
    "rintel/concretewall011",
-   "rintel/electronicsbkgr",
+   "rintel/electronicsbkgb",
    "rintel/metaldoor01",
-   "rintel/rchrome01",
-   "rintel/rchrome02",
    "rintel/spawntile01",
    "rintel/wchrome01",
    "rintel/whitelight02",
    "tile/floor_tile_004b",
-   "tile/floor_tile_004d",
-   "tile/floor_tile_005a",
-   "tile/floor_tile_005b"
+   "tile/floor_tile_004d"
   ]
  },
  "models": {
   "looked_up": 81,
   "by_tier": {
    "category": 32,
-   "default": 43,
+   "default": 41,
    "detail": 3,
-   "fallback": 3
+   "fallback": 3,
+   "map": 2
   }
  },
  "sounds": {
@@ -100,13 +94,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/MONITOR_WORLD_RED",
-   "RINTEL/ELECTRONICSBKGR",
-   "RINTEL/RCHROME01",
-   "RINTEL/RCHROME02",
-   "RINTEL/REDSCROLL"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_gameplay/weight_scale.mdl",
@@ -142,7 +130,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 0,
@@ -154,10 +142,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 377,
+  "rescaled": 369,
   "fitted_in": 22,
   "boxed": 6,
-  "fits": 186,
-  "unmeasured": 739
+  "unmeasured": 741,
+  "fits": 216
  }
 }

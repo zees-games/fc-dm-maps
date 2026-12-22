@@ -3,7 +3,7 @@ rintel/bchrome01	pbr_MetalPlates005
 rintel/bchrome02	pbr_MetalPlates005	
 rintel/dchrome02	pbr_MetalPlates005	
 rintel/gchrometransition01	pbr_MetalPlates005	
-rintel/electronicsbkgb	pbr_MetalPlates005	
+rintel/electronicsbkgb	pbr_Metal027	
 rintel/gchrome02	pbr_Metal038	
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
@@ -11,12 +11,22 @@ rintel/wchrome01	pbr_Metal049A
 rintel/whitelight02	pbr_Metal049A	
 rintel/whitelight01	pbr_Metal009	
 rintel/bcomputerwall01	pbr_MetalPlates009	
-rintel/bluelight01	pbr_MetalPlates009	
-rintel/rcomputerwall01	pbr_concrete_slab_wall	
-props/monitor_world_blue	pbr_MetalPlates017A	
+rintel/bluelight01	pbr_blue_plaster_wall	
+rintel/rcomputerwall01	pbr_plastered_wall	1.0,0.66,0.72
+props/monitor_world_blue	pbr_Metal038	
 rintel/redlight01	pbr_PaintedPlaster001	
 rintel/operativehazard01r	pbr_PaintedPlaster001	
 rintel/spawnwall01	pbr_PaintedPlaster017	
 rintel/spawnwall02	pbr_PaintedPlaster017	
 rintel/operativehazard01b	pbr_Metal032	
 rintel/bluescroll	pbr_Metal027	
+props/monitor_world_red	pbr_Clay001	
+metal/metalgrate011a	pbr_MetalWalkway006	
+metal/metaldoor001	pbr_Metal038	
+concrete/concretewall011a	pbr_concrete_wall_009	
+tile/floor_tile_005a	pbr_granite_tile	
+nature/blendrockgroundwallforest002	pbr_Rock062	
+rintel/electronicsbkgr	pbr_metal_plate	1.0,0.4,0.4
+rintel/rchrome01	pbr_Metal041C	1.0,0.45,0.6
+rintel/rchrome02	pbr_Metal041C	1.0,0.45,0.6
+rintel/redscroll	pbr_Metal041C	1.0,0.35,0.35

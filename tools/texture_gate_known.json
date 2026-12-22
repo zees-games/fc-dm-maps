@@ -464,18 +464,6 @@
    "nature/blendrockgroundwall002"
   ]
  },
- "ctf-operative": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "unmapped": [
-   "props/monitor_world_red",
-   "rintel/electronicsbkgr",
-   "rintel/rchrome01",
-   "rintel/rchrome02",
-   "rintel/redscroll"
-  ]
- },
  "ctf-outset": {
   "flat": [
    "tools/toolsblack"

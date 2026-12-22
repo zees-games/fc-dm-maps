@@ -1,0 +1,3 @@
+# The wooden cabinet and wooden door picks read wrong: the originals are a tall pale supply locker and a steel blast door.
+props_gameplay/resupply_locker(\.mdl)?$	lib/kenney_furniture-kit_kitchenFridgeLarge	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+props_2fort/blast_door(\.mdl)?$	ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
