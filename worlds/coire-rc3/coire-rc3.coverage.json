@@ -8,9 +8,9 @@
   "drawn": 177,
   "by_tier": {
    "addon": 43,
-   "default": 117,
+   "default": 116,
    "fallback": 2,
-   "map": 13
+   "map": 14
   },
   "free_by_tier": {
    "addon": 173,
@@ -30,7 +30,6 @@
    "dart/it_wall04b",
    "dart/plaster/plasterwalldart001a",
    "dart/stone/dartstonefloor001",
-   "ground/flash_ground_blend",
    "models/props_debris/ava_edge1",
    "nature/blendcliffgrass001a",
    "nature/blendcobbledirt001",
@@ -138,9 +137,10 @@
   "looked_up": 206,
   "by_tier": {
    "category": 38,
-   "default": 160,
+   "default": 138,
    "detail": 5,
-   "fallback": 3
+   "fallback": 3,
+   "map": 22
   }
  },
  "sounds": {
@@ -307,11 +307,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 727,
-  "fits": 733,
-  "boxed": 65,
-  "fitted_in": 22,
-  "rescaled_upright": 1,
-  "unmeasured": 122
+  "rescaled": 580,
+  "fits": 880,
+  "boxed": 16,
+  "fitted_in": 34,
+  "unmeasured": 140,
+  "rescaled_upright": 1
  }
 }

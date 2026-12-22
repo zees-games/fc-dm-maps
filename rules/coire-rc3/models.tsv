@@ -1,0 +1,7 @@
+# Map tier for coire-rc3: the shared picks drew coconut palms, one-sided or hollow windows, red panel doors, blue glass blocks and mint hedge bars.
+^props_foliage/tree_deciduous_0[1-3][ab]?(-lod)?\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^props_windows/inset_windowframe_small3_(shuttered|closed)\.mdl$	lib/dm_woodwallwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/(destroyed_floor_section1|floor_rubble1|wall_rubble2)\.mdl$	lib/ph_namaqualand_boulder_04	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_04	Jenelle van Heerden	CC0-1.0
+^props_doors/doorframe_0[567]a\.mdl$	lib/ph_large_castle_door	Poly Haven	https://polyhaven.com/a/large_castle_door	Tina	CC0-1.0
+^props_windows/(wndc|wndc2|wndc_interior|wndx1|wndx2|windowframe_02a|windowframe_04a|windowframe_05b)\.mdl$	lib/dm_woodwallwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
+^props_foliage/hedge_(medium|small)\.mdl$	lib/ph_shrub_03	Poly Haven	https://polyhaven.com/a/shrub_03	Rico Cilliers	CC0-1.0

@@ -247,13 +247,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground045",
+   "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
+   "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 19
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -867,16 +867,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
    "name": "pbr_aerial_ground_rock",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -984,16 +974,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 34
   },
   {
    "kind": "model",
@@ -1113,7 +1093,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 200
+   "uses": 5
   },
   {
    "kind": "model",
@@ -1143,7 +1123,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 92
+   "uses": 287
   },
   {
    "kind": "model",
@@ -1153,17 +1133,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 44
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_fantasy-town-kit_hedge",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/fantasy-town-kit",
-   "source": "Kenney Fantasy Town Kit",
-   "attribution": false,
-   "uses": 20
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1223,7 +1193,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 26
+   "uses": 17
   },
   {
    "kind": "model",
@@ -1417,26 +1387,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_island_tree_01",
-   "author": "Rob Tuytel, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/island_tree_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_island_tree_03",
-   "author": "Rob Tuytel, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/island_tree_03",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_jacaranda_tree",
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -1463,7 +1413,7 @@
    "url": "https://polyhaven.com/a/large_castle_door",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 32
   },
   {
    "kind": "model",
@@ -1504,6 +1454,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_04",
+   "author": "Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_04",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "model",
@@ -1567,6 +1527,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_shrub_03",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 20
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_side_table_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -1594,6 +1564,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_tree_small_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tree_small_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 23
   },
   {
    "kind": "model",
@@ -1664,16 +1644,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 20
   },
   {
    "kind": "model",
