@@ -7,20 +7,20 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Rock026",
+   "name": "pbr_PavingStones046",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock026",
+   "url": "https://ambientcg.com/view?id=PavingStones046",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate001",
+   "name": "pbr_PavingStones019",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate001",
+   "url": "https://ambientcg.com/view?id=PavingStones019",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -63,7 +63,7 @@
    "url": "https://polyhaven.com/a/stone_tiles_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 108
+   "uses": 105
   },
   {
    "kind": "texture",
@@ -73,15 +73,15 @@
    "url": "https://polyhaven.com/a/concrete_layers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 24
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock049",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_07",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock049",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_07",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 22
   },
@@ -127,23 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete023",
+   "name": "pbr_Concrete035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete023",
+   "url": "https://ambientcg.com/view?id=Concrete035",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -154,16 +144,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete035",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete035",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 13
   },
   {
    "kind": "texture",
@@ -187,13 +167,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_whitewashed_brick",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_brick_wall_02",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/whitewashed_brick",
+   "url": "https://polyhaven.com/a/brick_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -227,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper002C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plastered_wall_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plastered_wall_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -247,11 +227,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_brown_planks_03",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/brown_planks_03",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 16
   },
@@ -267,20 +247,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_floor_03",
-   "author": "Rob Tuytel",
+   "name": "pbr_cobblestone_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_floor_03",
+   "url": "https://polyhaven.com/a/cobblestone_pavement",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_debris",
-   "author": "Amal Kumar",
+   "name": "pbr_concrete_wall_001",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_debris",
+   "url": "https://polyhaven.com/a/concrete_wall_001",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
@@ -327,30 +307,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood051",
+   "name": "pbr_whitewashed_brick",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/whitewashed_brick",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wood028",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood051",
+   "url": "https://ambientcg.com/view?id=Wood028",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_plastered_wall_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_grey_roof_tiles",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastered_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
+   "url": "https://polyhaven.com/a/grey_roof_tiles",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
@@ -387,11 +367,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood045",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_wood_inlaid_stone_wall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood045",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
@@ -417,20 +397,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock021",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock021",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
   {
    "kind": "texture",
-   "name": "pbr_decrepit_wallpaper",
-   "author": "Rob Tuytel",
+   "name": "pbr_worn_plaster_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "url": "https://polyhaven.com/a/worn_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -444,6 +424,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_wall_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -494,16 +484,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 0
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "model",
@@ -567,6 +547,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_ivy_curtain",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/ivy_curtain.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 21
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_pipecluster",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -627,6 +617,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxcattails",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 84
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_column-wide",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -637,13 +637,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_fantasy-town-kit_hedge",
+   "name": "lib/kenney_furniture-kit_doorwayOpen",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/fantasy-town-kit",
-   "source": "Kenney Fantasy Town Kit",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 18
+   "uses": 5
   },
   {
    "kind": "model",
@@ -677,16 +677,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_262x153x101_7a5c3c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 46
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_desk_lamp_arm_01",
    "author": "Yann Kervran, Kuutti Siitonen",
    "licence": "CC0-1.0",
@@ -717,23 +707,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_grass_medium_02",
-   "author": "Rico Cilliers",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_medium_02",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_pipe_lamp",
-   "author": "Mateusz Sadek",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 10
+   "uses": 4
   },
   {
    "kind": "model",
@@ -817,13 +797,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_potted_plant_02",
-   "author": "Rico Cilliers",
+   "name": "lib/ph_pine_tree_01",
+   "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
+   "url": "https://polyhaven.com/a/pine_tree_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 14
+   "uses": 15
   },
   {
    "kind": "model",
@@ -887,6 +867,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tree_small_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tree_small_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 19
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_display_shelves_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -914,16 +904,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 19
   },
   {
    "kind": "model",
@@ -1023,7 +1003,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 50
+   "uses": 35
   },
   {
    "kind": "sound",

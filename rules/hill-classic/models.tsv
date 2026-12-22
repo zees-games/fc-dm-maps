@@ -1,0 +1,5 @@
+# Map tier for hill-classic (map-refill): palms stood in for bare German trees, archways and rubble drew nothing.
+^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^models/props_foliage/tree_pine_card_cluster_0[12]\.mdl$	lib/ph_pine_tree_01	Poly Haven	https://polyhaven.com/a/pine_tree_01	Rob Tuytel, Rico Cilliers	CC0-1.0
+^models/props_doors/(doorway16_(stone|stone_arched)|flash_arch1)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_foliage/ivy_01\.mdl$	lib/dm_ivy_curtain	Gamespice map Blender model	https://github.com/gamespice-platform/map/blob/main/tools/models/ivy_curtain.py	Gamespice (modelled for map)	CC0-1.0

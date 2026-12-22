@@ -7,10 +7,10 @@
   "looked_up": 58,
   "drawn": 71,
   "by_tier": {
-   "addon": 22,
-   "default": 28,
+   "addon": 18,
+   "default": 25,
    "fallback": 2,
-   "map": 6
+   "map": 13
   },
   "free_by_tier": {
    "addon": 70,
@@ -22,9 +22,10 @@
    "brick/brickwall002b",
    "concrete/concretetrim001a",
    "concrete/concretewall001",
+   "concrete/concretewall004b",
+   "concrete/concretewall059a",
    "concrete/pcon2trim",
    "german_gear",
-   "ground/cobble_flash001",
    "models/mapmodels/barbed_wire/wood1",
    "models/player/american/american_dead1",
    "models/player/american/american_gear",
@@ -39,7 +40,6 @@
    "nature/cloud002",
    "nature/mountain001",
    "plaster/marketwall06c",
-   "plaster/wallpaper001",
    "rubble/ava_edge1",
    "stone/pi_archt32b",
    "stone/stairoutdoor02",
@@ -50,7 +50,6 @@
    "wicked_custom/blend_grassdirt",
    "wicked_custom/blend_grassdirt2",
    "wicked_custom/blend_grassrock2",
-   "wood/shingles006",
    "wood/shingles006a",
    "wood/wood_halftimber004",
    "wood/wood_halftimber005",
@@ -63,9 +62,10 @@
   "looked_up": 130,
   "by_tier": {
    "category": 12,
-   "default": 101,
+   "default": 93,
    "detail": 13,
-   "fallback": 4
+   "fallback": 4,
+   "map": 8
   }
  },
  "sounds": {
@@ -257,10 +257,10 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 270,
-  "fits": 258,
-  "fitted_in": 76,
-  "rescaled_upright": 24,
+  "rescaled": 218,
+  "fits": 330,
+  "fitted_in": 34,
+  "rescaled_upright": 9,
   "boxed": 20,
   "unmeasured": 46
  }

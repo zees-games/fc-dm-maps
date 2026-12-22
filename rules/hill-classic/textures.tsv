@@ -7,3 +7,10 @@ rubble/debrisedge001	pbr_Rocks022
 rubble/ava_edge1	pbr_Rock038	
 models/props_fortifications/trench_support	pbr_rough_wood	
 ranson/flak18	pbr_green_metal_rust	
+concrete/concretewall004b	pbr_concrete_layers	
+concrete/concretewall003a	pbr_concrete_wall_001	0.90,0.85,0.81
+plaster/wallpaper001	pbr_plastered_wall_02	1.06,1.00,0.84
+wood/woodfloor001a	pbr_brown_planks_03	
+wood/woodfloor005a	pbr_brown_planks_03	
+ground/cobble_flash001	pbr_cobblestone_floor_07	
+wood/shingles006	pbr_grey_roof_tiles	
