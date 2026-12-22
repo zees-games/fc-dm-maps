@@ -7,8 +7,9 @@
   "looked_up": 22,
   "drawn": 22,
   "by_tier": {
-   "addon": 18,
-   "default": 4
+   "addon": 14,
+   "default": 4,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 17,
@@ -21,10 +22,11 @@
   ]
  },
  "models": {
-  "looked_up": 4,
+  "looked_up": 5,
   "by_tier": {
    "category": 1,
-   "default": 3
+   "default": 3,
+   "dropped": 1
   }
  },
  "sounds": {
