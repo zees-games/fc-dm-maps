@@ -1,4 +1,5 @@
 # cp-toystore: the mapper's custom sets are not packed; each pin keeps the source colour and drops the rust, moss and brick the guess picked.
+# The brick and duct picks drew rock and rust.
 toystore_materials/office_building	pbr_yellow_plaster	
 toystore_materials/office_building_2	pbr_Concrete044C	
 toystore_materials/office_building_3	pbr_concrete_wall_001	
@@ -31,3 +32,10 @@ toystore_materials/models/dog_cushion_uvw	pbr_Fabric028
 toystore_materials/models/ornamental_tong_uvw	pbr_Metal038	
 toystore_materials/models/stairwell_ballaster_uvw	pbr_PaintedWood003	
 toystore_materials/models/storefront_uvw	pbr_PaintedWood004	
+brick/brickwall001	pbr_Bricks030	
+concrete/concretewall001e	pbr_Bricks040	
+toystore_materials/metal_duct_red	pbr_Metal046B	
+concrete/computerwall002	pbr_PaintedPlaster001	
+concrete/computerwall004	pbr_PaintedPlaster001	
+concrete/computerwall005a	pbr_PaintedPlaster001	
+toystore_materials/brewster_wallpaper_living	pbr_Wallpaper002C	

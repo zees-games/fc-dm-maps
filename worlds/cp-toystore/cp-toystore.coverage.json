@@ -8,23 +8,18 @@
   "drawn": 188,
   "by_tier": {
    "addon": 1,
-   "default": 44,
-   "map": 32
+   "default": 37,
+   "map": 39
   },
   "free_by_tier": {
    "addon": 184,
    "default": 4
   },
   "nearest_photo": [
-   "brick/brickwall001",
    "brick/brickwall002",
    "concrete/ceiling_01",
-   "concrete/computerwall002",
-   "concrete/computerwall004",
-   "concrete/computerwall005a",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
-   "concrete/concretewall001e",
    "metal/metalchrome001",
    "metal/metalchrome002",
    "metal/metalgrate011b",
@@ -42,8 +37,6 @@
    "toystore_materials/downstairs_doormat",
    "toystore_materials/mayang_hall_wood_slats",
    "toystore_materials/mayang_living_wood_slats",
-   "toystore_materials/metal_duct_blu",
-   "toystore_materials/metal_duct_red",
    "toystore_materials/models/bed_uvw",
    "toystore_materials/models/bedside_table_uvw",
    "toystore_materials/models/bill_1dollar_uvw",
@@ -171,10 +164,11 @@
  "models": {
   "looked_up": 199,
   "by_tier": {
-   "category": 61,
-   "default": 104,
+   "category": 60,
+   "default": 102,
    "detail": 7,
    "fallback": 12,
+   "map": 3,
    "skybox": 15
   }
  },
@@ -314,10 +308,10 @@
   "gameplay_lost": 14
  },
  "prop_fit": {
-  "rescaled": 328,
-  "fits": 123,
+  "rescaled": 379,
+  "fits": 136,
   "fitted_in": 28,
-  "boxed": 69,
-  "unmeasured": 394
+  "boxed": 51,
+  "unmeasured": 371
  }
 }

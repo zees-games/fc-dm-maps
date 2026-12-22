@@ -1,0 +1,4 @@
+# cp-toystore: the duct fans drew as a plain rusty cylinder, the skyline towers and boxcars as blocks.
+^toystore_models/duct_fan\.mdl$	lib/dm_fanrotor	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_final.py	Gamespice (modelled for map)	CC0-1.0
+^props_spytech/radio_tower_skybox001\.mdl$	lib/dm_latticetower	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/harbour_rooftop.py	Gamespice (modelled for map)	CC0-1.0
+^props_skybox/train_boxcar_noladder_skybox\.mdl$	lib/dm_traincar	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py	Gamespice (modelled for map)	CC0-1.0
