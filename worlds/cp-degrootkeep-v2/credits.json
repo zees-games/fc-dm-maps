@@ -307,6 +307,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_graveyard-kit_hay-bale",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -343,7 +353,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 171
+   "uses": 163
   },
   {
    "kind": "model",
@@ -393,7 +403,17 @@
    "url": "https://polyhaven.com/a/fern_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_fir_sapling_medium",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fir_sapling_medium",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 19
   },
   {
    "kind": "model",
@@ -424,16 +444,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 26
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_jacaranda_tree",
-   "author": "Rob Tuytel, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/jacaranda_tree",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",
@@ -497,16 +507,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_potted_plant_02",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_rock_face_01",
    "author": "Dario Barresi",
    "licence": "CC0-1.0",
@@ -547,6 +547,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 56
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_picnic_table",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -577,16 +587,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_oak_tree_6468dd",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 15
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_office_chair_modern_675f34",
    "author": "thethieme",
    "licence": "CC-BY-4.0",
@@ -594,16 +594,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 56
   },
   {
    "kind": "model",
