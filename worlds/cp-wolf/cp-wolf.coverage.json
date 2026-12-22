@@ -7,16 +7,15 @@
   "looked_up": 81,
   "drawn": 79,
   "by_tier": {
-   "addon": 6,
-   "default": 63,
-   "map": 12
+   "addon": 8,
+   "default": 62,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 74,
    "default": 5
   },
   "nearest_photo": [
-   "brick/brickwall002b",
    "brick/brickwall004",
    "brick/brickwall004c",
    "brick/wall029",
@@ -26,6 +25,7 @@
    "concrete/computerwall007",
    "concrete/computerwall011",
    "concrete/concretefloor002",
+   "concrete/concretefloor002b",
    "concrete/concretefloor003",
    "concrete/concretefloor006",
    "concrete/concretefloor007b",
@@ -41,6 +41,8 @@
    "concrete/concretewall012",
    "concrete/concretewall012a",
    "concrete/concretewall012b",
+   "concrete/concretewall013",
+   "concrete/concretewall013b",
    "concrete/wall025",
    "metal/ibeam001b",
    "metal/imetal001",
@@ -63,7 +65,6 @@
    "nature/rockground007",
    "nature/rockwall003",
    "nature/rockwall007",
-   "props/hazardstrip001a",
    "tile/floor_tile_007a",
    "wood/wood_beam02",
    "wood/wood_beam03",
@@ -78,9 +79,10 @@
   "looked_up": 71,
   "by_tier": {
    "category": 15,
-   "default": 50,
+   "default": 49,
    "detail": 1,
-   "fallback": 5
+   "fallback": 5,
+   "map": 1
   }
  },
  "sounds": {
@@ -175,10 +177,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 210,
+  "rescaled": 206,
   "boxed": 25,
   "fitted_in": 26,
-  "fits": 146,
-  "unmeasured": 83
+  "fits": 166,
+  "unmeasured": 67
  }
 }
