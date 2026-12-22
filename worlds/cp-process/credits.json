@@ -237,11 +237,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 8
   },
@@ -313,7 +313,17 @@
    "url": "https://polyhaven.com/a/whitewashed_brick",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 44
+   "uses": 12
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_brick_wall_02",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/brick_wall_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 32
   },
   {
    "kind": "texture",
@@ -607,6 +617,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 772
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_machine",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -614,6 +634,16 @@
    "source": "Kenney Factory Kit",
    "attribution": false,
    "uses": 78
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_graveyard-kit_pine",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/graveyard-kit",
+   "source": "Kenney Graveyard Kit",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -627,16 +657,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 691
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_hanging_industrial_lamp",
    "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
@@ -644,16 +664,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "model",
@@ -727,16 +737,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_painted_wooden_table",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -754,16 +754,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 75
   },
   {
    "kind": "model",
@@ -797,6 +787,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -814,6 +814,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_utility_box_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -864,16 +874,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
   },
   {
    "kind": "model",

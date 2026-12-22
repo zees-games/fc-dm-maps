@@ -7,8 +7,8 @@
   "looked_up": 86,
   "drawn": 88,
   "by_tier": {
-   "addon": 7,
-   "default": 65,
+   "addon": 8,
+   "default": 64,
    "map": 14
   },
   "free_by_tier": {
@@ -64,7 +64,6 @@
    "nature/blendgroundtograss007_wvt_patch",
    "nature/blendrockgroundwallforest",
    "nature/ground_04",
-   "props/hazardstrip001a",
    "props/metaldoor01_192",
    "props/metaldoor01_96_noentry",
    "tile/floor_tile_001a",
@@ -78,9 +77,10 @@
   "looked_up": 119,
   "by_tier": {
    "category": 29,
-   "default": 76,
+   "default": 73,
    "detail": 9,
    "fallback": 2,
+   "map": 3,
    "skybox": 3
   }
  },
@@ -178,11 +178,11 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 974,
+  "rescaled": 971,
   "boxed": 320,
   "fitted_in": 121,
-  "fits": 384,
+  "fits": 565,
   "rescaled_upright": 4,
-  "unmeasured": 691
+  "unmeasured": 513
  }
 }
