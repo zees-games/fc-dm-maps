@@ -7,9 +7,9 @@
   "looked_up": 49,
   "drawn": 49,
   "by_tier": {
-   "addon": 10,
-   "default": 35,
-   "fallback": 4
+   "addon": 4,
+   "default": 31,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 46,
@@ -18,7 +18,6 @@
   "nearest_photo": [
    "brick/wall028",
    "concrete/computerwall003a",
-   "concrete/computerwall003c",
    "concrete/computerwall003e",
    "concrete/computerwall005",
    "concrete/computerwall005a",
@@ -26,13 +25,8 @@
    "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor007b",
-   "concrete/concretewall011a",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "lights/white001",
    "lights/white007",
    "metal/floorplate01",
-   "metal/ibeam001b",
    "metal/imetal001",
    "metal/imetal001b",
    "metal/imetal002",
@@ -40,18 +34,13 @@
    "metal/metaldoor001",
    "metal/metalpanel01",
    "metal/metaltrim01",
-   "models/props_farm/toolsblack",
    "nature/blendgroundtoconcrete002_wvt_patch",
    "props/metaldoor01_192",
-   "signs/hazard_blue001",
-   "signs/hazard_red001",
-   "signs/hazard_yellow001",
    "tile/floor_tile_001a",
    "tile/floor_tile_004b",
    "tile/floor_tile_005b",
    "tile/floor_tile_006a",
    "tile/floor_tileblue01",
-   "tile/tile_ceiling_001a",
    "wood/grain_elevator_facade_14a"
   ]
  },
@@ -115,12 +104,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MODELS/PROPS_FARM/TOOLSBLACK",
-   "SIGNS/HAZARD_BLUE001",
-   "SIGNS/HAZARD_RED001",
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_spytech/fire_bell01.mdl",
@@ -189,7 +173,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 2,
@@ -201,10 +185,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 75,
+  "rescaled": 69,
   "boxed": 6,
-  "fitted_in": 15,
-  "fits": 50,
+  "fitted_in": 9,
+  "fits": 74,
   "unmeasured": 37
  }
 }

@@ -558,25 +558,6 @@
    "nature/blendrockgroundwall002"
   ]
  },
- "ctf-magnetic": {
-  "unmapped": [
-   "models/props_farm/toolsblack",
-   "signs/hazard_blue001",
-   "signs/hazard_red001",
-   "signs/hazard_yellow001"
-  ],
-  "wrong": [
-   "concrete/computerwall003",
-   "concrete/concretefloor002b",
-   "concrete/concretewall008b",
-   "concrete/concretewall013a",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a"
-  ]
- },
  "ctf-operative": {
   "flat": [
    "tools/toolsblack"

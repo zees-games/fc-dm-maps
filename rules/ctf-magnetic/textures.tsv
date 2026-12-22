@@ -1,0 +1,15 @@
+# ctf-magnetic (TF2 industrial): beams, painted walls, carpets and hazard signs matched to the original average colours; toolsblack dark, not soil.
+metal/ibeam001	pbr_Metal038	
+metal/ibeam001b	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+concrete/concretewall013a	pbr_concrete_wall_001	
+concrete/concretewall008b	pbr_Concrete034	
+concrete/concretefloor002b	pbr_concrete_slab_wall	
+concrete/floor_carpet001	pbr_Fabric049	
+concrete/floor_carpet002	pbr_Fabric009	
+concrete/computerwall003	pbr_rusty_painted_metal	
+tile/tile_ceiling_001a	pbr_Tiles010	
+models/props_farm/toolsblack	pbr_Metal028	
+signs/hazard_yellow001	pbr_yellow_plaster	
+signs/hazard_blue001	pbr_Metal014	
+signs/hazard_red001	pbr_Metal058B	
