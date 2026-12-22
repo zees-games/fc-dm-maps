@@ -1577,6 +1577,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_lcvp_open",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/landingcraft.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_power_box",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -2294,16 +2304,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "sound",
