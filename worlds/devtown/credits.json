@@ -13,7 +13,17 @@
    "url": "https://ambientcg.com/view?id=WoodFloor068",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 33
+   "uses": 17
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_DiamondPlate006A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "texture",
