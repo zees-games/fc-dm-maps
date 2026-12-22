@@ -5,22 +5,20 @@
  "sha256": "3f8d841944858d22199458f4fac257ef4c696f866c70e40fc0f83b01da8d369f",
  "textures": {
   "looked_up": 81,
-  "drawn": 81,
+  "drawn": 80,
   "by_tier": {
-   "addon": 47,
-   "default": 27,
-   "map": 7
+   "addon": 41,
+   "default": 18,
+   "map": 22
   },
   "free_by_tier": {
-   "addon": 79,
+   "addon": 78,
    "default": 2
   },
   "nearest_photo": [
-   "brick/brickwall022a",
-   "brick/brickwall040b",
    "brick/infdrd",
    "brick/infwllb",
-   "brick/infwndwb_off",
+   "building_template/building_template012d",
    "building_template/building_template012f",
    "building_template/building_template012k",
    "building_template/building_template012l",
@@ -29,16 +27,9 @@
    "building_template/building_template021h",
    "building_template/courtyard_template006b",
    "building_template/courtyard_template006h",
-   "concrete/concretewall042b",
-   "cs_havana/bldc",
-   "cs_havana/blde",
-   "cs_havana/bldf",
    "cs_havana/building09",
    "cs_italy/cxcrptb",
    "cs_italy/tileroof01trim",
-   "de_chateau/brickfbrkn01",
-   "nature/blendproddirtgrass",
-   "plaster/plasterwall045d",
    "wood/milflr004"
   ]
  },
@@ -46,7 +37,8 @@
   "looked_up": 75,
   "by_tier": {
    "category": 4,
-   "default": 67,
+   "default": 57,
+   "map": 10,
    "skybox": 4
   }
  },
@@ -115,11 +107,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 208,
-  "fits": 190,
+  "rescaled": 235,
+  "fits": 207,
   "boxed": 2,
   "fitted_in": 17,
   "rescaled_upright": 3,
-  "unmeasured": 57
+  "unmeasured": 13
  }
 }

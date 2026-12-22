@@ -33,27 +33,27 @@
    "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 6
+   "uses": 21
   },
   {
    "kind": "texture",
-   "name": "pbr_grey_plaster_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grey_plaster_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedPlaster011",
+   "name": "pbr_PaintedPlaster008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster011",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_worn_plaster_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/worn_plaster_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -67,30 +67,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rocks_ground_04",
+   "name": "pbr_sand_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rocks_ground_04",
+   "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 43
+   "uses": 86
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 43
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_pavement_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavement_02",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 44
@@ -113,7 +103,7 @@
    "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 49
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -123,7 +113,7 @@
    "url": "https://polyhaven.com/a/concrete_wall_005",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 24
+   "uses": 37
   },
   {
    "kind": "texture",
@@ -137,33 +127,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_brick_wall_02",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Bricks003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_brick_wall_02",
+   "url": "https://ambientcg.com/view?id=Bricks003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 88
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_roof_tiles_14",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/roof_tiles_14",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks043",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks043",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 37
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_RoofingTiles003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -177,13 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_brick_floor",
+   "name": "pbr_plaster_stone_wall_01",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_brick_floor",
+   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -194,6 +174,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grey_plaster_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -223,27 +213,7 @@
    "url": "https://ambientcg.com/view?id=Concrete017",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_roof_tiles_14",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/roof_tiles_14",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_plaster_grey_04",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_grey_04",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 9
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -267,10 +237,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks067",
+   "name": "pbr_Bricks043",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks067",
+   "url": "https://ambientcg.com/view?id=Bricks043",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
@@ -287,20 +257,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedPlaster016",
+   "name": "pbr_PaintedPlaster011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
@@ -317,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_stone_wall_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_rough_plaster_brick_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -357,26 +317,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks076B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks076B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 22
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "texture",
    "name": "pbr_pavement_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -387,21 +327,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood077",
+   "name": "pbr_WoodSiding001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood077",
+   "url": "https://ambientcg.com/view?id=WoodSiding001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Tiles079",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Tiles079",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -454,6 +394,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_yellow_plaster",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/yellow_plaster",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -517,11 +467,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
@@ -547,16 +497,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster008",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Fabric028",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -567,11 +507,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_marble_tiles",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_PavingStones032",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_tiles",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PavingStones032",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },
@@ -591,6 +531,16 @@
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/granite_tile_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -637,7 +587,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_cinder_block",
+   "name": "lib/dm_cinder_block_upright",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/cinder_block.py",
@@ -663,7 +613,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 1
+   "uses": 9
   },
   {
    "kind": "model",
@@ -727,6 +677,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_windowpane",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 36
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -743,7 +703,17 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 58
+   "uses": 14
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_bedBunk",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -807,16 +777,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_compost_bag_02",
-   "author": "Satyaki Mandal",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/compost_bag_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 18
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_covered_car",
    "author": "MP",
    "licence": "CC0-1.0",
@@ -877,26 +837,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_outdoor_table_chair_set_01",
-   "author": "James Ray Cock",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_planter_box_03",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -904,6 +844,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_planter_pot_clay",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/planter_pot_clay",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -927,6 +877,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_shrub_02_d",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_spinning_wheel_01",
    "author": "Sofia Pahaoja",
    "licence": "CC0-1.0",
@@ -937,13 +897,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_vintage_day_bed",
-   "author": "Aron \u0141yczek",
+   "name": "lib/ph_vintage_wooden_drawer_01",
+   "author": "James Ray Cock",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/vintage_day_bed",
+   "url": "https://polyhaven.com/a/vintage_wooden_drawer_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wicker_basket_02",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wicker_basket_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "model",
@@ -967,6 +937,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_table_02",
+   "author": "Serhii Khromov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_table_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_classic_bicycle_lowpoly_game_ready_da6507",
    "author": "by__Rx",
    "licence": "CC-BY-4.0",
@@ -974,16 +954,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coffee_mug_6c9589",
-   "author": "The Lister",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6c95897de04143aeb5c75b7630707d27",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "model",
@@ -1004,16 +974,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
   },
   {
    "kind": "model",

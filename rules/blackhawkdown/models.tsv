@@ -1,0 +1,8 @@
+# Map tier for blackhawkdown: the shared picks drew a white cabinet, compost bags, coffee mugs, grey boxed windows and a day bed.
+^models/props_c17/furnituredrawer001a\.mdl$	lib/ph_vintage_wooden_drawer_01	Poly Haven	https://polyhaven.com/a/vintage_wooden_drawer_01	James Ray Cock	CC0-1.0
+^models/props/de_dust/grainbasket01a\.mdl$	lib/ph_wicker_basket_02	Poly Haven	https://polyhaven.com/a/wicker_basket_02	Kuutti Siitonen	CC0-1.0
+^models/props/de_inferno/claypot0[12]\.mdl$	lib/ph_planter_pot_clay	Poly Haven	https://polyhaven.com/a/planter_pot_clay	Amal Kumar	CC0-1.0
+^models/props/de_dust/du_window_6x8_shutters_flat\.mdl$	lib/dm_shutterwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
+^models/props/de_dust/du_window_(4x8|6x10)_arch_flat\.mdl$	lib/dm_windowpane	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_interiors/furniture_desk01a\.mdl$	lib/ph_wooden_table_02	Poly Haven	https://polyhaven.com/a/wooden_table_02	Serhii Khromov	CC0-1.0
+^models/props/cs_militia/bunkbed2?\.mdl$	lib/kenney_furniture-kit_bedBunk	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
