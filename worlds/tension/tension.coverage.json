@@ -7,8 +7,9 @@
   "looked_up": 48,
   "drawn": 46,
   "by_tier": {
-   "addon": 37,
-   "default": 11
+   "addon": 33,
+   "default": 10,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 41,
@@ -18,15 +19,15 @@
    "cs_havana/tunnelplaster01a",
    "de_prodigy/concrete01a",
    "de_prodigy/concrete02",
-   "metal/metalwall018a",
-   "nature/dirtfloor008a"
+   "metal/metalwall018a"
   ]
  },
  "models": {
-  "looked_up": 98,
+  "looked_up": 103,
   "by_tier": {
    "category": 10,
-   "default": 88
+   "default": 88,
+   "detail": 5
   }
  },
  "sounds": {
