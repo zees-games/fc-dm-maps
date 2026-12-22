@@ -1,0 +1,10 @@
+# Map tier for cp-balloon-race (map-refill): the spotlight drew as a rust-spotted block, the tall cactus as a potted plant, wooden barrels and kegs as steel oil drums, the water tower as a box; skybox stand-ins picked.
+^props_foliage/cactus01.mdl$	lib/kenney_nature-kit_cactus_tall	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props_lights/spotlight001a.mdl$	lib/dm_securitylight	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
+^props_mining/watertower002.mdl$	lib/dm_watertower	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
+^props_farm/wooden_barrel.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props_trainyard/beer_keg001.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props_badlands/rock001_skybox.mdl$	lib/kenney_nature-kit_cliff_topDiagonal_rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props_mining/rock003_skybox.mdl$	lib/ph_namaqualand_boulder_06	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_06	Greg Zaal, Jenelle van Heerden	CC0-1.0
+^props_foliage/shrub_03_cluster_skybox.mdl$	lib/kenney_nature-kit_plant_bushLarge	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props_foliage/tree_deciduous_card_01_skybox.mdl$	lib/kenney_nature-kit_tree_oak	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0

@@ -8,8 +8,8 @@
   "drawn": 61,
   "by_tier": {
    "addon": 5,
-   "default": 44,
-   "map": 9
+   "default": 43,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 57,
@@ -59,10 +59,11 @@
  "models": {
   "looked_up": 83,
   "by_tier": {
-   "category": 13,
-   "default": 47,
+   "category": 11,
+   "default": 40,
    "detail": 3,
    "fallback": 4,
+   "map": 9,
    "skybox": 16
   }
  },
@@ -186,8 +187,8 @@
   "rescaled": 193,
   "boxed": 25,
   "rescaled_upright": 6,
-  "fits": 164,
-  "unmeasured": 115,
+  "fits": 187,
+  "unmeasured": 118,
   "fitted_in": 23
  }
 }
