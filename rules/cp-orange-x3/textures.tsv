@@ -1,7 +1,19 @@
-# cp-orange-x3 surface pins: material<TAB>pbr set<TAB>tint. No tints: the game does not apply them to PBR sets, so each set is matched to the original average colour on its own.
-dev/dev_measuregeneric01	pbr_DiamondPlate006B	
+# cp-orange-x3 is a developer-textured map: its walls read as measurement grids in the original colours
+# (owner 2026-12-22). dev/ textures get the grid by default; these are its stock and tfcustoms walls.
+tfcustoms/color_orange	devgrid	
+tfcustoms/color_grey	devgrid	
+brick/brickwall002	devgrid	
+brick/brickwall003	devgrid	
+concrete/computerwall003	devgrid	
+concrete/computerwall003d	devgrid	
+concrete/computerwall005d	devgrid	
+concrete/computerwall006	devgrid	
+concrete/concretefloor005	devgrid	
+concrete/concretefloor007b	devgrid	
+concrete/concretewall002d	devgrid	
+concrete/concretewall002e	devgrid	
+concrete/concretewall004	devgrid	
+concrete/concretewall005	devgrid	
+# wooden props, not developer textures: matched to the original average colour
 models/props_2fort/building_farm01_wall	pbr_Wood085A	
 models/props_badlands/buildings_redwood_walls01	pbr_Wood085B	
-concrete/computerwall003	pbr_Clay001	
-concrete/computerwall005d	pbr_white_plaster_02	
-concrete/computerwall006	pbr_blue_plaster_wall	

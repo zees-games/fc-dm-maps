@@ -7,21 +7,14 @@
   "looked_up": 19,
   "drawn": 19,
   "by_tier": {
-   "addon": 5,
-   "default": 8,
-   "map": 6
+   "addon": 3,
+   "map": 16
   },
   "free_by_tier": {
-   "addon": 19
+   "addon": 3,
+   "default": 16
   },
-  "nearest_photo": [
-   "brick/brickwall002",
-   "brick/brickwall003",
-   "concrete/concretefloor005",
-   "concrete/concretewall002e",
-   "concrete/concretewall004",
-   "concrete/concretewall005"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 15,
