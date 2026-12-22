@@ -7,15 +7,15 @@
   "looked_up": 7,
   "drawn": 8,
   "by_tier": {
-   "addon": 3,
-   "default": 4
+   "addon": 2,
+   "default": 3,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 6,
    "default": 2
   },
   "nearest_photo": [
-   "fy_woods/blendmildg",
    "nature/blendmilground005_2",
    "nature/blendmilground008_2_plants",
    "tree_deciduous_01a_trunk"

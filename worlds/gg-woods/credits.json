@@ -27,20 +27,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones110",
+   "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones110",
+   "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_old_planks_02",
+   "name": "pbr_brown_mud",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_planks_02",
+   "url": "https://polyhaven.com/a/brown_mud",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
