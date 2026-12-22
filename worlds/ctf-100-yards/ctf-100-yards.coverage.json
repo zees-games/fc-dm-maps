@@ -5,14 +5,14 @@
  "sha256": "40526ffb8b9c9424594e496c92d5c3337abf2bb8daee535dd4b685709667e729",
  "textures": {
   "looked_up": 89,
-  "drawn": 89,
+  "drawn": 85,
   "by_tier": {
-   "addon": 8,
-   "default": 67,
-   "map": 14
+   "addon": 7,
+   "default": 63,
+   "map": 19
   },
   "free_by_tier": {
-   "addon": 82,
+   "addon": 78,
    "default": 5
   },
   "nearest_photo": [
@@ -20,8 +20,6 @@
    "brick/brickwall004",
    "concrete/computerwall003c",
    "concrete/computerwall004",
-   "concrete/computerwall005",
-   "concrete/computerwall006b",
    "concrete/computerwall007",
    "concrete/computerwall010",
    "concrete/computerwall011",
@@ -57,10 +55,6 @@
    "nature/grass_03",
    "nature/ground_04",
    "props/metaldoor01_192",
-   "skybox/cloud001a",
-   "skybox/cloud001b",
-   "skybox/cloud001c",
-   "skybox/cloud001d",
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tile_004a",
@@ -85,9 +79,10 @@
   "looked_up": 173,
   "by_tier": {
    "category": 27,
-   "default": 115,
+   "default": 113,
    "detail": 9,
    "fallback": 7,
+   "map": 2,
    "skybox": 15
   }
  },

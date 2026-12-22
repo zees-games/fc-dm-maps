@@ -7,9 +7,14 @@ concrete/computerwall006b	pbr_blue_plaster_wall
 concrete/computerwall002	pbr_concrete_wall_009	
 concrete/computerwall003a	pbr_concrete_wall_009	
 concrete/computerwall005a	pbr_concrete_wall_009	
-concrete/concretewall008b	pbr_PaintedPlaster012	
+concrete/concretewall008b	pbr_concrete_wall_005	
 tile/tile_ceiling_001a	pbr_PaintedPlaster017	
 props/computer_panel_005b	pbr_Metal038	
 props/computer_panel_006b	pbr_Plaster004	
 models/props_mining/computer_industrial01	pbr_Metal038	
 signs/hazard_yellow001	pbr_yellow_plaster	
+skybox/cloud001a	invisible	
+skybox/cloud001b	invisible	
+skybox/cloud001c	invisible	
+skybox/cloud001d	invisible	
+concrete/concretewall001a	pbr_Concrete008	
