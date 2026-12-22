@@ -207,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal013",
+   "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal013",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -223,7 +223,7 @@
    "url": "https://ambientcg.com/view?id=Fabric044",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -327,10 +327,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Carpet001",
+   "name": "pbr_Fabric049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet001",
+   "url": "https://ambientcg.com/view?id=Fabric049",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
@@ -413,7 +413,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 138
+   "uses": 73
   },
   {
    "kind": "model",
@@ -434,6 +434,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 131
   },
   {
    "kind": "model",
@@ -477,13 +487,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 82
+   "name": "lib/ph_wooden_lantern_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_lantern_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "model",

@@ -8,8 +8,8 @@
   "drawn": 54,
   "by_tier": {
    "addon": 8,
-   "default": 22,
-   "map": 19
+   "default": 21,
+   "map": 20
   },
   "free_by_tier": {
    "addon": 52,
@@ -21,7 +21,6 @@
    "metal/metalchrome002",
    "metal/metaldoor001",
    "models/pirate_ship/cannonball",
-   "models/props_c17/paper01",
    "models/weapons/archersword",
    "models/weapons/bigaxe",
    "models/weapons/blunderbus_skin",
@@ -48,9 +47,10 @@
   "looked_up": 32,
   "by_tier": {
    "category": 4,
-   "default": 25,
+   "default": 22,
    "detail": 2,
-   "fallback": 1
+   "fallback": 1,
+   "map": 3
   }
  },
  "sounds": {
@@ -135,8 +135,8 @@
  },
  "prop_fit": {
   "rescaled": 238,
-  "fits": 156,
+  "fits": 221,
   "boxed": 10,
-  "unmeasured": 138
+  "unmeasured": 73
  }
 }
