@@ -147,11 +147,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete009",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
