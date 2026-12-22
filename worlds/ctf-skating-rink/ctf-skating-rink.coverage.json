@@ -62,9 +62,10 @@
   "looked_up": 28,
   "by_tier": {
    "category": 9,
-   "default": 14,
+   "default": 13,
    "detail": 3,
-   "fallback": 2
+   "fallback": 1,
+   "map": 2
   }
  },
  "sounds": {
@@ -127,8 +128,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/frog.mdl",
-   "props_spytech/watercooler.mdl"
+   "props_2fort/frog.mdl"
   ],
   "sounds_unmapped": [
    "beetle/beep3.wav",
@@ -198,7 +198,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 1,
   "sounds_unmapped": 15,
   "classes_unmapped": 10,
   "keys_unmapped": 7,
@@ -208,10 +208,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 210,
+  "rescaled": 214,
   "boxed": 86,
   "fitted_in": 10,
-  "fits": 129,
-  "unmeasured": 124
+  "fits": 131,
+  "unmeasured": 120
  }
 }
