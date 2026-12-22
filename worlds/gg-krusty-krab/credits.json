@@ -27,11 +27,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor056",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor056",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/old_planks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 25
   },
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_plaster_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Plaster003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_plaster_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Plaster003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal058C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal058C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
@@ -187,23 +187,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_PaintedPlaster017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -231,16 +221,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=SheetMetal002",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal058B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal058B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -377,20 +357,20 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_industrial_pipe_lamp",
-   "author": "Mateusz Sadek",
+   "name": "lib/ph_fern_02",
+   "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
+   "url": "https://polyhaven.com/a/fern_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
   },
   {
    "kind": "model",
-   "name": "lib/ph_island_tree_02",
-   "author": "Rob Tuytel, Rico Cilliers",
+   "name": "lib/ph_industrial_pipe_lamp",
+   "author": "Mateusz Sadek",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/island_tree_02",
+   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4

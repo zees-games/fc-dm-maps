@@ -6,5 +6,12 @@ spongebob/krusty_krab/box	pbr_Wood049	#ffffff
 spongebob/krusty_krab/box_patties	pbr_Wood049	#ffe8c4
 # a weathered beam was drawn as a carved stone wall
 cs_italy/woodbeam01	pbr_rough_wood	#f2ccba
-# plain white was drawn as wallpaper
-cs_havana/white	pbr_white_plaster_02	
+# plain white was drawn as grey plaster (0.56 luma); the original is full white
+cs_havana/white	pbr_Plaster003	#ffffff
+# the fences (most of the map) are grey-brown weathered upright planks, drawn as orange parquet
+cs_italy/pwood1	pbr_old_planks_02	
+# the flat painted toilet and kitchen walls and doors were drawn as blotched, rusted metal and stained plaster
+spongebob/krusty_krab/metalwall02	pbr_PaintedPlaster017	#e6f2ff
+spongebob/krusty_krab/metalwall01	pbr_blue_plaster_weathered	
+spongebob/krusty_krab/closed	pbr_PaintedPlaster017	#ffdde0
+realworldtextures/walls/daiquiriice	pbr_PaintedPlaster017	#f6fff0
