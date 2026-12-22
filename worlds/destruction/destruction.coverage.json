@@ -7,9 +7,10 @@
   "looked_up": 80,
   "drawn": 80,
   "by_tier": {
-   "addon": 61,
+   "addon": 53,
    "default": 17,
-   "fallback": 2
+   "fallback": 1,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 76,
@@ -21,16 +22,13 @@
    "de_chateau/brickiend01a",
    "de_train/train_brick_wall_trim",
    "destruction/door_001",
-   "destruction/light_01",
    "metal/offroofa",
    "realworldtextures/new/woodfloor_a03",
    "realworldtextures/newer/0/bricks_0_07",
    "realworldtextures/newer/0/bricks_0_09",
    "realworldtextures/newer/0/bricks_0_17",
-   "realworldtextures/newer/0/bricks_0_18",
    "realworldtextures/newer/0/bricks_0_19",
    "realworldtextures/newer/1/grass_1_11",
-   "tile/tileroof002a",
    "wood/infflra",
    "wood/milbeams001",
    "wood/wooddoor026a"
@@ -39,7 +37,8 @@
  "models": {
   "looked_up": 10,
   "by_tier": {
-   "default": 10
+   "default": 9,
+   "map": 1
   }
  },
  "sounds": {
@@ -77,8 +76,7 @@
  },
  "lists": {
   "textures_unmapped": [
-   "DESTRUCTION/BARB_001",
-   "DESTRUCTION/LIGHT_01"
+   "DESTRUCTION/BARB_001"
   ],
   "textures_flat": [],
   "models_unmapped": [],
@@ -93,7 +91,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 1,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,

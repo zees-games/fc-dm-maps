@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks065",
+   "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks065",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 43
@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble018",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble018",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 80
   },
@@ -53,7 +53,7 @@
    "url": "https://polyhaven.com/a/worn_tile_floor",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 215
+   "uses": 62
   },
   {
    "kind": "texture",
@@ -67,6 +67,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_roof_tiles_14",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/roof_tiles_14",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 153
+  },
+  {
+   "kind": "texture",
    "name": "pbr_WoodFloor041",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -77,11 +87,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones011",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_03",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones011",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_03",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 34
   },
@@ -187,13 +197,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_brick_wall_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_brick_wall_08",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_brick_wall_03",
+   "url": "https://polyhaven.com/a/brick_wall_08",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 78
+   "uses": 80
   },
   {
    "kind": "texture",
@@ -207,13 +217,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster007",
+   "name": "pbr_PaintedPlaster017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster007",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -347,16 +357,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brick_wall_08",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brick_wall_08",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_rough_wood",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -367,13 +367,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor022",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor022",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/old_planks_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 35
+   "uses": 37
   },
   {
    "kind": "texture",
@@ -397,11 +397,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks093",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plaster_grey_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks093",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plaster_grey_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 16
   },
@@ -497,16 +497,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_plank_flooring",
    "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -574,16 +564,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_old_planks_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_planks_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -747,11 +727,11 @@
   },
   {
    "kind": "model",
-   "name": "tree",
+   "name": "pirate/palm",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
    "attribution": false,
    "uses": 6
   },
