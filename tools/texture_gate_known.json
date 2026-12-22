@@ -410,8 +410,7 @@
  },
  "ctf-hall-of-death": {
   "wrong": [
-   "concrete/concretewall006",
-   "concrete/concretewall008c"
+   "concrete/concretewall006"
   ]
  },
  "ctf-installation-v2": {

@@ -167,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_preconcrete_wall_001",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/preconcrete_wall_001",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -207,20 +207,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
+   "name": "pbr_wood_textured_concrete",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "url": "https://polyhaven.com/a/wood_textured_concrete",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_dirty_concrete",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_wall_005",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/dirty_concrete",
+   "url": "https://polyhaven.com/a/concrete_wall_005",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
@@ -297,6 +297,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlightbig",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 70
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_machine-connection-hole",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -317,26 +327,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_11x44x34_5a5e5c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 58
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_painted_wooden_cabinet_02",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -344,6 +334,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",

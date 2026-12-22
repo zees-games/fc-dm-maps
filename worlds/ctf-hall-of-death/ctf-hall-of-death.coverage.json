@@ -7,15 +7,14 @@
   "looked_up": 32,
   "drawn": 32,
   "by_tier": {
-   "default": 23,
-   "map": 9
+   "default": 22,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 29,
    "default": 3
   },
   "nearest_photo": [
-   "concrete/computerwall005e",
    "concrete/computerwall009",
    "concrete/concretefloor006",
    "concrete/concretefloor007",
@@ -41,9 +40,10 @@
   "looked_up": 44,
   "by_tier": {
    "category": 11,
-   "default": 26,
+   "default": 25,
    "detail": 1,
-   "fallback": 6
+   "fallback": 6,
+   "map": 1
   }
  },
  "sounds": {
@@ -150,10 +150,10 @@
   "gameplay_lost": 6
  },
  "prop_fit": {
-  "rescaled": 84,
+  "rescaled": 72,
   "boxed": 13,
   "fitted_in": 7,
-  "fits": 20,
-  "unmeasured": 58
+  "fits": 36,
+  "unmeasured": 54
  }
 }
