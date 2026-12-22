@@ -1,0 +1,4 @@
+# Map tier for gg-woods (pass 2): ferns, cattail reeds and temperate trees; the shared picks drew a lime cartoon bush, potted plants, coconut palms. busch01/02 keep the shared pick: both shrub_02 cuts and a fitted fern all but vanish in game.
+^models/props_foliage/cattails\.mdl$	lib/fxcattails	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^models/props/cs_militia/fern01\.mdl$	lib/ph_fern_02	Poly Haven	https://polyhaven.com/a/fern_02	Rob Tuytel, Rico Cilliers	CC0-1.0

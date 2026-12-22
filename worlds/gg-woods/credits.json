@@ -13,25 +13,45 @@
    "url": "https://ambientcg.com/view?id=Ground023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 43
+   "uses": 28
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_forest_floor",
+   "author": "eye-candy.xyz",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/forest_floor",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 28
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground037",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Ground037",
    "source": "ambientCG",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rocks_ground_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rocks_ground_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },
@@ -97,6 +117,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxcattails",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_nature-kit_plant_bushDetailed",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -127,6 +157,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_fern_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fern_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 30
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_island_tree_01",
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -147,22 +187,12 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_potted_plant_02",
+   "name": "lib/ph_tree_small_02",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
+   "url": "https://polyhaven.com/a/tree_small_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 22
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
    "uses": 17
   },
   {
@@ -174,16 +204,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_stylized_bush_9d9ce7",
-   "author": "Daniel",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 30
   }
  ]
 }

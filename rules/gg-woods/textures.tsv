@@ -1,3 +1,6 @@
 # Map tier for gg-woods: the cliff face took paving stones and a dirt blend took wooden planks; pin rock and mud.
-nature/rockwall010b	pbr_Rock038	
+# Pass 2: the ground drew mown grass where the original is leaf litter, and the earth banks drew gravel.
+nature/blendmilground008_2_plants	pbr_Ground023+pbr_forest_floor	
+nature/blendmilground005_2	pbr_aerial_ground_rock+pbr_Ground037	
+nature/rockwall010b	pbr_rocks_ground_04	
 fy_woods/blendmildg	pbr_brown_mud	

@@ -5,19 +5,16 @@
  "sha256": "49b7d54b554fe58087618d2891ad391ce939ef263b675c914ecd43a89390facd",
  "textures": {
   "looked_up": 7,
-  "drawn": 8,
+  "drawn": 9,
   "by_tier": {
-   "addon": 1,
-   "default": 4,
-   "map": 2
+   "default": 3,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 6,
+   "addon": 7,
    "default": 2
   },
   "nearest_photo": [
-   "nature/blendmilground005_2",
-   "nature/blendmilground008_2_plants",
    "tree_deciduous_01a_trunk"
   ]
  },
@@ -25,8 +22,9 @@
   "looked_up": 23,
   "by_tier": {
    "category": 7,
-   "default": 14,
+   "default": 10,
    "dropped": 1,
+   "map": 4,
    "skybox": 1
   }
  },
@@ -92,9 +90,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 100,
+  "rescaled": 108,
   "fitted_in": 10,
-  "fits": 169,
+  "fits": 161,
   "rescaled_upright": 5
  }
 }
