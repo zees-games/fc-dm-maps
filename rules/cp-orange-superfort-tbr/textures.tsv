@@ -1,9 +1,6 @@
-# cp-orange-superfort-tbr (texture_sheet): orange dev walls are flat orange (no prototype grid: devgrid gate), team dev walls a near-flat red and blue; hazard strip striped.
-dev/dev_measuregeneric01	pbr_DiamondPlate006A	
-oj/dev_measuregeneric01red	pbr_red_brick_pavers	
-oj/dev_measuregeneric01blu	pbr_Fabric023	
+# cp-orange-superfort-tbr is a developer-textured map: its dev/ and oj/dev_ walls, floors and team trims read as
+# measurement grids in the original colours (owner 2026-12-22), which the converter draws by default.
 props/hazardstrip001a	pbr_gs_hazard_yellow	
 tools/toolsblack	pbr_white_plaster_02	#050505
-dev/dev_measurehall01	pbr_DiamondPlate006A	
-dev/dev_measurecrate02	pbr_DiamondPlate006A	
-dev/dev_measuregeneric01b	pbr_Asphalt003	
+oj/dev_measuregeneric01red	devgrid	
+oj/dev_measuregeneric01blu	devgrid	

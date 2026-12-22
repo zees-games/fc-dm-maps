@@ -7,36 +7,6 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate006A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 69
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Asphalt003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 65
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_red_brick_pavers",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_brick_pavers",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 27
-  },
-  {
-   "kind": "texture",
    "name": "pbr_gs_hazard_yellow",
    "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
@@ -44,16 +14,6 @@
    "source": "GameSpice",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 25
   },
   {
    "kind": "model",
@@ -87,13 +47,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_woodshelves",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/fxfloorlightbig",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 114
+   "uses": 110
   },
   {
    "kind": "model",

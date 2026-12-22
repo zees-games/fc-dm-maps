@@ -7,13 +7,13 @@
   "looked_up": 10,
   "drawn": 10,
   "by_tier": {
-   "addon": 1,
+   "addon": 5,
    "default": 1,
-   "map": 8
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 8,
-   "default": 1
+   "addon": 1,
+   "default": 8
   },
   "nearest_photo": []
  },
@@ -21,8 +21,9 @@
   "looked_up": 24,
   "by_tier": {
    "category": 6,
-   "default": 15,
+   "default": 14,
    "fallback": 2,
+   "map": 1,
    "skybox": 1
   }
  },
@@ -127,7 +128,7 @@
   "rescaled": 87,
   "fitted_in": 2,
   "boxed": 10,
-  "unmeasured": 60,
-  "fits": 99
+  "unmeasured": 28,
+  "fits": 131
  }
 }
