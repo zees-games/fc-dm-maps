@@ -7,19 +7,15 @@
   "looked_up": 10,
   "drawn": 10,
   "by_tier": {
-   "addon": 5,
-   "default": 3,
-   "fallback": 2
+   "addon": 4,
+   "default": 1,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 8,
    "default": 1
   },
-  "nearest_photo": [
-   "oj/dev_measuregeneric01blu",
-   "oj/dev_measuregeneric01red",
-   "props/hazardstrip001a"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 24,
@@ -77,10 +73,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "OJ/DEV_MEASUREGENERIC01BLU",
-   "OJ/DEV_MEASUREGENERIC01RED"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/cow001_reference.mdl",
@@ -119,7 +112,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 0,
@@ -135,6 +128,6 @@
   "fitted_in": 2,
   "boxed": 10,
   "unmeasured": 105,
-  "fits": 43
+  "fits": 45
  }
 }

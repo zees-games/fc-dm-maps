@@ -269,18 +269,6 @@
    "concrete/computerwall005d"
   ]
  },
- "cp-orange-superfort-tbr": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "unmapped": [
-   "oj/dev_measuregeneric01blu",
-   "oj/dev_measuregeneric01red"
-  ],
-  "wrong": [
-   "dev/dev_measuregeneric01"
-  ]
- },
  "cp-orange-vertical": {
   "wrong": [
    "dev/dev_measuregeneric01"
