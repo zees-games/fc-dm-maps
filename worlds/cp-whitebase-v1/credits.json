@@ -377,16 +377,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 55
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal024",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -514,16 +504,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 49
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -667,16 +647,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground032",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground032",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal046B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -684,6 +654,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
   },
   {
    "kind": "model",
@@ -743,7 +723,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 11
+   "uses": 9
   },
   {
    "kind": "model",
@@ -777,13 +757,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_105x94x80_7a6a58",
+   "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 242
+   "uses": 291
   },
   {
    "kind": "model",
@@ -804,6 +784,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Television_01",
+   "author": "Gabriel Radi\u0107",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Television_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -903,7 +893,7 @@
    "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "sound",

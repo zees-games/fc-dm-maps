@@ -21,11 +21,11 @@
   ]
  },
  "models": {
-  "looked_up": 66,
+  "looked_up": 73,
   "by_tier": {
-   "category": 26,
-   "default": 38,
-   "fallback": 2
+   "category": 28,
+   "default": 42,
+   "detail": 3
   }
  },
  "sounds": {
@@ -77,10 +77,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props_farm/welding_machine01.mdl",
-   "props_trainyard/train_loader001.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [
    "func_respawnroom",
@@ -105,7 +102,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -118,7 +115,7 @@
   "rescaled": 185,
   "fitted_in": 40,
   "boxed": 2,
-  "fits": 103,
-  "unmeasured": 87
+  "fits": 111,
+  "unmeasured": 167
  }
 }

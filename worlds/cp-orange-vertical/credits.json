@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Ground002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 8
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -167,16 +167,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -227,13 +217,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_retro-urban-kit_tree-shrub",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/retro-urban-kit",
+   "source": "Kenney Retro Urban Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/own_box_123x12x25_e8e8e0",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 95
+   "uses": 97
   },
   {
    "kind": "model",
@@ -264,6 +264,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_potted_plant_04",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/potted_plant_04",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "model",
@@ -323,7 +333,7 @@
    "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 4
+   "uses": 2
   }
  ]
 }

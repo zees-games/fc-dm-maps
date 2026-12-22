@@ -647,16 +647,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -667,17 +657,27 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_piperunflat",
-   "author": "Gamespice (modelled for map)",
+   "name": "lib/dm_cooling_tank",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/cooling_tank.py",
+   "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
+   "name": "lib/dm_pipestraight",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ventgrille",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
@@ -693,7 +693,17 @@
    "url": "https://github.com/modcommunity/dot-map",
    "source": "Modelled for dot-map",
    "attribution": false,
-   "uses": 4
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -707,13 +717,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_134x84x6_c8a020",
+   "name": "lib/own_box_13x565x12_707878",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 215
+   "uses": 255
   },
   {
    "kind": "model",
@@ -781,16 +791,6 @@
    "author": "MP",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_modular_airduct_circular_01",
-   "author": "Riley Queen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -877,6 +877,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_utility_box_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_radio_transceiver",
+   "author": "Mateusz Sadek",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_radio_transceiver",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wall_clock",
    "author": "PierreB3D",
    "licence": "CC0-1.0",
@@ -904,6 +924,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 16
   },
   {
    "kind": "model",

@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Ground045",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground045",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 7
   },
@@ -397,13 +397,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_pipestraight",
+   "name": "lib/dm_pipeelbow",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 14
   },
   {
    "kind": "model",
@@ -443,7 +443,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 33
+   "uses": 26
   },
   {
    "kind": "model",
@@ -477,13 +477,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_134x47x6_c8a020",
+   "name": "lib/own_box_11x44x34_5a5e5c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 158
+   "uses": 219
   },
   {
    "kind": "model",
@@ -603,7 +603,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 12
+   "uses": 8
   },
   {
    "kind": "model",
@@ -614,6 +614,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 22
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_03",
+   "author": "Jenelle van Heerden, Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_cliff_01",
+   "author": "Jenelle van Heerden, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -654,6 +674,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rock_face_01",
+   "author": "Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "model",
@@ -753,7 +783,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 14
+   "uses": 16
   },
   {
    "kind": "model",
@@ -793,7 +823,7 @@
    "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "model",

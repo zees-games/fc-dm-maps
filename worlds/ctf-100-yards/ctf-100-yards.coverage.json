@@ -7,12 +7,12 @@
   "looked_up": 89,
   "drawn": 89,
   "by_tier": {
-   "addon": 9,
-   "default": 66,
+   "addon": 8,
+   "default": 67,
    "map": 14
   },
   "free_by_tier": {
-   "addon": 84,
+   "addon": 82,
    "default": 5
   },
   "nearest_photo": [
@@ -82,11 +82,12 @@
   ]
  },
  "models": {
-  "looked_up": 144,
+  "looked_up": 173,
   "by_tier": {
-   "category": 24,
-   "default": 95,
-   "fallback": 10,
+   "category": 27,
+   "default": 115,
+   "detail": 9,
+   "fallback": 7,
    "skybox": 15
   }
  },
@@ -136,12 +137,9 @@
    "props_2fort/lunchbag.mdl",
    "props_2fort/pick001.mdl",
    "props_2fort/thermos.mdl",
-   "props_farm/sewer_cap001a.mdl",
    "props_gameplay/tape_wrap.mdl",
    "props_gameplay/weight_scale.mdl",
-   "props_granary/grain_sack.mdl",
-   "props_spytech/watercooler.mdl",
-   "props_trainyard/crane_platform001.mdl"
+   "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
    "ambient/computer_tape2.wav",
@@ -166,7 +164,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 10,
+  "models_unmapped": 7,
   "sounds_unmapped": 2,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -176,9 +174,9 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 526,
-  "fits": 309,
-  "unmeasured": 309,
+  "rescaled": 537,
+  "fits": 321,
+  "unmeasured": 369,
   "boxed": 82,
   "fitted_in": 34
  }

@@ -7,13 +7,13 @@
   "looked_up": 119,
   "drawn": 119,
   "by_tier": {
-   "addon": 28,
-   "default": 69,
+   "addon": 27,
+   "default": 70,
    "fallback": 9,
    "map": 13
   },
   "free_by_tier": {
-   "addon": 104,
+   "addon": 103,
    "default": 14
   },
   "nearest_photo": [
@@ -82,11 +82,12 @@
   ]
  },
  "models": {
-  "looked_up": 99,
+  "looked_up": 107,
   "by_tier": {
-   "category": 18,
+   "category": 19,
    "default": 72,
-   "fallback": 5,
+   "detail": 8,
+   "fallback": 4,
    "skybox": 4
   }
  },
@@ -184,7 +185,6 @@
   "models_unmapped": [
    "props_2fort/hose001.mdl",
    "props_spytech/fire_bell01.mdl",
-   "props_spytech/siren001.mdl",
    "props_spytech/time_card_machine.mdl",
    "props_spytech/watercooler.mdl"
   ],
@@ -247,7 +247,7 @@
  "counts": {
   "textures_unmapped": 9,
   "textures_flat": 0,
-  "models_unmapped": 5,
+  "models_unmapped": 4,
   "sounds_unmapped": 3,
   "classes_unmapped": 6,
   "keys_unmapped": 20,
@@ -259,9 +259,9 @@
  "prop_fit": {
   "rescaled": 310,
   "rescaled_upright": 8,
-  "fits": 130,
+  "fits": 197,
   "boxed": 29,
   "fitted_in": 16,
-  "unmeasured": 158
+  "unmeasured": 113
  }
 }

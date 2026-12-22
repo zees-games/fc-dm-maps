@@ -13,7 +13,7 @@
    "map": 11
   },
   "free_by_tier": {
-   "addon": 95,
+   "addon": 93,
    "default": 3
   },
   "nearest_photo": [
@@ -101,11 +101,12 @@
   ]
  },
  "models": {
-  "looked_up": 224,
+  "looked_up": 256,
   "by_tier": {
-   "category": 63,
-   "default": 123,
-   "fallback": 38
+   "category": 93,
+   "default": 127,
+   "detail": 28,
+   "fallback": 8
   }
  },
  "sounds": {
@@ -165,44 +166,14 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "hybridphysx/c_destruction_part1.mdl",
-   "hybridphysx/c_destruction_part10.mdl",
-   "hybridphysx/c_destruction_part11.mdl",
-   "hybridphysx/c_destruction_part12.mdl",
-   "hybridphysx/c_destruction_part13.mdl",
-   "hybridphysx/c_destruction_part14.mdl",
-   "hybridphysx/c_destruction_part2.mdl",
-   "hybridphysx/c_destruction_part3.mdl",
-   "hybridphysx/c_destruction_part4.mdl",
-   "hybridphysx/c_destruction_part5.mdl",
-   "hybridphysx/c_destruction_part7.mdl",
-   "hybridphysx/c_destruction_part8.mdl",
-   "hybridphysx/c_destruction_part9.mdl",
    "hybridphysx/internaldestructionslab.mdl",
    "hybridphysx/predestructionslab.mdl",
    "props_2fort/bullskull001.mdl",
-   "props_2fort/chimney003.mdl",
-   "props_2fort/chimney004.mdl",
-   "props_2fort/chimney005.mdl",
-   "props_2fort/chimney006.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/hubcap.mdl",
    "props_2fort/pick001.mdl",
-   "props_farm/sewer_cap001a.mdl",
-   "props_farm/sewer_grate_end01.mdl",
-   "props_farm/silo001.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_mining/conveyor_belt.mdl",
-   "props_mining/crane001.mdl",
-   "props_mining/crane002.mdl",
-   "props_mining/crane003.mdl",
-   "props_mining/minehead.mdl",
-   "props_mining/watertower.mdl",
    "props_spytech/fire_bell01.mdl",
-   "props_spytech/fire_bell02.mdl",
-   "props_spytech/siren.mdl",
-   "props_spytech/siren001.mdl",
-   "props_trainyard/drainage_grate01.mdl"
+   "props_spytech/fire_bell02.mdl"
   ],
   "sounds_unmapped": [
    "announcer.roundends2minutes",
@@ -286,7 +257,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 38,
+  "models_unmapped": 8,
   "sounds_unmapped": 5,
   "classes_unmapped": 8,
   "keys_unmapped": 2,
@@ -298,8 +269,8 @@
  "prop_fit": {
   "rescaled": 1291,
   "fitted_in": 143,
-  "fits": 809,
+  "fits": 948,
   "boxed": 108,
-  "unmeasured": 627
+  "unmeasured": 712
  }
 }

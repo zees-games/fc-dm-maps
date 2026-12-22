@@ -7,8 +7,8 @@
   "looked_up": 127,
   "drawn": 130,
   "by_tier": {
-   "addon": 6,
-   "default": 98,
+   "addon": 5,
+   "default": 99,
    "fallback": 1,
    "map": 22
   },
@@ -115,11 +115,12 @@
   ]
  },
  "models": {
-  "looked_up": 223,
+  "looked_up": 262,
   "by_tier": {
-   "category": 71,
-   "default": 136,
-   "fallback": 13,
+   "category": 80,
+   "default": 146,
+   "detail": 29,
+   "fallback": 4,
    "skybox": 3
   }
  },
@@ -193,18 +194,9 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/pick001.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_forest/chimney04.mdl",
-   "props_forest/chimney05.mdl",
-   "props_forest/wood_patch1_small.mdl",
-   "props_forest/wood_platform2.mdl",
    "props_gameplay/tape_wrap.mdl",
    "props_spytech/fire_bell02.mdl",
-   "props_spytech/watercooler.mdl",
-   "props_well/brewing_vat.mdl",
-   "props_well/overhead_crane.mdl",
-   "weapons/c_models/c_bat.mdl",
-   "weapons/c_models/c_wooden_bat/c_wooden_bat.mdl"
+   "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
    "ambient/computer_tape.wav",
@@ -274,7 +266,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 4,
   "sounds_unmapped": 8,
   "classes_unmapped": 7,
   "keys_unmapped": 11,
@@ -284,11 +276,11 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "rescaled": 713,
+  "rescaled": 726,
   "fitted_in": 51,
-  "fits": 422,
+  "fits": 510,
   "boxed": 70,
   "rescaled_upright": 9,
-  "unmeasured": 390
+  "unmeasured": 443
  }
 }

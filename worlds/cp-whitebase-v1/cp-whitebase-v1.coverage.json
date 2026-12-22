@@ -5,7 +5,7 @@
  "sha256": "4eaf98bb965934ec67e394f1b52d1a8f83dabde03fbcb3c60ebb65f8560e88db",
  "textures": {
   "looked_up": 93,
-  "drawn": 95,
+  "drawn": 94,
   "by_tier": {
    "addon": 27,
    "default": 42,
@@ -13,7 +13,7 @@
    "map": 20
   },
   "free_by_tier": {
-   "addon": 87,
+   "addon": 84,
    "default": 6
   },
   "nearest_photo": [
@@ -47,6 +47,8 @@
    "metal/officedoor002",
    "metal/wall014d",
    "metal/wall016d",
+   "models/douga/haro2",
+   "models/douga/tutorial",
    "models/props_combine/combine_interface_disp",
    "models/props_lab/eyescanner_disp",
    "props/combine_display01a",
@@ -58,11 +60,12 @@
   ]
  },
  "models": {
-  "looked_up": 86,
+  "looked_up": 89,
   "by_tier": {
-   "category": 11,
-   "default": 55,
-   "fallback": 8,
+   "category": 18,
+   "default": 56,
+   "detail": 2,
+   "fallback": 1,
    "skybox": 12
   }
  },
@@ -135,14 +138,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney008.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_granary/grain_machinery_set1.mdl",
-   "props_granary/grain_machinery_set3.mdl",
-   "props_hydro/cap_point_arrow.mdl",
-   "props_well/brewing_vat.mdl",
-   "props_well/distillery_still.mdl",
-   "props_well/overhead_crane.mdl"
+   "props_hydro/cap_point_arrow.mdl"
   ],
   "sounds_unmapped": [
    "ambient.computerworking",
@@ -204,7 +200,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 8,
+  "models_unmapped": 1,
   "sounds_unmapped": 2,
   "classes_unmapped": 7,
   "keys_unmapped": 6,
@@ -214,10 +210,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 555,
+  "rescaled": 551,
   "boxed": 64,
   "fitted_in": 120,
-  "fits": 239,
-  "unmeasured": 242
+  "fits": 241,
+  "unmeasured": 291
  }
 }

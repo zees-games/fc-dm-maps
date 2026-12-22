@@ -7,8 +7,8 @@
   "looked_up": 134,
   "drawn": 146,
   "by_tier": {
-   "addon": 7,
-   "default": 83,
+   "addon": 6,
+   "default": 84,
    "fallback": 2,
    "map": 42
   },
@@ -110,11 +110,12 @@
   ]
  },
  "models": {
-  "looked_up": 130,
+  "looked_up": 143,
   "by_tier": {
-   "category": 28,
-   "default": 82,
-   "fallback": 13,
+   "category": 33,
+   "default": 87,
+   "detail": 8,
+   "fallback": 8,
    "skybox": 7
   }
  },
@@ -163,15 +164,10 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney001.mdl",
-   "props_2fort/chimney003.mdl",
-   "props_2fort/chimney005.mdl",
-   "props_2fort/chimney006.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/hubcap.mdl",
    "props_2fort/lunchbag.mdl",
    "props_2fort/thermos.mdl",
-   "props_farm/sewer_cap001a.mdl",
    "props_gameplay/weight_scale.mdl",
    "props_hydro/cap_point_arrow_small.mdl",
    "props_spytech/fire_bell01.mdl",
@@ -202,7 +198,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 8,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 1,
@@ -212,10 +208,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 727,
+  "rescaled": 713,
   "boxed": 121,
-  "fits": 352,
+  "fits": 372,
   "fitted_in": 56,
-  "unmeasured": 352
+  "unmeasured": 421
  }
 }

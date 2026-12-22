@@ -477,6 +477,26 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal032",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal032",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Carpet001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Carpet001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -501,16 +521,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=PavingStones001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Carpet001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 0
@@ -553,7 +563,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "model",
@@ -593,7 +603,7 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 11
   },
   {
    "kind": "model",
@@ -604,6 +614,16 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_windowpane",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -643,7 +663,7 @@
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 6
   },
   {
    "kind": "model",
@@ -663,7 +683,17 @@
    "url": "https://kenney.nl/assets/food-kit",
    "source": "Kenney Food Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_rugRectangle",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -673,17 +703,17 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 27
+   "uses": 49
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_log_stackLarge",
+   "name": "lib/kenney_nature-kit_bridge_stone",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 10
+   "uses": 19
   },
   {
    "kind": "model",
@@ -693,7 +723,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 6
+   "uses": 14
   },
   {
    "kind": "model",
@@ -723,7 +753,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 624
+   "uses": 673
   },
   {
    "kind": "model",
@@ -734,6 +764,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Chandelier_03",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Chandelier_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 17
   },
   {
    "kind": "model",
@@ -807,6 +847,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_hanging_picture_frame_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_picture_frame_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hanging_picture_frame_03",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_picture_frame_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_industrial_coffee_table",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -814,6 +874,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 17
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_jacaranda_tree",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/jacaranda_tree",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -827,13 +897,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_modular_airduct_circular_01",
-   "author": "Riley Queen",
+   "name": "lib/ph_namaqualand_boulder_03",
+   "author": "Jenelle van Heerden, Dario Barresi",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 13
   },
   {
    "kind": "model",
@@ -843,7 +913,27 @@
    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_cliff_01",
+   "author": "Jenelle van Heerden, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_cliff_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_cliff_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -887,13 +977,33 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_rock_face_01",
+   "author": "Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_rock_moss_set_01",
    "author": "Kless Gyzen",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/rock_moss_set_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -947,13 +1057,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_spinning_wheel_01",
+   "author": "Sofia Pahaoja",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/spinning_wheel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_utility_box_02",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/utility_box_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1024,6 +1144,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_oak_tree_6468dd",
+   "author": "evolveduk",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 52
   },
   {
    "kind": "model",

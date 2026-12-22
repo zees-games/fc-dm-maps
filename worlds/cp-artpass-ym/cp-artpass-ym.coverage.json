@@ -4,13 +4,13 @@
  "map": "cp-artpass-ym",
  "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
  "textures": {
-  "looked_up": 82,
+  "looked_up": 84,
   "drawn": 168,
   "by_tier": {
-   "addon": 3,
-   "default": 62,
+   "addon": 2,
+   "default": 63,
    "fallback": 4,
-   "map": 13
+   "map": 15
   },
   "free_by_tier": {
    "addon": 163,
@@ -92,10 +92,6 @@
    "models/props_halloween/coffin_01a",
    "models/props_halloween/coffin_02",
    "models/props_halloween/coffin_02a",
-   "models/props_halloween/couch_01",
-   "models/props_halloween/couch_01a",
-   "models/props_halloween/curtains_01",
-   "models/props_halloween/curtains_02",
    "models/props_halloween/fireplace_01",
    "models/props_halloween/fireplace_02",
    "models/props_halloween/gargoyle_01",
@@ -122,9 +118,6 @@
    "models/props_halloween/oak_leaf_sheet_01",
    "models/props_halloween/oak_leaf_sheet_02",
    "models/props_halloween/oak_leaf_sheet_03",
-   "models/props_halloween/observatory_dome",
-   "models/props_halloween/ornate_rug_01",
-   "models/props_halloween/ornate_rug_01a",
    "models/props_halloween/painting_sheet_01",
    "models/props_halloween/painting_sheet_02",
    "models/props_halloween/portrait_01",
@@ -165,11 +158,12 @@
   ]
  },
  "models": {
-  "looked_up": 252,
+  "looked_up": 267,
   "by_tier": {
-   "category": 77,
-   "default": 144,
-   "fallback": 25,
+   "category": 94,
+   "default": 152,
+   "detail": 7,
+   "fallback": 8,
    "skybox": 6
   }
  },
@@ -244,29 +238,12 @@
   "models_unmapped": [
    "props_2fort/frog.mdl",
    "props_2fort/hose001.mdl",
-   "props_forest/chimney01.mdl",
-   "props_forest/chimney04.mdl",
-   "props_forest/chimney06.mdl",
-   "props_forest/chimney08.mdl",
-   "props_forest/chimney09.mdl",
-   "props_forest/waterfall001.mdl",
-   "props_forest/wood_patch1_small.mdl",
    "props_gameplay/tape_wrap.mdl",
    "props_halloween/banner_01.mdl",
-   "props_halloween/cobweb_01.mdl",
-   "props_halloween/cobweb_02.mdl",
-   "props_halloween/cobweb_04.mdl",
    "props_halloween/immortality_machine_01.mdl",
-   "props_halloween/observatory.mdl",
    "props_halloween/portrait_01.mdl",
    "props_halloween/scarecrow_01.mdl",
-   "props_halloween/smlprop_ghost.mdl",
-   "props_halloween/smlprop_spider.mdl",
-   "props_halloween/spooky_eyes_01.mdl",
-   "props_halloween/tarp_01.mdl",
-   "props_halloween/waterfall001.mdl",
-   "props_mining/crane001.mdl",
-   "props_mining/crane001_small.mdl"
+   "props_halloween/smlprop_spider.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -314,7 +291,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 25,
+  "models_unmapped": 8,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 7,
@@ -324,10 +301,10 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 604,
+  "rescaled": 596,
   "boxed": 93,
-  "fits": 527,
+  "fits": 703,
   "fitted_in": 32,
-  "unmeasured": 624
+  "unmeasured": 673
  }
 }

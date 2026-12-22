@@ -103,7 +103,7 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/cooling_tank.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 1
+   "uses": 3
   },
   {
    "kind": "model",
@@ -117,6 +117,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_traincar",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -124,6 +134,16 @@
    "source": "dot-map Blender remodel",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_building-kit_stairs-center-short",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -157,23 +177,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_balcony-ladder-top",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/retro-urban-kit",
-   "source": "Kenney Retro Urban Kit",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_123x245x14_7a6a58",
+   "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 87
+   "uses": 167
   },
   {
    "kind": "model",
@@ -273,7 +283,7 @@
    "url": "https://polyhaven.com/a/utility_box_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -284,16 +294,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 24
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_chemical_tank_63c001",
-   "author": "Mkc",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-63c001e74ff5402fbcf1338479c9c0c5",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -313,7 +313,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 22
+   "uses": 24
   },
   {
    "kind": "sound",

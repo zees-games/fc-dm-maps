@@ -7,16 +7,6 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_DiamondPlate008D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -357,16 +347,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Clay001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -637,16 +617,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_airintake",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -677,7 +647,17 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
+   "name": "lib/dm_pipeelbow",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ventgrille",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
@@ -697,6 +677,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_windowpane",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -713,7 +703,7 @@
    "url": "https://github.com/modcommunity/dot-map",
    "source": "Modelled for dot-map",
    "attribution": false,
-   "uses": 6
+   "uses": 12
   },
   {
    "kind": "model",
@@ -723,7 +713,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 4
   },
   {
    "kind": "model",
@@ -733,17 +723,27 @@
    "url": "https://kenney.nl/assets/food-kit",
    "source": "Kenney Food Kit",
    "attribution": false,
-   "uses": 9
+   "uses": 14
   },
   {
    "kind": "model",
-   "name": "lib/own_box_101x117x91_7a7a78",
+   "name": "lib/kenney_pirate-kit_bottle-large",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_11x44x34_5a5e5c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 306
+   "uses": 366
   },
   {
    "kind": "model",
@@ -877,6 +877,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_vintage_radio_transceiver",
+   "author": "Mateusz Sadek",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_radio_transceiver",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wall_clock",
    "author": "PierreB3D",
    "licence": "CC0-1.0",
@@ -921,6 +931,16 @@
    "author": "Libau Media",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
@@ -994,6 +1014,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "radio",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",

@@ -50,11 +50,12 @@
   ]
  },
  "models": {
-  "looked_up": 78,
+  "looked_up": 81,
   "by_tier": {
-   "category": 30,
+   "category": 32,
    "default": 43,
-   "fallback": 5
+   "detail": 3,
+   "fallback": 3
   }
  },
  "sounds": {
@@ -110,9 +111,7 @@
   "models_unmapped": [
    "props_gameplay/weight_scale.mdl",
    "props_hydro/cap_point_arrow.mdl",
-   "props_hydro/cap_point_arrow_small.mdl",
-   "props_spytech/siren.mdl",
-   "props_spytech/siren001.mdl"
+   "props_hydro/cap_point_arrow_small.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -145,7 +144,7 @@
  "counts": {
   "textures_unmapped": 5,
   "textures_flat": 0,
-  "models_unmapped": 5,
+  "models_unmapped": 3,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 1,
@@ -155,10 +154,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 367,
+  "rescaled": 377,
   "fitted_in": 22,
   "boxed": 6,
-  "fits": 176,
-  "unmeasured": 731
+  "fits": 186,
+  "unmeasured": 739
  }
 }

@@ -37,11 +37,11 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_topDiagonal_rock",
-   "author": "Kenney",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
    "attribution": false,
    "uses": 8
   },

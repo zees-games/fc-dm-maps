@@ -22,13 +22,8 @@
    "concrete/computerwall005",
    "concrete/wall025",
    "egypt/sand_floor_blend_03_wvt_patch",
-   "nature/blendrockground007",
    "nature/blendrockground007_wvt_patch",
-   "nature/rockground006",
    "nature/rockwall004",
-   "nature/rockwall006",
-   "nature/rockwall012",
-   "nature/rockwall013",
    "swamp/nature/blenddirtswampgrass001",
    "swamp/nature/blenddirtswampgrass001_wvt_patch"
   ]
@@ -36,10 +31,10 @@
  "models": {
   "looked_up": 40,
   "by_tier": {
-   "category": 5,
+   "category": 8,
    "default": 30,
-   "fallback": 3,
-   "skybox": 2
+   "fallback": 1,
+   "skybox": 1
   }
  },
  "sounds": {
@@ -90,9 +85,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_farm/sewer_cap001a.mdl",
-   "props_spytech/safe.mdl",
-   "props_spytech/siren001.mdl"
+   "props_spytech/safe.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -129,7 +122,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 1,
@@ -139,10 +132,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 192,
-  "unmeasured": 104,
+  "rescaled": 184,
+  "unmeasured": 106,
   "fitted_in": 4,
   "boxed": 18,
-  "fits": 75
+  "fits": 82
  }
 }

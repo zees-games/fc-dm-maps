@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric029",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric029",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 49
-  },
-  {
-   "kind": "texture",
    "name": "pbr_plaster_stone_wall_01",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -447,16 +437,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Grate001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -557,16 +537,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -593,7 +563,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 162
+   "uses": 270
   },
   {
    "kind": "model",
@@ -603,17 +573,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 27
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_roofvent",
-   "author": "TMC (modelled for dot-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
-   "source": "dot-map Blender model",
-   "attribution": false,
-   "uses": 23
+   "uses": 35
   },
   {
    "kind": "model",
@@ -624,6 +584,26 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 21
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ventgrille",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 23
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_windowpane",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 27
   },
   {
    "kind": "model",
@@ -647,6 +627,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_building-kit_stairs-center-short",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_door-wide-half",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -657,23 +657,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_survival-kit_rock-flat-grass",
+   "name": "lib/kenney_survival-kit_rock-flat",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 12
   },
   {
    "kind": "model",
-   "name": "lib/own_box_101x117x91_7a7a78",
+   "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 627
+   "uses": 712
   },
   {
    "kind": "model",
@@ -684,6 +684,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_storage_cart",
+   "author": "Jule Bielitz",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_storage_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -724,6 +734,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 13
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_old_tyre",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/old_tyre",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -817,16 +837,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_shrub_02",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/shrub_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_small_oil_can_01",
    "author": "Raven van de Werken",
    "licence": "CC0-1.0",
@@ -837,10 +847,40 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_spinning_wheel_01",
+   "author": "Sofia Pahaoja",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/spinning_wheel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/television_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_utility_box_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_radio_transceiver",
+   "author": "Mateusz Sadek",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_radio_transceiver",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -914,6 +954,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -993,7 +1043,7 @@
    "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 45
+   "uses": 55
   },
   {
    "kind": "model",
@@ -1003,7 +1053,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 11
+   "uses": 2
   },
   {
    "kind": "sound",

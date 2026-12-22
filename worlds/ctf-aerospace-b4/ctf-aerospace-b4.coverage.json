@@ -4,16 +4,16 @@
  "map": "ctf-aerospace-b4",
  "sha256": "034b78c57e172ac4d7b9302fc40f023444d8a21eee1b8fdb56f609e3175eef72",
  "textures": {
-  "looked_up": 92,
-  "drawn": 110,
+  "looked_up": 97,
+  "drawn": 112,
   "by_tier": {
    "addon": 13,
-   "default": 67,
+   "default": 69,
    "fallback": 6,
-   "map": 6
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 98,
+   "addon": 99,
    "default": 11
   },
   "nearest_photo": [
@@ -59,8 +59,23 @@
    "metal/wall012",
    "metal/wall027b",
    "metal/wall028",
+   "models/aerospace/blustar/redbaron",
+   "models/aerospace/bptable/bp2table",
+   "models/aerospace/bptable/bp2table2",
+   "models/aerospace/bptable/bptable",
+   "models/aerospace/bptable/bptable2",
    "models/aerospace/cavecrystal/cavecrystal",
    "models/aerospace/cavecrystal/cavecrystalred",
+   "models/aerospace/crumpled/crumpled",
+   "models/aerospace/hangarceiling/ceilingpart1shadowsmap",
+   "models/aerospace/hangarceiling/hangarceilsupports",
+   "models/aerospace/holder/holder",
+   "models/aerospace/holder/holderred",
+   "models/aerospace/lightstick/lightstick",
+   "models/aerospace/redbaron/redbaron",
+   "models/aerospace/skytower/tower",
+   "models/aerospace/skytower/tower2",
+   "models/aerospace/stalagmite/slact",
    "nature/blendgroundtograss007_wvt_patch",
    "rockwall/blendrockgroundwallforest01",
    "rockwall/blendrockgroundwallforest01_wvt_patch",
@@ -86,12 +101,14 @@
   ]
  },
  "models": {
-  "looked_up": 173,
+  "looked_up": 187,
   "by_tier": {
-   "category": 46,
-   "default": 88,
-   "fallback": 23,
-   "skybox": 16
+   "category": 60,
+   "default": 90,
+   "detail": 11,
+   "dropped": 1,
+   "fallback": 10,
+   "skybox": 15
   }
  },
  "sounds": {
@@ -151,29 +168,16 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "aerospace/blue_hangar_ceilingclosed.mdl",
-   "aerospace/blue_hangar_ceilingopen.mdl",
-   "aerospace/blue_hangar_ceilingopen2.mdl",
-   "aerospace/blustar.mdl",
-   "aerospace/cavecrystalcluster.mdl",
    "aerospace/holder.mdl",
-   "aerospace/redbaron.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/hubcap.mdl",
    "props_2fort/lunchbag.mdl",
-   "props_farm/building001.mdl",
-   "props_farm/building002.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_farm/wood_shack001.mdl",
    "props_gameplay/tape_wrap.mdl",
    "props_gameplay/weight_scale.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/outlet01.mdl",
-   "props_spytech/radar001.mdl",
-   "props_spytech/siren001.mdl",
    "props_spytech/time_card_machine.mdl",
-   "props_spytech/watercooler.mdl",
-   "props_well/overhead_crane.mdl"
+   "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -202,7 +206,7 @@
  "counts": {
   "textures_unmapped": 6,
   "textures_flat": 0,
-  "models_unmapped": 23,
+  "models_unmapped": 10,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 1,
@@ -212,11 +216,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 684,
+  "rescaled": 682,
   "boxed": 164,
-  "fits": 539,
+  "fits": 591,
   "fitted_in": 20,
-  "unmeasured": 485,
+  "unmeasured": 626,
   "rescaled_upright": 34
  }
 }

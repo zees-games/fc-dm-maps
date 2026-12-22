@@ -7,8 +7,8 @@
   "looked_up": 62,
   "drawn": 61,
   "by_tier": {
-   "addon": 4,
-   "default": 54,
+   "addon": 3,
+   "default": 55,
    "map": 4
   },
   "free_by_tier": {
@@ -71,11 +71,12 @@
   ]
  },
  "models": {
-  "looked_up": 106,
+  "looked_up": 112,
   "by_tier": {
-   "category": 26,
-   "default": 65,
-   "fallback": 15
+   "category": 36,
+   "default": 66,
+   "detail": 5,
+   "fallback": 5
   }
  },
  "sounds": {
@@ -140,20 +141,10 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
-   "props_2fort/chimney001.mdl",
-   "props_2fort/chimney003.mdl",
-   "props_2fort/chimney007.mdl",
    "props_2fort/hose001.mdl",
-   "props_farm/barn_loft002a.mdl",
-   "props_farm/sewer_cap001a.mdl",
-   "props_farm/welding_machine01.mdl",
    "props_gameplay/tape_wrap.mdl",
-   "props_mining/crane003.mdl",
    "props_spytech/fire_bell02.mdl",
-   "props_spytech/siren001.mdl",
-   "props_spytech/watercooler.mdl",
-   "props_trainyard/metal_watertower001.mdl",
-   "props_well/overhead_crane.mdl"
+   "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
    "admin_plugin/laugh.wav",
@@ -192,7 +183,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 15,
+  "models_unmapped": 5,
   "sounds_unmapped": 3,
   "classes_unmapped": 4,
   "keys_unmapped": 9,
@@ -202,10 +193,10 @@
   "gameplay_lost": 6
  },
  "prop_fit": {
-  "rescaled": 333,
+  "rescaled": 341,
   "boxed": 79,
-  "fits": 142,
+  "fits": 169,
   "fitted_in": 7,
-  "unmeasured": 257
+  "unmeasured": 298
  }
 }

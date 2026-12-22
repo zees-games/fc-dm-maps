@@ -7,8 +7,8 @@
   "looked_up": 107,
   "drawn": 106,
   "by_tier": {
-   "addon": 12,
-   "default": 86,
+   "addon": 8,
+   "default": 90,
    "map": 9
   },
   "free_by_tier": {
@@ -92,10 +92,11 @@
   ]
  },
  "models": {
-  "looked_up": 82,
+  "looked_up": 92,
   "by_tier": {
    "category": 35,
-   "default": 47
+   "default": 48,
+   "dropped": 9
   }
  },
  "sounds": {
@@ -170,11 +171,11 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 254,
-  "fits": 604,
+  "rescaled": 246,
+  "fits": 612,
   "rescaled_upright": 42,
-  "fitted_in": 18,
+  "fitted_in": 10,
   "boxed": 1,
-  "unmeasured": 272
+  "unmeasured": 265
  }
 }

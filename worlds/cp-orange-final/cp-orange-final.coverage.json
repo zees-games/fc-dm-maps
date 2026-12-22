@@ -7,8 +7,8 @@
   "looked_up": 46,
   "drawn": 50,
   "by_tier": {
-   "addon": 5,
-   "default": 33,
+   "addon": 4,
+   "default": 34,
    "map": 8
   },
   "free_by_tier": {
@@ -53,11 +53,12 @@
   ]
  },
  "models": {
-  "looked_up": 156,
+  "looked_up": 165,
   "by_tier": {
-   "category": 33,
-   "default": 93,
-   "fallback": 22,
+   "category": 48,
+   "default": 95,
+   "detail": 7,
+   "fallback": 7,
    "skybox": 8
   }
  },
@@ -107,25 +108,10 @@
    "props_2fort/frog.mdl",
    "props_2fort/lunchbag.mdl",
    "props_2fort/thermos.mdl",
-   "props_forest/chimney08.mdl",
    "props_forest/train_tunnel_01.mdl",
-   "props_forest/wood_patch1_small.mdl",
-   "props_hydro/gorge_set3.mdl",
-   "props_hydro/water_machinery1.mdl",
-   "props_hydro/water_machinery2.mdl",
-   "props_hydro/water_machinery3.mdl",
-   "props_hydro/water_machinery4.mdl",
-   "props_mining/smoke_stack001.mdl",
-   "props_mining/watertower002.mdl",
    "props_nucleus/mp_base.mdl",
    "props_spytech/safe.mdl",
-   "props_spytech/siren.mdl",
-   "props_spytech/siren001.mdl",
-   "props_spytech/time_card_machine.mdl",
-   "props_trainyard/loading_tower.mdl",
-   "props_well/brewing_vat.mdl",
-   "props_well/distillery_still.mdl",
-   "props_well/overhead_crane.mdl"
+   "props_spytech/time_card_machine.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -154,7 +140,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 22,
+  "models_unmapped": 7,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 0,
@@ -164,11 +150,11 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 439,
-  "fits": 314,
+  "rescaled": 434,
+  "fits": 342,
   "boxed": 29,
   "fitted_in": 91,
-  "unmeasured": 159,
+  "unmeasured": 220,
   "rescaled_upright": 1
  }
 }

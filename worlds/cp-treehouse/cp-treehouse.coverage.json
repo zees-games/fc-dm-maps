@@ -35,11 +35,12 @@
   ]
  },
  "models": {
-  "looked_up": 124,
+  "looked_up": 142,
   "by_tier": {
-   "category": 23,
-   "default": 67,
-   "fallback": 29,
+   "category": 44,
+   "default": 69,
+   "detail": 16,
+   "fallback": 8,
    "skybox": 5
   }
  },
@@ -98,35 +99,14 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney007.mdl",
-   "props_2fort/chimney008.mdl",
    "props_2fort/cow001_reference.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/pick001.mdl",
-   "props_2fort/waterpump001.mdl",
-   "props_farm/rafter_caps001b.mdl",
-   "props_gameplay/sewer_entrance01.mdl",
-   "props_gameplay/sewer_entrance02.mdl",
    "props_gameplay/weight_scale.mdl",
-   "props_granary/conveyer_belt2.mdl",
-   "props_granary/conveyer_belt3.mdl",
-   "props_granary/grain_machinery_set1.mdl",
-   "props_granary/grain_machinery_set2.mdl",
-   "props_granary/grain_machinery_set3.mdl",
-   "props_granary/grain_sack.mdl",
-   "props_hydro/water_machinery3.mdl",
-   "props_hydro/water_machinery4.mdl",
-   "props_mining/crane001.mdl",
-   "props_nucleus/mp_energy.mdl",
    "props_nucleus/mp_larm.mdl",
    "props_nucleus/mp_rarm.mdl",
    "props_nucleus/mp_reactor.mdl",
-   "props_spytech/siren001.mdl",
-   "props_spytech/time_card_machine.mdl",
-   "props_trainyard/crane_platform001.mdl",
-   "props_well/brewing_vat.mdl",
-   "props_well/distillery_still.mdl",
-   "props_well/overhead_crane.mdl"
+   "props_spytech/time_card_machine.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -173,7 +153,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 29,
+  "models_unmapped": 8,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 4,
@@ -183,10 +163,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 785,
+  "rescaled": 708,
   "boxed": 50,
   "fitted_in": 65,
-  "fits": 1021,
-  "unmeasured": 1072
+  "fits": 1048,
+  "unmeasured": 1109
  }
 }

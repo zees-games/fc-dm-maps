@@ -7,8 +7,8 @@
   "looked_up": 32,
   "drawn": 35,
   "by_tier": {
-   "addon": 5,
-   "default": 25,
+   "addon": 4,
+   "default": 26,
    "fallback": 2
   },
   "free_by_tier": {
@@ -41,11 +41,11 @@
   ]
  },
  "models": {
-  "looked_up": 95,
+  "looked_up": 96,
   "by_tier": {
-   "category": 40,
-   "default": 39,
-   "fallback": 13,
+   "category": 45,
+   "default": 40,
+   "fallback": 8,
    "skybox": 3
   }
  },
@@ -109,18 +109,13 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
-   "props_forest/waterfall001.mdl",
-   "props_forest/wood_patch2_small.mdl",
    "props_medieval/blacksmith_tongs.mdl",
    "props_medieval/brazier.mdl",
    "props_medieval/capflag/bannerflag.mdl",
    "props_medieval/capflag/capflag.mdl",
-   "props_medieval/fort_wall_short.mdl",
    "props_medieval/medieval_resupply.mdl",
-   "props_medieval/minerette/minerette.mdl",
    "props_medieval/pendant_flag/pendant_flag.mdl",
-   "props_medieval/target/target.mdl",
-   "props_medieval/training_dummy.mdl"
+   "props_medieval/target/target.mdl"
   ],
   "sounds_unmapped": [
    "medieval.brazier"
@@ -169,7 +164,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 8,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 4,
@@ -179,10 +174,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 227,
+  "rescaled": 244,
   "rescaled_upright": 24,
-  "fits": 219,
+  "fits": 301,
   "fitted_in": 32,
-  "unmeasured": 38
+  "unmeasured": 171
  }
 }
