@@ -7,8 +7,9 @@
   "looked_up": 144,
   "drawn": 142,
   "by_tier": {
-   "addon": 114,
-   "default": 30
+   "addon": 105,
+   "default": 29,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 132,
@@ -23,7 +24,6 @@
    "concrete/prodflrb",
    "cs_italy/marketwall01e",
    "de_chateau/rockf_blend",
-   "de_chateau/rockf_blend_wvt_patch",
    "de_piranesi/walltrim01",
    "de_train/blendgraveldirt001a",
    "metal/metalwall058a_cheap",
@@ -34,10 +34,10 @@
   ]
  },
  "models": {
-  "looked_up": 18,
+  "looked_up": 19,
   "by_tier": {
    "category": 6,
-   "default": 11,
+   "default": 12,
    "parts": 1
   }
  },

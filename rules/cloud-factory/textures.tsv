@@ -1,0 +1,11 @@
+# Map tier for cloud-factory: rock took floor tiles, pipes took gratings, a door panel took paving, a truss took a barrel; pin what the originals show.
+de_chateau/rockf_blend	pbr_Rock062	
+de_chateau/rockf_blend_wvt_patch	pbr_Rock062	
+metal/citadel_tilefloor016a_cheap	pbr_stone_tiles_02	
+building_template/building_trainstation_template001c	pbr_Planks004	
+metal/metaltruss010b	pbr_rusty_metal_04	
+metal/metalpipe001a	pbr_Metal028	
+metal/metalpipe003a	pbr_Metal047B	
+metal/metalpipe005a	pbr_rusty_painted_metal	
+metal/metalwall061f	pbr_Metal027	
+concrete/concretewall071b	pbr_brick_pavement_02	
