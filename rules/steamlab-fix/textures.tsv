@@ -10,3 +10,9 @@ brick/brickwall026f	pbr_plaster_brick_pattern
 metal/metalpipe003a	pbr_Metal036	
 metal/metalwall062a	pbr_rusty_metal_sheet	
 models/props_pipes/pipeset_metal	pbr_Metal036	
+metal/metalshutters001a	pbr_corrugated_iron_02	
+concrete/concretewall004c	pbr_dirty_concrete	
+concrete/concretewall047c	pbr_PaintedPlaster006	
+wood/woodwall011a	pbr_Metal046B	
+metal/metalfloor002a	pbr_Metal046B	
+metal/metalwall087a	pbr_Metal063	

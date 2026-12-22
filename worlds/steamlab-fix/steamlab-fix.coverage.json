@@ -7,16 +7,15 @@
   "looked_up": 78,
   "drawn": 79,
   "by_tier": {
-   "addon": 52,
+   "addon": 46,
    "default": 15,
-   "map": 11
+   "map": 17
   },
   "free_by_tier": {
-   "addon": 72,
+   "addon": 71,
    "default": 7
   },
   "nearest_photo": [
-   "cable/cable",
    "concrete/concretewall029a",
    "metal/metaldoor018a",
    "metal/metalwall058a",
@@ -120,8 +119,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 1323,
-  "fits": 758,
+  "rescaled": 1315,
+  "fits": 766,
   "fitted_in": 29,
   "boxed": 144,
   "unmeasured": 63
