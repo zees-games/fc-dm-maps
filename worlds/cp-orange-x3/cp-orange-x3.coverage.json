@@ -26,8 +26,9 @@
  "models": {
   "looked_up": 15,
   "by_tier": {
-   "category": 8,
-   "default": 7
+   "category": 7,
+   "default": 7,
+   "map": 1
   }
  },
  "sounds": {
@@ -100,8 +101,8 @@
  "prop_fit": {
   "rescaled": 108,
   "boxed": 12,
+  "fits": 101,
   "fitted_in": 2,
-  "unmeasured": 15,
-  "fits": 97
+  "unmeasured": 15
  }
 }
