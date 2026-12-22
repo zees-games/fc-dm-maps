@@ -921,14 +921,6 @@
   ]
  },
  "tension": {},
- "texture-crazy-run": {
-  "opaque": [
-   "dev/dev_measureladder01"
-  ],
-  "wrong": [
-   "dev/dev_measuregeneric01"
-  ]
- },
  "tropic-wars": {
   "flat": [
    "tools/toolsblack"

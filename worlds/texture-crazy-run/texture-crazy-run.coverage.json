@@ -7,12 +7,13 @@
   "looked_up": 7,
   "drawn": 6,
   "by_tier": {
-   "addon": 4,
-   "default": 3
+   "addon": 3,
+   "default": 3,
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 4,
-   "default": 2
+   "addon": 3,
+   "default": 3
   },
   "nearest_photo": [
    "dev/reflectivity_90"
@@ -64,9 +65,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "dev/dev_measureladder01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)"
   ]
@@ -80,7 +79,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
