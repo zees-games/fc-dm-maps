@@ -7,9 +7,9 @@
   "looked_up": 89,
   "drawn": 88,
   "by_tier": {
-   "addon": 2,
+   "addon": 1,
    "default": 53,
-   "map": 34
+   "map": 35
   },
   "free_by_tier": {
    "addon": 85,
@@ -43,7 +43,6 @@
    "metal/wall012",
    "metal/wall019b",
    "metal/wall027",
-   "metal/wall029",
    "models/props_2fort/wood_bridge001",
    "models/props_farm/wood_beam01",
    "models/props_mining/wood_wall002",
@@ -70,9 +69,10 @@
   "looked_up": 78,
   "by_tier": {
    "category": 10,
-   "default": 51,
+   "default": 42,
    "detail": 2,
    "fallback": 8,
+   "map": 9,
    "skybox": 7
   }
  },
@@ -179,10 +179,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 318,
-  "unmeasured": 402,
-  "boxed": 150,
-  "fits": 104,
-  "fitted_in": 11
+  "fits": 116,
+  "rescaled": 313,
+  "unmeasured": 401,
+  "boxed": 149,
+  "fitted_in": 9
  }
 }

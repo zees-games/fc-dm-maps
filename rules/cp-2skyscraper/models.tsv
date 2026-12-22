@@ -1,0 +1,9 @@
+# Map tier for cp-2skyscraper (map-refill pass 2): the office desks drew as blue picnic tables, the generator as a 4 m jerrycan; the four skybox props had no pick and drew as a crate, a radio and two rocks; lockers drew as white bookcases.
+^props_spytech/desk.mdl$	lib/ph_metal_office_desk	Poly Haven	https://polyhaven.com/a/metal_office_desk	Ulan Cabanilla	CC0-1.0
+^props_mining/generator01.mdl$	lib/dm_generatortrailer	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+^props_skybox/train_boxcar_noladder_skybox.mdl$	lib/dm_traincar	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
+^props_spytech/radio_tower_skybox001.mdl$	lib/dm_latticetower	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py	Gamespice (modelled for map)	CC0-1.0
+^props_spytech/rocket_tower_skybox.mdl$	lib/dm_latticetower	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py	Gamespice (modelled for map)	CC0-1.0
+^props_spytech/rocket002_skybox.mdl$	lib/dm_rockettube	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py	Gamespice (modelled for map)	CC0-1.0
+^props_gameplay/(resupply_locker|uniform_locker).mdl$	lib/ph_drawer_cabinet	Poly Haven	https://polyhaven.com/a/drawer_cabinet	Ulan Cabanilla	CC0-1.0
+^props_2fort/locker001.mdl$	lib/ph_drawer_cabinet	Poly Haven	https://polyhaven.com/a/drawer_cabinet	Ulan Cabanilla	CC0-1.0
