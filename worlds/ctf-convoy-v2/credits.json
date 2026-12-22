@@ -57,11 +57,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 22
   },
@@ -77,10 +77,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 103
@@ -177,6 +177,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfluorotray",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 472
+  },
+  {
+   "kind": "model",
    "name": "lib/fxtowelrack",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -197,13 +207,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_11x44x34_5a5e5c",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
    "attribution": false,
-   "uses": 474
+   "uses": 2
   },
   {
    "kind": "model",
@@ -287,6 +297,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_utility_box_02",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -314,16 +334,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",

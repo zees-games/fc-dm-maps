@@ -380,12 +380,6 @@
    "tools/toolsblack"
   ]
  },
- "ctf-convoy-v2": {
-  "wrong": [
-   "metal/ibeam001",
-   "metal/ibeam002"
-  ]
- },
  "ctf-cruise-b3a": {
   "wrong": [
    "dev/dev_measuregeneric01"

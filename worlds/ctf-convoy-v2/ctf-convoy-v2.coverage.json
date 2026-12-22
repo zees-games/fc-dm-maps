@@ -28,7 +28,8 @@
   "looked_up": 58,
   "by_tier": {
    "category": 15,
-   "default": 43
+   "default": 41,
+   "map": 2
   }
  },
  "sounds": {
@@ -138,8 +139,8 @@
  "prop_fit": {
   "rescaled": 771,
   "fitted_in": 159,
-  "boxed": 212,
-  "fits": 239,
-  "unmeasured": 474
+  "boxed": 210,
+  "fits": 373,
+  "unmeasured": 340
  }
 }
