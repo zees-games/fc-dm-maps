@@ -3,3 +3,9 @@ props/cs_assault/floodlight01\.mdl$	lib/ph_portable_searchlight	Poly Haven	https
 props_vehicles/carparts_axel01a\.mdl$	lib/kenney_car-kit_debris-drivetrain-axle	Kenney Car Kit	https://kenney.nl/assets/car-kit	Kenney	CC0-1.0
 props/de_nuke/fuel_cask\.mdl$	lib/ph_Barrel_02	Poly Haven	https://polyhaven.com/a/Barrel_02	Jorge Camacho	CC0-1.0
 props/de_nuke/nuclearcontrolbox\.mdl$	lib/ph_power_box_01	Poly Haven	https://polyhaven.com/a/power_box_01	Rico Cilliers, Yann Kervran	CC0-1.0
+# ware pass 2: crates as grid-textured blocks, factory machines as boxes, the muffler as a car, the transformer as a fire hydrant.
+props_c17/factorymachine01\.mdl$	lib/ph_old_military_compressor	Poly Haven	https://polyhaven.com/a/old_military_compressor	Brian Speight	CC0-1.0
+(props_junk/wood_crate001a|props/de_prodigy/prodcrates[ab]|props/de_nuke/crate_(extrasmall|small|extralarge)|props/cs_militia/crate_(extrasmallmill|extralargemill|stackmill))\.mdl$	lib/kenney_platformer-kit_crate	Kenney Platformer Kit	https://kenney.nl/assets/platformer-kit	Kenney	CC0-1.0
+props/de_prodigy/transformer\.mdl$	lib/ph_utility_box_02	Poly Haven	https://polyhaven.com/a/utility_box_02	James Ray Cock	CC0-1.0
+props/de_prodigy/tirestack3\.mdl$	lib/kenney_car-kit_wheel-tractor-dark-back	Kenney Car Kit	https://kenney.nl/assets/car-kit	Kenney	CC0-1.0
+props_vehicles/carparts_muffler01a\.mdl$	lib/dm_pipestraight	dot-map	https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py	TMC (modelled for dot-map)	CC0-1.0

@@ -12,8 +12,8 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 83,
-   "default": 2
+   "addon": 78,
+   "default": 7
   },
   "nearest_photo": [
    "brick/brickwall055a",
@@ -22,25 +22,23 @@
    "cs_havana/curb04",
    "cs_havana/offroofa",
    "de_tides/blend_concrete_dirt",
-   "de_tides/blend_concrete_dirt_wvt_patch",
-   "de_train/train_cement_step_04",
+   "metal/metaldoor010a",
    "metal/metalpipe006a",
    "metal/metalpipe007a",
-   "metal/metalpipe008a",
    "metal/metaltruss027b",
-   "metal/metalwall034a",
+   "metal/metalwall001d",
    "metal/offroofa",
-   "metal/stairsafrnt",
-   "props/metallockers004a"
+   "metal/prodventa",
+   "metal/stairsafrnt"
   ]
  },
  "models": {
   "looked_up": 102,
   "by_tier": {
-   "category": 4,
-   "default": 88,
+   "category": 3,
+   "default": 76,
    "detail": 6,
-   "map": 4
+   "map": 17
   }
  },
  "sounds": {
@@ -101,9 +99,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 247,
+  "rescaled": 250,
   "fitted_in": 2,
-  "fits": 191,
+  "fits": 190,
   "boxed": 30,
   "unmeasured": 13
  }
