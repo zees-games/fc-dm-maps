@@ -282,8 +282,7 @@
    "tools/toolsblack"
   ],
   "wrong": [
-   "concrete/concretefloor002b",
-   "concrete/concretewall002c"
+   "concrete/concretefloor002b"
   ]
  },
  "cp-shock": {

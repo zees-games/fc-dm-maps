@@ -397,10 +397,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
+   "name": "pbr_Tiles108",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
+   "url": "https://ambientcg.com/view?id=Tiles108",
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
@@ -647,10 +647,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete014",
+   "name": "pbr_Concrete008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete014",
+   "url": "https://ambientcg.com/view?id=Concrete008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -797,6 +797,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 388
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_barricade-window-c",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -817,13 +827,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
    "attribution": false,
-   "uses": 342
+   "uses": 2
   },
   {
    "kind": "model",
@@ -847,13 +857,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
+   "name": "lib/ph_hanging_industrial_lamp",
    "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "url": "https://polyhaven.com/a/hanging_industrial_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 26
+   "uses": 8
   },
   {
    "kind": "model",
@@ -927,23 +937,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_plastic_jerrycan",
-   "author": "Ulan Cabanilla",
+   "name": "lib/ph_portable_generator",
+   "author": "James Ray Cock",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastic_jerrycan",
+   "url": "https://polyhaven.com/a/portable_generator",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 28
   },
   {
    "kind": "model",
@@ -1064,16 +1064,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_kitchen_sink_504248",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-504248ed68e3480a807aced6f002b2d5",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",

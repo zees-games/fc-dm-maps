@@ -2,3 +2,7 @@
 ^models/props_gameplay/security_fence512_skybox\.mdl$	dm_securityfence512	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py	Gamespice (modelled for map)	CC0-1.0
 ^models/props_mining/rock003_skybox\.mdl$	ph_namaqualand_cliff_01	Poly Haven	https://polyhaven.com/a/namaqualand_cliff_01	Jenelle van Heerden, Rico Cilliers	CC0-1.0
 ^models/props_mining/rock005_skybox\.mdl$	ph_rock_face_02	Poly Haven	https://polyhaven.com/a/rock_face_02	Dario Barresi, Rico Cilliers	CC0-1.0
+# The shared picks draw these as a jerrycan, a kitchen sink and blocky lamps.
+^models/props_mining/industrial_ceiling_lamp\.mdl$	ph_hanging_industrial_lamp	Poly Haven	https://polyhaven.com/a/hanging_industrial_lamp	Kuutti Siitonen	CC0-1.0
+^models/props_mining/generator01\.mdl$	ph_portable_generator	Poly Haven	https://polyhaven.com/a/portable_generator	James Ray Cock	CC0-1.0
+^models/props_lab/generatortube\.mdl$	ph_Barrel_01	Poly Haven	https://polyhaven.com/a/Barrel_01	Jorge Camacho	CC0-1.0
