@@ -11,13 +11,17 @@ spineroyal/tudor/tudora1_spi	pbr_plastered_wall
 spineroyal/tudor/tudora2_spi	pbr_plastered_wall	
 spineroyal/tudor/tudora3_spi	pbr_plastered_wall	
 spineroyal/tudor/tudora4_spi	pbr_plastered_wall	
-spineroyal/wallpaper/wallpaper06_spi	pbr_plastered_wall_02	
 spineroyal/wallpaper/wallpaper07_spi	pbr_plastered_wall_02	
-spineroyal/wallpaper/wallpaper09_spi	pbr_plastered_wall_02	
 spineroyal/wallpaper/wallpaper12_spi	pbr_plastered_wall_02	
-spineroyal/wallpaper/wallpaper19_spi	pbr_plastered_wall_02	
 spineroyal/wallpaper/wallpaper21_spi	pbr_plastered_wall_02	
 spineroyal/wallpaper/wallpaper22_spi	pbr_yellow_plaster	
 wood/woodshingles002a	pbr_RoofingTiles009	
 wood/shingles006	pbr_roof_tiles_14	
 wood/shingles005	pbr_clay_roof_tiles_03	
+# roam compare: the coloured wallpapers were all drawn grey-brown, the dado paper as mould.
+spineroyal/wallpaper/wallpaper06_spi	pbr_plastered_wall_02	0.94,0.91,0.77
+spineroyal/wallpaper/wallpaper09_spi	pbr_plastered_wall_02	0.9,0.86,0.73
+spineroyal/wallpaper/wallpaper17_spi	pbr_red_plaster_weathered	1.02,0.94,1.04
+spineroyal/wallpaper/wallpaper19_spi	pbr_plastered_wall_02	0.88,0.88,0.79
+spineroyal/wallpaper/wallpaper20_spi	pbr_grey_plaster_02	1.03,1.02,0.91
+wood/wallpaper02	pbr_plastered_wall_02	

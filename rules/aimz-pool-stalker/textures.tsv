@@ -2,3 +2,9 @@
 z-o-m-b-i-e/stalker/briks/briks_dirt_01	pbr_rough_plaster_brick_02	
 z-o-m-b-i-e/stalker/prop/prop_bayda_wall2	pbr_red_brick_plaster_patch_02	
 z-o-m-b-i-e/stalker/crete_podval	pbr_concrete_debris	
+# roam compare: the tile dado colours (teal, pink) were drawn grey and granite, grey concrete as beige rubble plaster.
+z-o-m-b-i-e/stalker/tile/tile_walls_green_01	pbr_Tiles135D	0.75,1.02,1.09
+z-o-m-b-i-e/stalker/tile/tile_walls_pink_01	pbr_square_tiled_wall	1.12,0.99,0.93
+z-o-m-b-i-e/stalker/tile/tile_plitka_y_02	pbr_stone_tile_wall	#d8b09c
+z-o-m-b-i-e/stalker/crete/crete_walls_01	pbr_grey_plaster_03	
+models/z-o-m-b-i-e/stalker/crete/crete_plitka_iov_01	pbr_Concrete040	

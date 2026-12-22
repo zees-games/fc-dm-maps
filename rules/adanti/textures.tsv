@@ -5,3 +5,23 @@ stone/pi_road	pbr_PavingStones067
 # the mapper's own posters (no original in the pak): a plain wall, not corrugated steel or a green foliage card
 adanti/cthulhu	pbr_plaster_grey_04	
 adanti/credits	pbr_plaster_grey_04	
+# roam compare: striped siding wallpaper drew rock mosaic and blank plaster, plain plaster drew brick, mossy ground drew slate tiles.
+plaster/wallpaper001	pbr_corrugated_iron	#e8d8b0
+plaster/wallpaper002	pbr_corrugated_iron	#9aa8bc
+plaster/wallpaper002a	pbr_CorrugatedSteel007B	1.00,0.93,0.96
+plaster/wallpaper003	pbr_Wallpaper002B	1.02,0.96,0.86
+plaster/wallpaper003a	pbr_CorrugatedSteel009	1.10,1.09,0.83
+plaster/wallpaper004	pbr_CorrugatedSteel009	0.95,0.95,0.81
+plaster/wallpaper005	pbr_CorrugatedSteel009	1.03,1.03,1.00
+plaster/wallpaper006	pbr_corrugated_iron	#b0b488
+plaster/plasterwallpaper004a	pbr_corrugated_iron	#f0dca0
+plaster/marketwall03	pbr_grey_plaster_02	
+plaster/plasterwall007	pbr_preconcrete_wall_001	1.19,1.13,0.86
+plaster/plasterwall009	pbr_PaintedPlaster007	1.08,1.11,1.21
+plaster/plasterwall014	pbr_preconcrete_wall_001	1.07,1.12,1.03
+plaster/plasterwall030a	pbr_preconcrete_wall_001	0.96,1.02,0.92
+plaster/plasterwall042a	pbr_preconcrete_wall_001	0.93,1.07,1.01
+plaster/plasterwall022a	pbr_PaintedPlaster007	1.01,1.06,1.11
+nature/blendcobblegrass002	pbr_Grass001	0.7,0.65,0.75
+stone/blendcobblegrass002a	pbr_Grass001	0.7,0.65,0.75
+ranson/flak18a	pbr_PaintedMetal006	

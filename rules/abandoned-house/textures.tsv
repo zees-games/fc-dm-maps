@@ -1,2 +1,7 @@
 # Map tier for abandoned-house (map-refill): the banner had no row and drew rusty metal; the source image is not available, so plain light cloth.
 simianbanner	pbr_Fabric028	
+# roam compare: cobbled road drawn as a checker mosaic, rough rock as cut blocks, papered wall as siding.
+de_cbble/cobbleroad01	pbr_cobblestone_floor_03	
+de_dust/rockwall01	pbr_rock_wall_06	
+cs_italy/wallpaper02	pbr_plastered_wall_02	
+perftest/dirtfloor006a	pbr_Grass001	0.7,0.65,0.75
