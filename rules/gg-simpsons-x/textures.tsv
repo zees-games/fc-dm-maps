@@ -1,8 +1,6 @@
 # Map tier for gg-simpsons-x. The original is flat cartoon colour and the game draws a library set in its own
 # colour (a rule tint is ignored), so each pin is the free set nearest that colour.
-simpsons/bowlroof	pbr_PaintedWood003	
 simpsons/burns	pbr_PaintedWood003	
-simpsons/duffmachineside	pbr_PaintedWood003	
 simpsons/rug	pbr_PaintedWood003	
 simpsons/door	pbr_PaintedPlaster004	
 simpsons/bus	pbr_Paint006	
@@ -11,3 +9,12 @@ simpsons/flanderroof	pbr_Fabric046
 simpsons/flandersgarage	pbr_Fabric046	
 simpsons/flandersroof	pbr_Fabric046	
 simpsons/purple	pbr_Fabric046	
+simpsons/kwikimartside	pbr_Metal042A	
+simpsons/homer	pbr_Metal042A	
+simpsons/stucco	pbr_Metal042A	
+simpsons/kwikimartside2	pbr_Wood091B	
+simpsons/bowlroof	pbr_quatrefoil_jacquard_fabric	
+simpsons/duffmachineside	pbr_quatrefoil_jacquard_fabric	
+simpsons/pipes	pbr_blue_plaster_wall	
+simpsons/flanderswindow2	pbr_WoodFloor029	
+simpsons/aztec	pbr_WoodFloor029	
