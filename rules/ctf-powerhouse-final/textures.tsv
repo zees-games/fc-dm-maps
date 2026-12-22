@@ -5,13 +5,39 @@ brick/brickwall004e	pbr_Bricks082B
 tile/tileroof003a	pbr_clay_roof_tiles_03	
 concrete/concretewall051a	pbr_mossy_sandstone	
 metal/metalroof006a	pbr_RoofingTiles013A	
-# the mapper's own facades (no original in the pak): keep the plaster and brick picks, now as stated choices
-ctf_powerhouse/building_template003	pbr_PaintedPlaster014	
-ctf_powerhouse/building_template003c	pbr_PaintedPlaster016	
-ctf_powerhouse/building_template003g	pbr_PaintedPlaster016	
-ctf_powerhouse/building_template011b	pbr_red_brick_plaster_patch_02	
-ctf_powerhouse/building_template011c	pbr_red_brick_plaster_patch_02	
-ctf_powerhouse/building_template011g	pbr_rough_plaster_brick_02	
+# the mapper's own facades: the originals are plain painted plaster and brown brick with windows; no peeling rust patches
+ctf_powerhouse/building_template003	pbr_plaster_grey_04	
+ctf_powerhouse/building_template003c	pbr_plastered_wall_04	
+ctf_powerhouse/building_template003g	pbr_Concrete028	
+ctf_powerhouse/building_template011b	pbr_Bricks082B	
+ctf_powerhouse/building_template011c	pbr_Bricks082B	
+ctf_powerhouse/building_template011g	pbr_Bricks082B	
+ctf_powerhouse/concretebuilding011	pbr_PaintedPlaster017	
+ctf_powerhouse/concretebuilding012	pbr_Plaster004	
+ctf_powerhouse/concretebuilding013	pbr_Plaster004	
+# window facades were drawn as peeling plaster: white paint
+building_template/building_template010i	pbr_plaster_grey_04	
+# dark brown brick was drawn as street paving, the light blue and white painted walls as grey brick and tiles
+ctf_powerhouse/brickwall001_brown	pbr_Bricks073C	
+ctf_powerhouse/brickwall001c_brown	pbr_Bricks073C	
+ctf_powerhouse/brickwall002e_blu	pbr_blue_plaster_weathered	
+concrete/concretewall013a	pbr_Plaster002	
+concrete/computerwall005d	pbr_Plaster004	
+metal/wall026	pbr_red_plaster_weathered	
+# bare dirt was strewn with purple flowers
+ctf_powerhouse/blendgroundtograss000_wvt_patch	pbr_Ground100	
+nature/dirtground002	pbr_Ground100	
+# steel beams were drawn as tread plate
+metal/ibeam001	pbr_Metal038	
+metal/ibeam001b	pbr_Metal038	
+metal/ibeam002	pbr_Metal038	
+# the mapper's signs and capture pads (their lettering cannot be replaced): plain painted plates, not brick and rock
+ctf_powerhouse/sign_rt_red_base	pbr_red_plaster_weathered	
+ctf_powerhouse/sign_lt_blue_base	pbr_MetalPlates002	
+ctf_powerhouse/sign_no_power	pbr_Metal038	
+ctf_powerhouse/powerhouse_map_yellow	pbr_Plaster004	
+ctf_powerhouse/cap_point_base_blue	pbr_MetalPlates007	
+ctf_powerhouse/cap_point_base_red	pbr_MetalPlates007	
 # the only drain decal was drawn as a wood floor
 overlays/drain001	pbr_metal_grate_rusty	
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.

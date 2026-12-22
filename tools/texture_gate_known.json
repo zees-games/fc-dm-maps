@@ -472,29 +472,13 @@
   ]
  },
  "ctf-powerhouse-final": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "opaque": [
    "overlays/drain001"
   ],
   "unmapped": [
    "ctf_powerhouse/blue_shield",
-   "ctf_powerhouse/cap_point_base_blue",
-   "ctf_powerhouse/cap_point_base_red",
-   "ctf_powerhouse/powerhouse_map_yellow",
    "ctf_powerhouse/red_shield",
-   "ctf_powerhouse/sign_lt_blue_base",
-   "ctf_powerhouse/sign_no_power",
-   "ctf_powerhouse/sign_rt_red_base",
    "ctf_powerhouse/yellow_gradient"
-  ],
-  "wrong": [
-   "concrete/computerwall005d",
-   "concrete/concretewall013a",
-   "ctf_powerhouse/brickwall002e_blu",
-   "metal/ibeam001",
-   "metal/ibeam002"
   ]
  },
  "ctf-skating-rink": {
