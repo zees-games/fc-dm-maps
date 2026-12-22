@@ -7,18 +7,18 @@
   "looked_up": 54,
   "drawn": 53,
   "by_tier": {
-   "addon": 34,
+   "addon": 32,
    "default": 11,
    "fallback": 1,
-   "map": 8
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 49,
+   "addon": 48,
    "default": 4
   },
   "nearest_photo": [
    "concrete/concretewall015e",
-   "concrete/concretewall026g",
+   "concrete/concretewall026e",
    "de_chateau/floor05",
    "de_piranesi/woodceiling01",
    "frostfire/offdesktop",
@@ -31,8 +31,9 @@
   "looked_up": 47,
   "by_tier": {
    "category": 3,
-   "default": 43,
-   "detail": 1
+   "default": 39,
+   "detail": 1,
+   "map": 4
   }
  },
  "sounds": {
@@ -99,10 +100,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 364,
-  "fits": 609,
-  "boxed": 23,
-  "fitted_in": 46,
+  "rescaled": 386,
+  "fits": 587,
+  "boxed": 5,
+  "fitted_in": 28,
   "unmeasured": 12
  }
 }

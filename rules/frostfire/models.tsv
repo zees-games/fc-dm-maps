@@ -1,0 +1,5 @@
+# Map tier for frostfire (map-refill): shared picks drew the gazebos as a retro room, the stone block stacks as grass cliffs, the palms as pines and the cattails as potted plants.
+^props/cs_havana/gazebo.mdl$	lib/kenney_pirate-kit_structure-roof	Kenney Pirate Kit	https://kenney.nl/assets/pirate-kit	Kenney	CC0-1.0
+^props/de_dust/stoneblocks48.mdl$	lib/dm_moneypallet	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props/de_dust/du_palm_tree01_skybx.mdl$	lib/kenney_pirate-kit_palm-detailed-straight	Kenney Pirate Kit	https://kenney.nl/assets/pirate-kit	Kenney	CC0-1.0
+^props_foliage/cattails.mdl$	lib/fxcattails	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
