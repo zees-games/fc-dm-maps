@@ -160,10 +160,11 @@
  "models": {
   "looked_up": 267,
   "by_tier": {
-   "category": 94,
-   "default": 152,
+   "category": 88,
+   "default": 122,
    "detail": 7,
-   "fallback": 8,
+   "fallback": 7,
+   "map": 37,
    "skybox": 6
   }
  },
@@ -241,7 +242,6 @@
    "props_gameplay/tape_wrap.mdl",
    "props_halloween/banner_01.mdl",
    "props_halloween/immortality_machine_01.mdl",
-   "props_halloween/portrait_01.mdl",
    "props_halloween/scarecrow_01.mdl",
    "props_halloween/smlprop_spider.mdl"
   ],
@@ -291,7 +291,7 @@
  "counts": {
   "textures_unmapped": 4,
   "textures_flat": 0,
-  "models_unmapped": 8,
+  "models_unmapped": 7,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 7,
@@ -301,10 +301,10 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 596,
-  "boxed": 93,
-  "fits": 703,
-  "fitted_in": 32,
-  "unmeasured": 673
+  "rescaled": 518,
+  "unmeasured": 691,
+  "boxed": 48,
+  "fits": 908,
+  "fitted_in": 28
  }
 }

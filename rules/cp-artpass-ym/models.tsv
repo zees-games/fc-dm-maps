@@ -1,0 +1,15 @@
+# Map tier: the shared picks box these in a generated model whose PaintedMetal014 skin reads as blue rust; name library models instead.
+jackolantern_0	kenney_graveyard-kit_pumpkin-carved	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+pumpkin_0	kenney_graveyard-kit_pumpkin	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+halloween/coffin_0	kenney_graveyard-kit_coffin	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+gothic_fence_	kenney_graveyard-kit_iron-fence	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+gothic_gate_01[ab]	dm_irongate	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py	Gamespice (modelled for map)	CC0-1.0
+halloween/external_window_	dm_woodwallwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
+halloween/bookcase_132_	ph_wooden_bookshelf_worn	Poly Haven	https://polyhaven.com/a/wooden_bookshelf_worn	Ulan Cabanilla	CC0-1.0
+halloween/front_doors_02	ph_large_castle_door	Poly Haven	https://polyhaven.com/a/large_castle_door	Tina	CC0-1.0
+halloween/portrait_01	ph_hanging_picture_frame_03	Poly Haven	https://polyhaven.com/a/hanging_picture_frame_03	James Ray Cock	CC0-1.0
+farm/wood_pile	kenney_nature-kit_log_stackLarge	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+props_coalmines/wood_debris	kenney_fantasy-town-kit_planks-half	Kenney Fantasy Town Kit	https://kenney.nl/assets/fantasy-town-kit	Kenney	CC0-1.0
+halloween/clamshell_light_01	dm_ceilinglantern	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+halloween/wall_candelabra_0	ph_brass_candleholders	Poly Haven	https://polyhaven.com/a/brass_candleholders	Tina	CC0-1.0
+gameplay/door_grate003_(top|bottom)	ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
