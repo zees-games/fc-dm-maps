@@ -7,9 +7,9 @@
   "looked_up": 22,
   "drawn": 24,
   "by_tier": {
-   "addon": 12,
-   "default": 4,
-   "map": 6
+   "addon": 9,
+   "default": 2,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 22,
@@ -19,16 +19,15 @@
    "de_piranesi/woodceiling01",
    "nature/blendgrassgrass001a",
    "nature/blendgrassgravel001a",
-   "nature/blendrockgrass004a",
-   "stone/infwllj",
-   "wood/wooddoor021a"
+   "nature/blendrockgrass004a"
   ]
  },
  "models": {
   "looked_up": 12,
   "by_tier": {
-   "default": 11,
-   "dropped": 1
+   "default": 8,
+   "dropped": 1,
+   "map": 3
   }
  },
  "sounds": {
@@ -99,9 +98,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 25,
-  "rescaled_upright": 7,
-  "fits": 58,
+  "fits": 68,
+  "rescaled": 20,
+  "rescaled_upright": 2,
   "boxed": 2
  }
 }

@@ -1,7 +1,13 @@
 # 3houses: the mountain backdrop cards drew as bricks, plaster and debris; rubble-plaster wall drew as herringbone paving; wood shingles as fish-scale slate.
-nature/milmountains001	pbr_rock_boulder_dry	
-nature/milmountains002	pbr_rock_boulder_dry	
-nature/milmountains003	pbr_rock_boulder_dry	
-stone/infwllc	pbr_white_rough_plaster	
+nature/milmountains001	pbr_Rock049	
+nature/milmountains002	pbr_Rock049	
+nature/milmountains003	pbr_Rock049	
+stone/infwllc	pbr_PaintedPlaster015	
 de_tides/tides_roof_1	pbr_Planks023B	
-3houses/easter	pbr_worn_plaster_wall	
+3houses/easter	pbr_wood_peeling_paint_weathered	
+# Pass 2: the low wall is rough fieldstone, the house plinth weathered banded concrete, the doors teal painted boards, the outer rock grey-brown, the whitewashed walls lightly patched and the ceilings plain plaster.
+stone/infwllj	pbr_stone_wall	
+de_tides/tides_brick_wall_i	pbr_concrete_layers_02	
+wood/wooddoor021a	pbr_blue_painted_planks	
+nature/blendrockgrass004a	pbr_rocks_ground_04	
+concrete/concreteceiling003a	pbr_Plaster006	
