@@ -8,7 +8,8 @@
   "drawn": 54,
   "by_tier": {
    "addon": 19,
-   "default": 34
+   "default": 33,
+   "map": 1
   },
   "free_by_tier": {
    "addon": 52,
@@ -29,7 +30,6 @@
    "dev/dev_cratewood01a",
    "metal/imetal001b",
    "metal/imetal005",
-   "models/props_pipes/pipeset_metal",
    "nature/blendgroundtograss001_wvt_patch",
    "nature/blendgroundtograss003",
    "nature/blendgroundtograss003_nodetail",
@@ -160,7 +160,7 @@
  },
  "prop_fit": {
   "rescaled": 134,
-  "fits": 43,
+  "fits": 49,
   "boxed": 26,
   "fitted_in": 5,
   "unmeasured": 102
