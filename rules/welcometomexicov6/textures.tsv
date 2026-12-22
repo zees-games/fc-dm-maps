@@ -1,4 +1,4 @@
-# Map tier for welcometomexicov6: cliff was drawn as cobbles, corrugated roofs as flat speckled metal, dirt floors as wood grain, a dirt/grass blend as a holed leaf atlas.
+# Map tier for welcometomexicov6: cliff was drawn as cobbles, corrugated roofs as flat speckled metal, dirt floors as wood grain, a dirt/grass blend as a holed leaf atlas. Pass 2: wooden hall walls drew as metal, a brick wall and the building template as the wrong material.
 nature/cliffface002a	pbr_rock_boulder_dry	
 dev/dev_corrugatedmetal	pbr_worn_corrugated_iron	
 cs_havana/floor02	pbr_Ground094A	
@@ -7,3 +7,6 @@ cs_havana/dirtfloor009c	pbr_Ground001
 cs_havana/ground01grass	pbr_Grass004	
 nature/blenddirtgrass001b	pbr_Ground001	
 nature/blenddirtgrass001b_wvt_patch	pbr_Ground001	
+metal/metalwall070f	pbr_white_planks_clean	
+brick/brickwall027a	pbr_rough_plaster_brick	
+building_template/building_template001a	pbr_WoodSiding004	

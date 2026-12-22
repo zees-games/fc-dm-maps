@@ -7,18 +7,18 @@
   "looked_up": 128,
   "drawn": 128,
   "by_tier": {
-   "addon": 93,
-   "default": 27,
-   "map": 8
+   "addon": 91,
+   "default": 26,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 116,
    "default": 12
   },
   "nearest_photo": [
+   "brick/brickwall027a",
    "brick/brickwall031d",
    "brick/brickwall038c",
-   "building_template/building_template001a",
    "building_template/building_template001i",
    "building_template/building_template005c",
    "building_template/building_template005d",
@@ -46,7 +46,8 @@
   "looked_up": 171,
   "by_tier": {
    "category": 16,
-   "default": 155
+   "default": 150,
+   "map": 5
   }
  },
  "sounds": {
@@ -117,11 +118,11 @@
   "links_dangling": 1
  },
  "prop_fit": {
-  "rescaled": 735,
+  "rescaled": 744,
   "rescaled_upright": 56,
-  "fits": 907,
-  "fitted_in": 18,
+  "fits": 898,
+  "fitted_in": 36,
   "boxed": 74,
-  "unmeasured": 80
+  "unmeasured": 88
  }
 }

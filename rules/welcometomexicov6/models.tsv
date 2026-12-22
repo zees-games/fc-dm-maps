@@ -1,0 +1,5 @@
+# Map tier for welcometomexicov6 (map-refill pass 2): the shared picks drew an air hockey table for the winch, oil drums for the orange traffic cones and a modular air duct for the concrete pipes; the column top had no pick.
+^props_industrial/winch_deck\.mdl$	lib/dm_cablespool	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py	TMC (modelled for dot-map)	CC0-1.0
+^props/cs_assault/barrelwarning\.mdl$	lib/dm_trafficcone	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/household.py	TMC (modelled for dot-map)	CC0-1.0
+^props_pipes/concrete_pipe001[ac]\.mdl$	lib/dm_pipestraight	Gamespice map Blender model	https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/concrete_column001a_top\.mdl$	lib/kenney_building-kit_column-thin	Kenney Building Kit	https://kenney.nl/assets/building-kit	Kenney	CC0-1.0

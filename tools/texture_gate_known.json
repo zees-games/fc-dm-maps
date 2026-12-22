@@ -890,13 +890,6 @@
    "dev/dev_measuregeneric01"
   ]
  },
- "welcometomexicov6": {
-  "wrong": [
-   "dev/dev_waterbeneath2",
-   "nature/blenddirtgrass001b",
-   "nature/sewer_water001_bottom"
-  ]
- },
  "whitehouse": {
   "unmapped": [
    "models/props/de_train/barrel0008"

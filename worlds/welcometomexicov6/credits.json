@@ -317,11 +317,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
+   "name": "pbr_WoodSiding004",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=WoodSiding004",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 8
   },
@@ -453,7 +453,7 @@
    "url": "https://polyhaven.com/a/rough_plaster_brick",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -637,11 +637,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal053C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_planks_clean",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal053C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_planks_clean",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },
@@ -812,16 +812,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/concrete_wall_004",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks076B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks076B",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },
@@ -1017,6 +1007,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_cablespool",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_carousel",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -1107,16 +1107,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_handrailrise",
-   "author": "TMC (modelled for dot-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
-   "source": "dot-map Blender model",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_ibeam",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -1143,7 +1133,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 20
+   "uses": 17
   },
   {
    "kind": "model",
@@ -1154,6 +1144,16 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_pipestraight",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "model",
@@ -1184,6 +1184,16 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_trafficcone",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/household.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1223,17 +1233,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_mini-arcade_air-hockey",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/mini-arcade",
-   "source": "Kenney Mini Arcade",
-   "attribution": false,
-   "uses": 4
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1473,7 +1473,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 10
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1813,7 +1813,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 147
+   "uses": 131
   },
   {
    "kind": "model",
@@ -1883,7 +1883,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 14
+   "uses": 10
   },
   {
    "kind": "sound",
