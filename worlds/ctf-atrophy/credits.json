@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Gravel021",
+   "name": "pbr_Ground045",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel021",
+   "url": "https://ambientcg.com/view?id=Ground045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -237,10 +237,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -264,16 +264,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground045",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
@@ -347,13 +337,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_Rock022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Rock022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -364,16 +364,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -467,6 +457,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_controlmonitor",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_pipestraight",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -507,6 +507,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_server_rack",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/server_rack.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_signpole",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -514,6 +524,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_slidedoor",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/doors.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -547,6 +567,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxcattails",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 368
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_stairs-sides",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -557,13 +587,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_machine",
+   "name": "lib/kenney_factory-kit_pipe-large-junction",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 15
+   "uses": 1
   },
   {
    "kind": "model",
@@ -597,16 +627,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 353
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_CoffeeCart_01",
    "author": "Joe Seabuhr",
    "licence": "CC0-1.0",
@@ -634,16 +654,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "model",
@@ -687,26 +697,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_potted_plant_02",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_quiver_tree_01",
    "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -747,6 +737,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -763,7 +763,7 @@
    "url": "https://polyhaven.com/a/utility_box_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "model",
@@ -797,16 +797,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
-   "author": "Lorenzo Drago",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_chain_link_fence_low_poly_version_f7d346",
    "author": "Kain Hunter",
    "licence": "CC-BY-4.0",
@@ -824,16 +814,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 11
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",

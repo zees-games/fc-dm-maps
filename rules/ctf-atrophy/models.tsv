@@ -1,0 +1,6 @@
+# ctf-atrophy pass 2 (map-refill-81): the spytech control room drew blue Kenney toy hoods for the consoles, rusted flat slabs for the computer walls,
+# a wooden bookcase for the tape reel rack and an open wooden dresser for the resupply locker.
+^models/props_spytech/control_room_console0[23]\.mdl$	lib/dm_controlmonitor	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
+^models/props_spytech/computer_wall0[24]\.mdl$	lib/dm_server_rack	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/server_rack.py	TMC (modelled for dot-map)	CC0-1.0
+^models/props_spytech/reel_rack04\.mdl$	lib/ph_steel_frame_shelves_03	Poly Haven	https://polyhaven.com/a/steel_frame_shelves_03	Ulan Cabanilla	CC0-1.0
+^models/props_gameplay/resupply_locker\.mdl$	lib/ph_utility_box_02	Poly Haven	https://polyhaven.com/a/utility_box_02	James Ray Cock	CC0-1.0

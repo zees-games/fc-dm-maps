@@ -338,14 +338,8 @@
   ]
  },
  "ctf-atrophy": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "swamp/nature/vine002"
-  ],
-  "wrong": [
-   "metal/ibeam002"
   ]
  },
  "ctf-bank-job": {
