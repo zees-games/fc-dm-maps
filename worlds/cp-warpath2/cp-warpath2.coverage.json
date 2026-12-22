@@ -7,9 +7,9 @@
   "looked_up": 85,
   "drawn": 85,
   "by_tier": {
-   "addon": 12,
-   "default": 67,
-   "map": 6
+   "addon": 11,
+   "default": 62,
+   "map": 12
   },
   "free_by_tier": {
    "addon": 84
@@ -34,16 +34,14 @@
    "concrete/concretewall001b",
    "concrete/concretewall001e",
    "concrete/concretewall002",
+   "concrete/concretewall002b",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
    "concrete/concretewall003b",
    "concrete/concretewall004",
    "concrete/concretewall007",
    "concrete/concretewall011",
-   "concrete/concretewall011b",
-   "concrete/concretewall011c",
    "concrete/concretewall013",
-   "concrete/concretewall013a",
    "concrete/concretewall013b",
    "concrete/concretewall039a",
    "lights/fluorescentcool001a",
@@ -57,22 +55,12 @@
    "metal/steeldoor001",
    "metal/wall011",
    "metal/wall011b",
-   "metal/wall012",
-   "metal/wall014",
    "metal/wall014c",
-   "metal/wall014d",
    "metal/wall015e",
-   "metal/wall021",
    "metal/wall026",
    "models/props_gameplay/door_grate001_metalgrate",
    "nature/blendgroundtogravel001",
    "nature/blendgroundtogravel001_wvt_patch",
-   "nature/blendrockground007",
-   "nature/blendrockground007_wvt_patch",
-   "nature/rockground006",
-   "nature/rockwall001",
-   "nature/rockwall008",
-   "nature/rockwall012",
    "nature/snowrockwall005",
    "plaster/plasterwall041a",
    "props/metaldoor01_96",
@@ -89,9 +77,10 @@
   "looked_up": 59,
   "by_tier": {
    "category": 13,
-   "default": 38,
+   "default": 37,
    "detail": 5,
-   "fallback": 3
+   "fallback": 3,
+   "map": 1
   }
  },
  "sounds": {
@@ -213,10 +202,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 194,
-  "fits": 56,
+  "rescaled": 166,
+  "fits": 116,
   "fitted_in": 6,
-  "boxed": 34,
-  "unmeasured": 174
+  "boxed": 6,
+  "unmeasured": 142
  }
 }

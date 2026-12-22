@@ -344,9 +344,6 @@
  "cp-warpath2": {
   "flat": [
    "tools/toolsblack"
-  ],
-  "wrong": [
-   "concrete/concretewall004c"
   ]
  },
  "cp-whitebase-v1": {
