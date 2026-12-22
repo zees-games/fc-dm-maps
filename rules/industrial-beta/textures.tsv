@@ -1,0 +1,15 @@
+# industrial-beta: pins chosen from a texture_sheet comparison with the originals.
+metal/metalroof008a_cheap	pbr_green_metal_rust	
+metal/metalroof008a_c17	pbr_green_metal_rust	
+metal/metalwall018b_cheap	pbr_CorrugatedSteel005	
+metal/metalwall018f_cheap	pbr_CorrugatedSteel005	
+cs_assault/metalwall001a	pbr_CorrugatedSteel005	
+metal/metalpipe003a_cheap	pbr_rusty_metal_04	
+cs_assault/assault_brick1	pbr_whitewashed_brick	
+brick/offwlld	pbr_Bricks061	
+brick/offwllbedge	pbr_Bricks061	
+concrete/offflrasnow	pbr_snow_02	
+black_hawk_maps/dwarf	pbr_Plaster002	
+black_hawk_maps/map_stamp	pbr_Concrete041A	
+
+de_cbble/trim05	pbr_Concrete041A	
