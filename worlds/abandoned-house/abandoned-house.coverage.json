@@ -9,7 +9,7 @@
   "by_tier": {
    "addon": 29,
    "default": 10,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
    "addon": 36,
@@ -20,7 +20,6 @@
    "metal/metalwall063a",
    "perftest/dirtfloor006a",
    "perftest/rockcliff02b",
-   "simianbanner",
    "tile/tilefloor003a",
    "wood/milsteps001"
   ]
@@ -28,8 +27,9 @@
  "models": {
   "looked_up": 61,
   "by_tier": {
-   "category": 3,
-   "default": 58
+   "category": 2,
+   "default": 49,
+   "map": 10
   }
  },
  "sounds": {
@@ -66,9 +66,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "SIMIANBANNER"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -82,7 +80,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
@@ -94,11 +92,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 162,
-  "fits": 147,
+  "rescaled": 149,
+  "unmeasured": 4,
+  "fits": 161,
   "boxed": 1,
   "fitted_in": 3,
-  "rescaled_upright": 1,
-  "unmeasured": 3
+  "rescaled_upright": 1
  }
 }

@@ -1,9 +1,4 @@
 {
- "abandoned-house": {
-  "unmapped": [
-   "simianbanner"
-  ]
- },
  "alley": {
   "opaque": [
    "shadertest/unlitalphatestedtexturedetail"

@@ -1,0 +1,11 @@
+# Map tier for abandoned-house (map-refill): shared picks drew an air hockey table for the winch, a pipe wrench for a drain pipe, a barrel stove for the dryer, a multimeter for the emergency lamp, a kitchen sink for the bathtub.
+^props_industrial/winch_deck.mdl$	lib/dm_cablespool	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py	TMC (modelled for dot-map)	CC0-1.0
+^props/de_train/de_train_drainage_pipe.mdl$	lib/dm_wirebundle	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py	TMC (modelled for dot-map)	CC0-1.0
+^props_wasteland/laundry_dryer001.mdl$	lib/kenney_furniture-kit_washerDryerStacked	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props/de_nuke/emergency_lighta.mdl$	lib/dm_securitylight	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
+^props_interiors/bathtub01a.mdl$	lib/kenney_furniture-kit_bathtub	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props_pipes/destroyedpipes01b.mdl$	lib/dm_pipecluster	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py	TMC (modelled for dot-map)	CC0-1.0
+^props/cs_office/computer_monitor.mdl$	lib/dm_controlmonitor	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
+^props/cs_office/computer_caseb.mdl$	lib/dm_drivecase	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_wasteland/kitchen_shelf001a\.mdl$	lib/kenney_mini-market_shelf-boxes	Kenney Mini Market	https://kenney.nl/assets/mini-market	Kenney	CC0-1.0
+^props_wasteland/laundry_basket002\.mdl$	lib/ph_wicker_basket_02	Poly Haven	https://polyhaven.com/a/wicker_basket_02	Kuutti Siitonen	CC0-1.0
