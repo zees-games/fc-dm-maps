@@ -7,14 +7,14 @@
   "looked_up": 98,
   "drawn": 95,
   "by_tier": {
-   "addon": 25,
+   "addon": 26,
    "default": 42,
    "fallback": 2,
-   "map": 29
+   "map": 28
   },
   "free_by_tier": {
-   "addon": 84,
-   "default": 10
+   "addon": 75,
+   "default": 19
   },
   "nearest_photo": [
    "composite/citymap001d",
@@ -34,7 +34,6 @@
    "metal/imetal002",
    "metal/metalpipe006a",
    "metal/metaltrim01",
-   "metal/metaltruss001",
    "plaster/plasterwall043d",
    "props/combine_display01b",
    "props/combine_display01c",
@@ -159,9 +158,7 @@
    "point_spotlight.LightOff",
    "point_spotlight.LightOn"
   ],
-  "surfaces_opaque": [
-   "dev/dev_prisontvoverlay003"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -181,7 +178,7 @@
   "keys_unmapped": 6,
   "links_unresolved": 1,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 7
  },
  "prop_fit": {

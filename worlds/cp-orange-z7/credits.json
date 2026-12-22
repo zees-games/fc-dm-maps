@@ -27,46 +27,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal033",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal033",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 84
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_red_plaster_weathered",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_plaster_weathered",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 103
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Paint001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 77
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 156
-  },
-  {
-   "kind": "texture",
    "name": "pbr_worn_tile_floor",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -134,16 +94,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric063",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric063",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -297,6 +247,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Paint001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Paint001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_wall_003",
    "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -357,6 +317,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal033",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal033",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -364,16 +334,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal024",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal024",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 33
   },
   {
    "kind": "texture",
@@ -424,6 +384,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_red_plaster_weathered",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -514,16 +484,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

@@ -1,9 +1,3 @@
-# Map tier for cp-orange-z7. The mapper's flat dev walls (red, blue, orange) were drawn as rusty grating, tiled plates and brick; keep their colour.
-customdev/dev_measuregeneric01red	pbr_red_plaster_weathered	
-customdev/dev_measurewall01red	pbr_red_plaster_weathered	
-customdev/dev_measuregeneric01blu	pbr_Metal033	
-customdev/dev_measurewall01blu	pbr_Metal033	
-dev/dev_measuregeneric01	pbr_Paint001	#e07c08
 coalmines/red_wall3_middle	pbr_red_plaster_weathered	
 metal/citadel_metalwall063a	pbr_Metal046B	
 # Pass 2: the mapper's flat walls drew as stains, cobble and grass paving; plain sets keep the colour.
@@ -30,3 +24,8 @@ test/color_red	pbr_Paint001	#ff0000
 test/color_green	pbr_Paint001	#00ff00
 test/color_blue	pbr_Paint001	#0000ff
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+# The converter's own grid in the original colour; the row only marks the custom dev names as mapped.
+customdev/dev_measuregeneric01red	devgrid	
+customdev/dev_measurewall01red	devgrid	
+customdev/dev_measuregeneric01blu	devgrid	
+customdev/dev_measurewall01blu	devgrid	
