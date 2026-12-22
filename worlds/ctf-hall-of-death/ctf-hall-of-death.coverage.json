@@ -7,8 +7,8 @@
   "looked_up": 32,
   "drawn": 32,
   "by_tier": {
-   "addon": 4,
-   "default": 28
+   "default": 23,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 29,
@@ -20,9 +20,6 @@
    "concrete/concretefloor006",
    "concrete/concretefloor007",
    "concrete/concretewall001e",
-   "concrete/concretewall006",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
    "metal/ibeam001b",
    "metal/imetal005",
    "metal/metalchrome002",
@@ -34,9 +31,7 @@
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tileblue01",
-   "tile/tile_ceiling_001a",
    "wood/grain_elevator_silo_10d",
-   "wood/wall020",
    "wood/wood_wall002",
    "wood/wood_wall003",
    "wood/wood_wall006"
@@ -154,10 +149,10 @@
   "gameplay_lost": 6
  },
  "prop_fit": {
-  "rescaled": 97,
+  "rescaled": 95,
   "boxed": 13,
-  "fitted_in": 9,
-  "fits": 14,
+  "fitted_in": 7,
+  "fits": 18,
   "unmeasured": 52
  }
 }

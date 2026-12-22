@@ -556,15 +556,8 @@
  },
  "ctf-hall-of-death": {
   "wrong": [
-   "concrete/concretewall002b",
    "concrete/concretewall006",
-   "concrete/concretewall008c",
-   "concrete/floor_carpet001",
-   "concrete/floor_carpet002",
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a",
-   "wood/wall020"
+   "concrete/concretewall008c"
   ]
  },
  "ctf-installation-v2": {
