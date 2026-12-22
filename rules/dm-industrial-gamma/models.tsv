@@ -1,0 +1,11 @@
+# regex on the model path (no models/)	stand_in	source	url	author	licence
+# Map tier: the shared picks drew wooden crates as a bottle crate and green ammo boxes, winter shrubs as a pot plant, the bare tree as a coconut palm.
+cs_office/crates_(indoor|outdoor)\.mdl|de_prodigy/prodcrates[ab]\.mdl|de_nuke/crate_extra(small|large|largest)?\.mdl|cs_militia/crate_(extralargemill|stackmill)\.mdl|de_dust/du_crate_64x80\.mdl	lib/kenney_platformer-kit_crate	Kenney Platformer Kit	https://kenney.nl/assets/platformer-kit	Kenney	CC0-1.0
+props_industrial/warehouse_shelf00[1-4]\.mdl	lib/dm_palletrack	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+props_foliage/tree_deciduous_01a\.mdl	lib/ph_shrub_02	Poly Haven	https://polyhaven.com	Poly Haven	CC0-1.0
+props_foliage/shrub_01a\.mdl	lib/ph_searsia_lucida	Poly Haven	https://polyhaven.com	Poly Haven	CC0-1.0
+garbage256_composite00	lib/kenney_retro-urban-kit_planks	Kenney	https://kenney.nl/assets	Kenney	CC0-1.0
+de_train/acunit[12]\.mdl|cs_assault/acunit02\.mdl	lib/ph_exterior_aircon_unit	Poly Haven	https://polyhaven.com	Poly Haven	CC0-1.0
+cs_office/trash_can\.mdl	lib/dm_indoorbin	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+cs_office/snowman_body\.mdl	lib/kenney_holiday-kit_snowman	Kenney	https://kenney.nl/assets	Kenney	CC0-1.0
+cs_office/awning_(long|short)\.mdl	lib/dm_awningsmall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fork_station.py	Gamespice (modelled for map)	CC0-1.0

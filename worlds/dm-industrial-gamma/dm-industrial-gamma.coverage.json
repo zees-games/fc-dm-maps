@@ -17,30 +17,30 @@
   },
   "nearest_photo": [
    "brick/offwllb",
+   "brick/offwllbedge",
    "brick/offwllc",
-   "buildings/gen20",
+   "buildings/gen22",
    "buildings/gen23",
-   "buildings/gen25",
+   "concrete/concretewall021a",
    "concrete/concretewall021b",
+   "concrete/concretewall021c",
    "concrete/concretewall041b",
    "concrete/concretewall041d",
+   "concrete/offceilingb",
    "concrete/offwlla",
    "de_train/train_blinds_01",
+   "de_train/train_blinds_03",
    "de_train/train_metal_door_01",
-   "de_train/train_metal_door_02",
-   "de_train/train_metalceiling_02",
    "ground/blendsnow_conc",
    "metal/metalcombine001",
-   "metal/metaldoor028b",
    "metal/metalroof008a_cheap",
    "metal/metaltruss003a",
    "metal/metaltruss017a",
    "metal/metalwall045a_nobump",
    "metal/prodibeama",
-   "metal/prodventb",
+   "metal/stairsafrnt",
    "plaster/offwllf",
-   "props/metalcrate002b",
-   "props/metalcrate002c",
+   "props/metalcrate002a",
    "stone/stonetrim001a",
    "stone/stonetrim003a",
    "stone/stonetrim004a"
@@ -49,9 +49,10 @@
  "models": {
   "looked_up": 166,
   "by_tier": {
-   "category": 18,
-   "default": 143,
+   "category": 16,
+   "default": 121,
    "dropped": 1,
+   "map": 24,
    "skybox": 4
   }
  },
@@ -113,10 +114,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 572,
-  "boxed": 58,
-  "fits": 388,
-  "fitted_in": 31,
+  "rescaled": 611,
+  "boxed": 48,
+  "fits": 371,
+  "fitted_in": 47,
   "unmeasured": 44
  }
 }
