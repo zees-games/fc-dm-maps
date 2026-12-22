@@ -32,7 +32,8 @@
   "looked_up": 58,
   "by_tier": {
    "category": 15,
-   "default": 43
+   "default": 40,
+   "map": 3
   }
  },
  "sounds": {
@@ -140,10 +141,10 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 827,
+  "rescaled": 831,
   "fitted_in": 190,
   "boxed": 208,
-  "fits": 265,
-  "unmeasured": 480
+  "fits": 393,
+  "unmeasured": 350
  }
 }

@@ -1,0 +1,4 @@
+# Map tier for ctf-convoy (map-refill): the 60 m white rocket drew as a 2 m rock chunk the mining generator as a 4 m red jerrycan and the locker row as a blank box.
+^props_spytech/rocket003\.mdl$	lib/kenney_space-kit_chimney	Kenney Space Kit	https://kenney.nl/assets/space-kit	Kenney	CC0-1.0
+^props_mining/generator01\.mdl$	lib/ph_portable_generator	Poly Haven	https://polyhaven.com/a/portable_generator	James Ray Cock	CC0-1.0
+^props_gameplay/uniform_locker\.mdl$	lib/dm_electricalbox	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py	TMC (modelled for dot-map)	CC0-1.0

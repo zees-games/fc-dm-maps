@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 18
   },
@@ -137,6 +137,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_electricalbox",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_industriallamp",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -167,6 +177,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfluorotray",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 478
+  },
+  {
+   "kind": "model",
    "name": "lib/fxtowelrack",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -187,13 +207,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_11x44x34_5a5e5c",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/kenney_space-kit_chimney",
+   "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "url": "https://kenney.nl/assets/space-kit",
+   "source": "Kenney Space Kit",
    "attribution": false,
-   "uses": 480
+   "uses": 2
   },
   {
    "kind": "model",
@@ -237,10 +257,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_plastic_jerrycan",
-   "author": "Ulan Cabanilla",
+   "name": "lib/ph_portable_generator",
+   "author": "James Ray Cock",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastic_jerrycan",
+   "url": "https://polyhaven.com/a/portable_generator",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -334,16 +354,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 20
-  },
-  {
-   "kind": "model",
-   "name": "rock",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 2
   }
  ]
 }
