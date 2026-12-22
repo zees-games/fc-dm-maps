@@ -7,34 +7,29 @@
   "looked_up": 42,
   "drawn": 42,
   "by_tier": {
-   "addon": 24,
-   "default": 12,
-   "map": 6
+   "addon": 19,
+   "default": 7,
+   "map": 16
   },
   "free_by_tier": {
    "addon": 40,
    "default": 1
   },
   "nearest_photo": [
-   "building_template/building_template012g",
    "building_template/building_template012l",
-   "building_template/building_template014a",
-   "building_template/building_template014n",
    "building_template/building_template022a",
-   "building_template/building_template022c",
-   "building_template/building_template027b",
    "concrete/concretefloor020b",
    "plaster/plasterwall023a",
-   "plaster/plasterwall040a",
    "plaster/plasterwallpaper003a"
   ]
  },
  "models": {
   "looked_up": 35,
   "by_tier": {
-   "default": 26,
+   "default": 18,
    "detail": 5,
    "dropped": 2,
+   "map": 8,
    "skybox": 2
   }
  },
@@ -96,10 +91,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 90,
+  "rescaled": 91,
+  "unmeasured": 77,
   "boxed": 2,
-  "fitted_in": 27,
-  "unmeasured": 3,
-  "fits": 92
+  "fitted_in": 23,
+  "fits": 95
  }
 }

@@ -5,3 +5,15 @@ concrete/concretefloor013a	pbr_Concrete044C
 concrete/concretefloor013a_c17	pbr_Concrete044C	
 concrete/concretefloor013b	pbr_Concrete044C	
 concrete/concretefloor013c	pbr_Concrete044C	
+# Facades: dark concrete was drawn as peeling wood; painted walls took the wrong colour.
+building_template/building_template021a	pbr_concrete_wall_005	
+building_template/building_template021c	pbr_concrete_floor_damaged_01	
+building_template/building_template021j	pbr_concrete_wall_005	
+building_template/building_template007a	pbr_PaintedPlaster006	
+building_template/building_template012g	pbr_beige_wall_002	
+building_template/building_template012i	pbr_beige_wall_002	
+building_template/building_template014a	pbr_concrete_wall_008	
+building_template/building_template014n	pbr_concrete_wall_008	
+building_template/building_template022c	pbr_white_plaster_02	
+# Smooth white painted wall; the shared pick is a mottled rough plaster.
+plaster/plasterwall040a	pbr_PaintedPlaster006	

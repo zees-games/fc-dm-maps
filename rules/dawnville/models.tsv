@@ -1,0 +1,7 @@
+# Map tier for dawnville: ruined wall and floor slabs were drawn as flat cliff rocks.
+^props_debris/building_brokenexterior001[abc].mdl$	lib/dm_concretewall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/concrete_section128wall001c.mdl$	lib/dm_concretewall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/plaster_wall002a.mdl$	lib/dm_concretewall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/walldestroyed05a.mdl$	lib/dm_concretewall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/concrete_section128floor001[ab].mdl$	lib/dm_concreteslab	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/concrete_section64floor001b.mdl$	lib/dm_concreteslab	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
