@@ -753,7 +753,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 28
   },
   {
    "kind": "model",
@@ -833,7 +833,7 @@
    "url": "https://kenney.nl/assets/fantasy-town-kit",
    "source": "Kenney Fantasy Town Kit",
    "attribution": false,
-   "uses": 302
+   "uses": 276
   },
   {
    "kind": "model",
