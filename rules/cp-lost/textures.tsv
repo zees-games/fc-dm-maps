@@ -1,6 +1,9 @@
 # Map tier for cp-lost: stock textures with no original, picked by the source's reflectivity colour (texture_sheet): the ceiling was drawn as a stone brick wall, a dark carpet as orange, a tan wall as grass pavement.
 tile/tile_ceiling_001a	pbr_Tiles010	
-concrete/floor_carpet001	pbr_Fabric029	
+concrete/floor_carpet001	pbr_Fabric049	
 concrete/computerwall005a	pbr_concrete_wall_009	
 tile/floor_tileblue01	pbr_Tiles070	
 tile/floor_tile_003a	pbr_patterned_terracotta_tiling	
+# Pass 2 (2026-12-22): smooth light wall (was ridged concrete), striped hazard tape (was rust), grey carpet at the source 0.21 (Fabric029 read black).
+concrete/computerwall011	pbr_PaintedPlaster017	
+props/hazardstrip001a	pbr_gs_hazard_yellow	

@@ -7,20 +7,20 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Fabric029",
+   "name": "pbr_Fabric049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric029",
+   "url": "https://ambientcg.com/view?id=Fabric049",
    "source": "ambientCG",
    "attribution": false,
    "uses": 24
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete013",
+   "name": "pbr_PaintedPlaster017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete013",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
    "uses": 44
@@ -77,11 +77,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 7
   },
@@ -107,21 +107,21 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxadpanel",
-   "author": "TMC (modelled for dot-map)",
+   "name": "factory/door",
+   "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map",
-   "source": "Modelled for dot-map",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
    "attribution": false,
    "uses": 4
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-half",
-   "author": "Kenney",
+   "name": "lib/fxadpanel",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "Modelled for dot-map",
    "attribution": false,
    "uses": 4
   },
