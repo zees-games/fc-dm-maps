@@ -18,3 +18,25 @@ spineroyal/destruction/destruct_walle1_spi	pbr_worn_plaster_wall
 spineroyal/destruction/destruct_walle3_spi	pbr_worn_plaster_wall	
 spineroyal/destruction/destruct_wallh1_spi	pbr_plaster_stone_wall_01	
 ranson/flak18	pbr_green_metal_rust	
+# Pass 2: compared with the originals (climbing walls, peeling paint, herringbone, flat clay plaster on brick and roof).
+plaster/cellarwall01b	pbr_plaster_grey_04	
+plaster/cellarwall01c	pbr_stone_wall_05	
+plaster/plasterwall006c	pbr_brick_wall_08	
+plaster/plasterwall048c	pbr_medieval_wall_01	
+concrete/concretewall073a	pbr_concrete_block_wall	
+concrete/concretewall004b	pbr_concrete_wall_004	
+brick/brickwall014a	pbr_brick_wall_08	
+brick/brickwall040b	pbr_brick_wall_08	
+brick/brickwall045c	pbr_brick_wall_08	
+building_template/building_template021a	pbr_concrete_wall_005	
+building_template/building_template028a	pbr_mossy_sandstone	
+building_template/building_template028b	pbr_stone_wall_05	
+stone/stonefloor011a	pbr_cobblestone_pavement	
+stone/stonewall006b	pbr_rough_block_wall	
+wood/woodfloor007a	pbr_old_planks_02	
+tile/tilewall009b	pbr_stone_tile_wall	
+tile/tileroof002a	pbr_roof_tiles_14	
+tile/tileroof003a	pbr_roof_tiles_14	
+wood/shingles006	pbr_roof_tiles_14	
+brick/brickwall045d	pbr_brick_wall_08	
+tile/tileroof003b	pbr_roof_tiles_14	
