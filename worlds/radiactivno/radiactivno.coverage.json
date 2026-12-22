@@ -7,9 +7,8 @@
   "looked_up": 14,
   "drawn": 53,
   "by_tier": {
-   "addon": 2,
-   "default": 7,
-   "fallback": 5
+   "default": 5,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 51,
@@ -57,14 +56,7 @@
    "models/razor/pipes02",
    "models/razor/trunk",
    "stalker/blend_grass1_zemlya2",
-   "stalker/crete_dirty1_gr",
-   "stalker/crete_floor_linol",
-   "stalker/crete_podval",
-   "stalker/crete_schiffer2",
-   "stalker/grnd_asphalt_mp",
-   "stalker/ston_briks_iov_dirt_01",
-   "stalker/ston_ros_wall_03",
-   "stalker/ston_zabor_02"
+   "stalker/grnd_asphalt_mp"
   ]
  },
  "models": {
@@ -109,13 +101,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "STALKER/CRETE_FLOOR_LINOL",
-   "STALKER/CRETE_PODVAL",
-   "STALKER/CRETE_SCHIFFER2",
-   "STALKER/STON_ROS_WALL_03",
-   "STALKER/STON_ZABOR_02"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "enemy/nogapka.mdl",
@@ -133,7 +119,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 0,

@@ -934,18 +934,7 @@
   ]
  },
  "poolhouse": {},
- "radiactivno": {
-  "unmapped": [
-   "stalker/crete_floor_linol",
-   "stalker/crete_podval",
-   "stalker/crete_schiffer2",
-   "stalker/ston_ros_wall_03",
-   "stalker/ston_zabor_02"
-  ],
-  "wrong": [
-   "stalker/crete_dirty1_gr"
-  ]
- },
+ "radiactivno": {},
  "salerno": {
   "flat": [
    "tools/toolsblack"
