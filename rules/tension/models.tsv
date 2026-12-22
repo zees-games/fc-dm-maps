@@ -1,0 +1,6 @@
+# Map tier for tension (map-refill): the shared picks drew the wooden crates as pale tiled blocks and green block stacks, and both white trucks as red box lorries.
+^props/cs_militia/crate_(extrasmallmill|extralargemill|stackmill)\.mdl$	lib/kenney_retro-fantasy-kit_detail-crate	Kenney Retro Fantasy Kit	https://kenney.nl/assets/retro-fantasy-kit	Kenney	CC0-1.0
+^props/de_nuke/crate_(extrasmall|small|large|extralarge)\.mdl$	lib/kenney_retro-fantasy-kit_detail-crate	Kenney Retro Fantasy Kit	https://kenney.nl/assets/retro-fantasy-kit	Kenney	CC0-1.0
+^props/de_nuke/truck_nuke\.mdl$	lib/kenney_retro-urban-kit_truck-grey	Kenney Retro Urban Kit	https://kenney.nl/assets/retro-urban-kit	Kenney	CC0-1.0
+^props/de_train/utility_truck\.mdl$	lib/kenney_car-kit_truck	Kenney Car Kit	https://kenney.nl/assets/car-kit	Kenney	CC0-1.0
+^props/de_train/utility_truck_windows\.mdl$	lib/dm_cabglass	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
