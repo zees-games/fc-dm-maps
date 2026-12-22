@@ -7,24 +7,22 @@
   "looked_up": 46,
   "drawn": 46,
   "by_tier": {
-   "addon": 10,
-   "default": 24,
-   "map": 12
+   "addon": 8,
+   "default": 22,
+   "map": 16
   },
   "free_by_tier": {
    "addon": 43,
    "default": 3
   },
   "nearest_photo": [
-   "building_template/building_template021e",
+   "building_template/building_template007m",
    "concrete/computerwall003a",
    "concrete/computerwall003c",
-   "concrete/computerwall004",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretefloor008",
-   "concrete/concretewall003",
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall013b",
@@ -33,8 +31,12 @@
    "metal/ibeam003b",
    "metal/imetal001b",
    "metal/imetal005",
-   "metal/metalchrome002",
    "metal/wall025",
+   "tb/tb1",
+   "tb/tb2",
+   "tb/tb3",
+   "tb/tb4",
+   "tb/tb5",
    "tile/floor_tile_001a"
   ]
  },
@@ -138,7 +140,7 @@
   "rescaled": 78,
   "fitted_in": 4,
   "boxed": 18,
-  "unmeasured": 32,
-  "fits": 58
+  "unmeasured": 26,
+  "fits": 64
  }
 }

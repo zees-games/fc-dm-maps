@@ -302,15 +302,6 @@
    "wood/wall001"
   ]
  },
- "cp-towerbridge": {
-  "opaque": [
-   "tb/tb1",
-   "tb/tb2",
-   "tb/tb3",
-   "tb/tb4",
-   "tb/tb5"
-  ]
- },
  "cp-toystore": {
   "opaque": [
    "toystore_materials/fringe"

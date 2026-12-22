@@ -1,13 +1,19 @@
 # Map tier for cp-towerbridge: one 3D-skybox cloud sheet took paving; the how-to-play boards, computer panels, hazard strip and beams were unnamed.
 skybox/cloud001c	pbr_blue_plaster_wall	
 skybox/cloud001d	pbr_blue_plaster_wall	
-tb/tb1	pbr_Metal032	
-tb/tb2	pbr_Metal032	
-tb/tb3	pbr_Metal032	
-tb/tb4	pbr_Metal032	
-tb/tb5	pbr_Metal032	
+tb/tb1	pbr_Concrete030	
+tb/tb2	pbr_Concrete030	
+tb/tb3	pbr_Concrete030	
+tb/tb4	pbr_Concrete030	
+tb/tb5	pbr_Concrete030	
 props/computer_panel_001b	pbr_Metal019	
 props/computer_panel_004b	pbr_Metal031	
 signs/hazard_yellow001	pbr_PaintedMetal009	
 metal/ibeam002	pbr_Metal019	
 metal/ibeam001b	pbr_Metal019	
+# Pass 2: dark concrete ground, not sandstone paving; smooth brown wall, not pebbles; dark grey buildings, not peeling wood
+# (window facade sets are blocked in the converter, so the distant buildings stay flat).
+concrete/concretefloor010a	pbr_brushed_concrete	
+concrete/computerwall004	pbr_clay_plaster	
+building_template/building_template006b	pbr_Concrete044C	
+building_template/building_template021e	pbr_Metal027	
