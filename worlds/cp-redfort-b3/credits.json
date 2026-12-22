@@ -63,14 +63,14 @@
    "url": "https://polyhaven.com/a/worn_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 49
+   "uses": 18
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
+   "name": "pbr_weathered_planks",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
+   "url": "https://polyhaven.com/a/weathered_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 22
@@ -84,6 +84,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 21
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_brown_planks_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/brown_planks_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 31
   },
   {
    "kind": "texture",
@@ -157,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal026",
+   "name": "pbr_MetalWalkway001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal026",
+   "url": "https://ambientcg.com/view?id=MetalWalkway001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -197,13 +207,43 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_fencelogstack",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ibeam",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_kitchensink",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/household.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_securityfence",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 16
+   "uses": 18
   },
   {
    "kind": "model",
@@ -263,7 +303,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 138
+   "uses": 119
   },
   {
    "kind": "model",
@@ -347,16 +387,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_potted_plant_02",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -407,6 +437,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_tree_stump_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -414,6 +454,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_utility_box_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -444,16 +494,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 33
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_845565",
-   "author": "Rud_H",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-845565caed7644148b45d88c4e8987bb",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",

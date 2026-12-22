@@ -7,10 +7,8 @@
   "looked_up": 35,
   "drawn": 36,
   "by_tier": {
-   "addon": 1,
-   "default": 30,
-   "fallback": 2,
-   "map": 2
+   "default": 25,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 32,
@@ -28,11 +26,6 @@
    "nature/blendgroundtograss008",
    "nature/blendgroundtograss008_wvt_patch",
    "nature/blendrockgroundwallforest002",
-   "wood/grain_elevator_facade_14b",
-   "wood/grain_elevator_facade_14c",
-   "wood/wall007a",
-   "wood/wall007b",
-   "wood/wall007c",
    "wood/wood_beam03",
    "wood/wood_bridge001",
    "wood/wood_floor001",
@@ -50,9 +43,10 @@
   "looked_up": 90,
   "by_tier": {
    "category": 30,
-   "default": 54,
+   "default": 44,
    "detail": 2,
    "fallback": 1,
+   "map": 10,
    "skybox": 3
   }
  },
@@ -106,10 +100,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MRMOF/BANNER01",
-   "MRMOF/BANNER02"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl"
@@ -161,7 +152,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 1,
@@ -173,11 +164,11 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 197,
-  "fits": 166,
+  "rescaled": 198,
+  "fits": 180,
   "rescaled_upright": 9,
-  "boxed": 12,
   "fitted_in": 2,
-  "unmeasured": 138
+  "boxed": 5,
+  "unmeasured": 115
  }
 }

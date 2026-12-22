@@ -1,3 +1,12 @@
 # Map tier for cp-redfort-b3: the I-beams were drawn near black against a mid grey source.
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
+# pass 2: the floor grate drew as rusted sheet, the painted plank walls as peeling plaster / flat clay, the banners unmapped.
+metal/metalgrate011a	pbr_MetalWalkway001	
+wood/grain_elevator_facade_14b	pbr_weathered_planks	
+wood/grain_elevator_facade_14c	pbr_weathered_planks	
+wood/wall007a	pbr_brown_planks_04	
+wood/wall007b	pbr_brown_planks_04	
+wood/wall007c	pbr_brown_planks_04	
+mrmof/banner01	pbr_Fabric036	
+mrmof/banner02	pbr_Fabric036	

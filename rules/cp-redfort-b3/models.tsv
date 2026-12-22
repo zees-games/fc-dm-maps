@@ -1,0 +1,7 @@
+# cp-redfort-b3 pass 2: the generic box stand-ins read as honeycomb blocks and blue rusted panels.
+^props_gameplay/uniform_locker\.mdl$	lib/ph_steel_frame_shelves_03	Poly Haven	https://polyhaven.com/a/steel_frame_shelves_03	Ulan Cabanilla	CC0-1.0
+^props_gameplay/resupply_locker\.mdl$	lib/ph_utility_box_02	Poly Haven	https://polyhaven.com/a/utility_box_02	James Ray Cock	CC0-1.0
+^props_gameplay/door_grate00[123]_floorplate\.mdl$	lib/dm_ibeam	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_2fort/sink001\.mdl$	lib/dm_kitchensink	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/household.py	Gamespice (modelled for map)	CC0-1.0
+^props_(farm|forest)/(wood_pile|wood_pile_short)\.mdl$	lib/dm_fencelogstack	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py	Gamespice (modelled for map)	CC0-1.0
+^props_farm/fence_metal01a\.mdl$	lib/dm_securityfencebig	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py	Gamespice (modelled for map)	CC0-1.0
