@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Ground001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_floor_damaged_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_floor_damaged_01",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -27,13 +27,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Rock060",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock060",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 22
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Concrete017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Concrete017",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 25
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -47,11 +57,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brushed_concrete",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_Concrete040",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brushed_concrete",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete040",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 17
   },
@@ -77,11 +87,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tiles_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete008",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tiles_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete008",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 58
   },
