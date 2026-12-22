@@ -7,22 +7,18 @@
   "looked_up": 78,
   "drawn": 78,
   "by_tier": {
-   "addon": 2,
-   "default": 76
+   "default": 71,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 77,
    "default": 1
   },
   "nearest_photo": [
-   "concrete/computerwall002",
    "concrete/computerwall003a",
-   "concrete/computerwall003e",
-   "concrete/computerwall005",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
    "metal/ibeam001b",
-   "metal/officedoor001b",
    "mytextures/back_blu_01",
    "mytextures/back_red_01",
    "mytextures/back_tf2_01",
@@ -87,7 +83,6 @@
    "mytextures/spy_jd_01",
    "nature/blendgroundtograss003_nodetail_wvt_patch",
    "wood/grain_elevator_silo_09",
-   "wood/wood_beam02",
    "wood/wood_bridge001",
    "wood/wood_wall006"
   ]
