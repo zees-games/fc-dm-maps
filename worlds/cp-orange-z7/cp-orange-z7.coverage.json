@@ -7,10 +7,10 @@
   "looked_up": 98,
   "drawn": 95,
   "by_tier": {
-   "addon": 25,
-   "default": 51,
-   "fallback": 15,
-   "map": 7
+   "addon": 22,
+   "default": 43,
+   "fallback": 4,
+   "map": 29
   },
   "free_by_tier": {
    "addon": 84,
@@ -19,24 +19,15 @@
   "nearest_photo": [
    "composite/citymap001d",
    "composite/citymap002c",
-   "concrete/computerwall002",
    "concrete/computerwall003a",
    "concrete/computerwall003e",
-   "concrete/computerwall004",
-   "concrete/computerwall005a",
-   "concrete/computerwall005d",
    "concrete/computerwall007",
-   "concrete/concretefloor002",
    "concrete/concretefloor005",
    "concrete/concretefloor008",
-   "concrete/concretewall004",
    "concrete/concretewall005",
-   "concrete/concretewall009",
-   "concrete/floor_carpet002",
    "cp_manor/wood_floor01",
    "dev/dev_prisontvoverlay001",
    "dev/dev_prisontvoverlay003",
-   "egypt/noflat_wall_02",
    "lights/blue001",
    "medieval/woodtrim001",
    "metal/floorplate01",
@@ -53,20 +44,9 @@
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
    "props/plasticexitsign001b",
-   "props/plasticwall001a",
-   "props/plasticwall002a",
    "signs/hazard_blue001",
    "signs/hazard_red001",
    "swamp/tile/floor_tile_002a_worn",
-   "test/color005",
-   "test/color006",
-   "test/color008",
-   "test/color011",
-   "test/color012",
-   "test/color_blue",
-   "test/color_green",
-   "test/color_red",
-   "tile/tile_ceiling_001a",
    "wood/redwood_badlands_01",
    "wood/wall003",
    "wood/wall009"
@@ -75,10 +55,11 @@
  "models": {
   "looked_up": 48,
   "by_tier": {
-   "category": 12,
-   "default": 21,
+   "category": 8,
+   "default": 19,
    "detail": 4,
    "fallback": 2,
+   "map": 6,
    "skybox": 9
   }
  },
@@ -150,21 +131,10 @@
  },
  "lists": {
   "textures_unmapped": [
-   "EGYPT/NOFLAT_WALL_02",
    "PROPS/COMBINE_DISPLAY01B",
    "PROPS/COMBINE_DISPLAY01C",
-   "PROPS/PLASTICWALL001A",
-   "PROPS/PLASTICWALL002A",
    "SIGNS/HAZARD_BLUE001",
-   "SIGNS/HAZARD_RED001",
-   "TEST/COLOR005",
-   "TEST/COLOR006",
-   "TEST/COLOR008",
-   "TEST/COLOR011",
-   "TEST/COLOR012",
-   "TEST/COLOR_BLUE",
-   "TEST/COLOR_GREEN",
-   "TEST/COLOR_RED"
+   "SIGNS/HAZARD_RED001"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -209,7 +179,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 15,
+  "textures_unmapped": 4,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 2,
@@ -221,10 +191,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 246,
+  "rescaled": 268,
   "boxed": 37,
   "fitted_in": 38,
-  "unmeasured": 118,
-  "fits": 240
+  "fits": 240,
+  "unmeasured": 112
  }
 }

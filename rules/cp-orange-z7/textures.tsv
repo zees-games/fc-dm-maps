@@ -3,6 +3,29 @@ customdev/dev_measuregeneric01red	pbr_red_plaster_weathered
 customdev/dev_measurewall01red	pbr_red_plaster_weathered	
 customdev/dev_measuregeneric01blu	pbr_Metal033	
 customdev/dev_measurewall01blu	pbr_Metal033	
-dev/dev_measuregeneric01	pbr_Paint001	
+dev/dev_measuregeneric01	pbr_Paint001	#e07c08
 coalmines/red_wall3_middle	pbr_red_plaster_weathered	
 metal/citadel_metalwall063a	pbr_Metal046B	
+# Pass 2: the mapper's flat walls drew as stains, cobble and grass paving; plain sets keep the colour.
+concrete/computerwall002	pbr_PaintedPlaster017	
+concrete/computerwall003	pbr_Clay001	
+concrete/computerwall003d	pbr_concrete_wall_009	
+concrete/computerwall004	pbr_clay_plaster	
+concrete/computerwall005a	pbr_concrete_wall_009	
+concrete/computerwall005d	pbr_concrete_wall_001	
+concrete/concretewall004	pbr_Concrete017	
+concrete/concretewall009	pbr_brushed_concrete	
+concrete/concretefloor002	pbr_clay_plaster	
+concrete/floor_carpet002	pbr_Fabric009	
+tile/tile_ceiling_001a	pbr_PaintedPlaster017	
+props/plasticwall001a	pbr_Plaster004	
+props/plasticwall002a	pbr_Plaster004	
+egypt/noflat_wall_02	pbr_Paint001	
+test/color005	pbr_Paint001	
+test/color006	pbr_brushed_concrete	
+test/color008	pbr_Paint001	
+test/color011	pbr_Metal033	
+test/color012	pbr_Paint001	
+test/color_red	pbr_Paint001	#ff0000
+test/color_green	pbr_Paint001	#00ff00
+test/color_blue	pbr_Paint001	#0000ff

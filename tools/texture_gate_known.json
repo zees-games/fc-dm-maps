@@ -246,39 +246,21 @@
   ]
  },
  "cp-orange-z7": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "opaque": [
    "dev/dev_prisontvoverlay003"
   ],
   "unmapped": [
-   "egypt/noflat_wall_02",
    "props/combine_display01b",
    "props/combine_display01c",
-   "props/plasticwall001a",
-   "props/plasticwall002a",
    "signs/hazard_blue001",
-   "signs/hazard_red001",
-   "test/color005",
-   "test/color006",
-   "test/color008",
-   "test/color011",
-   "test/color012",
-   "test/color_blue",
-   "test/color_green",
-   "test/color_red"
+   "signs/hazard_red001"
   ],
   "wrong": [
    "composite/citymap001d",
-   "concrete/computerwall003",
-   "concrete/computerwall005d",
-   "concrete/floor_carpet002",
    "dev/dev_measuregeneric01",
    "metal/citadel_metalwall063a",
    "metal/citadel_metalwall077a",
-   "test/color_green",
-   "tile/tile_ceiling_001a"
+   "test/color_green"
   ]
  },
  "cp-overflow-v4": {
