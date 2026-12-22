@@ -7,8 +7,8 @@
   "looked_up": 79,
   "drawn": 77,
   "by_tier": {
-   "addon": 6,
-   "default": 66,
+   "addon": 5,
+   "default": 67,
    "map": 7
   },
   "free_by_tier": {
@@ -81,11 +81,12 @@
   ]
  },
  "models": {
-  "looked_up": 141,
+  "looked_up": 152,
   "by_tier": {
-   "category": 35,
-   "default": 81,
-   "fallback": 17,
+   "category": 48,
+   "default": 83,
+   "detail": 9,
+   "fallback": 4,
    "skybox": 8
   }
  },
@@ -129,22 +130,9 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
-   "props_2fort/chimney004.mdl",
-   "props_2fort/chimney005.mdl",
    "props_2fort/hubcap.mdl",
    "props_2fort/pick001.mdl",
-   "props_farm/barn_loft001a.mdl",
-   "props_farm/barn_loft002a.mdl",
-   "props_farm/padlock.mdl",
-   "props_farm/silo004.mdl",
-   "props_farm/silo004b.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_farm/wood_shack001.mdl",
-   "props_granary/grain_sack.mdl",
-   "props_mining/crane002.mdl",
-   "props_mining/mining_shack001a.mdl",
-   "props_mining/wooden_rail01.mdl",
-   "props_spytech/siren001.mdl"
+   "props_farm/padlock.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -165,7 +153,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 17,
+  "models_unmapped": 4,
   "sounds_unmapped": 0,
   "classes_unmapped": 3,
   "keys_unmapped": 0,
@@ -175,11 +163,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 441,
-  "fits": 326,
+  "rescaled": 462,
+  "fits": 348,
   "boxed": 83,
   "rescaled_upright": 4,
   "fitted_in": 14,
-  "unmeasured": 215
+  "unmeasured": 252
  }
 }

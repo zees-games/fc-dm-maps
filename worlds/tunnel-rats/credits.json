@@ -353,7 +353,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 4
   },
   {
    "kind": "model",
@@ -361,6 +361,16 @@
    "author": "Monsta3D",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/vintage_oil_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wooden_ladder",
+   "author": "Miroslav Turura",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_ladder",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

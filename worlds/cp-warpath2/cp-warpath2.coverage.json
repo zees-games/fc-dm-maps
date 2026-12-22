@@ -86,11 +86,12 @@
   ]
  },
  "models": {
-  "looked_up": 54,
+  "looked_up": 59,
   "by_tier": {
-   "category": 10,
+   "category": 13,
    "default": 38,
-   "fallback": 6
+   "detail": 5,
+   "fallback": 3
   }
  },
  "sounds": {
@@ -156,10 +157,7 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/pick001.mdl",
-   "props_farm/wood_shack001.mdl",
    "props_hydro/cap_point_arrow.mdl",
-   "props_mining/watertower002.mdl",
-   "props_spytech/siren001.mdl",
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
@@ -205,7 +203,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 3,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 4,
@@ -215,10 +213,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 196,
-  "fits": 53,
+  "rescaled": 194,
+  "fits": 56,
   "fitted_in": 6,
   "boxed": 34,
-  "unmeasured": 151
+  "unmeasured": 174
  }
 }

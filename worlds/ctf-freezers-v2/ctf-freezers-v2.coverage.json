@@ -7,8 +7,8 @@
   "looked_up": 87,
   "drawn": 88,
   "by_tier": {
-   "addon": 6,
-   "default": 69,
+   "addon": 5,
+   "default": 70,
    "map": 12
   },
   "free_by_tier": {
@@ -89,11 +89,12 @@
   ]
  },
  "models": {
-  "looked_up": 118,
+  "looked_up": 123,
   "by_tier": {
-   "category": 33,
+   "category": 45,
    "default": 69,
-   "fallback": 16
+   "detail": 5,
+   "fallback": 4
   }
  },
  "sounds": {
@@ -143,22 +144,10 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney001.mdl",
-   "props_2fort/chimney003.mdl",
-   "props_2fort/chimney005.mdl",
-   "props_2fort/chimney006.mdl",
-   "props_2fort/chimney007.mdl",
    "props_2fort/cow001_reference.mdl",
-   "props_2fort/grainconveyor001.mdl",
    "props_2fort/hose001.mdl",
-   "props_farm/building001.mdl",
-   "props_farm/silo001.mdl",
-   "props_farm/welding_machine01.mdl",
    "props_spytech/fire_bell02.mdl",
-   "props_spytech/siren.mdl",
-   "props_spytech/siren001.mdl",
-   "props_spytech/time_card_machine.mdl",
-   "props_well/brewing_vat.mdl"
+   "props_spytech/time_card_machine.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -186,7 +175,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 4,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 3,
@@ -196,10 +185,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 255,
-  "fits": 197,
+  "rescaled": 241,
+  "fits": 202,
   "boxed": 6,
   "fitted_in": 24,
-  "unmeasured": 157
+  "unmeasured": 174
  }
 }

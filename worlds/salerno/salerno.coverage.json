@@ -7,8 +7,8 @@
   "looked_up": 131,
   "drawn": 134,
   "by_tier": {
-   "addon": 22,
-   "default": 97,
+   "addon": 21,
+   "default": 98,
    "map": 12
   },
   "free_by_tier": {
@@ -106,11 +106,13 @@
   ]
  },
  "models": {
-  "looked_up": 172,
+  "looked_up": 196,
   "by_tier": {
-   "category": 20,
-   "default": 135,
-   "fallback": 12,
+   "category": 31,
+   "default": 147,
+   "detail": 11,
+   "dropped": 1,
+   "fallback": 1,
    "skybox": 5
   }
  },
@@ -200,18 +202,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
-   "props_exteriors/chimneytop_64by48.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_misc/sewer_entrance-1b.mdl",
-   "props_misc/well-1.mdl"
+   "props_misc/sewer_entrance-1b.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag"
@@ -274,7 +265,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 12,
+  "models_unmapped": 1,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 32,
@@ -284,11 +275,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 396,
-  "rescaled": 686,
+  "fits": 506,
+  "rescaled": 661,
   "fitted_in": 60,
   "boxed": 7,
   "rescaled_upright": 2,
-  "unmeasured": 32
+  "unmeasured": 141
  }
 }

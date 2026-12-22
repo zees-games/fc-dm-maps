@@ -7,12 +7,12 @@
   "looked_up": 86,
   "drawn": 88,
   "by_tier": {
-   "addon": 8,
-   "default": 64,
+   "addon": 7,
+   "default": 65,
    "map": 14
   },
   "free_by_tier": {
-   "addon": 83,
+   "addon": 82,
    "default": 5
   },
   "nearest_photo": [
@@ -75,11 +75,12 @@
   ]
  },
  "models": {
-  "looked_up": 107,
+  "looked_up": 119,
   "by_tier": {
-   "category": 21,
-   "default": 73,
-   "fallback": 10,
+   "category": 29,
+   "default": 76,
+   "detail": 9,
+   "fallback": 2,
    "skybox": 3
   }
  },
@@ -129,15 +130,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney006.mdl",
-   "props_farm/sewer_cap001a.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_forest/waterfall001.mdl",
-   "props_hydro/gorge_set3.mdl",
-   "props_hydro/gorge_set4.mdl",
-   "props_hydro/observatory_dome.mdl",
    "props_hydro/wall_map.mdl",
-   "props_hydro/water_machinery3.mdl",
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
@@ -175,7 +168,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 10,
+  "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 0,
@@ -185,11 +178,11 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 969,
+  "rescaled": 974,
   "boxed": 320,
   "fitted_in": 121,
-  "fits": 349,
+  "fits": 384,
   "rescaled_upright": 4,
-  "unmeasured": 660
+  "unmeasured": 691
  }
 }

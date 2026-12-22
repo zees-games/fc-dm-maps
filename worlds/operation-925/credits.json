@@ -647,6 +647,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_indoorbin",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_keyboard",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -727,6 +737,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_hedge-large",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_food-kit_soda-can",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -783,7 +803,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 134
+   "uses": 141
   },
   {
    "kind": "model",
@@ -1107,16 +1127,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_television_02",
-   "author": "Benny Weimer",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/television_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_tool_cart",
    "author": "Savva Zakharov",
    "licence": "CC0-1.0",
@@ -1253,7 +1263,7 @@
    "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 10
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1373,7 +1383,7 @@
    "url": "https://sketchfab.com/3d-models/none-a4ca1a1764e841cc9ce9259e699aebd9",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 4
+   "uses": 1
   },
   {
    "kind": "model",

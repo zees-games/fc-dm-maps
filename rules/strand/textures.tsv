@@ -1,7 +1,6 @@
-# strand_blendcliffgrass is a displacement blend that ignores its pin (converter gap, still draws paving).
 # Map tier for strand (map-refill, sheet-picked): trench timber drew gravel concrete and cobbles,
 # beach sand drew grey gravel, wooden signs drew concrete, cobbles and sand.
-strand/strand_blendcliffgrass	pbr_rocky_terrain_03	
+strand/strand_blendcliffgrass	pbr_gray_rocks	
 strand/strand_strandsand	pbr_damp_beach_sand_02	
 strand/strand_strandsandsandfloor2	pbr_damp_beach_sand_02	
 strand/strand_trenchwall002a	pbr_Planks002	
@@ -15,3 +14,7 @@ strand/strand_charliemap	pbr_plywood
 rubble/k_rubble1	pbr_Rocks008	
 metal/ironmetal01	pbr_Metal028	
 models/mapmodels/barbed_wire/wire2	pbr_Metal028	
+models/surgeon/case	pbr_green_metal_rust	
+models/surgeon/case_d	pbr_green_metal_rust	
+ranson/flak18a	pbr_green_metal_rust	
+ranson/flak18a_dmg	pbr_rusty_painted_metal	

@@ -267,20 +267,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_floor_08",
-   "author": "Rob Tuytel",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_floor_08",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
@@ -443,7 +443,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 14
+   "uses": 1
   },
   {
    "kind": "model",
@@ -453,7 +453,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 7
+   "uses": 18
   },
   {
    "kind": "model",
@@ -467,7 +467,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_140x42x102_8a9aa8",
+   "name": "lib/own_set_140x42x102_8a9aa8_utilitytruckwindows233b9e",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
@@ -577,16 +577,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_ocean_buoy",
-   "author": "Mateusz Sadek",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/ocean_buoy",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_potted_plant_02",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -594,6 +584,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 20
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 13
   },
   {
    "kind": "model",

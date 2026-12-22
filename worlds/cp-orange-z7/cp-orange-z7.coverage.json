@@ -5,16 +5,16 @@
  "sha256": "935255d264c28654d9757396e807295835fa7a0b7d97065111be8d42e24b771a",
  "textures": {
   "looked_up": 98,
-  "drawn": 94,
+  "drawn": 95,
   "by_tier": {
-   "addon": 28,
-   "default": 48,
+   "addon": 25,
+   "default": 51,
    "fallback": 15,
    "map": 7
   },
   "free_by_tier": {
    "addon": 84,
-   "default": 9
+   "default": 10
   },
   "nearest_photo": [
    "composite/citymap001d",
@@ -73,10 +73,11 @@
   ]
  },
  "models": {
-  "looked_up": 43,
+  "looked_up": 48,
   "by_tier": {
    "category": 12,
-   "default": 20,
+   "default": 21,
+   "detail": 4,
    "fallback": 2,
    "skybox": 9
   }
@@ -223,7 +224,7 @@
   "rescaled": 246,
   "boxed": 37,
   "fitted_in": 38,
-  "unmeasured": 114,
-  "fits": 239
+  "unmeasured": 118,
+  "fits": 240
  }
 }

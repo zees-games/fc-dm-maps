@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
+   "name": "pbr_rocks_ground_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/rocks_ground_04",
    "source": "polyhaven",
    "attribution": false,
    "uses": 43
@@ -707,7 +707,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_rubbleheap",
+   "name": "lib/dm_rubblepile",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",

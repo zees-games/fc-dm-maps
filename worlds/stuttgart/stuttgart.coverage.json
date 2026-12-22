@@ -4,13 +4,13 @@
  "map": "stuttgart",
  "sha256": "4b7dd21b91c13202a0f2df8e110cf3467ce67d179c401fb6965bedb2e0aa7951",
  "textures": {
-  "looked_up": 134,
+  "looked_up": 135,
   "drawn": 136,
   "by_tier": {
    "addon": 55,
    "default": 60,
    "fallback": 1,
-   "map": 18
+   "map": 19
   },
   "free_by_tier": {
    "addon": 124,
@@ -33,7 +33,6 @@
    "plaster/plasterwall048c",
    "plaster/plasterwall04a",
    "plaster/plasterwall04b",
-   "ranson/flak18",
    "rubble/blend_muddyrubble001",
    "spineroyal/destruction/destruct_stonetiles1_spi",
    "spineroyal/destruction/destruct_woodfloor2_spi",
@@ -59,11 +58,12 @@
   ]
  },
  "models": {
-  "looked_up": 119,
+  "looked_up": 123,
   "by_tier": {
-   "category": 24,
-   "default": 90,
-   "fallback": 5
+   "category": 28,
+   "default": 91,
+   "detail": 3,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -158,11 +158,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/dormer1b.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "ranson/ranson_flak18.mdl"
+   "props_exteriors/dormer1b.mdl"
   ],
   "sounds_unmapped": [
    "ambient/airplane2.wav",
@@ -228,7 +224,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 5,
+  "models_unmapped": 1,
   "sounds_unmapped": 3,
   "classes_unmapped": 5,
   "keys_unmapped": 34,
@@ -238,9 +234,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 639,
-  "fits": 314,
-  "unmeasured": 3,
+  "rescaled": 585,
+  "fits": 566,
+  "unmeasured": 78,
   "boxed": 10,
   "fitted_in": 37
  }

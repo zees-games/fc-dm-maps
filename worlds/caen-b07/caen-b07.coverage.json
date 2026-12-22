@@ -13,7 +13,7 @@
    "map": 16
   },
   "free_by_tier": {
-   "addon": 402,
+   "addon": 401,
    "default": 14
   },
   "nearest_photo": [
@@ -34,7 +34,6 @@
    "concrete/concretewall008a",
    "concrete/concretewall026f",
    "concrete/concretewall026h",
-   "concrete/concretewall054a",
    "concrete/pcurb2",
    "dev/dev_measuregeneric01b",
    "dev/dev_plasterwall001c",
@@ -46,7 +45,6 @@
    "models/props_wasteland/rockcliff02c",
    "nature/anzio_grass_blend",
    "nature/argentan_blendcliffgrass",
-   "nature/argentan_blendrubbledirt",
    "nature/blenddirtgrass001a",
    "nature/blenddirtgrass006a",
    "nature/blendrocksgrass005a",
@@ -113,7 +111,6 @@
    "rubble/ava_edge1",
    "rubble/ava_edge3",
    "rubble/ava_edge4",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/debrisedge001",
    "spineroyal/bunkerz/bunkerzdoor2_spi",
@@ -244,12 +241,14 @@
   ]
  },
  "models": {
-  "looked_up": 271,
+  "looked_up": 287,
   "by_tier": {
-   "category": 37,
-   "default": 209,
-   "fallback": 11,
-   "skybox": 14
+   "category": 47,
+   "default": 220,
+   "detail": 10,
+   "dropped": 2,
+   "fallback": 1,
+   "skybox": 7
   }
  },
  "sounds": {
@@ -395,17 +394,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimneytop_64by48.mdl",
-   "props_exteriors/dormer1b.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_furniture/church_pew.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_exteriors/dormer1b.mdl"
   ],
   "sounds_unmapped": [
    "ambient/flag.wav",
@@ -503,7 +492,7 @@
  "counts": {
   "textures_unmapped": 28,
   "textures_flat": 0,
-  "models_unmapped": 11,
+  "models_unmapped": 1,
   "sounds_unmapped": 12,
   "classes_unmapped": 7,
   "keys_unmapped": 50,
@@ -513,11 +502,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 1113,
-  "fits": 542,
+  "rescaled": 1094,
+  "fits": 827,
   "boxed": 52,
-  "fitted_in": 68,
+  "fitted_in": 61,
   "rescaled_upright": 4,
-  "unmeasured": 32
+  "unmeasured": 195
  }
 }

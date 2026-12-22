@@ -407,10 +407,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
@@ -823,7 +823,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 10
+   "uses": 13
   },
   {
    "kind": "model",
@@ -907,33 +907,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_korean_fire_extinguisher_01",
-   "author": "UM JOORIN",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_ladder_sectioned_01",
    "author": "MP",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_metal_jerrycan",
-   "author": "Sean Buckley",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_jerrycan",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
+   "uses": 8
   },
   {
    "kind": "model",
@@ -941,6 +921,16 @@
    "author": "MP",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/old_tyre",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_portable_generator",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_generator",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -1044,6 +1034,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wooden_ladder",
+   "author": "Miroslav Turura",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_ladder",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",

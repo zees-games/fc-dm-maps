@@ -337,11 +337,11 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_piperunflat",
-   "author": "Gamespice (modelled for map)",
+   "name": "lib/dm_pipestraight",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
    "attribution": false,
    "uses": 4
   },
@@ -357,7 +357,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
+   "name": "lib/dm_ventgrille",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
@@ -387,6 +387,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_building-kit_stairs-open",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 24
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_machine-connection-hole",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -394,6 +404,16 @@
    "source": "Kenney Factory Kit",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_food-kit_mug",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/food-kit",
+   "source": "Kenney Food Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -423,7 +443,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 79
+   "uses": 107
   },
   {
    "kind": "model",
@@ -447,6 +467,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_fancy_picture_frame_01",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fancy_picture_frame_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 32
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_fancy_picture_frame_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 32
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_hand_truck",
    "author": "Mutanzom3D",
    "licence": "CC0-1.0",
@@ -454,6 +494,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hanging_picture_frame_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_picture_frame_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hanging_picture_frame_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_picture_frame_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",

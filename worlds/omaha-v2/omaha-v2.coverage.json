@@ -36,11 +36,12 @@
   ]
  },
  "models": {
-  "looked_up": 45,
+  "looked_up": 49,
   "by_tier": {
-   "category": 4,
+   "category": 7,
    "default": 37,
-   "fallback": 4
+   "detail": 4,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -137,10 +138,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "cherokemodels/letadla/sbd.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/cafe_bar1.mdl"
+   "cherokemodels/letadla/sbd.mdl"
   ],
   "sounds_unmapped": [
    "ambient.germanradio",
@@ -209,7 +207,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 4,
+  "models_unmapped": 1,
   "sounds_unmapped": 4,
   "classes_unmapped": 4,
   "keys_unmapped": 38,
@@ -219,11 +217,11 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 173,
+  "rescaled": 176,
   "boxed": 2,
-  "fits": 42,
+  "fits": 59,
   "fitted_in": 1,
   "rescaled_upright": 3,
-  "unmeasured": 104
+  "unmeasured": 317
  }
 }

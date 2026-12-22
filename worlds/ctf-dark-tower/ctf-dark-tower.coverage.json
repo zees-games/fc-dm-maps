@@ -81,9 +81,7 @@
    "BLACKNWHITE/BLACK",
    "BLACKNWHITE/CIRCLE"
   ],
-  "textures_flat": [
-   "blacknwhite/black"
-  ],
+  "textures_flat": [],
   "models_unmapped": [
    "props_gameplay/resupply_darker.mdl"
   ],
@@ -112,7 +110,7 @@
  },
  "counts": {
   "textures_unmapped": 2,
-  "textures_flat": 1,
+  "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,

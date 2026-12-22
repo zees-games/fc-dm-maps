@@ -117,10 +117,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/grass_path_3",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -487,16 +487,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_airintake",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -517,7 +507,17 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
+   "name": "lib/dm_shutterwindow",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ventgrille",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
@@ -563,27 +563,37 @@
    "url": "https://kenney.nl/assets/food-kit",
    "source": "Kenney Food Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_iron-fence-damaged",
+   "name": "lib/kenney_graveyard-kit_hay-bale",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 2
+   "uses": 7
   },
   {
    "kind": "model",
-   "name": "lib/own_box_104x107x27_8a8a88",
+   "name": "lib/kenney_pirate-kit_bottle-large",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 157
+   "uses": 174
   },
   {
    "kind": "model",
@@ -737,6 +747,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_spinning_wheel_01",
+   "author": "Sofia Pahaoja",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/spinning_wheel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_utility_box_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wall_clock",
    "author": "PierreB3D",
    "licence": "CC0-1.0",
@@ -813,7 +843,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 12
+   "uses": 14
   },
   {
    "kind": "model",
@@ -821,16 +851,6 @@
    "author": "evolveduk",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_post_apocalyptic_fire_extinguisher_b163e8",
-   "author": "Sousinho",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-b163e81ebaa74397b6ccc4ec7e50722b",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1

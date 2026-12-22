@@ -457,16 +457,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Grate001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -523,27 +513,27 @@
    "url": "https://kenney.nl/assets/mini-arcade",
    "source": "Kenney Mini Arcade",
    "attribution": false,
-   "uses": 22
+   "uses": 6
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_fence_gate",
+   "name": "lib/kenney_nature-kit_fence_simpleHigh",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 26
+   "uses": 22
   },
   {
    "kind": "model",
-   "name": "lib/own_box_156x344x112_8a8a88",
+   "name": "lib/own_box_245x246x65_3c4656",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 20
+   "uses": 61
   },
   {
    "kind": "model",
@@ -557,33 +547,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_bolt_action_rifle_7_62",
-   "author": "Mateusz Sadek",
+   "name": "lib/ph_boulder_01",
+   "author": "Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bolt_action_rifle_7_62",
+   "url": "https://polyhaven.com/a/boulder_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_hanging_picture_frame_02",
-   "author": "James Ray Cock",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/hanging_picture_frame_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_korean_fire_extinguisher_01",
-   "author": "UM JOORIN",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "model",
@@ -594,6 +564,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_propane_torch_02",
+   "author": "Divine",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/propane_torch_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "model",
@@ -614,26 +594,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_japan_vending_machine_soft_drink_431394",
-   "author": "ditovirnantio",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-431394ee886141349e187fb8dcc2307a",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",

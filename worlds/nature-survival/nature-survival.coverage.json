@@ -5,15 +5,15 @@
  "sha256": "d1d9162d92028068b962c8647c5b57d05a8604ca45ed4f01fc2f45ad3a28d14e",
  "textures": {
   "looked_up": 16,
-  "drawn": 26,
+  "drawn": 25,
   "by_tier": {
-   "addon": 5,
-   "default": 6,
+   "addon": 3,
+   "default": 8,
    "map": 5
   },
   "free_by_tier": {
    "addon": 20,
-   "default": 6
+   "default": 5
   },
   "nearest_photo": [
    "gm_forest/3dm_detail_001",
@@ -106,9 +106,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 207,
+  "fits": 206,
   "fitted_in": 106,
-  "rescaled": 96,
+  "rescaled": 97,
   "boxed": 2,
   "unmeasured": 5
  }

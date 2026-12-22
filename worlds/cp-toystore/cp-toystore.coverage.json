@@ -4,12 +4,12 @@
  "map": "cp-toystore",
  "sha256": "7abd0bc4ec44a143d08e72e2d499ae7c4be1db85b6416396ce59c46abaa7a743",
  "textures": {
-  "looked_up": 71,
+  "looked_up": 77,
   "drawn": 188,
   "by_tier": {
-   "addon": 2,
-   "default": 43,
-   "map": 26
+   "addon": 1,
+   "default": 44,
+   "map": 32
   },
   "free_by_tier": {
    "addon": 184,
@@ -44,7 +44,6 @@
    "toystore_materials/mayang_living_wood_slats",
    "toystore_materials/metal_duct_blu",
    "toystore_materials/metal_duct_red",
-   "toystore_materials/models/barcalounger_uvw",
    "toystore_materials/models/bed_uvw",
    "toystore_materials/models/bedside_table_uvw",
    "toystore_materials/models/bill_1dollar_uvw",
@@ -98,7 +97,6 @@
    "toystore_materials/models/desk_uvw",
    "toystore_materials/models/dishrack_uvw",
    "toystore_materials/models/dog_bowl_uvw",
-   "toystore_materials/models/dog_crib_uvw",
    "toystore_materials/models/dresser_underpants_uvw",
    "toystore_materials/models/dresser_uvw",
    "toystore_materials/models/duct_fan_uvw",
@@ -133,7 +131,6 @@
    "toystore_materials/models/ornamental_lantern_1_uvw",
    "toystore_materials/models/ornamental_lantern_2_uvw",
    "toystore_materials/models/ornamental_saw_uvw",
-   "toystore_materials/models/ornamental_tong_uvw",
    "toystore_materials/models/ottoman_uvw",
    "toystore_materials/models/outlet_uvw",
    "toystore_materials/models/oven_uvw",
@@ -146,7 +143,6 @@
    "toystore_materials/models/radio_uvw",
    "toystore_materials/models/skybox_traffic_light_post_uvw",
    "toystore_materials/models/skybox_traffic_light_uvw",
-   "toystore_materials/models/stairwell_ballaster_uvw",
    "toystore_materials/models/stocking_uvw",
    "toystore_materials/models/storefront_uvw",
    "toystore_materials/models/table_uvw",
@@ -173,11 +169,12 @@
   ]
  },
  "models": {
-  "looked_up": 181,
+  "looked_up": 199,
   "by_tier": {
-   "category": 50,
-   "default": 93,
-   "fallback": 23,
+   "category": 61,
+   "default": 104,
+   "detail": 7,
+   "fallback": 12,
    "skybox": 15
   }
  },
@@ -237,28 +234,17 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
-   "props_2fort/chimney007.mdl",
    "props_2fort/cow001_reference.mdl",
    "props_2fort/frog.mdl",
    "props_hydro/cap_point_arrow.mdl",
    "props_hydro/wall_map.mdl",
-   "props_mining/watertower.mdl",
-   "props_mining/watertower002.mdl",
    "props_spytech/fire_bell02.mdl",
-   "props_spytech/radar001.mdl",
-   "toystore_models/barcalounger.mdl",
    "toystore_models/bill.mdl",
    "toystore_models/christmas_fringe_living.mdl",
    "toystore_models/coat_hanger_dress.mdl",
    "toystore_models/coat_hanger_jeans.mdl",
    "toystore_models/coin.mdl",
-   "toystore_models/fire_0.mdl",
-   "toystore_models/fire_1.mdl",
-   "toystore_models/fire_2.mdl",
-   "toystore_models/kitchen_curtains.mdl",
-   "toystore_models/locomotive_front.mdl",
-   "toystore_models/ornamental_tong.mdl",
-   "toystore_models/volumetric_light.mdl"
+   "toystore_models/kitchen_curtains.mdl"
   ],
   "sounds_unmapped": [
    "toystore_sounds/chucky.wav",
@@ -297,9 +283,7 @@
    "team_control_point_master.SetWinner",
    "team_round_timer.AddTime"
   ],
-  "surfaces_opaque": [
-   "toystore_materials/fringe"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -320,20 +304,20 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 23,
+  "models_unmapped": 12,
   "sounds_unmapped": 13,
   "classes_unmapped": 4,
   "keys_unmapped": 3,
   "links_unresolved": 2,
   "inputs_unimplemented": 5,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 14
  },
  "prop_fit": {
-  "rescaled": 324,
-  "fits": 119,
+  "rescaled": 328,
+  "fits": 123,
   "fitted_in": 28,
   "boxed": 69,
-  "unmeasured": 313
+  "unmeasured": 394
  }
 }

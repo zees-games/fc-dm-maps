@@ -467,16 +467,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "bush",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -493,7 +483,7 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 13
+   "uses": 40
   },
   {
    "kind": "model",
@@ -503,7 +493,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 37
+   "uses": 1
   },
   {
    "kind": "model",
@@ -517,13 +507,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_pipestraight",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 36
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_railtrack",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 15
+   "uses": 32
   },
   {
    "kind": "model",
@@ -563,6 +563,26 @@
    "url": "https://github.com/modcommunity/dot-map",
    "source": "Modelled for dot-map",
    "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_building-kit_stairs-closed-short",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
    "uses": 2
   },
   {
@@ -583,7 +603,7 @@
    "url": "https://kenney.nl/assets/food-kit",
    "source": "Kenney Food Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 7
   },
   {
    "kind": "model",
@@ -607,13 +627,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_101x117x91_7a7a78",
+   "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 207
+   "uses": 244
   },
   {
    "kind": "model",
@@ -711,6 +731,16 @@
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_radio_transceiver",
+   "author": "Mateusz Sadek",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_radio_transceiver",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2

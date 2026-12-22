@@ -7,12 +7,12 @@
   "looked_up": 58,
   "drawn": 61,
   "by_tier": {
-   "addon": 6,
-   "default": 42,
-   "map": 10
+   "addon": 5,
+   "default": 44,
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 58,
+   "addon": 57,
    "default": 3
   },
   "nearest_photo": [
@@ -57,11 +57,12 @@
   ]
  },
  "models": {
-  "looked_up": 80,
+  "looked_up": 83,
   "by_tier": {
-   "category": 8,
+   "category": 13,
    "default": 47,
-   "fallback": 9,
+   "detail": 3,
+   "fallback": 4,
    "skybox": 16
   }
  },
@@ -122,14 +123,9 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
-   "props_2fort/chimney001.mdl",
    "props_2fort/frog.mdl",
    "props_2fort/lunchbag.mdl",
-   "props_mining/watertower002.mdl",
-   "props_spytech/fire_bell02.mdl",
-   "props_spytech/siren001.mdl",
-   "props_trainyard/train_loader001.mdl",
-   "props_well/brewing_vat.mdl"
+   "props_spytech/fire_bell02.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -177,7 +173,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 9,
+  "models_unmapped": 4,
   "sounds_unmapped": 0,
   "classes_unmapped": 8,
   "keys_unmapped": 3,
@@ -190,8 +186,8 @@
   "rescaled": 193,
   "boxed": 25,
   "rescaled_upright": 6,
-  "fits": 161,
-  "unmeasured": 100,
+  "fits": 164,
+  "unmeasured": 115,
   "fitted_in": 23
  }
 }

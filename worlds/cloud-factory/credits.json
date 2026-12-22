@@ -247,13 +247,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock062",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock062",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 17
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -274,16 +274,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock062",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock062",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -1087,7 +1077,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_cyl_220x267x47_5a5a58",
+   "name": "lib/own_set_220x267x47_5a5a58_chimneypipecluster02ac2315",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

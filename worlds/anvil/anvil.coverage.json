@@ -4,12 +4,12 @@
  "map": "anvil",
  "sha256": "26d5c42a5757efe0d264a5f7c7bc7aadac2fc6456221d5bc28a7c589e0ad5d45",
  "textures": {
-  "looked_up": 85,
+  "looked_up": 86,
   "drawn": 87,
   "by_tier": {
    "addon": 23,
    "default": 50,
-   "map": 12
+   "map": 13
   },
   "free_by_tier": {
    "addon": 82,
@@ -21,7 +21,6 @@
    "building_template/anvilbuilding_template020c",
    "building_template/building_template004f",
    "building_template/building_template015f",
-   "models/flak18/flak18",
    "nature/blenddirtgrass006a",
    "plaster/cellarwall01b",
    "plaster/marketwall06c",
@@ -66,11 +65,12 @@
   ]
  },
  "models": {
-  "looked_up": 249,
+  "looked_up": 263,
   "by_tier": {
-   "category": 27,
-   "default": 204,
-   "fallback": 16,
+   "category": 39,
+   "default": 208,
+   "detail": 10,
+   "fallback": 4,
    "skybox": 2
   }
  },
@@ -152,22 +152,10 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "flak18/flak18.mdl",
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_furniture/church_pew.mdl",
    "props_italian/ava_stained_glass.mdl",
    "props_misc/pepper_grinder-1.mdl",
-   "props_misc/pepper_grinder-2.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_misc/pepper_grinder-2.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flyover1",
@@ -226,7 +214,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 4,
   "sounds_unmapped": 7,
   "classes_unmapped": 4,
   "keys_unmapped": 26,
@@ -236,10 +224,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1051,
-  "fits": 683,
+  "rescaled": 1020,
+  "fits": 916,
   "boxed": 26,
-  "unmeasured": 59,
-  "fitted_in": 31
+  "unmeasured": 208,
+  "fitted_in": 29
  }
 }

@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/rock_wall_06",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -54,6 +54,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 63
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -184,16 +194,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric029",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric029",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
   },
   {
    "kind": "texture",
@@ -497,16 +497,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "bush",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -557,13 +547,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_115x83x257_7a7a78",
+   "name": "lib/own_box_134x47x6_c8a020",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 93
+   "uses": 108
   },
   {
    "kind": "model",
@@ -733,7 +723,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 6
+   "uses": 9
   },
   {
    "kind": "model",

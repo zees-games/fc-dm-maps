@@ -407,16 +407,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "bush",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -483,7 +473,17 @@
    "url": "https://github.com/modcommunity/dot-map",
    "source": "Modelled for dot-map",
    "attribution": false,
-   "uses": 3
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -497,6 +497,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_food-kit_mug",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/food-kit",
+   "source": "Kenney Food Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_graveyard-kit_iron-fence-damaged",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -507,13 +517,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_101x117x91_7a7a78",
+   "name": "lib/own_box_123x12x25_e8e8e0",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 92
+   "uses": 108
   },
   {
    "kind": "model",
@@ -587,6 +597,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_spinning_wheel_01",
+   "author": "Sofia Pahaoja",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/spinning_wheel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_stone_fire_pit",
    "author": "Sebastian Platen",
    "licence": "CC0-1.0",
@@ -613,6 +633,16 @@
    "url": "https://polyhaven.com/a/wooden_lantern_01",
    "source": "Poly Haven",
    "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
+   "source": "Sketchfab",
+   "attribution": true,
    "uses": 1
   },
   {

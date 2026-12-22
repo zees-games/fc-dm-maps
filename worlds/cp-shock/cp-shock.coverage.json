@@ -7,13 +7,13 @@
   "looked_up": 59,
   "drawn": 59,
   "by_tier": {
-   "addon": 3,
-   "default": 49,
+   "addon": 2,
+   "default": 50,
    "fallback": 2,
    "map": 5
   },
   "free_by_tier": {
-   "addon": 54,
+   "addon": 53,
    "default": 4
   },
   "nearest_photo": [
@@ -26,7 +26,6 @@
    "concrete/concretewall008",
    "concrete/concretewall011",
    "concrete/concretewall011a",
-   "lights/white002",
    "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -66,11 +65,12 @@
   ]
  },
  "models": {
-  "looked_up": 101,
+  "looked_up": 110,
   "by_tier": {
-   "category": 27,
+   "category": 34,
    "default": 60,
-   "fallback": 13,
+   "detail": 9,
+   "fallback": 6,
    "skybox": 1
   }
  },
@@ -134,18 +134,11 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney004.mdl",
-   "props_2fort/chimney005.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/pick001.mdl",
    "props_gameplay/weight_scale.mdl",
    "props_hydro/wall_map.mdl",
-   "props_mining/conveyor_belt.mdl",
-   "props_mining/crane001.mdl",
-   "props_mining/minehead.mdl",
-   "props_mining/watertower.mdl",
    "props_spytech/fire_bell01.mdl",
-   "props_spytech/siren001.mdl",
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
@@ -188,7 +181,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 13,
+  "models_unmapped": 6,
   "sounds_unmapped": 2,
   "classes_unmapped": 5,
   "keys_unmapped": 6,
@@ -198,10 +191,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 443,
+  "rescaled": 433,
   "boxed": 56,
-  "fits": 327,
+  "fits": 379,
   "fitted_in": 40,
-  "unmeasured": 168
+  "unmeasured": 232
  }
 }

@@ -553,7 +553,7 @@
    "url": "https://ambientcg.com/view?id=PaintedWood004",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -607,6 +607,46 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Fabric070",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric070",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal038",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal038",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedWood003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedWood003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -642,16 +682,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/metal_plate_02",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedPlaster016",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },
@@ -737,13 +767,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-closed",
+   "name": "lib/kenney_factory-kit_machine",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 11
+   "uses": 7
   },
   {
    "kind": "model",
@@ -754,6 +784,16 @@
    "source": "Kenney Food Kit",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_mini-arcade_cash-register",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/mini-arcade",
+   "source": "Kenney Mini Arcade",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -773,7 +813,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 6
   },
   {
    "kind": "model",
@@ -783,7 +823,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 313
+   "uses": 394
   },
   {
    "kind": "model",
@@ -997,6 +1037,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_bookshelf_8df6ad",
    "author": "Idmenthal",
    "licence": "CC-BY-4.0",
@@ -1014,6 +1064,26 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_dish_rack_with_dishes_ce6901",
+   "author": "HippoStance",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ce69014964624fbb808a028e5c55d88b",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_door_845565",
+   "author": "Rud_H",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-845565caed7644148b45d88c4e8987bb",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 4
   },
   {
    "kind": "model",

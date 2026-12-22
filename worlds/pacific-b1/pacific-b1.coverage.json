@@ -42,13 +42,15 @@
   ]
  },
  "models": {
-  "looked_up": 33,
+  "looked_up": 34,
   "by_tier": {
    "category": 3,
    "default": 12,
+   "detail": 1,
+   "dropped": 1,
    "fallback": 1,
    "map": 15,
-   "skybox": 2
+   "skybox": 1
   }
  },
  "sounds": {
@@ -181,9 +183,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 440,
-  "rescaled": 64,
+  "fits": 443,
+  "rescaled": 67,
   "fitted_in": 4,
-  "unmeasured": 1
+  "unmeasured": 11
  }
 }

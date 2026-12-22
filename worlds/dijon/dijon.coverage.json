@@ -146,12 +146,14 @@
   ]
  },
  "models": {
-  "looked_up": 253,
+  "looked_up": 280,
   "by_tier": {
-   "category": 43,
-   "default": 178,
-   "fallback": 22,
-   "skybox": 10
+   "category": 57,
+   "default": 188,
+   "detail": 20,
+   "dropped": 2,
+   "fallback": 8,
+   "skybox": 5
   }
  },
  "sounds": {
@@ -288,28 +290,14 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "lostcoast/props_monastery/altar.mdl",
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by48.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_furniture/church_pew.mdl",
    "props_italian/ava_stained_glass.mdl",
-   "props_misc/barn_crane.mdl",
    "props_misc/pepper_grinder-1.mdl",
    "props_misc/pepper_grinder-2.mdl",
    "props_misc/reins.mdl",
    "props_misc/rolling_pin-1.mdl",
    "props_misc/saddle-1.mdl",
-   "props_misc/scale.mdl",
-   "props_misc/well-1.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_misc/scale.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag",
@@ -376,7 +364,7 @@
  "counts": {
   "textures_unmapped": 45,
   "textures_flat": 0,
-  "models_unmapped": 22,
+  "models_unmapped": 8,
   "sounds_unmapped": 3,
   "classes_unmapped": 4,
   "keys_unmapped": 37,
@@ -386,11 +374,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1400,
-  "fits": 994,
+  "rescaled": 1373,
+  "fits": 1469,
   "boxed": 44,
-  "fitted_in": 77,
-  "unmeasured": 50,
+  "fitted_in": 71,
+  "unmeasured": 386,
   "rescaled_upright": 2
  }
 }

@@ -7,8 +7,8 @@
   "looked_up": 36,
   "drawn": 66,
   "by_tier": {
-   "addon": 26,
-   "default": 9,
+   "addon": 25,
+   "default": 10,
    "map": 1
   },
   "free_by_tier": {
@@ -59,11 +59,10 @@
  "models": {
   "looked_up": 58,
   "by_tier": {
-   "category": 1,
+   "category": 2,
    "default": 46,
    "detail": 4,
    "map": 5,
-   "parts": 1,
    "skybox": 1
   }
  },
@@ -139,11 +138,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 421,
-  "fits": 1086,
+  "rescaled": 438,
+  "fits": 1081,
   "rescaled_upright": 4,
   "boxed": 6,
-  "unmeasured": 17,
-  "fitted_in": 10
+  "fitted_in": 10,
+  "unmeasured": 5
  }
 }

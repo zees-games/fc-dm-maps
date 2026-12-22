@@ -497,7 +497,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_rubbleheap",
+   "name": "lib/dm_rubblepile",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
@@ -563,7 +563,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 442
+   "uses": 507
   },
   {
    "kind": "model",
@@ -694,16 +694,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 66
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_sungka_board_02",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/sungka_board_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",

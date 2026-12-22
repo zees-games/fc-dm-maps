@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_floor_08",
-   "author": "Rob Tuytel",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_floor_08",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -657,20 +657,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Ground059",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground059",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -784,6 +784,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -1137,16 +1147,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground059",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground059",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal055B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1173,7 +1173,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/clutter.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 6
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1263,7 +1263,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/handrail.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 42
+   "uses": 34
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_handrailrise",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -1307,6 +1317,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_ventgrille",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/fxadpanel",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -1314,6 +1334,16 @@
    "source": "Modelled for Gamespice map",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_city-kit-roads_road-sign-stop",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "source": "Kenney City Kit - Roads",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1342,16 +1372,6 @@
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_survival-kit_tree-tall",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
    "attribution": false,
    "uses": 1
   },
@@ -1417,6 +1437,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_dutch_ship_medium",
+   "author": "James Ray Cock, Rico Cilliers, Nicol\u00f2 Zubbini",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dutch_ship_medium",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_gallinera_table",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -1443,7 +1473,7 @@
    "url": "https://polyhaven.com/a/industrial_pipe_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 10
+   "uses": 6
   },
   {
    "kind": "model",
@@ -1467,20 +1497,30 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_modular_airduct_circular_01",
-   "author": "Riley Queen",
+   "name": "lib/ph_jacaranda_tree",
+   "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
+   "url": "https://polyhaven.com/a/jacaranda_tree",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "model",
-   "name": "lib/ph_ocean_buoy",
-   "author": "Mateusz Sadek",
+   "name": "lib/ph_lantern_chandelier_01",
+   "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/ocean_buoy",
+   "url": "https://polyhaven.com/a/lantern_chandelier_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_modular_airduct_circular_01",
+   "author": "Riley Queen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -1614,16 +1654,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "sound",

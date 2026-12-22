@@ -7,19 +7,26 @@
   "looked_up": 49,
   "drawn": 54,
   "by_tier": {
-   "addon": 9,
-   "default": 21,
+   "addon": 8,
+   "default": 22,
    "map": 19
   },
   "free_by_tier": {
-   "addon": 53,
+   "addon": 52,
    "default": 1
   },
   "nearest_photo": [
+   "bg_sea/ropeladder",
    "halflife/c3a2b_reac",
    "metal/metalchrome002",
    "metal/metaldoor001",
+   "models/pirate_ship/cannonball",
    "models/props_c17/paper01",
+   "models/weapons/archersword",
+   "models/weapons/bigaxe",
+   "models/weapons/blunderbus_skin",
+   "models/weapons/parrotskin",
+   "models/weapons/xeal_cutlass2_512",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_08",
    "wood/grain_elevator_facade_12",
@@ -38,11 +45,12 @@
   ]
  },
  "models": {
-  "looked_up": 29,
+  "looked_up": 32,
   "by_tier": {
-   "category": 3,
-   "default": 24,
-   "fallback": 2
+   "category": 4,
+   "default": 25,
+   "detail": 2,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -87,8 +95,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/bullskull001.mdl",
-   "props_granary/grain_sack.mdl"
+   "props_2fort/bullskull001.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -117,7 +124,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 1,
   "keys_unmapped": 0,
@@ -128,8 +135,8 @@
  },
  "prop_fit": {
   "rescaled": 238,
-  "fits": 138,
+  "fits": 156,
   "boxed": 10,
-  "unmeasured": 108
+  "unmeasured": 138
  }
 }

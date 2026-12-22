@@ -26,7 +26,6 @@
    "crate_64x64i",
    "crate_64x64j",
    "de_dust/door05",
-   "de_dust/groundsand_blend",
    "de_dust/marketwall02",
    "de_dust/residbwall01",
    "de_dust/residbwall01a",
@@ -52,7 +51,6 @@
    "models/cherokemodels/palmy/coconutpalm_09_leaves",
    "models/cherokemodels/palmy/coconutpalm_leaves",
    "models/de_dust/crates/crate_64x64h",
-   "nature/argentan_blendrubbledirt",
    "stone/cellarfloor01",
    "stone/cobble04",
    "stone/pi_intrimt2",
@@ -65,11 +63,12 @@
   ]
  },
  "models": {
-  "looked_up": 173,
+  "looked_up": 179,
   "by_tier": {
-   "category": 22,
-   "default": 147,
-   "fallback": 4
+   "category": 24,
+   "default": 150,
+   "detail": 3,
+   "fallback": 2
   }
  },
  "sounds": {
@@ -180,9 +179,7 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_italian/anzio_bell.mdl",
-   "props_misc/flour_sack-3.mdl",
-   "props_misc/pan-1.mdl",
-   "props_misc/well-1.mdl"
+   "props_misc/pan-1.mdl"
   ],
   "sounds_unmapped": [
    "ambient/charge1.wav"
@@ -271,7 +268,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 4,
+  "models_unmapped": 2,
   "sounds_unmapped": 1,
   "classes_unmapped": 7,
   "keys_unmapped": 41,
@@ -281,10 +278,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 530,
+  "rescaled": 512,
   "boxed": 17,
-  "fitted_in": 26,
-  "fits": 513,
-  "unmeasured": 23
+  "fitted_in": 21,
+  "fits": 731,
+  "unmeasured": 162
  }
 }

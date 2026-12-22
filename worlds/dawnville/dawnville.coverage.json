@@ -12,7 +12,7 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 41,
+   "addon": 40,
    "default": 1
   },
   "nearest_photo": [
@@ -33,7 +33,9 @@
   "looked_up": 35,
   "by_tier": {
    "default": 26,
-   "skybox": 9
+   "detail": 5,
+   "dropped": 2,
+   "skybox": 2
   }
  },
  "sounds": {
@@ -96,7 +98,7 @@
  "prop_fit": {
   "rescaled": 90,
   "boxed": 2,
-  "fitted_in": 32,
+  "fitted_in": 27,
   "unmeasured": 3,
   "fits": 92
  }

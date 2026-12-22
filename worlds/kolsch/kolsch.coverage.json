@@ -7,12 +7,12 @@
   "looked_up": 56,
   "drawn": 55,
   "by_tier": {
-   "addon": 4,
-   "default": 22,
+   "addon": 3,
+   "default": 23,
    "map": 30
   },
   "free_by_tier": {
-   "addon": 50,
+   "addon": 49,
    "default": 5
   },
   "nearest_photo": [
@@ -32,17 +32,16 @@
    "dod_kolsch/indoorwall05b",
    "dod_kolsch/tiles01",
    "dod_kolsch/wood01",
-   "dod_kolsch/wood02",
-   "lights/white001"
+   "dod_kolsch/wood02"
   ]
  },
  "models": {
-  "looked_up": 127,
+  "looked_up": 135,
   "by_tier": {
-   "category": 23,
-   "default": 74,
-   "fallback": 22,
-   "skybox": 8
+   "category": 42,
+   "default": 76,
+   "detail": 6,
+   "fallback": 11
   }
  },
  "sounds": {
@@ -129,28 +128,17 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "dod_kolsch/88.mdl",
    "dod_kolsch/brewery_deco.mdl",
-   "dod_kolsch/brewery_kettle.mdl",
    "dod_kolsch/brokenfloor.mdl",
-   "dod_kolsch/chimney.mdl",
    "dod_kolsch/foam.mdl",
    "dod_kolsch/glas.mdl",
-   "dod_kolsch/heinzelmaennchenbrunnen_m.mdl",
-   "dod_kolsch/heinzelmaennchenbrunnen_wall_l.mdl",
-   "dod_kolsch/heinzelmaennchenbrunnen_wall_m.mdl",
-   "dod_kolsch/heinzelmaennchenbrunnen_wall_r.mdl",
-   "dod_kolsch/hotelentry.mdl",
    "dod_kolsch/menu.mdl",
    "dod_kolsch/naziflag.mdl",
-   "dod_kolsch/panzerkampfwagen.mdl",
-   "dod_kolsch/prop_kolsch_tower_01.mdl",
    "dod_kolsch/prop_mercedes_700k.mdl",
    "dod_kolsch/prop_tram_finchen_01.mdl",
    "dod_kolsch/roadblock.mdl",
    "dod_kolsch/teh_34s73r_366.mdl",
-   "dod_kolsch/walledge.mdl",
-   "props_furniture/cafe_bar1.mdl"
+   "dod_kolsch/walledge.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag",
@@ -208,7 +196,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 22,
+  "models_unmapped": 11,
   "sounds_unmapped": 2,
   "classes_unmapped": 4,
   "keys_unmapped": 30,
@@ -218,9 +206,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 434,
-  "rescaled": 250,
-  "fits": 165,
+  "unmeasured": 720,
+  "rescaled": 253,
+  "fits": 214,
   "boxed": 17,
   "fitted_in": 7
  }

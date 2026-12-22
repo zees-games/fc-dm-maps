@@ -7,8 +7,8 @@
   "looked_up": 175,
   "drawn": 177,
   "by_tier": {
-   "addon": 44,
-   "default": 116,
+   "addon": 43,
+   "default": 117,
    "fallback": 2,
    "map": 13
   },
@@ -73,7 +73,6 @@
    "plaster/wallpaper005",
    "plaster/wallpaper006",
    "rain",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blend_muddyrubble001",
    "stone/base_wall001",
    "stone/blendcobbledirt001a_argentan",
@@ -136,11 +135,12 @@
   ]
  },
  "models": {
-  "looked_up": 197,
+  "looked_up": 206,
   "by_tier": {
-   "category": 27,
-   "default": 156,
-   "fallback": 14
+   "category": 38,
+   "default": 160,
+   "detail": 5,
+   "fallback": 3
   }
  },
  "sounds": {
@@ -230,20 +230,9 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/cafe_bar1.mdl",
    "props_italian/anzio_bell.mdl",
    "props_misc/pepper_grinder-1.mdl",
-   "props_misc/pepper_grinder-2.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_misc/pepper_grinder-2.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag",
@@ -308,7 +297,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 3,
   "sounds_unmapped": 2,
   "classes_unmapped": 5,
   "keys_unmapped": 39,
@@ -318,11 +307,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 733,
-  "fits": 558,
+  "rescaled": 727,
+  "fits": 733,
   "boxed": 65,
   "fitted_in": 22,
   "rescaled_upright": 1,
-  "unmeasured": 23
+  "unmeasured": 122
  }
 }

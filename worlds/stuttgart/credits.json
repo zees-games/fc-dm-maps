@@ -163,7 +163,7 @@
    "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 49
+   "uses": 48
   },
   {
    "kind": "texture",
@@ -173,7 +173,7 @@
    "url": "https://polyhaven.com/a/stone_pavers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 72
+   "uses": 73
   },
   {
    "kind": "texture",
@@ -797,10 +797,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
@@ -857,33 +857,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_green_metal_rust",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/green_metal_rust",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "model",
-   "name": "bucket",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "cabinet",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 57
+   "uses": 1
   },
   {
    "kind": "model",
@@ -893,7 +873,37 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 70
+   "uses": 61
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_antenna",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_armouredcarrier",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_boardedwindow",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -904,6 +914,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_shutterwindow",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "model",
@@ -933,7 +953,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 14
+   "uses": 43
   },
   {
    "kind": "model",
@@ -943,7 +963,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 6
+   "uses": 68
   },
   {
    "kind": "model",
@@ -963,17 +983,37 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 123
+   "uses": 65
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_iron-fence-border-gate",
+   "name": "lib/kenney_fantasy-town-kit_wall-wood-window-round",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_graveyard-kit_hay-bale",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 33
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_holiday-kit_cabin-roof-dormer",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/holiday-kit",
+   "source": "Kenney Holiday Kit",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -984,6 +1024,26 @@
    "source": "Kenney Mini Arcade",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_pirate-kit_castle-window",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_131x260x56_7a5040",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 75
   },
   {
    "kind": "model",
@@ -1003,7 +1063,17 @@
    "url": "https://polyhaven.com/a/Chandelier_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 34
+   "uses": 40
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_CoffeeTable_01",
+   "author": "Fernando Quinn",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/CoffeeTable_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1013,7 +1083,7 @@
    "url": "https://polyhaven.com/a/bar_chair_round_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 23
   },
   {
    "kind": "model",
@@ -1024,6 +1094,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_drawer_cabinet",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/drawer_cabinet",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1067,13 +1147,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_hanging_industrial_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 56
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_industrial_pipe_lamp",
    "author": "Mateusz Sadek",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/industrial_pipe_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 73
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1097,6 +1187,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_lantern_chandelier_01",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/lantern_chandelier_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_multi_cleaner_bottle",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -1117,13 +1217,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_outdoor_table_chair_set_01",
-   "author": "James Ray Cock",
+   "name": "lib/ph_portable_searchlight",
+   "author": "Elijah Cragg",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+   "url": "https://polyhaven.com/a/portable_searchlight",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1143,7 +1243,17 @@
    "url": "https://polyhaven.com/a/street_lamp_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 19
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_cabinet_01",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_cabinet_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1163,7 +1273,7 @@
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 11
+   "uses": 18
   },
   {
    "kind": "model",
@@ -1197,6 +1307,36 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
+   "author": "G4AGamingLabs",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 14
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_sandbag_ead563",
+   "author": "xylvnking",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-ead56376605b473693b902df2266d8d2",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_wooden_table_0dc1c7",
+   "author": "FlukierJupiter",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-0dc1c7d6cbab4d74bef7c4f82abf2caf",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "rock",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -1213,7 +1353,7 @@
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 4
   },
   {
    "kind": "sound",

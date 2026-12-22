@@ -4,16 +4,16 @@
  "map": "hill-classic",
  "sha256": "d9d4b0929189f618c22ba06a14dc00baba9d95cf3768854aa84f22a5c1c95070",
  "textures": {
-  "looked_up": 56,
-  "drawn": 72,
+  "looked_up": 58,
+  "drawn": 71,
   "by_tier": {
    "addon": 22,
    "default": 28,
    "fallback": 2,
-   "map": 4
+   "map": 6
   },
   "free_by_tier": {
-   "addon": 71,
+   "addon": 70,
    "default": 1
   },
   "nearest_photo": [
@@ -33,7 +33,6 @@
    "models/props_farm/cow_blackwhite",
    "models/props_farm/cow_brown",
    "models/props_farm/cow_grey",
-   "models/props_fortifications/trench_support",
    "models/props_fortifications/trenchwall002a",
    "models/props_urban/wood_fence",
    "models/surgeon/mortar",
@@ -41,10 +40,7 @@
    "nature/mountain001",
    "plaster/marketwall06c",
    "plaster/wallpaper001",
-   "ranson/flak18",
    "rubble/ava_edge1",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
-   "rubble/blendrubbledirt001a_avalanche",
    "stone/pi_archt32b",
    "stone/stairoutdoor02",
    "stone/stonefloor002",
@@ -64,11 +60,12 @@
   ]
  },
  "models": {
-  "looked_up": 116,
+  "looked_up": 130,
   "by_tier": {
-   "category": 7,
-   "default": 100,
-   "fallback": 9
+   "category": 12,
+   "default": 101,
+   "detail": 13,
+   "fallback": 4
   }
  },
  "sounds": {
@@ -176,13 +173,8 @@
   "models_unmapped": [
    "props_farm/cow_dead2_hornless.mdl",
    "props_farm/cow_dead3_hornless.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_fortifications/trench_high_z_512.mdl",
    "props_misc/reins.mdl",
-   "props_misc/saddle-1.mdl",
-   "ranson/ranson_flak18.mdl",
-   "surgeon/mortar.mdl"
+   "props_misc/saddle-1.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag",
@@ -255,7 +247,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 9,
+  "models_unmapped": 4,
   "sounds_unmapped": 3,
   "classes_unmapped": 7,
   "keys_unmapped": 40,
@@ -265,11 +257,11 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 271,
-  "fits": 188,
-  "fitted_in": 81,
+  "rescaled": 270,
+  "fits": 258,
+  "fitted_in": 76,
   "rescaled_upright": 24,
   "boxed": 20,
-  "unmeasured": 5
+  "unmeasured": 46
  }
 }

@@ -47,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/grass_path_3",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 33
   },
   {
    "kind": "texture",
@@ -64,16 +64,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 116
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_grass_path_3",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_path_3",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 32
   },
   {
    "kind": "texture",
@@ -487,6 +477,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Fabric063",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -587,13 +587,13 @@
   },
   {
    "kind": "model",
-   "name": "bush",
+   "name": "factory/door",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 29
+   "uses": 16
   },
   {
    "kind": "model",
@@ -614,6 +614,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 89
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_cooling_tank",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/cooling_tank.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -653,7 +663,7 @@
    "url": "https://github.com/modcommunity/dot-map",
    "source": "Modelled for dot-map",
    "attribution": false,
-   "uses": 4
+   "uses": 6
   },
   {
    "kind": "model",
@@ -667,13 +677,33 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_101x117x91_7a7a78",
+   "name": "lib/kenney_nature-kit_cliff_cornerLarge_rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 17
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_134x47x6_c8a020",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 148
+   "uses": 162
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Television_01",
+   "author": "Gabriel Radi\u0107",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Television_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 36
   },
   {
    "kind": "model",
@@ -724,6 +754,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_cliff_01",
+   "author": "Jenelle van Heerden, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -797,13 +837,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_shrub_02",
-   "author": "Rico Cilliers",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/shrub_02",
+   "url": "https://polyhaven.com/a/rock_face_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 4
   },
   {
    "kind": "model",
@@ -813,7 +853,17 @@
    "url": "https://polyhaven.com/a/television_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 38
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_utility_box_02",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -923,7 +973,7 @@
    "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 53
+   "uses": 54
   },
   {
    "kind": "model",

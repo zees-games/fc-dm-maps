@@ -4,13 +4,13 @@
  "map": "vigilance",
  "sha256": "5d9132522874691ab4c2280488943102c7df9b255db71f990e562a047a00280c",
  "textures": {
-  "looked_up": 135,
+  "looked_up": 136,
   "drawn": 149,
   "by_tier": {
-   "addon": 50,
-   "default": 66,
+   "addon": 49,
+   "default": 67,
    "fallback": 1,
-   "map": 18
+   "map": 19
   },
   "free_by_tier": {
    "addon": 145,
@@ -47,7 +47,6 @@
    "plaster/wallpaper004",
    "plaster/wallpaper005a",
    "plaster/wallpaper006",
-   "ranson/flak18a",
    "ranson/flak18b",
    "ranson/flak18c",
    "ranson/flakbox",
@@ -99,11 +98,12 @@
   ]
  },
  "models": {
-  "looked_up": 190,
+  "looked_up": 195,
   "by_tier": {
-   "category": 25,
+   "category": 35,
    "default": 152,
-   "fallback": 11,
+   "detail": 5,
+   "fallback": 1,
    "skybox": 2
   }
  },
@@ -202,17 +202,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_furniture/church_pew.mdl",
-   "props_misc/barn_crane.mdl",
-   "props_misc/scale.mdl",
-   "props_misc/well-1.mdl",
-   "ranson/ranson_flak18_static.mdl",
-   "ranson/ranson_flakbox.mdl",
-   "surgeon/citroen.mdl"
+   "props_misc/scale.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag"
@@ -278,7 +268,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 11,
+  "models_unmapped": 1,
   "sounds_unmapped": 1,
   "classes_unmapped": 7,
   "keys_unmapped": 40,
@@ -288,10 +278,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 726,
+  "rescaled": 716,
   "boxed": 122,
-  "fits": 548,
+  "fits": 688,
   "fitted_in": 8,
-  "unmeasured": 13
+  "unmeasured": 157
  }
 }

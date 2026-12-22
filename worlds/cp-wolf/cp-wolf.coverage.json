@@ -7,8 +7,8 @@
   "looked_up": 81,
   "drawn": 79,
   "by_tier": {
-   "addon": 7,
-   "default": 62,
+   "addon": 6,
+   "default": 63,
    "map": 12
   },
   "free_by_tier": {
@@ -75,11 +75,12 @@
   ]
  },
  "models": {
-  "looked_up": 70,
+  "looked_up": 71,
   "by_tier": {
-   "category": 14,
+   "category": 15,
    "default": 50,
-   "fallback": 6
+   "detail": 1,
+   "fallback": 5
   }
  },
  "sounds": {
@@ -131,7 +132,6 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
-   "props_2fort/chimney007.mdl",
    "props_2fort/hose001.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/fire_bell02.mdl",
@@ -165,7 +165,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 5,
   "sounds_unmapped": 0,
   "classes_unmapped": 2,
   "keys_unmapped": 2,
@@ -175,10 +175,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 216,
+  "rescaled": 210,
   "boxed": 25,
   "fitted_in": 26,
-  "fits": 144,
-  "unmeasured": 80
+  "fits": 146,
+  "unmeasured": 83
  }
 }

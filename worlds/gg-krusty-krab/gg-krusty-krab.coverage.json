@@ -12,7 +12,7 @@
    "map": 5
   },
   "free_by_tier": {
-   "addon": 39,
+   "addon": 38,
    "default": 3
   },
   "nearest_photo": [
@@ -27,7 +27,6 @@
    "models/spongebob/lettuce",
    "models/spongebob/meat_side",
    "models/spongebob/red",
-   "models/spongebob/white",
    "models/spongebob/yellow",
    "silkroad/ground/esteu_twilight_grass_06"
   ]
@@ -99,10 +98,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 64,
-  "fits": 100,
+  "rescaled": 58,
+  "fits": 106,
   "boxed": 4,
-  "fitted_in": 7,
+  "fitted_in": 1,
   "unmeasured": 3
  }
 }

@@ -7,8 +7,8 @@
   "looked_up": 51,
   "drawn": 51,
   "by_tier": {
-   "addon": 7,
-   "default": 40,
+   "addon": 6,
+   "default": 41,
    "map": 4
   },
   "free_by_tier": {
@@ -52,11 +52,12 @@
   ]
  },
  "models": {
-  "looked_up": 136,
+  "looked_up": 147,
   "by_tier": {
-   "category": 28,
-   "default": 88,
-   "fallback": 8,
+   "category": 31,
+   "default": 91,
+   "detail": 8,
+   "fallback": 5,
    "skybox": 12
   }
  },
@@ -121,11 +122,8 @@
    "props_2fort/bullskull001.mdl",
    "props_2fort/lunchbag.mdl",
    "props_2fort/thermos.mdl",
-   "props_farm/sewer_cap001a.mdl",
-   "props_farm/welding_machine01.mdl",
    "props_spytech/fire_bell01.mdl",
-   "props_spytech/safe.mdl",
-   "props_spytech/siren001.mdl"
+   "props_spytech/safe.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -192,7 +190,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 8,
+  "models_unmapped": 5,
   "sounds_unmapped": 0,
   "classes_unmapped": 7,
   "keys_unmapped": 3,
@@ -202,9 +200,9 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 431,
-  "fits": 188,
-  "unmeasured": 298,
+  "rescaled": 437,
+  "fits": 205,
+  "unmeasured": 347,
   "boxed": 100,
   "fitted_in": 9,
   "rescaled_upright": 3

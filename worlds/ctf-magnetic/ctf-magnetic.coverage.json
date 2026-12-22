@@ -12,7 +12,7 @@
    "map": 14
   },
   "free_by_tier": {
-   "addon": 46,
+   "addon": 44,
    "default": 3
   },
   "nearest_photo": [
@@ -25,7 +25,6 @@
    "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor007b",
-   "lights/white007",
    "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal001b",
@@ -45,11 +44,12 @@
   ]
  },
  "models": {
-  "looked_up": 29,
+  "looked_up": 30,
   "by_tier": {
-   "category": 8,
+   "category": 9,
    "default": 19,
-   "fallback": 2
+   "detail": 1,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -107,8 +107,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_spytech/fire_bell01.mdl",
-   "props_spytech/siren001.mdl"
+   "props_spytech/fire_bell01.mdl"
   ],
   "sounds_unmapped": [
    "building_dispenser.heal",
@@ -175,7 +174,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 1,
   "sounds_unmapped": 2,
   "classes_unmapped": 6,
   "keys_unmapped": 2,
@@ -185,10 +184,10 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 69,
+  "rescaled": 71,
   "boxed": 6,
   "fitted_in": 9,
-  "fits": 74,
-  "unmeasured": 37
+  "fits": 76,
+  "unmeasured": 50
  }
 }

@@ -7,8 +7,8 @@
   "looked_up": 87,
   "drawn": 88,
   "by_tier": {
-   "addon": 8,
-   "default": 49,
+   "addon": 7,
+   "default": 50,
    "fallback": 5,
    "map": 25
   },
@@ -67,11 +67,13 @@
   ]
  },
  "models": {
-  "looked_up": 111,
+  "looked_up": 115,
   "by_tier": {
-   "category": 21,
-   "default": 75,
-   "fallback": 9,
+   "category": 25,
+   "default": 70,
+   "detail": 3,
+   "fallback": 5,
+   "map": 6,
    "skybox": 6
   }
  },
@@ -149,14 +151,10 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney007.mdl",
    "props_2fort/cow001_reference.mdl",
    "props_2fort/hose001.mdl",
    "props_2fort/pick001.mdl",
-   "props_farm/sewer_cap001a.mdl",
-   "props_farm/wood_shack001.mdl",
    "props_hydro/wall_map.mdl",
-   "props_spytech/siren001.mdl",
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
@@ -215,7 +213,7 @@
  "counts": {
   "textures_unmapped": 5,
   "textures_flat": 0,
-  "models_unmapped": 9,
+  "models_unmapped": 5,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 12,
@@ -225,11 +223,11 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "rescaled": 681,
-  "fits": 633,
+  "rescaled": 684,
+  "fits": 640,
   "fitted_in": 72,
-  "boxed": 27,
-  "unmeasured": 157,
+  "boxed": 26,
+  "unmeasured": 199,
   "rescaled_upright": 6
  }
 }

@@ -13,7 +13,7 @@
    "map": 41
   },
   "free_by_tier": {
-   "addon": 326,
+   "addon": 325,
    "default": 10
   },
   "nearest_photo": [
@@ -105,7 +105,6 @@
    "plaster/wallpaper005",
    "plaster/wallpaper005a",
    "plaster/wallpaper006",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blend_muddyrubble001",
    "rubble/blendk_gravel4m_rubble3",
    "spineroyal/destruction/destruct_sandstonea1_spi",
@@ -192,11 +191,12 @@
   ]
  },
  "models": {
-  "looked_up": 189,
+  "looked_up": 198,
   "by_tier": {
-   "category": 23,
-   "default": 152,
-   "fallback": 14
+   "category": 33,
+   "default": 157,
+   "detail": 4,
+   "fallback": 4
   }
  },
  "sounds": {
@@ -299,19 +299,9 @@
   "textures_flat": [],
   "models_unmapped": [
    "msc/e_zaun.mdl",
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by48.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/cafe_bar1.mdl",
    "props_italian/anzio_bell.mdl",
-   "props_misc/pan-1.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_misc/pan-1.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag"
@@ -381,7 +371,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 4,
   "sounds_unmapped": 1,
   "classes_unmapped": 7,
   "keys_unmapped": 42,
@@ -391,10 +381,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 998,
-  "fits": 568,
+  "rescaled": 939,
+  "fits": 782,
   "boxed": 77,
-  "fitted_in": 18,
-  "unmeasured": 16
+  "fitted_in": 14,
+  "unmeasured": 155
  }
 }

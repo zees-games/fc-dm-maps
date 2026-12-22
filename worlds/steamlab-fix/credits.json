@@ -597,10 +597,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
@@ -643,7 +643,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 50
+   "uses": 45
   },
   {
    "kind": "model",
@@ -703,7 +703,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 572
+   "uses": 579
   },
   {
    "kind": "model",
@@ -757,6 +757,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_mini-arcade_vending-machine",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -767,13 +777,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_16x245x5_8a6a48",
+   "name": "lib/own_box_114x3x70_b8996a",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 41
+   "uses": 63
   },
   {
    "kind": "model",
@@ -853,7 +863,17 @@
    "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 24
+   "uses": 23
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_chinese_console_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_console_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -893,7 +913,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 4
   },
   {
    "kind": "model",
@@ -907,10 +927,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_metal_jerrycan",
-   "author": "Sean Buckley",
+   "name": "lib/ph_medical_box",
+   "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_jerrycan",
+   "url": "https://polyhaven.com/a/medical_box",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -923,7 +943,7 @@
    "url": "https://polyhaven.com/a/modular_airduct_circular_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 17
+   "uses": 14
   },
   {
    "kind": "model",
@@ -937,16 +957,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_old_tyre",
-   "author": "MP",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_tyre",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_plastic_crate_02",
    "author": "Fabi_G",
    "licence": "CC0-1.0",
@@ -954,6 +964,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_portable_searchlight",
+   "author": "Elijah Cragg",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_searchlight",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_portable_welding_cart",
+   "author": "Georgii Gorbunov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_welding_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -977,16 +1007,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_street_lamp_01",
-   "author": "Josh Dean",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/street_lamp_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_street_lamp_02",
    "author": "Josh Dean",
    "licence": "CC0-1.0",
@@ -1003,7 +1023,7 @@
    "url": "https://polyhaven.com/a/sungka_board_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 18
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1057,13 +1077,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_ladder",
+   "author": "Miroslav Turura",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_ladder",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_table_02",
    "author": "Serhii Khromov",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1113,7 +1143,7 @@
    "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "sound",

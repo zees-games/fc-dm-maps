@@ -59,11 +59,12 @@
   ]
  },
  "models": {
-  "looked_up": 25,
+  "looked_up": 28,
   "by_tier": {
-   "category": 8,
+   "category": 9,
    "default": 14,
-   "fallback": 3
+   "detail": 3,
+   "fallback": 2
   }
  },
  "sounds": {
@@ -127,7 +128,6 @@
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/frog.mdl",
-   "props_halloween/cobweb_01.mdl",
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
@@ -198,7 +198,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 2,
   "sounds_unmapped": 15,
   "classes_unmapped": 10,
   "keys_unmapped": 7,
@@ -211,7 +211,7 @@
   "rescaled": 210,
   "boxed": 86,
   "fitted_in": 10,
-  "fits": 122,
-  "unmeasured": 100
+  "fits": 129,
+  "unmeasured": 124
  }
 }

@@ -4,12 +4,12 @@
  "map": "cp-science2",
  "sha256": "86d16a9c02438333b36721caf3e23de3a5ba6a1f65a7adb3d0178b0796651941",
  "textures": {
-  "looked_up": 113,
+  "looked_up": 115,
   "drawn": 116,
   "by_tier": {
-   "addon": 17,
-   "default": 85,
-   "map": 11
+   "addon": 16,
+   "default": 86,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 107,
@@ -91,9 +91,7 @@
    "nature/rockwall004",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
-   "shmitz/lab/laser_top",
    "shmitz/lab/laser_top_red",
-   "shmitz/lab/strut_horizontal",
    "shmitz/lab/strut_horizontal_red",
    "shmitz/lab/strut_vertical",
    "shmitz/lab/strut_vertical_red",
@@ -102,11 +100,13 @@
   ]
  },
  "models": {
-  "looked_up": 158,
+  "looked_up": 165,
   "by_tier": {
-   "category": 29,
-   "default": 111,
-   "fallback": 12,
+   "category": 37,
+   "default": 110,
+   "detail": 5,
+   "fallback": 4,
+   "map": 3,
    "skybox": 6
   }
  },
@@ -177,18 +177,10 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney006.mdl",
    "props_farm/padlock.mdl",
-   "props_farm/sewer_grate_end01.mdl",
-   "props_farm/welding_machine01.mdl",
    "props_gameplay/weight_scale.mdl",
-   "props_granary/grain_machinery_set2.mdl",
    "props_hydro/cap_point_arrow.mdl",
-   "props_hydro/cap_point_arrow_small.mdl",
-   "props_spytech/siren.mdl",
-   "props_spytech/siren001.mdl",
-   "props_well/brewing_vat.mdl",
-   "shmitz/lab/laser_top.mdl"
+   "props_hydro/cap_point_arrow_small.mdl"
   ],
   "sounds_unmapped": [
    "ambient.computerworking"
@@ -246,7 +238,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 12,
+  "models_unmapped": 4,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 7,
@@ -256,10 +248,10 @@
   "gameplay_lost": 17
  },
  "prop_fit": {
-  "rescaled": 734,
+  "rescaled": 744,
   "fitted_in": 139,
-  "fits": 281,
-  "boxed": 102,
-  "unmeasured": 263
+  "fits": 282,
+  "boxed": 110,
+  "unmeasured": 354
  }
 }

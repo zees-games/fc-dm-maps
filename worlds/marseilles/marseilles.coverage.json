@@ -4,12 +4,12 @@
  "map": "marseilles",
  "sha256": "92fdf8da96db4489832bb4884af81b4d6ab7c06f72588766dce5e97d26b7a93d",
  "textures": {
-  "looked_up": 267,
+  "looked_up": 268,
   "drawn": 275,
   "by_tier": {
-   "addon": 92,
-   "default": 160,
-   "map": 15
+   "addon": 91,
+   "default": 161,
+   "map": 16
   },
   "free_by_tier": {
    "addon": 267,
@@ -83,8 +83,6 @@
    "plaster/wallpaper003a",
    "plaster/wallpaper004",
    "props/sign_hotel01a",
-   "ranson/flak18",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/blendrubblegrass001b_avalanche",
    "stone/base_wall003",
@@ -178,11 +176,12 @@
   ]
  },
  "models": {
-  "looked_up": 242,
+  "looked_up": 274,
   "by_tier": {
-   "category": 32,
-   "default": 192,
-   "fallback": 16,
+   "category": 46,
+   "default": 208,
+   "detail": 16,
+   "fallback": 2,
    "skybox": 2
   }
  },
@@ -271,22 +270,8 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_italian/anzio_docks.mdl",
-   "props_misc/barn_crane.mdl",
-   "props_misc/well-1.mdl",
-   "props_urban/donner_wall_160.mdl",
-   "ranson/ranson_flak18.mdl"
+   "props_italian/anzio_docks.mdl"
   ],
   "sounds_unmapped": [
    "ambient/flag.wav"
@@ -347,7 +332,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 2,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 33,
@@ -357,11 +342,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 574,
+  "fits": 755,
   "rescaled": 907,
   "boxed": 48,
   "fitted_in": 39,
   "rescaled_upright": 1,
-  "unmeasured": 63
+  "unmeasured": 236
  }
 }

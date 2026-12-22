@@ -7,8 +7,8 @@
   "looked_up": 153,
   "drawn": 153,
   "by_tier": {
-   "addon": 47,
-   "default": 97,
+   "addon": 46,
+   "default": 98,
    "map": 9
   },
   "free_by_tier": {
@@ -45,7 +45,6 @@
    "plaster/wallpaper006",
    "props/woodcrate005a",
    "rubble/ava_edge1",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "spineroyal/wallpaper/wallpaper17_spi",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt001a_avalanche",
@@ -110,11 +109,12 @@
   ]
  },
  "models": {
-  "looked_up": 195,
+  "looked_up": 208,
   "by_tier": {
-   "category": 30,
-   "default": 149,
-   "fallback": 15,
+   "category": 43,
+   "default": 158,
+   "detail": 4,
+   "fallback": 2,
    "skybox": 1
   }
  },
@@ -189,21 +189,8 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/church_pew.mdl",
-   "props_italian/anzio_church_pulpit.mdl",
-   "props_italian/ava_church_tower.mdl",
-   "props_misc/pepper_grinder-2.mdl",
-   "props_misc/well-1.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_misc/pepper_grinder-2.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag"
@@ -251,7 +238,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 15,
+  "models_unmapped": 2,
   "sounds_unmapped": 1,
   "classes_unmapped": 4,
   "keys_unmapped": 27,
@@ -261,10 +248,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 723,
-  "fits": 633,
+  "rescaled": 720,
+  "fits": 688,
   "boxed": 23,
-  "fitted_in": 49,
-  "unmeasured": 68
+  "fitted_in": 47,
+  "unmeasured": 171
  }
 }

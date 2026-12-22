@@ -5,15 +5,15 @@
  "sha256": "2e1ecd2f73386818062e4edc173a08988cf7192fd119af063a13db1dece7421b",
  "textures": {
   "looked_up": 128,
-  "drawn": 129,
+  "drawn": 128,
   "by_tier": {
-   "addon": 95,
-   "default": 25,
+   "addon": 93,
+   "default": 27,
    "map": 8
   },
   "free_by_tier": {
-   "addon": 118,
-   "default": 11
+   "addon": 116,
+   "default": 12
   },
   "nearest_photo": [
    "brick/brickwall031d",
@@ -117,11 +117,11 @@
   "links_dangling": 1
  },
  "prop_fit": {
-  "rescaled": 783,
+  "rescaled": 735,
   "rescaled_upright": 56,
-  "fits": 866,
-  "fitted_in": 23,
+  "fits": 907,
+  "fitted_in": 18,
   "boxed": 74,
-  "unmeasured": 73
+  "unmeasured": 80
  }
 }

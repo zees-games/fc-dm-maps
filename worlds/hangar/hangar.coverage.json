@@ -13,7 +13,7 @@
    "map": 51
   },
   "free_by_tier": {
-   "addon": 215,
+   "addon": 214,
    "default": 13
   },
   "nearest_photo": [
@@ -89,10 +89,11 @@
   ]
  },
  "models": {
-  "looked_up": 310,
+  "looked_up": 330,
   "by_tier": {
    "category": 41,
-   "default": 263,
+   "default": 271,
+   "detail": 12,
    "fallback": 2,
    "skybox": 4
   }
@@ -183,11 +184,11 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 842,
+  "rescaled": 822,
   "boxed": 100,
   "fitted_in": 58,
-  "fits": 796,
+  "fits": 804,
   "rescaled_upright": 1,
-  "unmeasured": 71
+  "unmeasured": 92
  }
 }

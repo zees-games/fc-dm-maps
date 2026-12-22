@@ -717,13 +717,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_100x34x48_7a6a58",
+   "name": "lib/own_box_115x154x7_7a5c3c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 114
+   "uses": 118
   },
   {
    "kind": "model",
@@ -731,6 +731,16 @@
    "author": "Fernando Quinn",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/CoffeeTable_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hanging_picture_frame_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_picture_frame_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

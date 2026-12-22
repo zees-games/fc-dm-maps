@@ -4,12 +4,12 @@
  "map": "lennon",
  "sha256": "94b8b2c09947a28497afcd7f4447550ea1e03ec3b47034be6913b0511f8cb6c7",
  "textures": {
-  "looked_up": 119,
+  "looked_up": 120,
   "drawn": 151,
   "by_tier": {
    "addon": 39,
    "default": 71,
-   "map": 9
+   "map": 10
   },
   "free_by_tier": {
    "addon": 145,
@@ -46,7 +46,6 @@
    "models/props_vehicles/tiger_tank",
    "nature/nature_dirt_flash001",
    "pepper_grinder-2",
-   "phonepole1a",
    "pictures",
    "plaster/marketwall06c",
    "plaster/plasterceiling006a",
@@ -63,7 +62,6 @@
    "plaster/plasterwall04b",
    "plaster/stuccowall01",
    "props/rubberroof002a",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendrubblegrass001b_avalanche",
    "shelf-2",
    "standard_crates",
@@ -122,11 +120,12 @@
   ]
  },
  "models": {
-  "looked_up": 176,
+  "looked_up": 190,
   "by_tier": {
-   "category": 29,
-   "default": 132,
-   "fallback": 15
+   "category": 42,
+   "default": 139,
+   "detail": 7,
+   "fallback": 2
   }
  },
  "sounds": {
@@ -205,21 +204,8 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_italian/ava_church_tower.mdl",
    "props_misc/pepper_grinder-2.mdl",
-   "props_misc/reins.mdl",
-   "props_misc/well-1.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_misc/reins.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -271,7 +257,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 15,
+  "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 32,
@@ -281,11 +267,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "fits": 496,
-  "rescaled": 668,
+  "fits": 589,
+  "rescaled": 670,
   "boxed": 37,
   "fitted_in": 53,
   "rescaled_upright": 5,
-  "unmeasured": 40
+  "unmeasured": 134
  }
 }

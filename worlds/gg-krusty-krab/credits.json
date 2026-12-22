@@ -256,16 +256,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "lib/dm_cablespool",
    "author": "TMC (modelled for gs-map)",
@@ -347,7 +337,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_198x183x130_7a6a58",
+   "name": "lib/own_set_198x183x130_7a6a58_spongestatictoilet12d9cc",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
@@ -394,16 +384,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "model",
@@ -524,6 +504,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_wall_lamp_b3f2da",
+   "author": "Whostea",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-b3f2daa75da648aea435a24d22218cd4",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 6
   },
   {
    "kind": "model",

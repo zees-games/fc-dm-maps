@@ -31,9 +31,8 @@
  "models": {
   "looked_up": 23,
   "by_tier": {
-   "category": 4,
-   "default": 17,
-   "fallback": 2
+   "category": 6,
+   "default": 17
   }
  },
  "sounds": {
@@ -129,10 +128,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "surgeon/mortar34.mdl",
-   "surgeon/mortarcase.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [
    "ambient.flag",
    "ambient/levels/canals/swamp_bird5.wav",
@@ -204,7 +200,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 0,
   "sounds_unmapped": 6,
   "classes_unmapped": 6,
   "keys_unmapped": 36,
@@ -214,9 +210,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 54,
-  "fitted_in": 11,
-  "fits": 398,
-  "boxed": 12
+  "rescaled": 53,
+  "fitted_in": 8,
+  "fits": 425,
+  "boxed": 12,
+  "unmeasured": 20
  }
 }

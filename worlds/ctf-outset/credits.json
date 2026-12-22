@@ -17,20 +17,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 77
+   "uses": 58
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones067",
+   "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones067",
+   "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 82
@@ -64,6 +64,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground097",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground097",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 34
   },
   {
    "kind": "texture",
@@ -177,16 +187,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
-  },
-  {
-   "kind": "texture",
    "name": "pbr_painted_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -296,14 +296,14 @@
    "uses": 0
   },
   {
-   "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
+   "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 0
   },
   {
    "kind": "model",
@@ -327,13 +327,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_184x104x36_d8d8c8",
+   "name": "lib/own_box_11x44x34_5a5e5c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 21
+   "uses": 23
   },
   {
    "kind": "model",
@@ -364,6 +364,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_coconut_palm_26e787",
+   "author": "evolveduk",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-26e787f2ff2e4c0fb004c3b0210805a3",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 20
   },
   {
    "kind": "model",
@@ -423,7 +433,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 22
+   "uses": 2
   }
  ]
 }

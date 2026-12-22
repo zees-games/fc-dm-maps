@@ -4,13 +4,13 @@
  "map": "strand",
  "sha256": "a82e36635ffc17922d269277b95a11dbc0c9f29704fb7664634185966d0ac1b9",
  "textures": {
-  "looked_up": 95,
+  "looked_up": 99,
   "drawn": 123,
   "by_tier": {
-   "addon": 46,
-   "default": 32,
+   "addon": 44,
+   "default": 34,
    "fallback": 3,
-   "map": 14
+   "map": 18
   },
   "free_by_tier": {
    "addon": 112,
@@ -36,8 +36,6 @@
    "models/props_fortifications/hedgehog",
    "models/surgeon/150mm",
    "models/surgeon/barrel",
-   "models/surgeon/case",
-   "models/surgeon/case_d",
    "models/surgeon/mortar34",
    "models/surgeon/mortarcase",
    "models/surgeon/mortarshell",
@@ -47,8 +45,6 @@
    "nature/mudfloor001a",
    "plaster/plasterwall017",
    "plaster/plasterwall017b",
-   "ranson/flak18a",
-   "ranson/flak18a_dmg",
    "ranson/flak18b",
    "ranson/flak18c",
    "ranson/flakbox",
@@ -78,11 +74,12 @@
   ]
  },
  "models": {
-  "looked_up": 173,
+  "looked_up": 184,
   "by_tier": {
-   "category": 15,
-   "default": 136,
-   "fallback": 16,
+   "category": 27,
+   "default": 137,
+   "detail": 10,
+   "fallback": 4,
    "parts": 1,
    "skybox": 5
   }
@@ -198,22 +195,10 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "helmets/helmet_german.mdl",
    "props_farm/cow_dead3_hornless.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_misc/flour_sack-3.mdl",
    "props_misc/pan-3.mdl",
    "props_misc/pepper_grinder-1.mdl",
-   "props_misc/pepper_grinder-2.mdl",
-   "ranson/ranson_flak18_damaged.mdl",
-   "ranson/ranson_flak18_static.mdl",
-   "ranson/ranson_flakbox.mdl",
-   "surgeon/150mm.mdl",
-   "surgeon/150mm_d.mdl",
-   "surgeon/mortar34.mdl",
-   "surgeon/mortarcase.mdl",
-   "surgeon/mortarshell.mdl"
+   "props_misc/pepper_grinder-2.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag",
@@ -310,7 +295,7 @@
  "counts": {
   "textures_unmapped": 3,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 4,
   "sounds_unmapped": 6,
   "classes_unmapped": 8,
   "keys_unmapped": 43,
@@ -320,10 +305,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "fits": 513,
-  "rescaled": 508,
+  "fits": 684,
+  "rescaled": 486,
   "boxed": 69,
   "fitted_in": 23,
-  "unmeasured": 27
+  "unmeasured": 134
  }
 }

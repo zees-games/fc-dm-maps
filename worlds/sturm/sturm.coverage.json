@@ -4,15 +4,15 @@
  "map": "sturm",
  "sha256": "7b8282701d84186f40638f02f83131be83f68236c0a5c44ae67cbe0fe39b73a8",
  "textures": {
-  "looked_up": 219,
+  "looked_up": 220,
   "drawn": 241,
   "by_tier": {
    "addon": 94,
    "default": 118,
-   "map": 7
+   "map": 8
   },
   "free_by_tier": {
-   "addon": 236,
+   "addon": 235,
    "default": 5
   },
   "nearest_photo": [
@@ -38,7 +38,6 @@
    "models/props_fields/scarecrow_v1",
    "models/props_vehicles/gmc_cckw_armygreen",
    "models/surgeon/blitzdesert",
-   "models/surgeon/blitzgrey",
    "models/surgeon/citroen",
    "models/surgeon/citroen_int",
    "models/surgeon/citroen_war",
@@ -148,11 +147,12 @@
   ]
  },
  "models": {
-  "looked_up": 253,
+  "looked_up": 275,
   "by_tier": {
-   "category": 27,
-   "default": 207,
-   "fallback": 14,
+   "category": 39,
+   "default": 216,
+   "detail": 13,
+   "fallback": 2,
    "skybox": 5
   }
  },
@@ -234,20 +234,8 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney5.mdl",
    "props_fields/scarecrow_v1.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_italian/anzio_bell.mdl",
-   "props_misc/barn_crane.mdl",
-   "surgeon/citroen.mdl",
-   "surgeon/opelblitz_a.mdl",
-   "ww2/balconies/balcony2.mdl",
-   "ww2/balconies/balcony_01.mdl"
+   "props_italian/anzio_bell.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flyover1",
@@ -292,8 +280,7 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [
-   "dev/dev_measureladder01",
-   "dod_sturm/wooden_gate"
+   "dev/dev_measureladder01"
   ],
   "gameplay_lost": [
    "class_unsupported:path_track (ignored)"
@@ -302,21 +289,21 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 14,
+  "models_unmapped": 2,
   "sounds_unmapped": 2,
   "classes_unmapped": 5,
   "keys_unmapped": 27,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 1,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 818,
-  "fits": 483,
+  "rescaled": 782,
+  "fits": 723,
   "boxed": 42,
-  "unmeasured": 51,
-  "fitted_in": 64,
+  "unmeasured": 161,
+  "fitted_in": 58,
   "rescaled_upright": 1
  }
 }

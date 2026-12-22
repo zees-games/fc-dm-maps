@@ -4,16 +4,16 @@
  "map": "cp-gallery-b1",
  "sha256": "88be970ef1e5d8f81306fc74b4d5a07a30118c4916c330638248b7022d0fb533",
  "textures": {
-  "looked_up": 35,
-  "drawn": 95,
+  "looked_up": 36,
+  "drawn": 96,
   "by_tier": {
-   "addon": 3,
-   "default": 31,
+   "addon": 2,
+   "default": 33,
    "map": 1
   },
   "free_by_tier": {
    "addon": 92,
-   "default": 2
+   "default": 3
   },
   "nearest_photo": [
    "concrete/computerwall002",
@@ -108,11 +108,12 @@
   ]
  },
  "models": {
-  "looked_up": 127,
+  "looked_up": 131,
   "by_tier": {
-   "category": 34,
-   "default": 71,
-   "fallback": 7,
+   "category": 36,
+   "default": 72,
+   "detail": 3,
+   "fallback": 5,
    "skybox": 15
   }
  },
@@ -162,9 +163,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "cp_gallery/flyingwing.mdl",
    "props_2fort/pick001.mdl",
-   "props_hydro/water_machinery1.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/fire_bell02.mdl",
    "props_spytech/safe.mdl",
@@ -209,7 +208,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 5,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 0,
@@ -219,11 +218,11 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 382,
-  "fits": 612,
+  "rescaled": 416,
+  "fits": 678,
   "boxed": 87,
   "rescaled_upright": 4,
-  "unmeasured": 93,
+  "unmeasured": 121,
   "fitted_in": 21
  }
 }

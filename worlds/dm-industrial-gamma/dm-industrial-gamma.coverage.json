@@ -29,9 +29,7 @@
    "de_train/train_metal_door_01",
    "de_train/train_metal_door_02",
    "de_train/train_metalceiling_02",
-   "ground/blendsnow_asphault",
    "ground/blendsnow_conc",
-   "ground/snow01",
    "metal/metalcombine001",
    "metal/metaldoor028b",
    "metal/metalroof008a_cheap",
@@ -53,7 +51,8 @@
   "by_tier": {
    "category": 18,
    "default": 143,
-   "skybox": 5
+   "dropped": 1,
+   "skybox": 4
   }
  },
  "sounds": {
@@ -114,10 +113,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 603,
+  "rescaled": 572,
   "boxed": 58,
-  "fits": 372,
+  "fits": 388,
   "fitted_in": 31,
-  "unmeasured": 29
+  "unmeasured": 44
  }
 }

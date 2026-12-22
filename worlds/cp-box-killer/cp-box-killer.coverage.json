@@ -26,9 +26,8 @@
  "models": {
   "looked_up": 6,
   "by_tier": {
-   "category": 2,
-   "default": 3,
-   "fallback": 1
+   "category": 3,
+   "default": 3
   }
  },
  "sounds": {
@@ -69,9 +68,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props_2fort/chimney005.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -93,7 +90,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 1,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -106,7 +103,7 @@
  "prop_fit": {
   "rescaled": 28,
   "boxed": 6,
-  "fits": 4,
-  "unmeasured": 29
+  "fits": 26,
+  "unmeasured": 13
  }
 }

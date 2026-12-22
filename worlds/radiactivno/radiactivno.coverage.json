@@ -4,11 +4,11 @@
  "map": "radiactivno",
  "sha256": "8c8f5bdb1fc2725cf3ae4555034453e3142e28a85ca62059f80151f0dbdaf086",
  "textures": {
-  "looked_up": 14,
+  "looked_up": 17,
   "drawn": 53,
   "by_tier": {
    "default": 5,
-   "map": 9
+   "map": 12
   },
   "free_by_tier": {
    "addon": 51,
@@ -16,9 +16,7 @@
   },
   "nearest_photo": [
    "dev/dev_stonewall001a",
-   "models/convertpwr3d/zver",
    "models/enemy/bus",
-   "models/enemy/nogapka",
    "models/purvisdavid2/vehicles/stalker/moskovitch/veh_moskvitch_01",
    "models/purvisdavid2/vehicles/stalker/niva/veh_niva2",
    "models/purvisdavid2/vehicles/stalker/niva/veh_nivawheels1",
@@ -33,7 +31,6 @@
    "models/razor/buldozer",
    "models/razor/buldozer_kovh",
    "models/razor/chemicals",
-   "models/razor/ecskovater01",
    "models/razor/ecskovater02",
    "models/razor/foliage",
    "models/razor/gepevo01",
@@ -60,11 +57,11 @@
   ]
  },
  "models": {
-  "looked_up": 31,
+  "looked_up": 33,
   "by_tier": {
-   "category": 12,
+   "category": 15,
    "default": 16,
-   "fallback": 3
+   "detail": 2
   }
  },
  "sounds": {
@@ -103,11 +100,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "enemy/nogapka.mdl",
-   "power3d/zver.mdl",
-   "razor/ecscovater.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -121,7 +114,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -133,8 +126,8 @@
  "prop_fit": {
   "rescaled": 39,
   "fitted_in": 1,
-  "fits": 133,
+  "fits": 127,
   "boxed": 2,
-  "unmeasured": 24
+  "unmeasured": 30
  }
 }

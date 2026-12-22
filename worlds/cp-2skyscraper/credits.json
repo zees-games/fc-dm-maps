@@ -707,16 +707,6 @@
   },
   {
    "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "crate",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -724,6 +714,16 @@
    "source": "Kenney Survival Kit",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "factory/door",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "model",
@@ -737,7 +737,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
+   "name": "lib/dm_ventgrille",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
@@ -757,16 +757,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_machine-connection-pipe",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_pirate-kit_barrel",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -777,13 +767,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_111x244x366_6a6a68",
+   "name": "lib/own_box_123x12x25_e8e8e0",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 358
+   "uses": 401
   },
   {
    "kind": "model",
@@ -917,6 +907,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 8
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_office_chair_a7fefb",
    "author": "artvolodskikh",
    "licence": "CC-BY-4.0",
@@ -953,6 +953,16 @@
    "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
    "source": "Sketchfab",
    "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "radio",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
    "uses": 1
   },
   {

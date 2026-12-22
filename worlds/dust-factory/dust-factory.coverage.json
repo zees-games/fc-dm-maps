@@ -7,8 +7,8 @@
   "looked_up": 60,
   "drawn": 59,
   "by_tier": {
-   "addon": 52,
-   "default": 7,
+   "addon": 51,
+   "default": 8,
    "map": 1
   },
   "free_by_tier": {
@@ -23,13 +23,12 @@
   ]
  },
  "models": {
-  "looked_up": 162,
+  "looked_up": 165,
   "by_tier": {
-   "category": 17,
+   "category": 21,
    "default": 135,
-   "fallback": 2,
-   "parts": 2,
-   "skybox": 6
+   "detail": 4,
+   "skybox": 5
   }
  },
  "sounds": {
@@ -68,10 +67,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props/de_nuke/warehouse_structure1.mdl",
-   "props_animated_breakable/smokestack.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -85,7 +81,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -95,11 +91,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 318,
-  "rescaled": 454,
+  "fits": 331,
+  "rescaled": 441,
   "boxed": 61,
-  "fitted_in": 44,
+  "fitted_in": 41,
   "rescaled_upright": 9,
-  "unmeasured": 27
+  "unmeasured": 33
  }
 }

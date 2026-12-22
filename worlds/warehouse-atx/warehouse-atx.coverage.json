@@ -12,7 +12,7 @@
    "map": 42
   },
   "free_by_tier": {
-   "addon": 60,
+   "addon": 59,
    "default": 4
   },
   "nearest_photo": [
@@ -30,7 +30,7 @@
   "looked_up": 7,
   "by_tier": {
    "default": 6,
-   "skybox": 1
+   "detail": 1
   }
  },
  "sounds": {

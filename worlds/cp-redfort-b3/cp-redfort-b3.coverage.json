@@ -7,8 +7,8 @@
   "looked_up": 35,
   "drawn": 36,
   "by_tier": {
-   "addon": 2,
-   "default": 29,
+   "addon": 1,
+   "default": 30,
    "fallback": 2,
    "map": 2
   },
@@ -47,11 +47,12 @@
   ]
  },
  "models": {
-  "looked_up": 88,
+  "looked_up": 90,
   "by_tier": {
-   "category": 25,
+   "category": 30,
    "default": 54,
-   "fallback": 6,
+   "detail": 2,
+   "fallback": 1,
    "skybox": 3
   }
  },
@@ -111,12 +112,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/bullskull001.mdl",
-   "props_farm/wood_framing001c.mdl",
-   "props_forest/chimney01.mdl",
-   "props_forest/chimney07.mdl",
-   "props_mining/mining_shack001a.mdl",
-   "props_trainyard/drainage_grate01.mdl"
+   "props_2fort/bullskull001.mdl"
   ],
   "sounds_unmapped": [
    "announcer.roundends5minutes"
@@ -167,7 +163,7 @@
  "counts": {
   "textures_unmapped": 2,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 1,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 2,
@@ -177,11 +173,11 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "rescaled": 205,
-  "fits": 146,
+  "rescaled": 197,
+  "fits": 166,
   "rescaled_upright": 9,
   "boxed": 12,
   "fitted_in": 2,
-  "unmeasured": 98
+  "unmeasured": 138
  }
 }

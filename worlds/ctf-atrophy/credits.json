@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Ground002",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground002",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 39
+   "uses": 74
   },
   {
    "kind": "texture",
@@ -204,26 +204,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground002",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground002",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 35
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -456,14 +436,14 @@
    "uses": 4
   },
   {
-   "kind": "model",
-   "name": "bench",
-   "author": "Kenney",
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 0
   },
   {
    "kind": "model",
@@ -473,7 +453,17 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "factory/door",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 19
   },
   {
    "kind": "model",
@@ -517,16 +507,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_roofvent",
-   "author": "TMC (modelled for dot-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
-   "source": "dot-map Blender model",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_securityfence",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -544,6 +524,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ventgrille",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 13
   },
   {
    "kind": "model",
@@ -567,13 +557,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_machine",
+   "name": "lib/kenney_building-kit_stairs-sides",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
+   "url": "https://kenney.nl/assets/building-kit",
+   "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 15
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_food-kit_can-open",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/food-kit",
+   "source": "Kenney Food Kit",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -597,13 +597,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_104x541x420_7a7a78",
+   "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 314
+   "uses": 353
   },
   {
    "kind": "model",
@@ -647,13 +647,43 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_02",
+   "author": "Greg Zaal, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_03",
+   "author": "Jenelle van Heerden, Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_namaqualand_cliff_01",
    "author": "Jenelle van Heerden, Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/namaqualand_cliff_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_cliff_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_cliff_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -693,7 +723,7 @@
    "url": "https://polyhaven.com/a/rock_moss_set_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 8
+   "uses": 12
   },
   {
    "kind": "model",
@@ -707,10 +737,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_shrub_02",
-   "author": "Rico Cilliers",
+   "name": "lib/ph_spinning_wheel_01",
+   "author": "Sofia Pahaoja",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/shrub_02",
+   "url": "https://polyhaven.com/a/spinning_wheel_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -763,6 +793,16 @@
    "url": "https://polyhaven.com/a/wooden_lantern_01",
    "source": "Poly Haven",
    "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_antique_wooden_bookcase_game_model_75aa95",
+   "author": "Lorenzo Drago",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-75aa9519195647d99cf1e2d4863dbe87",
+   "source": "Sketchfab",
+   "attribution": true,
    "uses": 4
   },
   {
@@ -824,6 +864,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_stylized_bush_9d9ce7",
+   "author": "Daniel",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 2
   },
   {
    "kind": "sound",

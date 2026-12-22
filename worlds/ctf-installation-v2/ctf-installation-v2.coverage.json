@@ -68,11 +68,11 @@
   ]
  },
  "models": {
-  "looked_up": 92,
+  "looked_up": 94,
   "by_tier": {
-   "category": 24,
-   "default": 54,
-   "fallback": 6,
+   "category": 26,
+   "default": 56,
+   "fallback": 4,
    "skybox": 8
   }
  },
@@ -120,10 +120,8 @@
   "models_unmapped": [
    "props_hydro/wall_map.mdl",
    "props_spytech/fire_bell02.mdl",
-   "props_spytech/siren001.mdl",
    "props_spytech/time_card_machine.mdl",
-   "props_spytech/watercooler.mdl",
-   "props_well/overhead_crane.mdl"
+   "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -148,7 +146,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 4,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 1,
@@ -158,10 +156,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 552,
+  "rescaled": 572,
   "boxed": 30,
   "fitted_in": 166,
-  "fits": 451,
-  "unmeasured": 176
+  "fits": 478,
+  "unmeasured": 226
  }
 }

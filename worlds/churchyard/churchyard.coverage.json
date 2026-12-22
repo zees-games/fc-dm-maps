@@ -24,6 +24,7 @@
    "nature/anzio_grass_blend",
    "nature/blenddirtgrass001a",
    "nature/blenddirtgrass008a",
+   "nature/dirtfloor012a",
    "nature/gravelfloor001a",
    "nature/gravelfloor004a",
    "plaster/plaster004wall30",
@@ -71,12 +72,14 @@
   ]
  },
  "models": {
-  "looked_up": 143,
+  "looked_up": 147,
   "by_tier": {
-   "category": 18,
-   "default": 106,
-   "fallback": 11,
-   "skybox": 8
+   "category": 27,
+   "default": 110,
+   "detail": 3,
+   "dropped": 1,
+   "fallback": 2,
+   "skybox": 4
   }
  },
  "sounds": {
@@ -162,17 +165,8 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney5.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "props_furniture/church_pew.mdl",
-   "props_italian/anzio_bell.mdl",
-   "props_misc/barn_crane.mdl",
-   "props_misc/well-1.mdl",
-   "props_urban/donner_wall_160.mdl"
+   "props_italian/anzio_bell.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag"
@@ -231,7 +225,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 11,
+  "models_unmapped": 2,
   "sounds_unmapped": 1,
   "classes_unmapped": 4,
   "keys_unmapped": 34,
@@ -241,11 +235,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 471,
-  "fits": 364,
+  "rescaled": 472,
+  "fits": 609,
   "fitted_in": 29,
   "boxed": 58,
   "rescaled_upright": 9,
-  "unmeasured": 14
+  "unmeasured": 125
  }
 }

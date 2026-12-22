@@ -4,13 +4,13 @@
  "map": "daybreak",
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
-  "looked_up": 285,
+  "looked_up": 286,
   "drawn": 299,
   "by_tier": {
    "addon": 111,
    "default": 153,
    "fallback": 3,
-   "map": 18
+   "map": 19
   },
   "free_by_tier": {
    "addon": 287,
@@ -53,7 +53,6 @@
    "models/props_foliage/tree_deciduous_01a_branches",
    "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_wasteland/wood_fence01a",
-   "models/ricochet/well_skin1024",
    "nature/argentan_blendcliffgrass",
    "nature/argentan_blendgrassdirt",
    "nature/argentan_blendrubbledirt",
@@ -173,12 +172,13 @@
   ]
  },
  "models": {
-  "looked_up": 279,
+  "looked_up": 292,
   "by_tier": {
-   "category": 33,
-   "default": 222,
-   "fallback": 15,
-   "skybox": 9
+   "category": 44,
+   "default": 228,
+   "detail": 10,
+   "fallback": 4,
+   "skybox": 6
   }
  },
  "sounds": {
@@ -271,21 +271,10 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney1.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney4.mdl",
-   "props_exteriors/chimney5.mdl",
-   "props_exteriors/chimneytop_64by24.mdl",
-   "props_exteriors/chimneytop_64by48.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_misc/barn_crane.mdl",
    "props_misc/pan-3.mdl",
    "props_misc/pepper_grinder-1.mdl",
    "props_misc/reins.mdl",
-   "props_misc/saddle-1.mdl",
-   "ricochet/rc_well.mdl"
+   "props_misc/saddle-1.mdl"
   ],
   "sounds_unmapped": [
    "ambient.germanradio"
@@ -347,7 +336,7 @@
  "counts": {
   "textures_unmapped": 3,
   "textures_flat": 0,
-  "models_unmapped": 15,
+  "models_unmapped": 4,
   "sounds_unmapped": 1,
   "classes_unmapped": 5,
   "keys_unmapped": 34,
@@ -357,11 +346,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 474,
-  "rescaled": 743,
+  "fits": 696,
+  "rescaled": 732,
   "boxed": 22,
   "fitted_in": 40,
   "rescaled_upright": 3,
-  "unmeasured": 31
+  "unmeasured": 136
  }
 }

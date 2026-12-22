@@ -7,8 +7,8 @@
   "looked_up": 144,
   "drawn": 144,
   "by_tier": {
-   "addon": 5,
-   "default": 104,
+   "addon": 4,
+   "default": 105,
    "map": 35
   },
   "free_by_tier": {
@@ -113,11 +113,12 @@
   ]
  },
  "models": {
-  "looked_up": 152,
+  "looked_up": 161,
   "by_tier": {
-   "category": 30,
-   "default": 101,
-   "fallback": 10,
+   "category": 33,
+   "default": 105,
+   "detail": 5,
+   "fallback": 7,
    "skybox": 11
   }
  },
@@ -181,13 +182,10 @@
    "props_2fort/hose001.mdl",
    "props_2fort/lunchbag.mdl",
    "props_2fort/thermos.mdl",
-   "props_farm/welding_machine01.mdl",
    "props_spytech/fire_bell01.mdl",
    "props_spytech/outlet01.mdl",
    "props_spytech/time_card_machine.mdl",
-   "props_spytech/watercooler.mdl",
-   "props_trainyard/crane_platform001.mdl",
-   "props_well/brewing_vat.mdl"
+   "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [
    "ambient.commandcenter"
@@ -235,7 +233,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 10,
+  "models_unmapped": 7,
   "sounds_unmapped": 1,
   "classes_unmapped": 6,
   "keys_unmapped": 3,
@@ -245,10 +243,10 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "rescaled": 660,
-  "fits": 371,
+  "rescaled": 670,
+  "fits": 370,
   "boxed": 118,
   "fitted_in": 25,
-  "unmeasured": 345
+  "unmeasured": 369
  }
 }

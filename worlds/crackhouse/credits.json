@@ -367,6 +367,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_chinese_console_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_console_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_covered_car",
    "author": "MP",
    "licence": "CC0-1.0",
@@ -421,16 +431,6 @@
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/steel_frame_shelves_03",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_table_02",
-   "author": "Serhii Khromov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

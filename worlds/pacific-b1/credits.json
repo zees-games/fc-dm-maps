@@ -53,17 +53,7 @@
    "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_mossy_cobblestone",
-   "author": "S\u01a1n Nguy\u1ec5n",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mossy_cobblestone",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 56
+   "uses": 57
   },
   {
    "kind": "texture",
@@ -193,7 +183,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 132
+   "uses": 123
   },
   {
    "kind": "model",
@@ -217,13 +207,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_40x50x30_7a6a58",
+   "name": "lib/own_set_231x218x254_5a4a40_hedgehoglarge2e292b5",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 1
+   "uses": 11
   },
   {
    "kind": "model",
@@ -274,6 +264,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
+   "author": "G4AGamingLabs",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 6
   },
   {
    "kind": "model",

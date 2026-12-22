@@ -13,7 +13,7 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 43,
    "default": 1
   },
   "nearest_photo": [
@@ -34,11 +34,13 @@
    "wicked_custom/facade/ship_facade_1",
    "wicked_custom/facade/tanktrap_facade_1",
    "wicked_custom/terrain/blend_dirtgrass_5",
+   "wicked_custom/terrain/blend_dirtgrass_5_wvt_patch",
    "wicked_custom/terrain/blend_dirtgrass_7",
    "wicked_custom/terrain/blend_grassgrass_1",
    "wicked_custom/terrain/blend_grassgrass_1_wvt_patch",
    "wicked_custom/terrain/blend_sanddirt_2",
    "wicked_custom/terrain/blend_sandmud_2",
+   "wicked_custom/terrain/dirt_2",
    "wicked_custom/terrain/mud_2",
    "wicked_custom/terrain/mud_3",
    "wicked_custom/terrain/mud_4",
@@ -47,11 +49,12 @@
   ]
  },
  "models": {
-  "looked_up": 115,
+  "looked_up": 125,
   "by_tier": {
-   "category": 17,
-   "default": 74,
-   "fallback": 15,
+   "category": 31,
+   "default": 75,
+   "detail": 9,
+   "fallback": 1,
    "skybox": 9
   }
  },
@@ -177,21 +180,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_fortifications/dragonsteeth_small.mdl",
-   "surgeon/150mm.mdl",
-   "surgeon/camonet.mdl",
-   "ukulele/props_jumo211_engine/bomb_stack_1.mdl",
-   "wicked_custom/corpses/corpse_us_lcvp_1.mdl",
-   "wicked_custom/fortifications/trench_wall_1_corner_endout.mdl",
-   "wicked_custom/fortifications/trench_wall_1_corner_leftin.mdl",
-   "wicked_custom/fortifications/trench_wall_1_corner_leftout.mdl",
-   "wicked_custom/fortifications/trench_wall_1_corner_rightin.mdl",
-   "wicked_custom/fortifications/trench_wall_1_corner_rightout.mdl",
-   "wicked_custom/fortifications/trench_wall_1_end.mdl",
-   "wicked_custom/fortifications/trench_wall_1_left.mdl",
-   "wicked_custom/fortifications/trench_wall_1_right.mdl",
-   "wicked_custom/vehicles/lcvp_1.mdl"
+   "wicked_custom/corpses/corpse_us_lcvp_1.mdl"
   ],
   "sounds_unmapped": [
    "ambient.flag",
@@ -284,7 +273,7 @@
  "counts": {
   "textures_unmapped": 9,
   "textures_flat": 0,
-  "models_unmapped": 15,
+  "models_unmapped": 1,
   "sounds_unmapped": 5,
   "classes_unmapped": 9,
   "keys_unmapped": 46,
@@ -294,10 +283,10 @@
   "gameplay_lost": 10
  },
  "prop_fit": {
-  "rescaled": 221,
+  "rescaled": 226,
   "boxed": 16,
-  "fits": 168,
-  "unmeasured": 113,
+  "fits": 205,
+  "unmeasured": 299,
   "fitted_in": 5
  }
 }

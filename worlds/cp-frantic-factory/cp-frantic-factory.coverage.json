@@ -145,9 +145,7 @@
    "tf_gamerules.SetRedTeamGoalString",
    "tf_gamerules.SetStalemateOnTimelimit"
   ],
-  "surfaces_opaque": [
-   "franticfactory/portal_dk"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -179,7 +177,7 @@
   "keys_unmapped": 8,
   "links_unresolved": 0,
   "inputs_unimplemented": 9,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 19
  },
  "prop_fit": {

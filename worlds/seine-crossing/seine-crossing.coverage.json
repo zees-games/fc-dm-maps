@@ -7,8 +7,8 @@
   "looked_up": 45,
   "drawn": 44,
   "by_tier": {
-   "addon": 29,
-   "default": 7,
+   "addon": 28,
+   "default": 8,
    "map": 9
   },
   "free_by_tier": {
@@ -25,11 +25,12 @@
   ]
  },
  "models": {
-  "looked_up": 93,
+  "looked_up": 97,
   "by_tier": {
-   "category": 7,
-   "default": 81,
-   "fallback": 4,
+   "category": 9,
+   "default": 83,
+   "detail": 2,
+   "fallback": 2,
    "parts": 1
   }
  },
@@ -69,9 +70,7 @@
   "textures_flat": [],
   "models_unmapped": [
    "props/cs_assault/stoplight.mdl",
-   "props/cs_italy/it_blc_med.mdl",
-   "props_wasteland/tugtop001.mdl",
-   "props_wasteland/tugtop002.mdl"
+   "props_wasteland/tugtop001.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -86,7 +85,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 4,
+  "models_unmapped": 2,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -96,11 +95,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 955,
+  "rescaled": 953,
   "fits": 994,
   "boxed": 16,
   "rescaled_upright": 35,
-  "fitted_in": 25,
-  "unmeasured": 442
+  "fitted_in": 23,
+  "unmeasured": 507
  }
 }

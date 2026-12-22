@@ -13,7 +13,7 @@
    "map": 9
   },
   "free_by_tier": {
-   "addon": 58,
+   "addon": 57,
    "default": 5
   },
   "nearest_photo": [
@@ -27,7 +27,6 @@
    "ctf_cruise/metal_hull_01",
    "ctf_cruise/metal_hull_03",
    "ctf_cruise/metal_hull_04",
-   "halflife/black",
    "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -68,11 +67,12 @@
   ]
  },
  "models": {
-  "looked_up": 70,
+  "looked_up": 75,
   "by_tier": {
-   "category": 15,
-   "default": 49,
-   "fallback": 6
+   "category": 18,
+   "default": 51,
+   "detail": 3,
+   "fallback": 3
   }
  },
  "sounds": {
@@ -126,12 +126,9 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_2fort/chimney007.mdl",
    "props_2fort/frog.mdl",
    "props_2fort/lunchbag.mdl",
-   "props_2fort/thermos.mdl",
-   "props_farm/welding_machine01.mdl",
-   "props_spytech/siren001.mdl"
+   "props_2fort/thermos.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -164,7 +161,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 6,
+  "models_unmapped": 3,
   "sounds_unmapped": 0,
   "classes_unmapped": 6,
   "keys_unmapped": 2,
@@ -174,10 +171,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 396,
-  "unmeasured": 146,
+  "rescaled": 389,
+  "unmeasured": 161,
   "fitted_in": 12,
-  "fits": 300,
+  "fits": 312,
   "boxed": 4
  }
 }

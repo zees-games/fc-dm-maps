@@ -65,9 +65,7 @@
   "textures_unmapped": [
    "MODELS/WEAPONS/RIFLE_SHELL/BLACK"
   ],
-  "textures_flat": [
-   "models/weapons/rifle_shell/black"
-  ],
+  "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -81,7 +79,7 @@
  },
  "counts": {
   "textures_unmapped": 1,
-  "textures_flat": 1,
+  "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
@@ -92,8 +90,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 90,
+  "rescaled": 88,
   "boxed": 16,
-  "fits": 146
+  "fits": 146,
+  "unmeasured": 2
  }
 }

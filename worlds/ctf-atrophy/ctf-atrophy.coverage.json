@@ -7,13 +7,13 @@
   "looked_up": 70,
   "drawn": 88,
   "by_tier": {
-   "addon": 5,
-   "default": 57,
+   "addon": 4,
+   "default": 58,
    "fallback": 1,
    "map": 7
   },
   "free_by_tier": {
-   "addon": 84,
+   "addon": 83,
    "default": 3
   },
   "nearest_photo": [
@@ -28,6 +28,7 @@
    "concrete/concretewall012d",
    "cp_atrophy/stonewall01",
    "egypt/ground_brick_01",
+   "harvest/tree/tree_lighting",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/metalchrome002",
@@ -35,6 +36,22 @@
    "metal/officedoor002",
    "metal/steeldoor001",
    "metal/wall019b",
+   "models/fernferret/sign/sign_capturezone",
+   "models/fernferret/sign/sign_capturezone_b",
+   "models/fernferret/sign/sign_capturezone_bgblu",
+   "models/fernferret/sign/sign_capturezone_bgred",
+   "models/fernferret/sign/sign_capturezone_blu",
+   "models/fernferret/sign/sign_capturezone_blu_b",
+   "models/fernferret/sign/sign_capturezone_r",
+   "models/fernferret/sign/sign_capturezone_r_b",
+   "models/fernferret/sign/sign_capturezone_r_blu",
+   "models/fernferret/sign/sign_capturezone_r_blu_b",
+   "models/fernferret/sign/sign_capturezone_r_red",
+   "models/fernferret/sign/sign_capturezone_r_red_b",
+   "models/fernferret/sign/sign_capturezone_red",
+   "models/fernferret/sign/sign_capturezone_red_b",
+   "models/props_swamp/cattails",
+   "models/props_swamp/tree_swamp_01",
    "nature/blendgroundtomud001",
    "nature/rockwall014",
    "props/hazardstrip001a",
@@ -63,6 +80,7 @@
    "tile/floor_tile_006b",
    "tile/floor_tile_worn",
    "tile/tile_ceiling_worn",
+   "tree_lighting",
    "winter/blendrocktorock001",
    "wood/wood_beam03",
    "wood/wood_bridge001",
@@ -70,11 +88,12 @@
   ]
  },
  "models": {
-  "looked_up": 117,
+  "looked_up": 121,
   "by_tier": {
-   "category": 39,
-   "default": 75,
-   "fallback": 3
+   "category": 41,
+   "default": 76,
+   "detail": 3,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -130,8 +149,6 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_farm/sewer_cap001a.mdl",
-   "props_farm/welding_machine01.mdl",
    "props_spytech/fire_bell01.mdl"
   ],
   "sounds_unmapped": [],
@@ -179,7 +196,7 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 3,
+  "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 5,
   "keys_unmapped": 0,
@@ -189,10 +206,10 @@
   "gameplay_lost": 14
  },
  "prop_fit": {
-  "rescaled": 414,
-  "fits": 203,
+  "rescaled": 431,
+  "fits": 229,
   "boxed": 95,
   "fitted_in": 20,
-  "unmeasured": 315
+  "unmeasured": 354
  }
 }

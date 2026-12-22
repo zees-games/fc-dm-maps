@@ -37,11 +37,10 @@
  "models": {
   "looked_up": 102,
   "by_tier": {
-   "category": 3,
+   "category": 4,
    "default": 88,
    "detail": 6,
-   "map": 4,
-   "parts": 1
+   "map": 4
   }
  },
  "sounds": {
@@ -104,8 +103,8 @@
  "prop_fit": {
   "rescaled": 247,
   "fitted_in": 2,
-  "fits": 192,
+  "fits": 191,
   "boxed": 30,
-  "unmeasured": 10
+  "unmeasured": 13
  }
 }
