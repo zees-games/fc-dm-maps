@@ -7,8 +7,9 @@
   "looked_up": 45,
   "drawn": 49,
   "by_tier": {
-   "addon": 30,
-   "default": 15
+   "addon": 28,
+   "default": 15,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 44,
@@ -31,11 +32,12 @@
   ]
  },
  "models": {
-  "looked_up": 28,
+  "looked_up": 30,
   "by_tier": {
    "category": 1,
-   "default": 24,
-   "skybox": 3
+   "default": 25,
+   "detail": 2,
+   "skybox": 2
   }
  },
  "sounds": {
