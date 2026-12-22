@@ -1,0 +1,5 @@
+# ctf-bank-job stand-ins (pass 2). Columns: pattern	stand_in	source	url	author	licence. Open shelving for the uniform lockers, gold bars for the vault, a dish pendant lamp, a lattice mast.
+^models/props_gameplay/uniform_locker\.mdl$	lib/dm_woodshelves	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
+^models/blackclops/goldbar\.mdl$	lib/own_box_14x3x28_b8884a	TMC generated model	https://github.com/modcommunity/dot-map	TMC (generated for dot-map)	CC0-1.0
+^models/props_spytech/spytech_hanging_light_52\.mdl$	lib/ph_hanging_industrial_lamp	Poly Haven	https://polyhaven.com/a/hanging_industrial_lamp	Kuutti Siitonen	CC0-1.0
+^models/props_spytech/radio_tower_skybox001\.mdl$	lib/dm_latticetower	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/harbour_rooftop.py	TMC (modelled for dot-map)	CC0-1.0
