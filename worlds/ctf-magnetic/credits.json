@@ -197,13 +197,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_blue_white",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal014",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 4
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -304,16 +304,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal058B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal058B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",

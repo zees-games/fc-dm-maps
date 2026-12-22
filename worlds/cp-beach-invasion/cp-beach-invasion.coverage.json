@@ -7,8 +7,8 @@
   "looked_up": 53,
   "drawn": 54,
   "by_tier": {
-   "addon": 19,
-   "default": 33,
+   "addon": 20,
+   "default": 32,
    "map": 1
   },
   "free_by_tier": {
@@ -40,7 +40,6 @@
    "nature/dirtground005",
    "nature/grass_03",
    "nature/rockwall001",
-   "props/hazardstrip001a",
    "props/woodcrate005a",
    "tile/floor_tile_002a",
    "wood/grain_elevator_facade_14a",
@@ -159,9 +158,9 @@
  },
  "prop_fit": {
   "rescaled": 135,
-  "fits": 53,
+  "fits": 81,
   "boxed": 26,
   "fitted_in": 5,
-  "unmeasured": 118
+  "unmeasured": 89
  }
 }

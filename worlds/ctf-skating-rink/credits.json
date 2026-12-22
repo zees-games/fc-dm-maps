@@ -147,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles141",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_red_white",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles141",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -234,16 +234,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 17
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

@@ -277,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_blue_white",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal014",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 3
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -294,16 +294,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_gs_hazard_yellow",
-   "author": "TMC (generated for gs-map-convert)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
-   "source": "GameSpice",
-   "attribution": false,
-   "uses": 14
   },
   {
    "kind": "texture",
@@ -384,16 +374,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 33
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_DiamondPlate007B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate007B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
