@@ -1,0 +1,9 @@
+# Map tier for cp-corporation-b3 (map-refill): shared picks drew mossy rocks for the train's rockets, a spinning wheel and a tractor wheel for tires,
+# oil drums for wooden barrels, a picnic table for the desk and blank boxes for handrails.
+^props_vehicles/train_rockets\.mdl$	lib/kenney_weapon-pack_ammo_rocket	Kenney Weapon Pack	https://kenney.nl/assets/weapon-pack	Kenney	CC0-1.0
+^props_2fort/tire00[23]\.mdl$	lib/kenney_car-kit_debris-tire	Kenney Car Kit	https://kenney.nl/assets/car-kit	Kenney	CC0-1.0
+^props_farm/wooden_barrel\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props_trainyard/distillery_barrel001\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props_spytech/desk\.mdl$	lib/ph_metal_office_desk	Poly Haven	https://polyhaven.com/a/metal_office_desk	Ulan Cabanilla	CC0-1.0
+^props_trainyard/handrail128\.mdl$	lib/dm_handrail	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py	TMC (modelled for dot-map)	CC0-1.0
+^props_trainyard/handrail216\.mdl$	lib/dm_handraillong	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0

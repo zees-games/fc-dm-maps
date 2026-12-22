@@ -117,16 +117,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric049",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric049",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 27
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Ground026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -677,6 +667,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Fabric049",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric049",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal021",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -837,6 +837,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_handraillong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 17
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_pipestraight",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -887,16 +907,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_woodwallwindow",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/fxadpanel",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -917,13 +927,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "name": "lib/kenney_car-kit_debris-tire",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -947,13 +957,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_weapon-pack_ammo_rocket",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/weapon-pack",
+   "source": "Kenney Weapon Pack",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 363
+   "uses": 318
   },
   {
    "kind": "model",
@@ -991,6 +1011,16 @@
    "author": "UM JOORIN",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_metal_office_desk",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_office_desk",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -1067,16 +1097,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_rock_moss_set_02",
-   "author": "Kless Gyzen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_moss_set_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_security_camera_01",
    "author": "Alexander Otterbeck, Yann Kervran",
    "licence": "CC0-1.0",
@@ -1084,16 +1104,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_spinning_wheel_01",
-   "author": "Sofia Pahaoja",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/spinning_wheel_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -1137,6 +1147,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 48
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_crate_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -1154,16 +1174,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_picnic_table",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_picnic_table",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -1233,7 +1243,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 106
+   "uses": 83
   },
   {
    "kind": "model",
