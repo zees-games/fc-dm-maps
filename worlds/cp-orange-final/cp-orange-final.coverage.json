@@ -8,8 +8,8 @@
   "drawn": 50,
   "by_tier": {
    "addon": 4,
-   "default": 34,
-   "map": 8
+   "default": 33,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 47,
@@ -43,7 +43,6 @@
    "models/j_theory/car01cp",
    "models/j_theory/policecar",
    "models/props_spytech/raygun001_b",
-   "nature/blenddirtmud003a",
    "props/metaldoor01_192",
    "props/metaldoor01_96_noentry",
    "winter/blendgrasstograss002",
@@ -56,9 +55,10 @@
   "looked_up": 165,
   "by_tier": {
    "category": 48,
-   "default": 95,
+   "default": 89,
    "detail": 7,
    "fallback": 7,
+   "map": 6,
    "skybox": 8
   }
  },
@@ -150,11 +150,11 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 434,
-  "fits": 342,
-  "boxed": 29,
-  "fitted_in": 91,
-  "unmeasured": 220,
+  "rescaled": 457,
+  "fits": 337,
+  "boxed": 24,
+  "fitted_in": 90,
+  "unmeasured": 202,
   "rescaled_upright": 1
  }
 }

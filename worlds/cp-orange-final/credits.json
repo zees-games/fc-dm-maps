@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Ground045",
+   "name": "pbr_Ground001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
+   "url": "https://ambientcg.com/view?id=Ground001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
@@ -227,10 +227,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_pebble_embedded_concrete_02",
+   "name": "pbr_concrete_block_wall_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/pebble_embedded_concrete_02",
+   "url": "https://polyhaven.com/a/concrete_block_wall_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
@@ -387,6 +387,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handraillong",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_ibeam",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -403,7 +413,17 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 14
+   "uses": 31
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_scaffoldbay",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fork_station.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 13
   },
   {
    "kind": "model",
@@ -443,7 +463,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 26
+   "uses": 17
   },
   {
    "kind": "model",
@@ -483,7 +503,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 219
+   "uses": 201
   },
   {
    "kind": "model",
@@ -597,16 +617,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_modular_airduct_circular_01",
-   "author": "Riley Queen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_modular_airduct_rectangular_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -717,6 +727,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_shrub_02_d",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -751,16 +771,6 @@
    "author": "Lo\u00efc",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-5676b179b3b744c0aaae53a3dcea2300",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2

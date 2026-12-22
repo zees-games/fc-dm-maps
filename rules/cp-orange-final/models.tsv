@@ -1,0 +1,7 @@
+# Map tier for cp-orange-final (2026-12-22): the generated silo scaffolding stand-in is closed slabs; the original is an open tube frame.
+^models/props_badlands/siloroom_scaffolding_sm\.mdl$	lib/dm_scaffoldbay	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fork_station.py	Gamespice (modelled for map)	CC0-1.0
+# The industrial pipes were a rusty air duct and blue factory-kit pieces; the original is a plain grey pipe run.
+^models/props_mining/industrial_pipe01_(128|256)_01\.mdl$	lib/dm_pipestraight	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py	TMC (modelled for dot-map)	CC0-1.0
+^models/props_mining/industrial_pipe01_(c|corner128)_01\.mdl$	lib/dm_pipeelbow	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py	TMC (modelled for dot-map)	CC0-1.0
+# The bridge railing was drawn as a solid slab; the original is an open rail.
+^models/props_well/bridge_railing\.mdl$	lib/dm_handraillong	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
