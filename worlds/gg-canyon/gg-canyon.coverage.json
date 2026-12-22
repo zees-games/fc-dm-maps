@@ -25,7 +25,8 @@
  "models": {
   "looked_up": 14,
   "by_tier": {
-   "default": 14
+   "default": 8,
+   "map": 6
   }
  },
  "sounds": {
@@ -88,11 +89,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 65,
-  "rescaled": 50,
-  "rescaled_upright": 2,
+  "rescaled": 64,
+  "fits": 51,
   "boxed": 7,
-  "fitted_in": 2,
+  "fitted_in": 1,
   "unmeasured": 7
  }
 }

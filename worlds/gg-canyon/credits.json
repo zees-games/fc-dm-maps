@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_rocks_ground_01",
+   "name": "pbr_aerial_ground_rock",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rocks_ground_01",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 20
+   "uses": 66
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 28
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 46
   },
   {
    "kind": "texture",
@@ -53,7 +43,7 @@
    "url": "https://polyhaven.com/a/teak_veneer",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -76,6 +66,16 @@
    "uses": 8
   },
   {
+   "kind": "texture",
+   "name": "pbr_Wood085A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wood085A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
    "kind": "model",
    "name": "lib/dm_rockcliff1",
    "author": "Gamespice (modelled for map)",
@@ -93,31 +93,11 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 6
   },
   {
    "kind": "model",
-   "name": "lib/dm_rockcluster2",
-   "author": "TMC (modelled for dot-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
-   "source": "dot-map Blender model",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_nature-kit_rock_tallD",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_10x407x17_707060",
+   "name": "lib/own_set_10x407x17_707060_ropeladder019bd4a5",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
@@ -127,13 +107,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_namaqualand_boulder_03",
-   "author": "Jenelle van Heerden, Dario Barresi",
+   "name": "lib/ph_boulder_01",
+   "author": "Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+   "url": "https://polyhaven.com/a/boulder_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 7
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_dead_quiver_branch_01",
+   "author": "Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dead_quiver_branch_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -157,33 +147,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_shrub_02_d",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -194,6 +174,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "tree",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "sound",

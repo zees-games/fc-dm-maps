@@ -1,0 +1,7 @@
+# Map tier for gg-canyon (map-refill): the shared picks drew leafy CC-BY trees for the dead cliff trees and flat orange rocks for grey-brown boulders.
+tree_cliff_0(1a|2a)\.mdl$	lib/ph_dead_quiver_branch_01	Poly Haven	https://polyhaven.com/a/dead_quiver_branch_01	Greg Zaal, Jenelle van Heerden	CC0-1.0
+rockgranite01a\.mdl$	lib/ph_boulder_01	Poly Haven	https://polyhaven.com/a/boulder_01	Rico Cilliers	CC0-1.0
+rockgranite03a\.mdl$	lib/ph_rock_face_02	Poly Haven	https://polyhaven.com/a/rock_face_02	Dario Barresi, Rico Cilliers	CC0-1.0
+rockcliff_cluster02b\.mdl$	lib/ph_boulder_01	Poly Haven	https://polyhaven.com/a/boulder_01	Rico Cilliers	CC0-1.0
+# Tall pillars: only the dm cliff is tall enough (a squat rock leaves an invisible wall above it).
+rockcliff07b\.mdl$	lib/dm_rockcliff2	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
