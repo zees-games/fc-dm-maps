@@ -6,36 +6,6 @@
  },
  "works": [
   {
-   "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 102
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_DiamondPlate006A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 75
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric048",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric048",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
    "kind": "model",
    "name": "lib/ph_gothic_statue",
    "author": "Benny Weimer",

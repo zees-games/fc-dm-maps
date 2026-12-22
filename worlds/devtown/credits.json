@@ -7,36 +7,6 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor068",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor068",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_DiamondPlate006A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Asphalt003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PavingStones144",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -44,16 +14,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete029",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete029",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",

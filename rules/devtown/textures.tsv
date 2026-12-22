@@ -1,4 +1,0 @@
-# Map tier for devtown: a dev-texture block-out map (the orange measure grids). The name words (hall, wall) picked a parquet floor and diamond plate; the original is flat orange. Walls use the flat orange painted DiamondPlate006A; the hall grid keeps WoodFloor068 because 006A is 0.23 from its VTF reflectivity colour (texture gate limit 0.2).
-dev/dev_measurehall01	pbr_WoodFloor068	
-dev/dev_measurewall01a	pbr_DiamondPlate006A	
-dev/dev_blendmeasure2_wvt_patch	pbr_Concrete029	

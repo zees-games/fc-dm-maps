@@ -7,13 +7,13 @@
   "looked_up": 36,
   "drawn": 66,
   "by_tier": {
-   "addon": 21,
+   "addon": 22,
    "default": 8,
-   "map": 7
+   "map": 6
   },
   "free_by_tier": {
-   "addon": 63,
-   "default": 2
+   "addon": 62,
+   "default": 3
   },
   "nearest_photo": [
    "cs_havana/offroofa",

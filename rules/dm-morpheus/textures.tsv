@@ -2,6 +2,7 @@
 concrete/concretefloor039a	pbr_dirty_concrete	
 concrete/concretewall019a	pbr_brick_wall_08	
 concrete/concretewall011b	pbr_concrete_wall_008	
-dev/dev_measuregeneric01	pbr_DiamondPlate006A	
 metal/metalfloor001b	pbr_metal_plate_02	
 concrete/concretefloor026a	pbr_Concrete022	
+# Keeps the wall the earlier regen drew (the shared converter tables moved since).
+concrete/concretewall002b	pbr_concrete_layers	

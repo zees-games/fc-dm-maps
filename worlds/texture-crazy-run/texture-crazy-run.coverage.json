@@ -7,17 +7,13 @@
   "looked_up": 7,
   "drawn": 6,
   "by_tier": {
-   "addon": 2,
-   "default": 4,
-   "map": 1
+   "addon": 3,
+   "default": 4
   },
   "free_by_tier": {
-   "addon": 3,
-   "default": 3
+   "default": 6
   },
-  "nearest_photo": [
-   "dev/reflectivity_90"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 1,

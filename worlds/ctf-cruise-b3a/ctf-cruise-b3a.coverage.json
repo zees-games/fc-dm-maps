@@ -7,13 +7,13 @@
   "looked_up": 64,
   "drawn": 63,
   "by_tier": {
-   "addon": 5,
+   "addon": 6,
    "default": 47,
-   "map": 12
+   "map": 11
   },
   "free_by_tier": {
-   "addon": 56,
-   "default": 5
+   "addon": 52,
+   "default": 9
   },
   "nearest_photo": [
    "brick/wall029",
@@ -23,7 +23,6 @@
    "concrete/concretewall004",
    "concrete/concretewall015",
    "ctf_cruise/metal_hull_04",
-   "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
    "metal/imetal001",
@@ -165,9 +164,9 @@
  },
  "prop_fit": {
   "rescaled": 364,
-  "unmeasured": 137,
+  "unmeasured": 111,
   "fitted_in": 10,
-  "fits": 353,
+  "fits": 379,
   "boxed": 4
  }
 }

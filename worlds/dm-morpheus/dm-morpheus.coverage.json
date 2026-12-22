@@ -12,11 +12,13 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 31,
-   "default": 1
+   "addon": 27,
+   "default": 5
   },
   "nearest_photo": [
+   "concrete/concretefloor008a",
    "models/props/de_nuke/nukconcretewalla",
+   "morpheus/base05",
    "morpheus/base06"
   ]
  },
@@ -78,8 +80,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 207,
-  "fits": 147,
+  "rescaled": 171,
+  "fits": 183,
   "boxed": 60
  }
 }

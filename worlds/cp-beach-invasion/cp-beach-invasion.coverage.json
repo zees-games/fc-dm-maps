@@ -7,13 +7,13 @@
   "looked_up": 53,
   "drawn": 54,
   "by_tier": {
-   "addon": 12,
-   "default": 32,
-   "map": 9
+   "addon": 15,
+   "default": 31,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 52,
-   "default": 2
+   "addon": 44,
+   "default": 10
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -27,7 +27,6 @@
    "concrete/concretewall001c",
    "concrete/concretewall003c",
    "concrete/concretewall011a",
-   "dev/dev_cratewood01a",
    "metal/imetal001b",
    "metal/imetal005",
    "nature/blendgroundtograss001_wvt_patch",
@@ -159,9 +158,9 @@
  },
  "prop_fit": {
   "rescaled": 137,
-  "fits": 80,
+  "fits": 84,
   "boxed": 26,
   "fitted_in": 5,
-  "unmeasured": 99
+  "unmeasured": 95
  }
 }

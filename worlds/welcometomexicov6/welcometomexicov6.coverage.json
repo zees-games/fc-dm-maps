@@ -7,13 +7,13 @@
   "looked_up": 128,
   "drawn": 128,
   "by_tier": {
-   "addon": 91,
+   "addon": 92,
    "default": 26,
-   "map": 11
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 116,
-   "default": 12
+   "addon": 114,
+   "default": 14
   },
   "nearest_photo": [
    "brick/brickwall031d",

@@ -1,6 +1,5 @@
-# Map tier for backyard: orange dev blocks drawn as brick, the red tile roof as floor slabs.
+# Map tier for backyard: dev/ blocks keep the converter grid; the red tile roof as floor slabs.
 tile/tileroof003b	pbr_RoofingTiles007	
-dev/dev_measuregeneric01	pbr_white_plaster_02	#e07d0a
 # roam compare: bare sandy ground was drawn as brown soil with flowers.
 nature/blendproddirtgrass	pbr_sand_01	0.85,0.82,0.75
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.

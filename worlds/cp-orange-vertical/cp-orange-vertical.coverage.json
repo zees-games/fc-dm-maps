@@ -7,13 +7,13 @@
   "looked_up": 26,
   "drawn": 25,
   "by_tier": {
-   "addon": 2,
+   "addon": 3,
    "default": 15,
-   "map": 9
+   "map": 8
   },
   "free_by_tier": {
-   "addon": 22,
-   "default": 3
+   "addon": 17,
+   "default": 8
   },
   "nearest_photo": [
    "concrete/computerwall003a",
@@ -134,9 +134,9 @@
  },
  "prop_fit": {
   "rescaled": 182,
-  "unmeasured": 80,
+  "unmeasured": 68,
   "fitted_in": 4,
   "boxed": 18,
-  "fits": 108
+  "fits": 120
  }
 }

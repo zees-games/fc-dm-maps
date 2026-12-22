@@ -1,10 +1,10 @@
-# Map tier for cp-orange-vertical: the game draws a free set's own colour (not the tint column) on brush faces, so pick sets by colour: orange dev walls are orange plate (a prototype grid fails the texture gate), the spawn wall is a mottled dark brown (Wood038); team dev walls read team colour; badlands rock reads red-brown (not grey).
-dev/dev_measuregeneric01	pbr_DiamondPlate006B	
-customdev/dev_measuregeneric01blu	pbr_blue_painted_planks	
-customdev/dev_measuregeneric01red	pbr_red_brick_pavers	
+# Map tier for cp-orange-vertical: the game draws a free set's own colour (not the tint column) on brush faces, so pick sets by colour: dev/ walls keep the converter grid in the original colour, the spawn wall is a mottled dark brown (Wood038); team dev walls read team colour; badlands rock reads red-brown (not grey).
 nature/blendrockground007	pbr_aerial_ground_rock	#ffd1a8
 nature/rockwall006	pbr_aerial_ground_rock	#ffd1a8
 nature/rockwall012	pbr_aerial_ground_rock	#ffd1a8
 nature/rockwall013	pbr_aerial_ground_rock	#ffd1a8
 nature/rockground006	pbr_aerial_ground_rock	#ffd1a8
 concrete/computerwall003	pbr_Wood038	
+# The converter grid in the original colour; the row only marks the custom dev names as mapped.
+customdev/dev_measuregeneric01red	devgrid	
+customdev/dev_measuregeneric01blu	devgrid	

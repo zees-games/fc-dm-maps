@@ -1,6 +1,6 @@
 # cp-orange-horizon surface pins: material<TAB>pbr set<TAB>tint (sets close to the dev-grid original colours)
-dev/dev_measuregeneric01	pbr_DiamondPlate006B	
-customdev/dev_measuregeneric01red	pbr_red_brick_pavers	
-customdev/dev_measuregeneric01blu	pbr_MetalPlates016B	
 test/color003	pbr_sand_01	
 concrete/computerwall005d	pbr_Concrete036	
+# The converter grid in the original colour; the row only marks the custom dev names as mapped.
+customdev/dev_measuregeneric01red	devgrid	
+customdev/dev_measuregeneric01blu	devgrid	

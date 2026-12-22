@@ -7,13 +7,14 @@
   "looked_up": 8,
   "drawn": 12,
   "by_tier": {
+   "addon": 1,
    "default": 1,
    "fallback": 2,
-   "map": 5
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 9,
-   "default": 1
+   "addon": 6,
+   "default": 4
   },
   "nearest_photo": [
    "ammo_box1",
