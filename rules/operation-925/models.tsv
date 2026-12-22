@@ -1,0 +1,5 @@
+# operation-925: washer and dryer boxes are cardboard (picks draws planters), ammo cans are military crates, the ceiling fire alarm is a white disc (picks draws a cake).
+^props/cs_assault/(washer_box2?|dryer_box)\.mdl$	kenney_furniture-kit_cardboardBoxClosed	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props_urban/hotel_ceiling_firealarm001\.mdl$	dm_lightdisc	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/tree/main/tools/models	Gamespice (modelled for map)	CC0-1.0
+^props/de_prodigy/ammo_can_0[13]\.mdl$	dm_milcrate	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py	TMC (modelled for dot-map)	CC0-1.0
+^props/de_prodigy/ammo_can_02\.mdl$	ph_old_military_crate	Poly Haven	https://polyhaven.com/a/old_military_crate	Jack Mava	CC0-1.0

@@ -7,20 +7,18 @@
   "looked_up": 89,
   "drawn": 180,
   "by_tier": {
-   "addon": 20,
-   "default": 60,
-   "map": 9
+   "addon": 18,
+   "default": 50,
+   "map": 21
   },
   "free_by_tier": {
    "addon": 171,
    "default": 9
   },
   "nearest_photo": [
-   "buildings/composite005",
    "buildings/concrete01",
-   "buildings/gen14",
+   "concrete/concrete_ext_14b",
    "concrete/concretewall_handling01b_blue",
-   "cs_italy/hpe_plaster_trim_light",
    "models/cs_italy/market_dolly01",
    "models/props/crates/wcrate_32x64_side",
    "models/props/crates/wcrate_32x64_up",
@@ -130,42 +128,33 @@
    "models/props_vehicles/4carz1024",
    "models/props_vehicles/flatnose_truck",
    "models/props_vehicles/police_cab_city",
-   "plaster/infintwllc",
    "realworldtextures/floor/floor_15",
    "realworldtextures/floor/floor_1_18",
    "realworldtextures/floor/floor_2_06",
    "realworldtextures/floor/mixtile/solid/black",
    "realworldtextures/floor/mixtile/solid/gray2",
-   "realworldtextures/floor/mixtile/solid/white1",
    "realworldtextures/floor/wood_floor_2",
    "realworldtextures/floor/wood_floor_4",
-   "realworldtextures/new/bigrug7",
    "realworldtextures/new/metal2",
    "realworldtextures/new/metal4",
    "realworldtextures/newer/0/gravel_0_01",
    "realworldtextures/newer/1/asphalt_1_10",
    "realworldtextures/newer/1/asphalt_1_12",
    "realworldtextures/newer/1/concrete_1_02",
-   "realworldtextures/newer/1/concrete_1_04",
-   "realworldtextures/newer/1/plaster_1_06",
    "realworldtextures/newer/1/rock_1_01",
    "realworldtextures/newer/1/roof_1_16",
    "realworldtextures/newer/1/wood_1_01",
    "realworldtextures/newer/1/wood_1_14",
-   "realworldtextures/newer/2/marble_2_02",
-   "realworldtextures/walls/heritageblue",
-   "realworldtextures/walls/mistysurf",
-   "realworldtextures/walls/montereygray",
-   "realworldtextures/walls/stonehedge"
+   "realworldtextures/walls/montereygray"
   ]
  },
  "models": {
   "looked_up": 134,
   "by_tier": {
    "category": 15,
-   "default": 113,
+   "default": 109,
    "detail": 5,
-   "fallback": 1
+   "map": 5
   }
  },
  "sounds": {
@@ -205,9 +194,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props_urban/hotel_ceiling_firealarm001.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [
    "sdk_faceposer_samples/amb_bank_02.wav",
    "sdk_faceposer_samples/big_truck.wav",
@@ -225,7 +212,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 1,
+  "models_unmapped": 0,
   "sounds_unmapped": 3,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -235,10 +222,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 824,
-  "rescaled": 382,
-  "fitted_in": 33,
-  "boxed": 19,
-  "unmeasured": 141
+  "fits": 817,
+  "rescaled": 358,
+  "unmeasured": 184,
+  "fitted_in": 29,
+  "boxed": 9
  }
 }
