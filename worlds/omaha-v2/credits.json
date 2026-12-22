@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal013",
+   "name": "pbr_CorrugatedSteel005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal013",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wallpaper002B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -127,10 +117,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Plaster003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
+   "url": "https://ambientcg.com/view?id=Plaster003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_plaster_stone_wall_01",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -157,30 +157,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor011",
+   "name": "pbr_WoodFloor022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor011",
+   "url": "https://ambientcg.com/view?id=WoodFloor022",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 11
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_granite_tile_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks012",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/granite_tile_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
+   "name": "pbr_RoofingTiles003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "url": "https://ambientcg.com/view?id=RoofingTiles003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -264,16 +264,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_WoodFloor022",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor022",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
@@ -367,10 +357,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete032",
+   "name": "pbr_Concrete043A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete032",
+   "url": "https://ambientcg.com/view?id=Concrete043A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -382,16 +372,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=MetalWalkway007",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
    "attribution": false,
    "uses": 1
   },
@@ -414,6 +394,16 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_lcvp_closed",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/landingcraft.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "model",
@@ -624,16 +614,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "sound",

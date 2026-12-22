@@ -1,5 +1,4 @@
-# Map tier for strand: landing craft drew as orange sedans, Normandy trees as coconut palms, bunk frames as a single bed, a shovel as a rifle.
-^props_vehicles/lcvp_(open|closed)	kenney_watercraft-pack_ship-cargo-c	Kenney Watercraft Pack	https://kenney.nl/assets/watercraft-pack	Kenney	CC0-1.0
+# Map tier for strand: Normandy trees as coconut palms, bunk frames as a single bed, a shovel as a rifle.
 ^props_foliage/tree_deciduous_0[12]a	ph_island_tree_02	Poly Haven	https://polyhaven.com/a/island_tree_02	Rob Tuytel, Rico Cilliers	CC0-1.0
 ^props_bunkers/bunkbed_3	kenney_furniture-kit_bedBunk	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
 ^props_junk/shovel01a	kenney_survival-kit_tool-shovel	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0

@@ -32,6 +32,7 @@
    "stone/stonewall001a",
    "wood/pwtrim1",
    "wood/shingles004a",
+   "wood/woodfloor007a_c17",
    "wood/woodfloor03"
   ]
  },
@@ -219,7 +220,7 @@
  "prop_fit": {
   "rescaled": 176,
   "boxed": 2,
-  "fits": 59,
+  "fits": 64,
   "fitted_in": 1,
   "rescaled_upright": 3,
   "unmeasured": 317

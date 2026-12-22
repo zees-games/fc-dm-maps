@@ -73,10 +73,10 @@
   "looked_up": 184,
   "by_tier": {
    "category": 27,
-   "default": 131,
+   "default": 133,
    "detail": 10,
    "fallback": 4,
-   "map": 6,
+   "map": 4,
    "parts": 1,
    "skybox": 5
   }
@@ -303,9 +303,9 @@
  },
  "prop_fit": {
   "fits": 683,
-  "rescaled": 473,
+  "rescaled": 477,
   "boxed": 69,
-  "unmeasured": 152,
+  "unmeasured": 148,
   "fitted_in": 21
  }
 }
