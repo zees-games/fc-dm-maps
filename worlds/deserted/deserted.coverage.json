@@ -8,16 +8,15 @@
   "drawn": 10,
   "by_tier": {
    "addon": 4,
-   "default": 4,
-   "map": 2
+   "default": 3,
+   "map": 3
   },
   "free_by_tier": {
    "addon": 9,
    "default": 1
   },
   "nearest_photo": [
-   "overloaded/woodfloor_1_hq",
-   "pk02/pk02_rock01_ground01_blend"
+   "overloaded/woodfloor_1_hq"
   ]
  },
  "models": {

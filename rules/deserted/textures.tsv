@@ -1,3 +1,5 @@
 # Map tier for deserted: the dust crate took stone tiles and the OSB wall took painted planks; pin weathered planks and chipboard.
 de_dust/picrate1	pbr_Planks023A	
-wood/woodwall005a	pbr_Chipboard006	
+wood/woodwall005a	pbr_Chipboard006	0.86,0.9,1.0
+# Pass 2: canyon walls drew red-brown; the original is dark grey rock with grey-brown dirt.
+pk02/pk02_rock01_ground01_blend	pbr_Rock050+pbr_rocks_ground_04	0.66,0.66,0.66

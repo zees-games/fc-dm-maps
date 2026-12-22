@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
+   "name": "pbr_rocks_ground_04",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "url": "https://polyhaven.com/a/rocks_ground_04",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
