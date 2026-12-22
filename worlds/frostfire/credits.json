@@ -147,10 +147,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_plank_wall",
+   "name": "pbr_wood_shutter",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_plank_wall",
+   "url": "https://polyhaven.com/a/wood_shutter",
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
