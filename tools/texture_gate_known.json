@@ -629,16 +629,7 @@
    "test/color_red"
   ]
  },
- "ctf-well2": {
-  "unmapped": [
-   "signs/hazard_yellow001"
-  ],
-  "wrong": [
-   "metal/ibeam001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a"
-  ]
- },
+ "ctf-well2": {},
  "dawnville": {},
  "daybreak": {
   "flat": [

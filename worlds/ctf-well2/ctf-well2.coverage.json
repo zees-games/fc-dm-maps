@@ -7,9 +7,9 @@
   "looked_up": 62,
   "drawn": 61,
   "by_tier": {
-   "addon": 6,
-   "default": 55,
-   "fallback": 1
+   "addon": 4,
+   "default": 54,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 58,
@@ -56,11 +56,9 @@
    "props/metaldoor01_192",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
-   "signs/hazard_yellow001",
    "tile/floor_tile_001a",
    "tile/floor_tile_006a",
    "tile/floor_tileblue01",
-   "tile/tile_ceiling_001a",
    "wood/grain_elevator_facade_08",
    "wood/grain_elevator_facade_09",
    "wood/wood_beam02",
@@ -138,9 +136,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/bullskull001.mdl",
@@ -194,7 +190,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 15,
   "sounds_unmapped": 3,
