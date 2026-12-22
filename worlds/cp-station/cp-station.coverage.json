@@ -8,16 +8,14 @@
   "drawn": 104,
   "by_tier": {
    "addon": 5,
-   "default": 91,
-   "map": 9
+   "default": 85,
+   "map": 15
   },
   "free_by_tier": {
    "addon": 100,
    "default": 3
   },
   "nearest_photo": [
-   "brick/brickwall001",
-   "brick/brickwall001d",
    "brick/wall028",
    "concrete/computerwall003a",
    "concrete/computerwall004",
@@ -53,7 +51,6 @@
    "metal/wall011d",
    "metal/wall011e",
    "metal/wall012",
-   "metal/wall013",
    "metal/wall014c",
    "metal/wall014d",
    "metal/wall016a",
@@ -61,13 +58,10 @@
    "metal/wall017",
    "metal/wall019",
    "metal/wall019a",
-   "metal/wall026",
-   "metal/wall027",
    "metal/wall028",
    "nature/blendrockground001",
    "nature/blendrockground005",
    "nature/dirtground003",
-   "nature/rockground002",
    "nature/rockwall001",
    "nature/rockwall003",
    "nature/rockwall007",
@@ -76,7 +70,6 @@
    "tile/floor_tile_002a",
    "tile/floor_tile_004a",
    "wood/grain_elevator_facade_08",
-   "wood/grain_elevator_facade_11",
    "wood/grain_elevator_facade_13",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14b",
@@ -86,7 +79,6 @@
    "wood/grain_elevator_silo_10a",
    "wood/grain_elevator_silo_10b",
    "wood/grain_elevator_silo_10d",
-   "wood/redwood_badlands_01",
    "wood/wall015b",
    "wood/wood_beam01",
    "wood/wood_beam02",
@@ -97,11 +89,7 @@
    "wood/wood_wall001",
    "wood/wood_wall002",
    "wood/wood_wall002b",
-   "wood/wood_wall003",
-   "wood/wood_wall005a",
-   "wood/wood_wall005b",
-   "wood/wood_wall005c",
-   "wood/wood_wall005d"
+   "wood/wood_wall003"
   ]
  },
  "models": {
@@ -226,6 +214,6 @@
   "boxed": 49,
   "fitted_in": 25,
   "fits": 338,
-  "unmeasured": 213
+  "unmeasured": 219
  }
 }

@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_rock_wall_06",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_sand_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_wall_06",
+   "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 17
@@ -37,23 +37,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_brick_wall_03",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_brick_wall_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 28
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
+   "name": "pbr_red_brick_plaster_patch_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 24
+   "uses": 58
   },
   {
    "kind": "texture",
@@ -233,7 +223,7 @@
    "url": "https://polyhaven.com/a/painted_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 24
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -293,7 +283,17 @@
    "url": "https://polyhaven.com/a/worn_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 65
+   "uses": 29
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rusty_painted_metal",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rusty_painted_metal",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -347,6 +347,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_CorrugatedSteel002",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel002",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 18
+  },
+  {
+   "kind": "texture",
    "name": "pbr_wood_inlaid_stone_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -367,10 +377,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_concrete_layers",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_001",
+   "url": "https://polyhaven.com/a/concrete_layers",
    "source": "polyhaven",
    "attribution": false,
    "uses": 17
@@ -424,16 +434,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_red_brick_plaster_patch_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -507,13 +507,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_corrugated_iron",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Wood085B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_corrugated_iron",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wood085B",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 8
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -524,16 +524,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wood085B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood085B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 18
   },
   {
    "kind": "texture",
@@ -594,6 +584,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_corrugated_iron",
+   "author": "Jenelle van Heerden, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/corrugated_iron",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -753,7 +753,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 258
+   "uses": 264
   },
   {
    "kind": "model",

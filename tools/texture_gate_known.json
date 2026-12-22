@@ -302,16 +302,6 @@
    "wood/wall001"
   ]
  },
- "cp-station": {
-  "wrong": [
-   "concrete/concretefloor002b",
-   "concrete/concretewall002b",
-   "concrete/concretewall002c",
-   "concrete/concretewall004c",
-   "metal/wall013",
-   "wood/wall023"
-  ]
- },
  "cp-towerbridge": {
   "opaque": [
    "tb/tb1",
