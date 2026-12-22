@@ -8,8 +8,8 @@
   "drawn": 19,
   "by_tier": {
    "addon": 4,
-   "default": 14,
-   "fallback": 1
+   "default": 9,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 16,
@@ -21,13 +21,7 @@
    "metal/imetal001b",
    "metal/imetal002",
    "metal/imetal005",
-   "metal/wall011b",
-   "metal/wall014d",
-   "metal/wall015g",
-   "metal/wall016d",
-   "rockgroundmoving",
-   "rockwallmoving",
-   "tire_convoy"
+   "rockwallmoving"
   ]
  },
  "models": {
@@ -88,9 +82,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "TIRE_CONVOY"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [
@@ -132,7 +124,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 1,

@@ -509,9 +509,6 @@
   ]
  },
  "ctf-convoy-v2": {
-  "unmapped": [
-   "tire_convoy"
-  ],
   "wrong": [
    "metal/ibeam001",
    "metal/ibeam002"

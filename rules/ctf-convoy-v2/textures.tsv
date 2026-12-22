@@ -1,0 +1,7 @@
+# Map tier for ctf-convoy-v2: the moving ground was drawn as a pale cobble wall (the original is tan earth), the tyres white-dotted tiles, the metal walls brick and plaster.
+rockgroundmoving	pbr_Ground094A	
+tire_convoy	pbr_Metal028	
+metal/wall014d	pbr_CorrugatedSteel005	
+metal/wall015g	pbr_CorrugatedSteel005	
+metal/wall011b	pbr_worn_corrugated_iron	
+metal/wall016d	pbr_CorrugatedSteel009	
