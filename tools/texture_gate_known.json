@@ -812,11 +812,7 @@
   ]
  },
  "seine-crossing": {},
- "snowbridge-explode": {
-  "wrong": [
-   "ground/blenddirtsnow01"
-  ]
- },
+ "snowbridge-explode": {},
  "strand": {
   "flat": [
    "tools/toolsblack"
