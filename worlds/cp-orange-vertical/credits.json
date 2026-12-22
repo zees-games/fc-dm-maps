@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_plaster_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_DiamondPlate006B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_plaster_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=DiamondPlate006B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 248
   },
@@ -147,11 +147,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_Wood038",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wood038",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -183,7 +183,17 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 9
+   "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "factory/door",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -213,7 +223,17 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 109
+   "uses": 104
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_kitchenFridgeLarge",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -227,13 +247,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
+   "name": "lib/ph_drawer_cabinet",
+   "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "url": "https://polyhaven.com/a/drawer_cabinet",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 8
+   "uses": 2
   },
   {
    "kind": "model",

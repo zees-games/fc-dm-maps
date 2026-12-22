@@ -1,0 +1,4 @@
+# Map tier for cp-orange-vertical: resupply lockers are tall metal lockers (not painted wooden drawers), the rowing boat is a canoe (not a box).
+^models/props_gameplay/resupply_locker\.mdl$	lib/kenney_furniture-kit_kitchenFridgeLarge	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_gameplay/uniform_locker\.mdl$	lib/ph_drawer_cabinet	Poly Haven	https://polyhaven.com/a/drawer_cabinet	Ulan Cabanilla	CC0-1.0
+^models/props_swamp/row_boat_ref\.mdl$	lib/kenney_nature-kit_canoe	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
