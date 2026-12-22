@@ -57,11 +57,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grey_cartago_03",
-   "author": "Lucas S\u00e1nchez Ros",
+   "name": "pbr_Planks023A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grey_cartago_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Planks023A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },
@@ -77,10 +77,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood009C",
+   "name": "pbr_Chipboard006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood009C",
+   "url": "https://ambientcg.com/view?id=Chipboard006",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
