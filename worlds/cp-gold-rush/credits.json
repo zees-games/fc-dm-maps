@@ -243,7 +243,7 @@
    "url": "https://polyhaven.com/a/concrete_slab_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 33
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -337,10 +337,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete009",
+   "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete009",
+   "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
@@ -414,6 +414,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -537,6 +547,16 @@
   },
   {
    "kind": "model",
+   "name": "factory/door",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -627,6 +647,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 747
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_stairs-center-short",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -647,16 +677,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-half",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_nature-kit_cactus_tall",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -674,16 +694,6 @@
    "source": "Kenney Survival Kit",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 712
   },
   {
    "kind": "model",
@@ -774,16 +784,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 10
   },
   {
    "kind": "model",
