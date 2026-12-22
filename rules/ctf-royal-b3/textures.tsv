@@ -1,8 +1,69 @@
-# ctf-royal-b3: flat walls drew as mouldy concrete, a timber beam as carved stone, a green carpet as dark tiles; each set matched to the source average colour.
+# ctf-royal-b3: flat walls drew as mouldy concrete, a green carpet as dark tiles (wood/wood_beam02 stays unpinned: it is stone blocks with a carved band, as the inlaid stone set draws it); each set matched to the source average colour.
 concrete/computerwall003e	pbr_plastered_wall_02	
 concrete/computerwall002	pbr_plastered_wall	
-wood/wood_beam02	pbr_Wood049	
 concrete/computerwall003	pbr_Clay001	
 concrete/computerwall005	pbr_blue_plaster_wall	
 props/carpetfloor003a	pbr_Grass001	
 metal/officedoor001b	pbr_Metal009	
+# Playing cards, dice and chips drew as corrugated steel, paving stones, carpet and gravel; smooth linen (cards) and smooth plastic (dice, chips) in the source colour.
+mytextures/back_blu_01	pbr_Fabric036	0.261,0.436,0.657
+mytextures/back_red_01	pbr_Fabric036	0.716,0.277,0.280
+mytextures/back_tf2_01	pbr_Fabric036	0.949,0.672,0.182
+mytextures/c#10_01	pbr_Fabric032	0.641,0.658,0.663
+mytextures/c#2_01	pbr_Fabric032	0.754,0.773,0.779
+mytextures/c#3_01	pbr_Fabric032	0.739,0.759,0.764
+mytextures/c#4_01	pbr_Fabric032	0.726,0.746,0.750
+mytextures/c#5_01	pbr_Fabric032	0.712,0.731,0.735
+mytextures/c#6_01	pbr_Fabric032	0.697,0.716,0.720
+mytextures/c#7_01	pbr_Fabric032	0.684,0.702,0.707
+mytextures/c#8_01	pbr_Fabric032	0.670,0.687,0.693
+mytextures/c#9_01	pbr_Fabric032	0.657,0.674,0.679
+mytextures/c#a_01	pbr_Fabric032	0.766,0.787,0.792
+mytextures/chip_side_01	pbr_white_stucco	1.000,0.771,0.081
+mytextures/cigbox_face_01	pbr_Fabric032	0.429,0.493,0.392
+mytextures/cigbox_sides_01	pbr_Fabric032	0.406,0.480,0.380
+mytextures/d#10_01	pbr_Fabric032	0.757,0.711,0.718
+mytextures/d#2_01	pbr_Fabric032	0.782,0.787,0.792
+mytextures/d#3_01	pbr_Fabric032	0.778,0.778,0.783
+mytextures/d#4_01	pbr_Fabric032	0.776,0.769,0.773
+mytextures/d#5_01	pbr_Fabric032	0.773,0.758,0.764
+mytextures/d#6_01	pbr_Fabric032	0.769,0.749,0.755
+mytextures/d#7_01	pbr_Fabric032	0.767,0.741,0.748
+mytextures/d#8_01	pbr_Fabric032	0.764,0.731,0.738
+mytextures/d#9_01	pbr_Fabric032	0.761,0.722,0.728
+mytextures/d#a_01	pbr_Fabric032	0.785,0.795,0.800
+mytextures/demo_kd_01	pbr_Fabric032	0.716,0.706,0.712
+mytextures/dice_s1_01	pbr_white_stucco	1.000,1.000,1.000
+mytextures/dice_s2_01	pbr_white_stucco	1.000,1.000,1.000
+mytextures/dice_s3_01	pbr_white_stucco	0.982,0.992,1.000
+mytextures/dice_s4_01	pbr_white_stucco	0.958,0.967,0.984
+mytextures/dice_s5_01	pbr_white_stucco	0.936,0.944,0.960
+mytextures/dice_s6_01	pbr_white_stucco	0.912,0.920,0.935
+mytextures/en_kc_01	pbr_Fabric032	0.694,0.702,0.705
+mytextures/h#10_01	pbr_Fabric032	0.747,0.683,0.689
+mytextures/h#2_01	pbr_Fabric032	0.780,0.780,0.786
+mytextures/h#3_01	pbr_Fabric032	0.775,0.767,0.773
+mytextures/h#4_01	pbr_Fabric032	0.772,0.756,0.762
+mytextures/h#5_01	pbr_Fabric032	0.768,0.745,0.750
+mytextures/h#6_01	pbr_Fabric032	0.764,0.732,0.739
+mytextures/h#7_01	pbr_Fabric032	0.761,0.721,0.727
+mytextures/h#8_01	pbr_Fabric032	0.756,0.708,0.716
+mytextures/h#9_01	pbr_Fabric032	0.752,0.695,0.703
+mytextures/h#a_01	pbr_Fabric032	0.783,0.792,0.796
+mytextures/hwg_ks_01	pbr_Fabric032	0.678,0.687,0.690
+mytextures/med_js_01	pbr_Fabric032	0.695,0.707,0.712
+mytextures/poker_chip_tf2_02	pbr_white_stucco	0.694,0.530,0.131
+mytextures/pyro_jh_01	pbr_Fabric032	0.700,0.686,0.694
+mytextures/s#10_01	pbr_Fabric032	0.648,0.664,0.670
+mytextures/s#2_01	pbr_Fabric032	0.754,0.775,0.779
+mytextures/s#3_01	pbr_Fabric032	0.742,0.762,0.766
+mytextures/s#4_01	pbr_Fabric032	0.729,0.748,0.754
+mytextures/s#5_01	pbr_Fabric032	0.716,0.734,0.740
+mytextures/s#6_01	pbr_Fabric032	0.703,0.721,0.726
+mytextures/s#7_01	pbr_Fabric032	0.690,0.708,0.713
+mytextures/s#8_01	pbr_Fabric032	0.676,0.693,0.699
+mytextures/s#9_01	pbr_Fabric032	0.664,0.680,0.686
+mytextures/s#a_01	pbr_Fabric032	0.767,0.788,0.793
+mytextures/snip_jc_01	pbr_Fabric032	0.698,0.712,0.718
+mytextures/sol_kh_01	pbr_Fabric032	0.714,0.693,0.700
+mytextures/spy_jd_01	pbr_Fabric032	0.731,0.726,0.734
