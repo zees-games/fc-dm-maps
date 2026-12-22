@@ -140,11 +140,11 @@ Every texture of this map is a free replacement; the original map's textures and
 - lib/own_set_125x174x184_909088_dormer1b3be2c9: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_128x69x214_6a4a30_bedframesingle00b5c0: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_132x120x57_7a5040_chimneytop64by24425a81: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
-- lib/own_set_133x213x28_6a6a68_doorframe03ab9f521: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
+- lib/own_set_133x213x28_6a6a68_doorframe03ab9f521r7bd0: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_14x27x14_909088_peppergrinder172a382: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_153x153x4_909088_avastainedglass08a1a7: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_163x87x62_7a6a5a_fireplace2839b4d: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
-- lib/own_set_169x318x49_6a6a68_doorframe01a71542a: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
+- lib/own_set_169x318x49_6a6a68_doorframe01a71542ar8939: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_17x35x19_909088_peppergrinder2d2d952: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_183x233x397_5a5c48_222b559c5: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_186x710x33_303030_phonepole1broken2cc259rf566: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map

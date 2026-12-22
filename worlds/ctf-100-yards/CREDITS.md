@@ -134,6 +134,7 @@ Every texture of this map is a free replacement; the original map's textures and
 - lib/own_set_31x18x34_909088_tapewrap443f3f: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_31x36x240_6a6a68_ceilingpipe03afc1ac: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_338x513x488_7a6a58_hydraulicdoor12896c: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
+- lib/own_set_36x245x367_6a6a68_doorslidelargeframe051960: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_396x210x6_6a6a68_flagroomglassdoorfra97311erc29b: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_3x3x17_7a6a58_wsyringeproj972083: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_42x57x28_303030_securitycamerabracke9087e3: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map

@@ -833,7 +833,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 290
+   "uses": 294
   },
   {
    "kind": "model",
@@ -843,7 +843,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 34
+   "uses": 30
   },
   {
    "kind": "model",
