@@ -921,14 +921,12 @@
    "de_nuke/nukskylighta"
   ],
   "unmapped": [
-   "custom/adsmap/bus_slides01",
    "mapspeciality/cs_seizure/cargo_silhouette"
   ],
   "wrong": [
    "cs_italy/white",
    "de_train/train_roofgreebles_02",
-   "de_train/train_roofgreebles_03",
-   "de_train/train_roofgreebles_04"
+   "de_train/train_roofgreebles_03"
   ]
  },
  "hangumhigh": {
