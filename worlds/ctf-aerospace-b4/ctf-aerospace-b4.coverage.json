@@ -8,19 +8,17 @@
   "drawn": 112,
   "by_tier": {
    "addon": 13,
-   "default": 69,
-   "fallback": 6,
-   "map": 9
+   "default": 60,
+   "fallback": 4,
+   "map": 20
   },
   "free_by_tier": {
    "addon": 99,
    "default": 11
   },
   "nearest_photo": [
-   "boards/aerospace_redboard",
    "brick/brickwall002",
    "brick/brickwall004d",
-   "complex/blindsnight",
    "concrete/computerwall003c",
    "concrete/computerwall004",
    "concrete/computerwall005c",
@@ -33,8 +31,6 @@
    "concrete/concretewall002",
    "concrete/concretewall007",
    "concrete/concretewall011",
-   "concrete/concretewall015",
-   "concrete/floor_carpet001",
    "dev/dev_measuregeneric01b",
    "hangardoor/skyboxhangardoor",
    "hangardoor/skyboxhangardoorred",
@@ -47,12 +43,9 @@
    "metal/imetal001b",
    "metal/imetal002",
    "metal/imetal004",
-   "metal/imetal005",
    "metal/metalchrome001",
-   "metal/metaldoor001",
    "metal/metalpanel01",
    "metal/metaltrim01",
-   "metal/officedoor002",
    "metal/steeldoor001",
    "metal/vent001",
    "metal/wall011d",
@@ -64,15 +57,11 @@
    "models/aerospace/bptable/bp2table2",
    "models/aerospace/bptable/bptable",
    "models/aerospace/bptable/bptable2",
-   "models/aerospace/cavecrystal/cavecrystal",
-   "models/aerospace/cavecrystal/cavecrystalred",
    "models/aerospace/crumpled/crumpled",
-   "models/aerospace/hangarceiling/ceilingpart1shadowsmap",
    "models/aerospace/hangarceiling/hangarceilsupports",
    "models/aerospace/holder/holder",
    "models/aerospace/holder/holderred",
    "models/aerospace/lightstick/lightstick",
-   "models/aerospace/redbaron/redbaron",
    "models/aerospace/skytower/tower",
    "models/aerospace/skytower/tower2",
    "models/aerospace/stalagmite/slact",
@@ -84,12 +73,12 @@
    "signs/world_map002a",
    "stonecave/stonecave_musgo1_musgo2",
    "stonecave/stonecave_musgo2_grass",
+   "stonecave/stonecave_rock_musgo1",
    "stonecave/stonecavenewgrass",
    "tile/floor_tile_002a",
    "tile/floor_tile_004a",
    "tile/floor_tile_006a",
    "tile/floor_tileblue01",
-   "tile/tile_ceiling_001a",
    "wood/fake_wood001",
    "wood/wall007a",
    "wood/wood_beam01",
@@ -104,10 +93,11 @@
   "looked_up": 187,
   "by_tier": {
    "category": 60,
-   "default": 90,
+   "default": 88,
    "detail": 11,
    "dropped": 1,
    "fallback": 10,
+   "map": 2,
    "skybox": 15
   }
  },
@@ -159,8 +149,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "BOARDS/AEROSPACE_REDBOARD",
-   "COMPLEX/BLINDSNIGHT",
    "SIGNS/WORLD_MAP001A",
    "SIGNS/WORLD_MAP002A",
    "VINES/VINES",
@@ -204,7 +192,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 6,
+  "textures_unmapped": 4,
   "textures_flat": 0,
   "models_unmapped": 10,
   "sounds_unmapped": 0,
@@ -216,11 +204,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 682,
+  "rescaled": 692,
   "boxed": 164,
-  "fits": 591,
+  "fits": 678,
   "fitted_in": 20,
-  "unmeasured": 626,
+  "unmeasured": 529,
   "rescaled_upright": 34
  }
 }

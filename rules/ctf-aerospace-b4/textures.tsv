@@ -5,6 +5,18 @@ wood/grain_elevator_facade_10	pbr_Planks037A
 stonecave/stonecave_rock_musgo1	pbr_Rock050	
 stonecave/stonecave	pbr_rock_boulder_dry	
 boards/aerospace_bluboard	pbr_blue_painted_planks	
-models/aerospace/blustar/blustar	pbr_PaintedMetal009	
-models/aerospace/redbaron/redbaron	pbr_PaintedMetal014	
+models/aerospace/blustar/blustar	pbr_PaintedMetal002	
+models/aerospace/redbaron/redbaron	pbr_Paint001	
 models/aerospace/cavecrystal/cavecrystal	pbr_PavingStones001	
+# Pass 2: the name-blind picks were rusty or peeling where the original is clean painted steel, white slatted blinds and ceiling tile.
+complex/blindsnight	pbr_Planks022	
+metal/imetal005	pbr_Metal063	
+metal/ibeam003	pbr_MetalPlates014	
+metal/ibeam003b	pbr_Metal002	
+metal/officedoor002	pbr_Metal063	
+models/aerospace/hangarceiling/ceilingpart1shadowsmap	pbr_CorrugatedSteel005	
+tile/tile_ceiling_001a	pbr_Tiles010	
+concrete/concretewall015	pbr_Plaster002	
+concrete/concretefloor002b	pbr_Concrete017	
+boards/aerospace_redboard	pbr_Planks024A	
+metal/chicken_wire001	pbr_MetalWalkway006	

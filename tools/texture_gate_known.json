@@ -381,8 +381,6 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "boards/aerospace_redboard",
-   "complex/blindsnight",
    "signs/world_map001a",
    "signs/world_map002a",
    "vines/vines",
@@ -391,11 +389,8 @@
   "wrong": [
    "boards/aerospace_bluboard",
    "concrete/computerwall003",
-   "concrete/concretefloor002b",
-   "concrete/concretewall015",
    "concrete/floor_carpet001",
-   "metal/ibeam002",
-   "tile/tile_ceiling_001a"
+   "metal/ibeam002"
   ]
  },
  "ctf-atrophy": {
