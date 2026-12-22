@@ -7,9 +7,6 @@
  "alley": {
   "opaque": [
    "shadertest/unlitalphatestedtexturedetail"
-  ],
-  "unmapped": [
-   "models/de_dust/crates/crate_128x128b"
   ]
  },
  "anvil": {
