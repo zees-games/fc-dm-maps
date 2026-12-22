@@ -101,14 +101,7 @@
    "tools/toolsblack"
   ],
   "unmapped": [
-   "cs_havana/elev1",
-   "cs_italy/castflt",
-   "models/props_junk/trashdumpster01a",
    "models/weapons/rifle_shell/black"
-  ],
-  "wrong": [
-   "ground/blendsnow_conc",
-   "models/props_pipes/pipemetal004b"
   ]
  },
  "cherbourg": {

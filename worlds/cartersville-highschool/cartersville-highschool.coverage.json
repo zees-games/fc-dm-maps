@@ -7,25 +7,19 @@
   "looked_up": 48,
   "drawn": 43,
   "by_tier": {
-   "addon": 28,
-   "default": 16,
-   "fallback": 4
+   "addon": 22,
+   "default": 12,
+   "fallback": 1,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 37,
    "default": 4
   },
   "nearest_photo": [
-   "brick/brickwall056a",
-   "concrete/concretewall039a",
-   "cs_havana/elev1",
-   "cs_italy/castflt",
-   "cs_italy/marketwall01e",
    "cs_italy/wallpaper03",
    "de_chateau/groundh",
    "halflife/c3a2a_telred1d",
-   "models/props_junk/trashdumpster01a",
-   "models/props_pipes/pipemetal004b",
    "nature/blendgrassgrass001a",
    "nature/blendgrassgravel003a"
   ]
@@ -69,9 +63,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "CS_HAVANA/ELEV1",
-   "CS_ITALY/CASTFLT",
-   "MODELS/PROPS_JUNK/TRASHDUMPSTER01A",
    "MODELS/WEAPONS/RIFLE_SHELL/BLACK"
   ],
   "textures_flat": [
@@ -89,7 +80,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 1,
   "textures_flat": 1,
   "models_unmapped": 0,
   "sounds_unmapped": 0,

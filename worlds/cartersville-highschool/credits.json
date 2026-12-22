@@ -17,21 +17,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks082B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks082B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 85
   },
   {
    "kind": "texture",
-   "name": "pbr_Pipe001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rusty_metal_04",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Pipe001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rusty_metal_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 20
   },
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Granite005A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_tile_wall",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Granite005A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_tile_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 53
   },
@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster012",
+   "name": "pbr_Concrete012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster012",
+   "url": "https://ambientcg.com/view?id=Concrete012",
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
@@ -87,11 +87,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Concrete023",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete023",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 35
   },
@@ -107,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles091",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_green_metal_rust",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles091",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/green_metal_rust",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
@@ -137,11 +137,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tiles_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete044D",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tiles_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -157,23 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble018",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble018",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 23
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Travertine001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Travertine001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 24
+   "uses": 47
   },
   {
    "kind": "texture",
@@ -197,20 +187,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock060",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_granite_tile",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock060",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/granite_tile",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 39
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Tiles039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Tiles039",
    "source": "ambientCG",
    "attribution": false,
    "uses": 21
@@ -237,11 +227,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_painted_metal_shutter",
-   "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
+   "name": "pbr_Metal032",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_metal_shutter",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal032",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -257,10 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete034",
+   "name": "pbr_Snow007C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
+   "url": "https://ambientcg.com/view?id=Snow007C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
