@@ -8,8 +8,8 @@
   "drawn": 53,
   "by_tier": {
    "addon": 1,
-   "default": 29,
-   "fallback": 2
+   "default": 28,
+   "map": 3
   },
   "free_by_tier": {
    "addon": 49,
@@ -39,11 +39,9 @@
    "models/z-o-m-b-i-e/stalker/prop/prop_unitaz_old",
    "models/z-o-m-b-i-e/stalker/prop/prop_vent",
    "z-o-m-b-i-e/stalker/briks/briks_br2",
-   "z-o-m-b-i-e/stalker/briks/briks_dirt_01",
    "z-o-m-b-i-e/stalker/crete/crete_beton_4",
    "z-o-m-b-i-e/stalker/crete/crete_beton_6",
    "z-o-m-b-i-e/stalker/crete/crete_walls_01",
-   "z-o-m-b-i-e/stalker/crete_podval",
    "z-o-m-b-i-e/stalker/door/door_kotelna",
    "z-o-m-b-i-e/stalker/door/door_metal_02",
    "z-o-m-b-i-e/stalker/floor/floor_tile_02",
@@ -52,7 +50,6 @@
    "z-o-m-b-i-e/stalker/mtl/mtl_green_rja_iov",
    "z-o-m-b-i-e/stalker/mtl/mtl_rja_01",
    "z-o-m-b-i-e/stalker/mtl/mtl_walls9a",
-   "z-o-m-b-i-e/stalker/prop/prop_bayda_wall2",
    "z-o-m-b-i-e/stalker/ston/ston_brickinside_iov",
    "z-o-m-b-i-e/stalker/ston/ston_stena_pod_02",
    "z-o-m-b-i-e/stalker/ston/ston_stucco_old_iov",
@@ -70,9 +67,10 @@
  "models": {
   "looked_up": 54,
   "by_tier": {
-   "category": 30,
-   "default": 22,
-   "fallback": 2
+   "category": 29,
+   "default": 21,
+   "fallback": 1,
+   "map": 3
   }
  },
  "sounds": {
@@ -109,14 +107,10 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "Z-O-M-B-I-E/STALKER/CRETE_PODVAL",
-   "Z-O-M-B-I-E/STALKER/PROP/PROP_BAYDA_WALL2"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "z-o-m-b-i-e/st/nastil/st_nastil_wood_proper_01.mdl",
-   "z-o-m-b-i-e/st/santechnika/st_umivalnik_03_2.mdl"
+   "z-o-m-b-i-e/st/nastil/st_nastil_wood_proper_01.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -132,9 +126,9 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -144,9 +138,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 56,
-  "fits": 32,
-  "boxed": 8,
+  "rescaled": 59,
+  "fits": 35,
+  "boxed": 12,
   "fitted_in": 2,
   "unmeasured": 70
  }

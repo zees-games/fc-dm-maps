@@ -4,15 +4,6 @@
    "simianbanner"
   ]
  },
- "aimz-pool-stalker": {
-  "unmapped": [
-   "z-o-m-b-i-e/stalker/crete_podval",
-   "z-o-m-b-i-e/stalker/prop/prop_bayda_wall2"
-  ],
-  "wrong": [
-   "z-o-m-b-i-e/stalker/prop/prop_bayda_wall2"
-  ]
- },
  "alley": {
   "opaque": [
    "shadertest/unlitalphatestedtexturedetail"
