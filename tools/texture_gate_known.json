@@ -891,11 +891,9 @@
  },
  "sturm": {
   "opaque": [
-   "dev/dev_measureladder01",
-   "dod_sturm/wooden_gate"
+   "dev/dev_measureladder01"
   ],
   "wrong": [
-   "nature/blenddirtgrass001a",
    "wwii/roof/rooftile_02_diffuse"
   ]
  },

@@ -1,4 +1,4 @@
 # Map tier for sturm. Columns: pattern<TAB>stand_in<TAB>source<TAB>url<TAB>author<TAB>licence
 # The open door surrounds drew a closed blue door in every archway; the army trucks drew a red sedan.
-props_doors/(doorway16_(wood|stone|stone_arched)|doorframe_0(2a|6a))\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+props_doors/(doorway16_(wood|stone|stone_arched)|doorframe_0(1a|2a|5a|6a|7a))\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
 (props_vehicles/gmc_cckw_armygreen|surgeon/opelblitz_a)\.mdl$	lib/dm_flatbedtruck	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC	CC0-1.0

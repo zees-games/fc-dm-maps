@@ -4,15 +4,15 @@
  "map": "sturm",
  "sha256": "7b8282701d84186f40638f02f83131be83f68236c0a5c44ae67cbe0fe39b73a8",
  "textures": {
-  "looked_up": 220,
-  "drawn": 241,
+  "looked_up": 219,
+  "drawn": 240,
   "by_tier": {
-   "addon": 94,
-   "default": 118,
-   "map": 8
+   "addon": 91,
+   "default": 109,
+   "map": 19
   },
   "free_by_tier": {
-   "addon": 235,
+   "addon": 234,
    "default": 5
   },
   "nearest_photo": [
@@ -33,8 +33,6 @@
    "dev/dev_measuregeneric01b",
    "dod_sturm/wooden_gate",
    "ground/cobble03",
-   "ground/flash_ground_skybox",
-   "ground/flash_ground_skyboxtrees",
    "models/props_fields/scarecrow_v1",
    "models/props_vehicles/gmc_cckw_armygreen",
    "models/surgeon/blitzdesert",
@@ -51,17 +49,15 @@
    "models/ww2/lamps/lamp_diffuse",
    "models/ww2/shelves",
    "models/ww2/vehicles/jeep01_diffuse",
-   "nature/anzio_grass_blend002_wvt_patch",
    "nature/blenddirtgrass001a",
    "nature/blendgrassgravel001b",
-   "nature/blendgrassgravel001b_wvt_patch",
-   "nature/blendgrassgravel002a_wvt_patch",
    "nature/blendsandgrass008a",
    "nature/blendsandgrass_palermo",
    "nature/blendsandweed005a",
    "plaster/it_marketwall03",
    "plaster/it_marketwall03a",
    "plaster/it_marketwall03b",
+   "plaster/marketwall03",
    "plaster/plaster007wall10",
    "plaster/plasterceiling005b",
    "plaster/plasterwall003d",
@@ -69,12 +65,7 @@
    "plaster/plasterwall006c",
    "plaster/plasterwall010a",
    "plaster/plasterwall021a",
-   "plaster/plasterwallpaper001a",
-   "plaster/wallpaper001",
-   "plaster/wallpaper001b",
    "plaster/wallpaper002",
-   "plaster/wallpaper004",
-   "plaster/wallpaper006",
    "rubble/blend_muddyrubble001",
    "rubble/k_gravel4",
    "stone/base_wall001",
@@ -117,7 +108,6 @@
    "wood/pwtrim1",
    "wood/shingles003",
    "wood/shingles004a",
-   "wood/wallpaper02",
    "wood/wood_halftimber001",
    "wood/wood_halftimber002",
    "wood/wood_halftimber003",
@@ -140,7 +130,6 @@
    "wood/woodwall044a",
    "wood/woodwall045a",
    "wwii/roof/roof01",
-   "wwii/wallpaper/wallpaper",
    "wwii/wallpaper/wallpaper04",
    "wwii/wood/wood3",
    "wwii/wood/wood_floor"
@@ -149,10 +138,11 @@
  "models": {
   "looked_up": 275,
   "by_tier": {
-   "category": 39,
-   "default": 216,
+   "category": 38,
+   "default": 207,
    "detail": 13,
    "fallback": 2,
+   "map": 10,
    "skybox": 5
   }
  },
@@ -299,10 +289,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 782,
-  "fits": 723,
+  "rescaled": 795,
+  "fits": 756,
   "boxed": 42,
-  "unmeasured": 161,
+  "unmeasured": 159,
   "fitted_in": 58,
   "rescaled_upright": 1
  }
