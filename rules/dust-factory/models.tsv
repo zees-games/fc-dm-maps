@@ -1,0 +1,7 @@
+# dust-factory: dead winter trees, grey-brown rock, barrel casks and a machine for the grey blocks.
+props_foliage/tree_cliff_0(1a|2a)\.mdl$	lib/ph_dead_quiver_branch_01	Poly Haven	https://polyhaven.com/a/dead_quiver_branch_01	Greg Zaal, Jenelle van Heerden	CC0-1.0
+props_foliage/tree_deciduous_card_01_skybox\.mdl$	lib/ph_dead_quiver_branch_02	Poly Haven	https://polyhaven.com/a/dead_quiver_branch_02	Greg Zaal, Jenelle van Heerden	CC0-1.0
+props_wasteland/rockcliff_cluster0[12][abc]\.mdl$	lib/ph_moon_rock_05	Poly Haven	https://polyhaven.com/a/moon_rock_05	Greg Zaal, Rico Cilliers, Jenelle van Heerden	CC0-1.0
+props_wasteland/rockcliff_cluster03[abc]\.mdl$	lib/ph_moon_rock_02	Poly Haven	https://polyhaven.com/a/moon_rock_02	Rico Cilliers, Greg Zaal, Jenelle van Heerden	CC0-1.0
+props/de_nuke/fuel_cask\.mdl$	lib/ph_Barrel_02	Poly Haven	https://polyhaven.com/a/Barrel_02	Jorge Camacho	CC0-1.0
+props_c17/factorymachine01\.mdl$	lib/ph_old_military_compressor	Poly Haven	https://polyhaven.com/a/old_military_compressor	Brian Speight	CC0-1.0

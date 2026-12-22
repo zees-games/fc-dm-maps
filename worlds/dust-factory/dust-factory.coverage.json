@@ -25,9 +25,10 @@
  "models": {
   "looked_up": 165,
   "by_tier": {
-   "category": 21,
-   "default": 135,
+   "category": 19,
+   "default": 126,
    "detail": 4,
+   "map": 11,
    "skybox": 5
   }
  },
@@ -91,11 +92,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 331,
-  "rescaled": 441,
+  "fits": 338,
+  "rescaled": 448,
   "boxed": 61,
-  "fitted_in": 41,
-  "rescaled_upright": 9,
+  "fitted_in": 34,
   "unmeasured": 33
  }
 }

@@ -297,11 +297,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_pavers",
-   "author": "Amal Kumar",
+   "name": "pbr_Concrete042C",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavers",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete042C",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -367,11 +367,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 7
   },
@@ -533,7 +533,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 5
   },
   {
    "kind": "model",
@@ -583,7 +583,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 6
   },
   {
    "kind": "model",
@@ -697,6 +697,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxtubestrip",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 46
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_door-rotate-square-d",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -723,7 +733,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 6
+   "uses": 2
   },
   {
    "kind": "model",
@@ -737,13 +747,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_10x407x17_707060",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/ph_Barrel_02",
+   "author": "Jorge Camacho",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "url": "https://polyhaven.com/a/Barrel_02",
+   "source": "Poly Haven",
    "attribution": false,
-   "uses": 33
+   "uses": 2
   },
   {
    "kind": "model",
@@ -797,6 +807,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_dead_quiver_branch_01",
+   "author": "Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dead_quiver_branch_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_dead_quiver_branch_02",
+   "author": "Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dead_quiver_branch_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_dead_tree_trunk",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -833,7 +863,7 @@
    "url": "https://polyhaven.com/a/industrial_wall_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 16
+   "uses": 3
   },
   {
    "kind": "model",
@@ -867,6 +897,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_moon_rock_02",
+   "author": "Rico Cilliers, Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/moon_rock_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_moon_rock_05",
+   "author": "Greg Zaal, Rico Cilliers, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/moon_rock_05",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_multi_cleaner_bottle",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -874,6 +924,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_old_military_compressor",
+   "author": "Brian Speight",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/old_military_compressor",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1037,16 +1097,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_low_poly_cargo_container_27a114",
    "author": "yxungsauce2",
    "licence": "CC-BY-4.0",
@@ -1084,16 +1134,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "model",
