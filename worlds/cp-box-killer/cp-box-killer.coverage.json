@@ -7,8 +7,8 @@
   "looked_up": 17,
   "drawn": 16,
   "by_tier": {
-   "addon": 3,
-   "default": 7,
+   "addon": 4,
+   "default": 6,
    "map": 7
   },
   "free_by_tier": {
@@ -19,8 +19,7 @@
    "concrete/concretefloor003",
    "metal/metaldoor001",
    "metal/wall027",
-   "nature/ground_01",
-   "props/hazardstrip001a"
+   "nature/ground_01"
   ]
  },
  "models": {
