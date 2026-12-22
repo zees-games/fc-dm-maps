@@ -17,13 +17,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rocks_ground_01",
+   "name": "pbr_grey_plaster_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rocks_ground_01",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -33,7 +43,7 @@
    "url": "https://polyhaven.com/a/marble_rock_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 22
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -77,23 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock049",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock049",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_cobblestone_floor_03",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/cobblestone_floor_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 6
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -107,23 +107,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground047",
+   "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground047",
+   "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 17
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock040",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plastered_wall_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock040",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plastered_wall_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -137,20 +137,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones106",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones106",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_wall_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 10
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_cobblestone_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall",
+   "url": "https://polyhaven.com/a/cobblestone_pavement",
    "source": "polyhaven",
    "attribution": false,
    "uses": 11
@@ -167,20 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_marble_01",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rocks004",
+   "name": "pbr_Bricks076B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks004",
+   "url": "https://ambientcg.com/view?id=Bricks076B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 14
@@ -217,10 +207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Carpet015",
+   "name": "pbr_Fabric054",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet015",
+   "url": "https://ambientcg.com/view?id=Fabric054",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -257,10 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
+   "name": "pbr_metal_plate_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
+   "url": "https://polyhaven.com/a/metal_plate_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
