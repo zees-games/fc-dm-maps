@@ -499,15 +499,6 @@
    "tools/toolsblack"
   ]
  },
- "ctf-convoy": {
-  "unmapped": [
-   "tire_convoy"
-  ],
-  "wrong": [
-   "metal/ibeam001",
-   "metal/ibeam002"
-  ]
- },
  "ctf-convoy-v2": {
   "wrong": [
    "metal/ibeam001",
