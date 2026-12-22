@@ -7,13 +7,23 @@
  "works": [
   {
    "kind": "texture",
+   "name": "pbr_Ground002",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground002",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Ground023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Ground023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -233,7 +243,7 @@
    "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 8
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -317,13 +327,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Bricks067",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks067",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Bricks011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Bricks011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -341,6 +361,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Concrete005",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Planks011",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Planks011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

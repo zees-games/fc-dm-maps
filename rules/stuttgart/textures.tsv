@@ -1,6 +1,6 @@
 # Map tier for stuttgart: custom fachwerk/tudor textures not in the pak took road, rail, corrugated steel and wallpaper sets; pin the kinds the names and average colours say.
 fachwerk1/cbl1	pbr_cobblestone_floor_07	
-fachwerk1/blend_cblrubble	pbr_cobblestone_floor_08	
+fachwerk1/blend_cblrubble	pbr_cobblestone_floor_03	
 stone/pi_road	pbr_patterned_cobblestone_02	
 fachwerk1/church2	pbr_Bricks040	
 fachwerk1/church3	pbr_stone_wall_05	
@@ -27,7 +27,7 @@ concrete/concretewall073a	pbr_concrete_block_wall
 concrete/concretewall004b	pbr_concrete_wall_004	
 brick/brickwall014a	pbr_brick_wall_08	
 brick/brickwall040b	pbr_brick_wall_08	
-brick/brickwall045c	pbr_brick_wall_08	
+brick/brickwall045c	pbr_Bricks073C	
 building_template/building_template021a	pbr_concrete_wall_005	
 building_template/building_template028a	pbr_mossy_sandstone	
 building_template/building_template028b	pbr_stone_wall_05	

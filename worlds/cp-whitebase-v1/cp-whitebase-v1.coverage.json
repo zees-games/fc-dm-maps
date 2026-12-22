@@ -7,8 +7,8 @@
   "looked_up": 93,
   "drawn": 94,
   "by_tier": {
-   "addon": 19,
-   "default": 42,
+   "addon": 20,
+   "default": 41,
    "fallback": 4,
    "map": 28
   },
@@ -41,7 +41,6 @@
    "metal/metalchrome002",
    "metal/metaldoor001",
    "metal/metaldoor018a",
-   "metal/metalwall089a",
    "metal/metalwall090a",
    "metal/officedoor002",
    "metal/wall014d",
@@ -210,10 +209,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 551,
+  "rescaled": 532,
   "boxed": 62,
   "fitted_in": 120,
-  "fits": 249,
-  "unmeasured": 291
+  "fits": 276,
+  "unmeasured": 285
  }
 }

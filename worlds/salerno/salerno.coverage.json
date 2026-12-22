@@ -7,9 +7,9 @@
   "looked_up": 131,
   "drawn": 134,
   "by_tier": {
-   "addon": 21,
+   "addon": 20,
    "default": 95,
-   "map": 15
+   "map": 16
   },
   "free_by_tier": {
    "addon": 127,
@@ -59,7 +59,6 @@
    "plaster/plasterwall014b",
    "plaster/plasterwall017",
    "plaster/plasterwall017b",
-   "plaster/wallpaper002a",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper006",
@@ -67,19 +66,20 @@
    "stone/blendcobbledirt001a_argentan",
    "stone/cobble001",
    "stone/pi_htrim32",
-   "stone/pi_intrimt1",
    "stone/pi_intrimt2",
    "stone/stairoutdoor01",
-   "stone/stairoutdoor02",
    "stone/stonefloor002",
    "stone/stonefloor002b",
    "stone/stonefloor003",
-   "stone/stonetrim001a",
    "stone/stonewall001",
-   "stone/stonewall001b",
+   "stone/stonewall001a",
+   "stone/stonewall002b",
    "stone/stonewall005",
    "stone/stonewall005b",
+   "stone/stonewall006",
+   "stone/stonewall010",
    "stone/stonewall010a",
+   "stone/stonewall013",
    "stone/stonewall014",
    "stone/stonewall014b",
    "wood/pwtrim1",
@@ -274,9 +274,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 555,
-  "rescaled": 659,
-  "fitted_in": 56,
+  "fits": 576,
+  "rescaled": 638,
+  "fitted_in": 44,
   "boxed": 7,
   "unmeasured": 170,
   "rescaled_upright": 2

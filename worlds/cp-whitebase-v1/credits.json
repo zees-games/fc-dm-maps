@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 287
+   "uses": 292
   },
   {
    "kind": "texture",
@@ -113,7 +113,7 @@
    "url": "https://ambientcg.com/view?id=Metal063",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 56
+   "uses": 51
   },
   {
    "kind": "texture",
@@ -173,7 +173,7 @@
    "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 18
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -217,10 +217,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_02",
+   "name": "pbr_rusty_metal",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_02",
+   "url": "https://polyhaven.com/a/rusty_metal",
    "source": "polyhaven",
    "attribution": false,
    "uses": 13
@@ -233,7 +233,7 @@
    "url": "https://ambientcg.com/view?id=PaintedMetal009",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -317,13 +317,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 2
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -337,23 +337,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate005C",
+   "name": "pbr_PaintedBricks001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate005C",
+   "url": "https://ambientcg.com/view?id=PaintedBricks001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Pipe001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Pipe001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -363,7 +353,7 @@
    "url": "https://ambientcg.com/view?id=Fabric082B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -627,16 +617,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -684,6 +664,16 @@
    "source": "dot-map Blender remodel",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 343
   },
   {
    "kind": "model",
@@ -737,16 +727,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 291
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_ClassicConsole_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -774,16 +754,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 19
   },
   {
    "kind": "model",
@@ -834,16 +804,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 31
   },
   {
    "kind": "model",

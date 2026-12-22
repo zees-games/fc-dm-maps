@@ -9,7 +9,7 @@ winter/icewall002	pbr_Snow013
 winter/ice_002	pbr_Snow013	
 winter/wall031	pbr_concrete_wall_004	
 winter/wall031a	pbr_concrete_wall_004	
-concrete/concretewall008b	pbr_Plaster007	
+concrete/concretewall008b	pbr_worn_plaster_wall	
 concrete/concretewall015	pbr_Plaster002	
 concrete/concretewall006	pbr_yellow_plaster	
 wood/wall020b	pbr_WoodSiding004	
@@ -18,13 +18,13 @@ metal/ibeam002	pbr_Metal038
 props/plasticwall003a	pbr_Metal038	
 props/plasticwall003b	pbr_Metal038	
 signs/hazard_yellow001	pbr_yellow_plaster	
-cp_glacier/glaciersign2	pbr_Metal038	
-cp_glacier/glaciersignchangelog	pbr_Metal046B	
+cp_glacier/glaciersign2	pbr_Metal046B	
+cp_glacier/glaciersignchangelog	pbr_Metal028	
 # Pass 2: rusty imetal005, grey-brown walls that are corrugated sheets, white blockwork and red-brown planks in the original.
 metal/imetal005	pbr_Metal021	
 metal/wall027b	pbr_rusty_painted_metal	
 metal/wall021	pbr_Metal021	
 winter/wood_wall002_cold	pbr_brown_planks_04	
 winter/wood_wall002_snow	pbr_brown_planks_04	
-concrete/concretewall013a	pbr_whitewashed_brick	
+concrete/concretewall013a	pbr_Bricks024	
 concrete/concretewall013b	pbr_whitewashed_brick	

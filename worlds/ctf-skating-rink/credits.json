@@ -227,13 +227,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric046",
+   "name": "pbr_PaintedWood001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric046",
+   "url": "https://ambientcg.com/view?id=PaintedWood001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -267,10 +267,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow007C",
+   "name": "pbr_Wood091B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow007C",
+   "url": "https://ambientcg.com/view?id=Wood091B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
@@ -281,16 +281,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=MetalPlates014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -347,6 +337,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 144
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_cannon-ball",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -354,16 +354,6 @@
    "source": "Kenney Pirate Kit",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_134x47x6_c8a020",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 120
   },
   {
    "kind": "model",
@@ -384,16 +374,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 70
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 24
   },
   {
    "kind": "model",

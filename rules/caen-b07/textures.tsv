@@ -10,10 +10,15 @@ nature/argentan_blendrubbledirt	pbr_rocks_ground_01
 rubble/donner_rubble1	pbr_rocks_ground_01	
 rubble/blend_donner_rubble1_rubble001	pbr_rocks_ground_01	
 rubble/rubble001	pbr_concrete_debris	
-rubble/rubble002	pbr_concrete_debris	
+rubble/rubble002	pbr_concrete	
 brick/brickwall004a	pbr_red_bricks_04	
 stone/stonewall002a	pbr_rock_wall_06	
 stone/stonewall002	pbr_rock_wall_06	
 plaster/stuccowall01	pbr_dirty_concrete	
 spineroyal/tudor/tudora3_spi	pbr_plastered_wall	
 spineroyal/destruction/destruct_wallpr1_spi	pbr_plastered_wall	
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+concrete/concretefloor002b	pbr_Concrete028	
+concrete/concretewall002b	pbr_Concrete028	
+spineroyal/wallpaper/wallpaper06_spi	pbr_patterned_clay_plaster	
+spineroyal/wallpaper/wallpaper14_spi	pbr_patterned_clay_plaster	

@@ -20,3 +20,5 @@ ranson/flak18a	pbr_green_metal_rust
 ranson/flak18a_dmg	pbr_rusty_painted_metal	
 plaster/plasterwall017	pbr_Concrete022	
 plaster/plasterwall017b	pbr_Concrete022	
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+concrete/concretewall002b	pbr_Concrete028	

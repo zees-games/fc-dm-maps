@@ -15,3 +15,5 @@ my_textures/wall2	pbr_yellow_plaster
 my_textures/wall3	pbr_plastered_wall	
 rubble/ava_edge1	pbr_rocks_ground_01	
 ranson/flak18	pbr_green_metal_rust	
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+stone/stonewall014a	pbr_PavingStones032	

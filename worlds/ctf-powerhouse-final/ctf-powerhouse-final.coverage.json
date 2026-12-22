@@ -7,10 +7,10 @@
   "looked_up": 119,
   "drawn": 119,
   "by_tier": {
-   "addon": 27,
+   "addon": 24,
    "default": 70,
    "fallback": 9,
-   "map": 13
+   "map": 16
   },
   "free_by_tier": {
    "addon": 103,
@@ -22,6 +22,7 @@
    "brick/brickwall003",
    "brick/brickwall004d",
    "brick/wall028",
+   "building_template/building_template011h",
    "building_template/building_template012l",
    "concrete/computerwall004",
    "concrete/computerwall007",
@@ -35,7 +36,6 @@
    "concrete/concretewall003",
    "concrete/concretewall011a",
    "concrete/concretewall012b",
-   "concrete/concretewall013a",
    "concrete/concretewall014",
    "concrete/concretewall014a",
    "concrete/concretewall014b",
@@ -67,6 +67,8 @@
    "metal/metaltruss003a",
    "metal/officedoor002",
    "metal/steeldoor001",
+   "metal/wall026",
+   "metal/wall027",
    "nature/dirtground002",
    "props/sign_hotel01a",
    "props/sign_pharmacy01a",
@@ -259,9 +261,9 @@
  "prop_fit": {
   "rescaled": 310,
   "rescaled_upright": 8,
-  "fits": 197,
+  "fits": 243,
   "boxed": 29,
   "fitted_in": 16,
-  "unmeasured": 113
+  "unmeasured": 69
  }
 }

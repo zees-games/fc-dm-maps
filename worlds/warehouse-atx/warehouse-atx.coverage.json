@@ -18,8 +18,7 @@
   "nearest_photo": [
    "ware_house/inner_door",
    "ware_house/inner_door_mt",
-   "ware_house/iron bone",
-   "ware_house/wger"
+   "ware_house/iron bone"
   ]
  },
  "models": {
@@ -89,8 +88,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 41,
+  "rescaled": 37,
   "boxed": 6,
-  "fits": 15
+  "fits": 19
  }
 }

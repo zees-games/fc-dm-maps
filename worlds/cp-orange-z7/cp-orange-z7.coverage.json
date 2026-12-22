@@ -7,10 +7,10 @@
   "looked_up": 98,
   "drawn": 95,
   "by_tier": {
-   "addon": 22,
-   "default": 43,
-   "fallback": 4,
-   "map": 29
+   "addon": 23,
+   "default": 42,
+   "fallback": 2,
+   "map": 31
   },
   "free_by_tier": {
    "addon": 84,
@@ -27,7 +27,6 @@
    "concrete/concretewall005",
    "cp_manor/wood_floor01",
    "dev/dev_prisontvoverlay001",
-   "dev/dev_prisontvoverlay003",
    "lights/blue001",
    "medieval/woodtrim001",
    "metal/floorplate01",
@@ -39,13 +38,10 @@
    "plaster/plasterwall043d",
    "props/combine_display01b",
    "props/combine_display01c",
-   "props/hazardstrip001a",
    "props/metaldoor01_192",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
    "props/plasticexitsign001b",
-   "signs/hazard_blue001",
-   "signs/hazard_red001",
    "swamp/tile/floor_tile_002a_worn",
    "wood/redwood_badlands_01",
    "wood/wall003",
@@ -132,9 +128,7 @@
  "lists": {
   "textures_unmapped": [
    "PROPS/COMBINE_DISPLAY01B",
-   "PROPS/COMBINE_DISPLAY01C",
-   "SIGNS/HAZARD_BLUE001",
-   "SIGNS/HAZARD_RED001"
+   "PROPS/COMBINE_DISPLAY01C"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -179,7 +173,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 2,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 2,
@@ -194,7 +188,7 @@
   "rescaled": 268,
   "boxed": 37,
   "fitted_in": 38,
-  "fits": 240,
-  "unmeasured": 112
+  "fits": 271,
+  "unmeasured": 81
  }
 }

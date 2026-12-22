@@ -18,6 +18,7 @@
   "nearest_photo": [
    "brick/wall028",
    "concrete/computerwall003a",
+   "concrete/computerwall003c",
    "concrete/computerwall003e",
    "concrete/computerwall005",
    "concrete/computerwall005a",
@@ -25,6 +26,7 @@
    "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor007b",
+   "concrete/concretewall011a",
    "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal001b",
@@ -187,7 +189,7 @@
   "rescaled": 71,
   "boxed": 6,
   "fitted_in": 9,
-  "fits": 76,
-  "unmeasured": 50
+  "fits": 88,
+  "unmeasured": 40
  }
 }

@@ -36,11 +36,12 @@
    "concrete/concretewall003",
    "concrete/concretewall003b",
    "concrete/concretewall003c",
+   "concrete/concretewall008b",
    "concrete/concretewall011a",
    "concrete/wall011b",
    "cp_glacier/bathroomdoor_male",
    "cp_glacier/bathroomdoor_pyro",
-   "cp_glacier/glaciersignchangelog",
+   "cp_glacier/glaciersign2",
    "lights/gradient_window",
    "lights/gradient_window_warm001",
    "metal/chicken_wire001",
@@ -82,7 +83,6 @@
    "winter/cobblewall002",
    "winter/rockwall014",
    "winter/rockwall015",
-   "winter/snowground002",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14b",
@@ -266,11 +266,11 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "rescaled": 726,
+  "rescaled": 725,
   "fitted_in": 51,
-  "fits": 510,
+  "fits": 541,
   "boxed": 70,
   "rescaled_upright": 9,
-  "unmeasured": 443
+  "unmeasured": 446
  }
 }

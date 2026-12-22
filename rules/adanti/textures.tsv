@@ -1,9 +1,9 @@
 # Map tier for adanti: dark plaster was drawn as peeling planks, a cobbled road as asphalt with lane paint, a mossy wall as black tile.
 plaster/plasterwall009d	pbr_Concrete043A	
-stone/base_wall003	pbr_stone_wall_04	
+stone/base_wall003	pbr_stone_wall_05	
 stone/pi_road	pbr_PavingStones067	
 # the mapper's own posters (no original in the pak): a plain wall, not corrugated steel or a green foliage card
-adanti/cthulhu	pbr_plaster_grey_04	
+adanti/cthulhu	pbr_Fabric029	
 adanti/credits	pbr_plaster_grey_04	
 # roam compare: striped siding wallpaper drew rock mosaic and blank plaster, plain plaster drew brick, mossy ground drew slate tiles.
 plaster/wallpaper001	pbr_corrugated_iron	#e8d8b0

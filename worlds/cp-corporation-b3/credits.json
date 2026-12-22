@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 64
+   "uses": 67
   },
   {
    "kind": "texture",
@@ -93,7 +93,7 @@
    "url": "https://ambientcg.com/view?id=Concrete009",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 47
+   "uses": 38
   },
   {
    "kind": "texture",
@@ -143,7 +143,7 @@
    "url": "https://ambientcg.com/view?id=Concrete008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -157,13 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 19
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -233,7 +233,7 @@
    "url": "https://ambientcg.com/view?id=Planks013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 37
+   "uses": 31
   },
   {
    "kind": "texture",
@@ -314,6 +314,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 86
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -407,16 +417,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_001",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal046B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -433,7 +433,7 @@
    "url": "https://polyhaven.com/a/rough_plaster_brick_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 50
+   "uses": 47
   },
   {
    "kind": "texture",
@@ -477,16 +477,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -504,6 +494,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rough_plaster_brick_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -534,6 +534,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -614,6 +624,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 30
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -747,6 +767,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_black_painted_planks",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/black_painted_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "texture",
    "name": "pbr_plastered_wall_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -774,6 +804,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -917,6 +957,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlightbig",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 348
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_stairs-center-short",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -967,16 +1017,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 318
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_book_encyclopedia_set_01",
    "author": "John Malcolm",
    "licence": "CC0-1.0",
@@ -994,16 +1034,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 28
   },
   {
    "kind": "model",

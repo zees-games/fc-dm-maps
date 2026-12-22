@@ -7,8 +7,8 @@
   "looked_up": 76,
   "drawn": 77,
   "by_tier": {
-   "addon": 4,
-   "default": 58,
+   "addon": 5,
+   "default": 57,
    "map": 14
   },
   "free_by_tier": {
@@ -26,7 +26,6 @@
    "concrete/computerwall005e",
    "concrete/computerwall006b",
    "concrete/computerwall010",
-   "concrete/concretefloor002b",
    "concrete/concretefloor003",
    "concrete/concretefloor004",
    "concrete/concretefloor005",
@@ -36,6 +35,7 @@
    "concrete/concretewall001e",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
+   "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall012b",
    "dev/dev_measuregeneric01b",
@@ -63,7 +63,6 @@
    "nature/dirtground004",
    "nature/rockwall003",
    "nature/rockwall006",
-   "props/hazardstrip001a",
    "props/plasticwall002a",
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
@@ -175,9 +174,9 @@
  },
  "prop_fit": {
   "rescaled": 329,
-  "fits": 248,
+  "fits": 356,
   "boxed": 34,
   "fitted_in": 12,
-  "unmeasured": 255
+  "unmeasured": 171
  }
 }

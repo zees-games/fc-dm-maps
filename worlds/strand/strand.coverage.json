@@ -7,10 +7,10 @@
   "looked_up": 99,
   "drawn": 123,
   "by_tier": {
-   "addon": 44,
+   "addon": 43,
    "default": 32,
    "fallback": 3,
-   "map": 20
+   "map": 21
   },
   "free_by_tier": {
    "addon": 112,
@@ -54,7 +54,6 @@
    "stone/stonetrim002",
    "stone/stonewall036",
    "strand/strand_blendcliffgrass",
-   "strand/strand_cliffdirt001",
    "strand/strand_grass001gravel004a",
    "strand/strand_grass002dirt001",
    "strand/strand_ground_blend_low2",
@@ -65,7 +64,6 @@
    "tellermine_small",
    "tellermine_small_v3",
    "tnt_dump",
-   "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodfence001",
    "wood/woodfloor03"
@@ -304,10 +302,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "fits": 681,
-  "rescaled": 476,
+  "fits": 683,
+  "rescaled": 473,
   "boxed": 69,
-  "unmeasured": 151,
-  "fitted_in": 23
+  "unmeasured": 152,
+  "fitted_in": 21
  }
 }

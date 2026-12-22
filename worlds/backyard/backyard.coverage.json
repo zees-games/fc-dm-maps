@@ -7,19 +7,18 @@
   "looked_up": 45,
   "drawn": 49,
   "by_tier": {
-   "addon": 26,
+   "addon": 25,
    "default": 16,
-   "map": 3
+   "map": 4
   },
   "free_by_tier": {
    "addon": 44,
    "default": 5
   },
   "nearest_photo": [
-   "brick/brickwall017a",
-   "brick/infwllf",
    "brick/infwlli",
    "cs_italy/rv_brnbrick",
+   "de_aztec/doorwood01",
    "de_chateau/brickfbrkn01",
    "de_chateau/floor01",
    "nature/blendmilground008_2_plants",

@@ -97,23 +97,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal061A",
+   "name": "pbr_Metal055B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal061A",
+   "url": "https://ambientcg.com/view?id=Metal055B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
+   "name": "pbr_Tiles108",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
+   "url": "https://ambientcg.com/view?id=Tiles108",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 31
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -144,6 +144,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Tiles007",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Tiles007",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -267,10 +277,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow007C",
+   "name": "pbr_Metal014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow007C",
+   "url": "https://ambientcg.com/view?id=Metal014",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -287,13 +297,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 3
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -377,11 +387,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_maple_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_DiamondPlate007B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_maple_veneer",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=DiamondPlate007B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -477,16 +487,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_WoodSiding001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -517,13 +517,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric023",
+   "name": "pbr_PaintedWood007A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric023",
+   "url": "https://ambientcg.com/view?id=PaintedWood007A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -534,6 +534,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -597,6 +607,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 212
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_furniture-kit_kitchenCabinetUpperDouble",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -624,16 +644,6 @@
    "source": "Kenney Space Station Kit",
    "attribution": false,
    "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_115x154x7_7a5c3c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 112
   },
   {
    "kind": "model",
@@ -674,16 +684,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 100
   },
   {
    "kind": "model",

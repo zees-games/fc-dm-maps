@@ -29,3 +29,6 @@ test/color012	pbr_Paint001
 test/color_red	pbr_Paint001	#ff0000
 test/color_green	pbr_Paint001	#00ff00
 test/color_blue	pbr_Paint001	#0000ff
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+signs/hazard_blue001	pbr_Metal014	
+signs/hazard_red001	pbr_DiamondPlate007B	

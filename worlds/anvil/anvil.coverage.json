@@ -21,6 +21,7 @@
    "building_template/anvilbuilding_template020c",
    "building_template/building_template004f",
    "building_template/building_template015f",
+   "building_template/building_template020g",
    "nature/blenddirtgrass006a",
    "plaster/cellarwall01b",
    "plaster/marketwall06c",
@@ -29,9 +30,10 @@
    "plaster/plasterwall004b",
    "plaster/plasterwall029d",
    "plaster/plasterwall035d",
-   "plaster/plasterwall047b",
+   "plaster/plasterwall037e",
    "plaster/wallpaper004",
    "plaster/wallpaper006",
+   "rubble/anvil_blend3",
    "rubble/blend_donner_rubble1_dirtfloor013a",
    "stone/castle01",
    "stone/castle01e",
@@ -46,8 +48,8 @@
    "stone/stonewall003a",
    "stone/stonewall017",
    "stone/stonewall036",
-   "tile/tilefloor001b",
    "tile/tileroof004_edge",
+   "tile/walltrim01",
    "wood/pi_wood3",
    "wood/shingles001",
    "wood/shingles003",
@@ -225,10 +227,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1035,
-  "fits": 961,
+  "rescaled": 1028,
+  "fits": 962,
   "boxed": 26,
-  "unmeasured": 306,
+  "unmeasured": 312,
   "fitted_in": 33
  }
 }

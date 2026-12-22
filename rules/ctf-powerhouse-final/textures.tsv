@@ -14,3 +14,7 @@ ctf_powerhouse/building_template011c	pbr_red_brick_plaster_patch_02
 ctf_powerhouse/building_template011g	pbr_rough_plaster_brick_02	
 # the only drain decal was drawn as a wood floor
 overlays/drain001	pbr_metal_grate_rusty	
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+building_template/building_template006b	pbr_plastered_wall_05	
+building_template/building_template010b	pbr_plastered_wall_05	
+metal/metaltruss026a	pbr_MetalWalkway003	

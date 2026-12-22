@@ -13,7 +13,7 @@ props/monitor_world_blue	pbr_Metal032
 props/computer_panel_001b	pbr_Metal038	
 props/computer_panel_002b	pbr_Metal038	
 models/props_lab/computer_disp	pbr_Metal032	
-models/props_lab/generatorconsole_disp	pbr_rusty_metal_02	
+models/props_lab/generatorconsole_disp	pbr_rusty_metal	
 models/props_lab/hevcharger_faceplate	pbr_PaintedMetal009	
 models/props_gameplay/cap_point_base_blue	pbr_Metal030	
 models/props_farm/silo002	pbr_MetalPlates005	

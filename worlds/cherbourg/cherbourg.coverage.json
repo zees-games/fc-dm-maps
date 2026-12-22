@@ -31,7 +31,6 @@
    "brick/brickwall059a",
    "building_template/building_template003e",
    "building_template/building_template003o",
-   "building_template/building_template004b",
    "building_template/building_template004f",
    "building_template/building_template005d",
    "building_template/building_template027b",
@@ -69,10 +68,8 @@
    "plaster/plasterwall006",
    "plaster/plasterwall006b",
    "plaster/plasterwall006c",
-   "plaster/plasterwall009a",
    "plaster/plasterwall009b",
    "plaster/plasterwall010",
-   "plaster/plasterwall010a",
    "plaster/plasterwall010b",
    "plaster/plasterwall010c",
    "plaster/plasterwall011",
@@ -94,9 +91,9 @@
    "rubble/blendrubblegrass001b_avalanche",
    "spineroyal/destruction/destruct_brokend1_spi",
    "spineroyal/destruction/destruct_woodfloor1_spi",
-   "spineroyal/destruction/destruct_woodfloor2_spi",
    "spineroyal/destruction/destruct_woodfloor3_spi",
    "spineroyal/tudor/tudor_wood2_spi",
+   "spineroyal/tudor/tudora1_spi",
    "spineroyal/wallpaper/wallpaper20_spi",
    "spineroyal/wallpaper/wallpaper22_spi",
    "stone/base_wall001",
@@ -129,6 +126,7 @@
    "stone/stonewall013",
    "stone/stonewall014b",
    "stone/stonewall017",
+   "stone/stonewall033a",
    "stone/stonewall050g",
    "stone/stonewall051b",
    "stone/stonewall053a",
@@ -162,10 +160,12 @@
    "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodfloor002",
+   "wood/woodfloor007a",
    "wood/woodfloor03",
    "wood/woodhalftimber007a",
    "wood/woodhalftimber007c",
    "wood/woodhalftimber007e",
+   "wood/woodshingles002a",
    "wood/woodstair02",
    "wood/woodwall004b",
    "wood/woodwall032e"
@@ -366,10 +366,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 1269,
-  "fits": 1133,
+  "rescaled": 1265,
+  "fits": 1100,
   "boxed": 67,
-  "fitted_in": 62,
-  "unmeasured": 234
+  "fitted_in": 60,
+  "unmeasured": 271
  }
 }

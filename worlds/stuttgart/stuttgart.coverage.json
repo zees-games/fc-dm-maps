@@ -19,10 +19,11 @@
   "nearest_photo": [
    "brick/brickwall014c",
    "brick/brickwall031g",
+   "building_template/building_template003j",
    "building_template/building_template013j",
    "building_template/building_template028d",
+   "building_template/building_template028f",
    "concrete/concretewall007b",
-   "dev/dev_stonewall001a",
    "plaster/it_marketwall03",
    "plaster/plasterceiling007a",
    "plaster/plasterwall012b",
@@ -30,7 +31,7 @@
    "plaster/plasterwall048a",
    "plaster/plasterwall04b",
    "rubble/blend_muddyrubble001",
-   "spineroyal/destruction/destruct_woodfloor2_spi",
+   "spineroyal/destruction/destruct_stonetiles1_spi",
    "spineroyal/destruction/destruct_woodfloor3_spi",
    "spineroyal/tudor/tudora1_spi",
    "stone/blendstonedirt001a",
@@ -41,7 +42,6 @@
    "stone/stonefloor001",
    "stone/stonefloor006a2",
    "stone/stonetrim002",
-   "stone/stonewall006c",
    "stone/stonewall01",
    "stone/stonewall017",
    "stone/stonewall052a",
@@ -49,7 +49,6 @@
    "stone/stonewall_kalt01",
    "wood/shingles004",
    "wood/wallpaper02",
-   "wood/woodfence001",
    "wood/woodfloor002",
    "wood/woodhalftimber007a",
    "wood/woodwall027b",
@@ -233,10 +232,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 585,
-  "fits": 566,
-  "unmeasured": 78,
+  "rescaled": 578,
+  "fits": 570,
+  "unmeasured": 81,
   "boxed": 10,
-  "fitted_in": 37
+  "fitted_in": 33
  }
 }

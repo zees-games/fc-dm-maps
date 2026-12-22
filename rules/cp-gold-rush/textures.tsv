@@ -5,11 +5,11 @@ metal/ibeam001	pbr_Metal038
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
 metal/ibeam002	pbr_Metal038	
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
-concrete/concretewall002b	pbr_Concrete034	
+concrete/concretewall002b	pbr_Concrete028	
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
-concrete/concretewall008b	pbr_Concrete034	
+concrete/concretewall008b	pbr_Concrete044D	
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
-concrete/concretewall011c	pbr_concrete_slab_wall	
+concrete/concretewall011c	pbr_brushed_concrete	
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.
 concrete/computerwall003	pbr_Metal041C	
 # Map tier for cp-gold-rush: picks by the surface colour (the TF2 originals are not installed) and the material name.

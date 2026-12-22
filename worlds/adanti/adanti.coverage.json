@@ -34,23 +34,26 @@
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt002a",
    "stone/castle01",
-   "stone/castle01d",
    "stone/castle01e",
    "stone/cellarfloor01",
    "stone/cobble001",
    "stone/cobble_donner001",
    "stone/pi_archt32b",
    "stone/pi_htrim32",
+   "stone/stonefloor001",
    "stone/stonefloor002",
-   "stone/stonefloor003a",
    "stone/stonewall005",
+   "stone/stonewall006b",
    "stone/stonewall01",
+   "stone/stonewall010",
    "wood/pwtrim1",
    "wood/pwtrim2",
    "wood/wood_halftimber006e",
    "wood/wood_ladder001",
    "wood/woodfence001",
    "wood/woodfloor002",
+   "wood/woodfloor007a",
+   "wood/woodfloor007a_c17",
    "wood/woodfloor03",
    "wood/woodtrim001"
   ]
@@ -224,10 +227,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1121,
-  "fits": 1061,
-  "fitted_in": 106,
-  "unmeasured": 334,
+  "rescaled": 1081,
+  "fits": 1078,
+  "fitted_in": 72,
+  "unmeasured": 357,
   "rescaled_upright": 7,
   "boxed": 28
  }

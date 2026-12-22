@@ -7,9 +7,9 @@
   "looked_up": 268,
   "drawn": 275,
   "by_tier": {
-   "addon": 91,
+   "addon": 90,
    "default": 161,
-   "map": 16
+   "map": 17
   },
   "free_by_tier": {
    "addon": 267,
@@ -19,7 +19,6 @@
    "brick/brickwall002",
    "brick/brickwall002a",
    "brick/brickwall002b",
-   "brick/brickwall004c",
    "brick/brickwall007a",
    "brick/brickwall057a",
    "brick/brickwall057b",
@@ -83,6 +82,8 @@
    "plaster/wallpaper003a",
    "plaster/wallpaper004",
    "props/sign_hotel01a",
+   "rubble/ava_edge1",
+   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/blendrubblegrass001b_avalanche",
    "stone/base_wall003",
@@ -98,9 +99,7 @@
    "stone/pi_archt64b",
    "stone/pi_htrim32",
    "stone/pi_intrimt1",
-   "stone/pi_intrimt2",
    "stone/pi_road",
-   "stone/stairoutdoor01",
    "stone/stairoutdoor02",
    "stone/stone_trimv",
    "stone/stonefloor001",
@@ -164,15 +163,17 @@
    "wood/wood_halftimber006d",
    "wood/wood_halftimber006e",
    "wood/wood_ladder001",
-   "wood/wooddoor016a",
    "wood/wooddoor026a",
    "wood/wooddoor035a",
+   "wood/woodfence001",
    "wood/woodfloor002",
-   "wood/woodfloor03",
    "wood/woodhalftimber007c",
    "wood/woodhalftimber007d",
    "wood/woodhalftimber007e",
-   "wood/woodtrim001"
+   "wood/woodstair002b",
+   "wood/woodtrim001",
+   "wood/woodwall027b",
+   "wood/woodwall041a"
   ]
  },
  "models": {
@@ -343,10 +344,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 821,
-  "rescaled": 873,
+  "fits": 836,
+  "rescaled": 858,
   "boxed": 48,
-  "fitted_in": 39,
+  "fitted_in": 30,
   "unmeasured": 289,
   "rescaled_upright": 1
  }

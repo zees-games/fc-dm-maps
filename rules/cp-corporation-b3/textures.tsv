@@ -7,12 +7,12 @@ concrete/floor_carpet001	pbr_Fabric049
 concrete/wall010	pbr_Plaster003	
 metal/ibeam002	pbr_Metal038	
 metal/ibeam001	pbr_Metal038	
-concrete/concretewall002c	pbr_concrete_slab_wall	
+concrete/concretewall002c	pbr_concrete_slab_wall_02	
 concrete/concretewall011c	pbr_concrete_wall_009	
 concrete/computerwall003	pbr_Clay001	
 concrete/computerwall001	pbr_PaintedPlaster001	
-concrete/concretefloor002b	pbr_Concrete008	
-concrete/concretewall013a	pbr_concrete_wall_001	
+concrete/concretefloor002b	pbr_Concrete028	
+concrete/concretewall013a	pbr_Concrete034	
 models/props_farm/toolsblack	flat	
 battleship/battleshipbrush	pbr_Metal038	
 battleship/battleship	pbr_Metal038	
@@ -29,7 +29,7 @@ props/computer_panel_004b	pbr_Metal038
 signs/world_map001a	pbr_PaintedPlaster017	
 props/map_1	pbr_PaintedPlaster017	
 props/map_2	pbr_PaintedPlaster017	
-posters/tf2motivation	pbr_Planks013	
+posters/tf2motivation	pbr_black_painted_planks	
 apple2/applecomp	pbr_PaintedPlaster017	
 apple2/applecomp_ot	pbr_PaintedPlaster017	
 officecouch/officecouch	pbr_Fabric009	

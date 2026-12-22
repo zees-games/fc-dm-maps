@@ -8,9 +8,9 @@
   "drawn": 149,
   "by_tier": {
    "addon": 49,
-   "default": 67,
+   "default": 66,
    "fallback": 1,
-   "map": 19
+   "map": 20
   },
   "free_by_tier": {
    "addon": 145,
@@ -25,7 +25,6 @@
    "custom/vigilance/blendicetunnel",
    "custom/vigilance/blendsnowgrass01",
    "custom/vigilance/skyboxblend_snow",
-   "effects/sun_clouds",
    "ground/blendicesnow01",
    "mapdesc/credits",
    "matsys_regressiontest/background",
@@ -93,7 +92,6 @@
    "wood/woodhalftimber007c",
    "wood/woodhalftimber007d",
    "wood/woodhalftimber007e",
-   "wood/woodshelf008a",
    "wood/woodstair02",
    "wood/woodwall004b"
   ]
@@ -280,10 +278,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 732,
+  "rescaled": 730,
   "boxed": 122,
-  "fits": 672,
+  "fits": 671,
   "fitted_in": 5,
-  "unmeasured": 171
+  "unmeasured": 174
  }
 }

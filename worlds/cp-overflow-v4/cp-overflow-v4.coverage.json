@@ -36,11 +36,13 @@
    "metal/imetal002",
    "metal/imetal004",
    "metal/imetal005",
+   "metal/metaldoor001",
    "metal/metaltrim01",
    "metal/officedoor002",
    "metal/wall011d",
    "metal/wall026",
    "models/props_lab/cornerunit_cloud",
+   "models/props_skybox/metaldoor001",
    "nature/blendgrassground001",
    "nature/blendgrassground002",
    "nature/blendground_canyon_wvt_patch",
@@ -58,7 +60,6 @@
    "skybox/foliage_card01",
    "wood/grain_elevator_facade_03",
    "wood/grain_elevator_facade_14a",
-   "wood/offdesktop",
    "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",
@@ -223,11 +224,11 @@
   "gameplay_lost": 13
  },
  "prop_fit": {
-  "rescaled": 495,
-  "fits": 642,
+  "rescaled": 452,
+  "fits": 693,
   "fitted_in": 72,
   "boxed": 26,
-  "unmeasured": 388,
+  "unmeasured": 396,
   "rescaled_upright": 6
  }
 }

@@ -1,5 +1,5 @@
 # Map tier for salerno: picks against the original source textures (texture_sheet).
-dod_salerno/wndc_w	pbr_brown_planks_05	
+dod_salerno/wndc_w	pbr_Planks023A	
 metal/ironmetal01	pbr_metal_plate	
 nature/blendcobbledirt001	pbr_cobblestone_floor_08	
 plaster/plasterwall008a	pbr_red_plaster_weathered	
@@ -14,3 +14,5 @@ wood/shingles005	pbr_clay_roof_tiles_03
 plaster/wallpaper001	pbr_beige_wall_001	
 stone/stonewall008	pbr_mossy_sandstone	
 plaster/plasterwall007b	pbr_plastered_wall	
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+stone/stonewall014a	pbr_PavingStones032	

@@ -18,3 +18,5 @@ custom/watchtower/wt_tudor4	pbr_plastered_wall_03
 custom/watchtower/wt_tudor6	pbr_plastered_wall_03
 custom/vigilance/blendicetunnel	pbr_Snow006	
 ranson/flak18a	pbr_green_metal_rust	
+# Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
+effects/sun_clouds	pbr_Tiles045	

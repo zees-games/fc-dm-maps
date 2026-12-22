@@ -16,7 +16,6 @@
    "default": 12
   },
   "nearest_photo": [
-   "brick/brickwall027a",
    "brick/brickwall031d",
    "brick/brickwall038c",
    "building_template/building_template001i",
@@ -24,9 +23,7 @@
    "building_template/building_template005d",
    "building_template/building_template005e",
    "building_template/building_template005g",
-   "building_template/building_template005h",
    "building_template/building_template017e",
-   "building_template/building_template017n",
    "customtext/gc textures/wood/wood_unfinished05",
    "customtext/guns",
    "de_chateau/brickhmrtr",
@@ -38,8 +35,7 @@
    "nature/blendgrassgravel003a_wvt_patch",
    "nature/infblendgrassdirt001a_wvt_patch",
    "plaster/plasterceiling007a",
-   "wood/milwndw003",
-   "wood/woodwall037a"
+   "wood/milwndw003"
   ]
  },
  "models": {
@@ -120,9 +116,9 @@
  "prop_fit": {
   "rescaled": 744,
   "rescaled_upright": 56,
-  "fits": 898,
+  "fits": 897,
   "fitted_in": 36,
   "boxed": 74,
-  "unmeasured": 88
+  "unmeasured": 89
  }
 }

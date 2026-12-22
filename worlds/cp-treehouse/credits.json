@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=Wood085B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 188
+   "uses": 174
   },
   {
    "kind": "texture",
@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=Wood038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 199
+   "uses": 213
   },
   {
    "kind": "texture",
@@ -87,21 +87,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks026A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks026A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_walnut_veneer",
    "author": "Jenelle van Heerden",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/walnut_veneer",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wood049",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wood049",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -117,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 5
   },
@@ -293,7 +293,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 1109
+   "uses": 1110
   },
   {
    "kind": "model",
