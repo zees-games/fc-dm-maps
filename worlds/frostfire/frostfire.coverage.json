@@ -7,9 +7,10 @@
   "looked_up": 54,
   "drawn": 52,
   "by_tier": {
-   "addon": 40,
-   "default": 12,
-   "fallback": 2
+   "addon": 34,
+   "default": 11,
+   "fallback": 1,
+   "map": 8
   },
   "free_by_tier": {
    "addon": 49,
@@ -17,12 +18,9 @@
   },
   "nearest_photo": [
    "concrete/concretewall015e",
-   "concrete/concretewall026e",
    "concrete/concretewall026g",
-   "de_chateau/brickhmrtr",
    "de_chateau/floor05",
    "de_piranesi/woodceiling01",
-   "frostfire/crate10",
    "frostfire/offdesktop",
    "frostfire/out_gravel",
    "frostfire/roof06",
@@ -30,10 +28,11 @@
   ]
  },
  "models": {
-  "looked_up": 46,
+  "looked_up": 47,
   "by_tier": {
    "category": 3,
-   "default": 43
+   "default": 43,
+   "detail": 1
   }
  },
  "sounds": {
@@ -71,7 +70,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "FROSTFIRE/CRATE10",
    "FROSTFIRE/OFFDESKTOP"
   ],
   "textures_flat": [],
@@ -89,7 +87,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 1,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
