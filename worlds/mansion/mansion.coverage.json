@@ -8,7 +8,8 @@
   "drawn": 45,
   "by_tier": {
    "addon": 25,
-   "default": 21
+   "default": 18,
+   "map": 3
   },
   "free_by_tier": {
    "addon": 38,
@@ -23,9 +24,6 @@
    "road/road04",
    "source_studios/floortile01",
    "source_studios/wall_stone01",
-   "source_studios/wallplaster01a",
-   "source_studios/wallplaster01b",
-   "source_studios/wallplaster01c",
    "source_studios/wallplaster01d"
   ]
  },

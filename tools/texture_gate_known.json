@@ -895,13 +895,6 @@
    "rubble/blend_donner_rubble1_dirtfloor013a"
   ]
  },
- "mansion": {
-  "wrong": [
-   "source_studios/wallplaster01a",
-   "source_studios/wallplaster01b",
-   "source_studios/wallplaster01c"
-  ]
- },
  "marseilles": {
   "opaque": [
    "wood/roof_broken2"
