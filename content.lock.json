@@ -79,9 +79,9 @@
 			"id": "gamemann/caen-b07",
 			"into": "maps/caen-b07",
 			"kind": "store",
-			"manifest_sha256": "236685d0ccf5b6b077a26dd6c141a62f2440e207c5f63c11b5a8b485348f75e1",
+			"manifest_sha256": "a77ea3c7091126351d084a66f3724512cd0b8fa925ec5c18c2da04887d07a243",
 			"optional": true,
-			"version": "1.0.21"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cartersville-highschool",
@@ -135,17 +135,17 @@
 			"id": "gamemann/cp-2skyscraper",
 			"into": "maps/cp-2skyscraper",
 			"kind": "store",
-			"manifest_sha256": "bb986fbf94d2567bb9bdab6905d9d496b227d7c351f0c4faee54569f95a51e0f",
+			"manifest_sha256": "5baf0c29ee4099c34e84bfc7299eebc56ff07a989a19be9fcc633ffd18a0b648",
 			"optional": true,
-			"version": "1.0.21"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-artpass-ym",
 			"into": "maps/cp-artpass-ym",
 			"kind": "store",
-			"manifest_sha256": "c7f8b2159e341981f312de75905c5cc9c8b72f919d1af3c71129dd7787ab8afc",
+			"manifest_sha256": "d6797f1d6b109efa6d208c15a4b9f88582cf75500cdde76978091ac15292e20a",
 			"optional": true,
-			"version": "1.0.21"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-balloon-race",
@@ -199,25 +199,25 @@
 			"id": "gamemann/cp-gallery-b1",
 			"into": "maps/cp-gallery-b1",
 			"kind": "store",
-			"manifest_sha256": "3709a4fc37d421f57c4f450a355961246feca70da35af68f86c9e055c3de94c4",
+			"manifest_sha256": "3bc303e0a78957e46bb88678376a30a9d86b6f9826b30faebd56be6cabd76d40",
 			"optional": true,
-			"version": "1.0.21"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-glacier-rc6",
 			"into": "maps/cp-glacier-rc6",
 			"kind": "store",
-			"manifest_sha256": "a2bf4e26755a9a53635abbf5000ba768d8ed036e4728839000bc3df64940e30a",
+			"manifest_sha256": "814e45339955a3ad03dcb51b31cf8db748b3da014f24eac0d24e8172cfdd42d8",
 			"optional": true,
-			"version": "1.0.22"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-gold-rush",
 			"into": "maps/cp-gold-rush",
 			"kind": "store",
-			"manifest_sha256": "9421b05359ab0ca1c7ed18e96b21b2532d397d18443e0b11b1befec67068efda",
+			"manifest_sha256": "137330bb27e2dc7a330ecde466d5f1d4efa8ef3e5b6f0efbf99989c6e2011f30",
 			"optional": true,
-			"version": "1.0.22"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-lost",
@@ -311,17 +311,17 @@
 			"id": "gamemann/cp-shock",
 			"into": "maps/cp-shock",
 			"kind": "store",
-			"manifest_sha256": "69a5237c831cee9f2fc457cc39197cc6ff78c35ae4a6424d21ec08ff91ac073d",
+			"manifest_sha256": "9b14a83c7a55de30cbc599da8e02fbfef72945df26a8f9b209a03adea71df465",
 			"optional": true,
-			"version": "1.0.22"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-station",
 			"into": "maps/cp-station",
 			"kind": "store",
-			"manifest_sha256": "141ff4f03d4e15ae6e2324a670bffe50cb2dbf5660aca880f9fd2ff24799c456",
+			"manifest_sha256": "08415a526e8279ebeafc37076a5d2d00a92f4b89afcf43274c730e6764cfea48",
 			"optional": true,
-			"version": "1.0.22"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-towerbridge",
@@ -503,9 +503,9 @@
 			"id": "gamemann/ctf-operative",
 			"into": "maps/ctf-operative",
 			"kind": "store",
-			"manifest_sha256": "a39ce9c2d8a218f0cd3984e73180ccf4cfa20f8a2000f0dff4f9cb08b827bb84",
+			"manifest_sha256": "643b73cf9379b9ab4dd41d11ae7e9071d9280b39541604e2d11b7a9a222f4ee2",
 			"optional": true,
-			"version": "1.0.21"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/ctf-outset",
