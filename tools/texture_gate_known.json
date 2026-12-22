@@ -726,11 +726,6 @@
   ]
  },
  "mendrion": {},
- "militia-anticover": {
-  "wrong": [
-   "liquids/militiawaterbeneath"
-  ]
- },
  "modern-shootout": {
   "flat": [
    "tools/toolsblack"

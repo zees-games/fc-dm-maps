@@ -1,6 +1,14 @@
-# Map tier for militia-anticover: the mountain backdrop paintings were drawn as plaster, bricks and concrete; the plank wall as wood chips.
-nature/milmountains001	pbr_rock_boulder_dry	
-nature/milmountains002	pbr_rock_boulder_dry	
-nature/milmountains003	pbr_rock_boulder_dry	
-nature/milmountains004	pbr_rock_boulder_dry	
+# pass 2: the cliffs were loose pebbles (layered rock in the original), the autumn leaf litter was bare gravel
+nature/blendmilrock001_2	pbr_Rock060	
+nature/blendmilground011_rock2b	pbr_Rock060	
+nature/blendmilground008_2	pbr_leaf_scattered_gravel	
+nature/blendmilground008_2_plants	pbr_leaf_scattered_gravel	
+nature/blendmilground008_4	pbr_leaf_scattered_gravel	
+nature/blendmilground008_8b	pbr_leaf_scattered_gravel	
+nature/blendmilground008b_2	pbr_leaf_scattered_gravel	
+# the converter update read the dark backdrop colour as brick and plaster walls, and the plank wall as wood chips
+nature/milmountains001	pbr_mossy_sandstone	
+nature/milmountains002	pbr_mossy_sandstone	
+nature/milmountains003	pbr_mossy_sandstone	
+nature/milmountains004	pbr_mossy_sandstone	
 wood/milwall010	pbr_brown_planks_09	

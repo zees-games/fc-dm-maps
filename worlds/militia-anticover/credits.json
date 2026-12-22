@@ -7,33 +7,33 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_rock_boulder_dry",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_mossy_sandstone",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_boulder_dry",
+   "url": "https://polyhaven.com/a/mossy_sandstone",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks024L",
+   "name": "pbr_Rock060",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks024L",
+   "url": "https://ambientcg.com/view?id=Rock060",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 124
+   "uses": 164
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground023",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_leaf_scattered_gravel",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground023",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/leaf_scattered_gravel",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 121
+   "uses": 115
   },
   {
    "kind": "texture",
@@ -47,23 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock046L",
+   "name": "pbr_Ground023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
+   "url": "https://ambientcg.com/view?id=Ground023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 32
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground045",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 31
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -73,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=Ground032",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -97,16 +87,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground020",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground020",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -123,7 +103,7 @@
    "url": "https://ambientcg.com/view?id=Concrete002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 29
+   "uses": 30
   },
   {
    "kind": "texture",
@@ -157,6 +137,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PavingStones017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -173,44 +163,44 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground020",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground020",
+   "source": "ambientCG",
+   "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete022",
+   "name": "pbr_Concrete044C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete022",
+   "url": "https://ambientcg.com/view?id=Concrete044C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete008",
+   "name": "pbr_Metal063",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete008",
+   "url": "https://ambientcg.com/view?id=Metal063",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal037",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal037",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rocks_ground_04",
+   "name": "pbr_rocks_ground_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rocks_ground_04",
+   "url": "https://polyhaven.com/a/rocks_ground_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -237,6 +227,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground002",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground002",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_slab_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -247,10 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete009",
+   "name": "pbr_Concrete035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete009",
+   "url": "https://ambientcg.com/view?id=Concrete035",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -264,6 +264,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rocks_ground_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rocks_ground_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -287,26 +297,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_rockcluster1",
-   "author": "TMC (modelled for gs-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
-   "source": "gs-map Blender model",
-   "attribution": false,
-   "uses": 20
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_rockcluster2",
-   "author": "TMC (modelled for dot-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
-   "source": "dot-map Blender model",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_wood_crate_cube",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -324,6 +314,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_moon_rock_02",
+   "author": "Rico Cilliers, Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/moon_rock_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 16
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_moon_rock_05",
+   "author": "Greg Zaal, Rico Cilliers, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/moon_rock_05",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 20
   },
   {
    "kind": "model",
