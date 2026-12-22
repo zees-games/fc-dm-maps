@@ -7,31 +7,22 @@
   "looked_up": 196,
   "drawn": 229,
   "by_tier": {
-   "addon": 90,
-   "default": 54,
-   "fallback": 1,
-   "map": 51
+   "addon": 88,
+   "default": 49,
+   "map": 59
   },
   "free_by_tier": {
    "addon": 214,
    "default": 13
   },
   "nearest_photo": [
-   "concrete/concretefloor031a",
-   "concrete/concretewall013f",
    "concrete/concretewall032c",
-   "concrete/concretewall065a",
    "concrete/curbredafire",
    "concrete/curbredaparking",
-   "concrete/milflr001",
+   "cs_assault/metalwall001",
+   "cs_assault/metalwall001a",
    "custom/concrete/blend_blacktop01",
-   "custom/concrete/blend_blacktop01_wvt_patch",
-   "custom/concrete/blend_blacktop05_wvt_patch",
    "custom/concrete/concretefloor_sidewalk01",
-   "custom/concrete/concretefloor_sidewalk02a",
-   "custom/concrete/highway02a",
-   "custom/concrete/highway02b",
-   "custom/concrete/highway02c",
    "custom/metal/metaldoor002",
    "custom/nature/blendgravelgrass001",
    "de_train/blendgraveldirt001a",
@@ -39,22 +30,25 @@
    "de_train/train_blinds_02",
    "de_train/train_cementwear_02",
    "de_train/train_metal_door_01",
-   "de_train/train_metal_door_02",
    "de_train/train_oldbrick_05",
    "de_train/train_roofgreebles_02",
    "de_train/train_roofgreebles_03",
    "de_train/train_window_blinds_01",
+   "de_train/train_window_blinds_03",
    "file_box",
    "mapspeciality/cs_seizure/cargo_silhouette",
+   "metal/metaldoor008a",
    "metal/metaldoor011a",
-   "metal/metaldoor035a",
+   "metal/metaldoor032a",
    "metal/metaldoor066a",
+   "metal/metalhull010c",
    "metal/metalwall004e",
    "metal/metalwall018a",
    "metal/metalwall065b",
    "metal/metalwall065e",
+   "metal/metalwall065f",
    "metal/metalwall070a",
-   "metal/prodibeama",
+   "metal/metalwall070c",
    "metal/prodtrima",
    "models/cscgroupe/injustrial/big_shelves02",
    "models/cscgroupe/injustrial/big_shelves_stuff",
@@ -84,6 +78,7 @@
    "paperbox_01",
    "props/metalcrate001a",
    "props/metalcrate001b",
+   "props/metalcrate001c",
    "props/metalcrate001d",
    "shelves_stuff"
   ]
@@ -91,10 +86,11 @@
  "models": {
   "looked_up": 330,
   "by_tier": {
-   "category": 41,
-   "default": 271,
+   "category": 40,
+   "default": 263,
    "detail": 12,
    "fallback": 2,
+   "map": 9,
    "skybox": 4
   }
  },
@@ -136,9 +132,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MAPSPECIALITY/CS_SEIZURE/CARGO_SILHOUETTE"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props/cs_assault/stoplight.mdl",
@@ -172,7 +166,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 1,
@@ -184,11 +178,11 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 822,
-  "boxed": 100,
+  "rescaled": 824,
+  "boxed": 99,
   "fitted_in": 58,
-  "fits": 804,
+  "fits": 826,
   "rescaled_upright": 1,
-  "unmeasured": 92
+  "unmeasured": 97
  }
 }

@@ -1,0 +1,8 @@
+# Map tier for hangar: real cardboard boxes, wall aircon units and sedans where the global picks drew planter boxes, a dance machine,
+# a vending machine, covered cars and a table on the police car's roof.
+injustrial/cardboard/cardboard01\.mdl$	lib/ph_cardboard_box_01	Poly Haven	https://polyhaven.com/a/cardboard_box_01	Rahul Chaudhary	CC0-1.0
+de_train/acunit2\.mdl$|cs_assault/acunit02\.mdl$	lib/ph_exterior_aircon_unit	Poly Haven	https://polyhaven.com/a/exterior_aircon_unit	Monsta3D	CC0-1.0
+de_nuke/car_nuke_red\.mdl$	lib/dm_carsedanred	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+de_nuke/car_nuke(_black|_animation)?\.mdl$	lib/dm_carsedanblack	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+vehicles/police_car01_body\.mdl$	lib/dm_carpolice	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+vehicles/police_car01_lightbar\.mdl$	lib/dm_carbattery	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
