@@ -99,15 +99,10 @@
  },
  "chupong-mountain": {},
  "churchyard": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "opaque": [
    "wood/roof_broken2"
   ],
   "wrong": [
-   "nature/blenddirtgrass001a",
-   "nature/blenddirtgrass008a",
    "wood/roof_broken2"
   ]
  },

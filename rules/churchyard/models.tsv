@@ -1,0 +1,7 @@
+# pattern	stand_in	source	url	author	licence
+# bare winter trees: the shared pick is a coconut palm
+^props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^props_foliage/tree_(deciduous|pine)_card\w*_skybox\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^props_debris/(floor_rubble[12]|wall_rubble[12]|destroyed_floor_section1)\.mdl$	lib/ph_namaqualand_boulders_01	Poly Haven	https://polyhaven.com/a/namaqualand_boulders_01	Greg Zaal, Jenelle van Heerden	CC0-1.0
+# rock-pile barricades: the shared picks are a chain-link fence and a block set
+^props_debris/barricade_tall0[234]a\.mdl$	lib/ph_boulder_01	Poly Haven	https://polyhaven.com/a/boulder_01	Rico Cilliers	CC0-1.0
