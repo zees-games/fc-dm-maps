@@ -7,10 +7,10 @@
   "looked_up": 51,
   "drawn": 52,
   "by_tier": {
-   "addon": 38,
+   "addon": 33,
    "default": 4,
    "fallback": 1,
-   "map": 8
+   "map": 13
   },
   "free_by_tier": {
    "addon": 50,
@@ -18,10 +18,8 @@
   },
   "nearest_photo": [
    "de_chateau/floor01",
-   "de_piranesi/walltrim01",
    "models/props/de_train/barrel0008",
    "nature/blendgrassgravel001a",
-   "nature/grassfloor002a",
    "plaster/plasterwall041a"
   ]
  },
@@ -29,8 +27,9 @@
   "looked_up": 78,
   "by_tier": {
    "category": 1,
-   "default": 75,
-   "dropped": 2
+   "default": 73,
+   "dropped": 2,
+   "map": 2
   }
  },
  "sounds": {
