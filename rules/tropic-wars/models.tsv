@@ -1,0 +1,5 @@
+# tropic-wars: models no shared rule maps (drawn as blocks). CC0 library stand-ins, sized to the original.
+^jtwoods/woods_sandbags01\.mdl$	lib/dm_jerseybarrier	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py	TMC (modelled for dot-map)	CC0-1.0
+^props_docks/canal_dock01a\.mdl$	lib/dm_dockbroken	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
+^shiroko3/nm2_branch0[23]\.mdl$	lib/ph_dead_quiver_branch_01	Poly Haven	https://polyhaven.com/a/dead_quiver_branch_01	Greg Zaal, Jenelle van Heerden	CC0-1.0
+^shiroko3/nm2_tower01\.mdl$	lib/dm_pylontall	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0

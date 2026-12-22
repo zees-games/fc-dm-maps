@@ -9,7 +9,7 @@
   "by_tier": {
    "addon": 26,
    "default": 9,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
    "addon": 63,
@@ -20,7 +20,6 @@
    "de_nuke/nukmetwallc",
    "de_nuke/nukmetwalld",
    "de_prodigy/concrete02",
-   "de_prodigy/floor05",
    "ground/grass2cliff2",
    "ground/grass2sand",
    "models/de_dust2_remake/palm_tree_large_trunk",
@@ -58,11 +57,12 @@
   ]
  },
  "models": {
-  "looked_up": 54,
+  "looked_up": 58,
   "by_tier": {
-   "category": 2,
+   "category": 1,
    "default": 46,
-   "fallback": 4,
+   "detail": 4,
+   "map": 5,
    "parts": 1,
    "skybox": 1
   }
@@ -106,16 +106,9 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "DE_PRODIGY/FLOOR05"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props_docks/canal_dock01a.mdl",
-   "shiroko3/nm2_branch02.mdl",
-   "shiroko3/nm2_branch03.mdl",
-   "shiroko3/nm2_tower01.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [
    "ambient/levels/canals/swamp_bird1.wav",
    "ambient/levels/canals/swamp_bird3.wav",
@@ -134,9 +127,9 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 4,
+  "models_unmapped": 0,
   "sounds_unmapped": 4,
   "classes_unmapped": 0,
   "keys_unmapped": 1,
@@ -146,11 +139,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 395,
-  "fits": 1060,
+  "rescaled": 421,
+  "fits": 1086,
   "rescaled_upright": 4,
   "boxed": 6,
-  "fitted_in": 10,
-  "unmeasured": 5
+  "unmeasured": 17,
+  "fitted_in": 10
  }
 }
