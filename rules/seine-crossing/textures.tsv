@@ -8,3 +8,10 @@ cs_italy/stonewall02	pbr_PavingStones087
 de_train/train_largemetal_door_01	pbr_CorrugatedSteel009	
 stone/stonewall013a	pbr_Bricks024	
 metal/metalwall067a	pbr_rusty_metal_sheet	
+# pass 2: green painted plaster, blue painted boards, grey paving and plain floors read as the original
+concrete/concretewall037a	pbr_PaintedPlaster012	
+wood/woodwall040a	pbr_PaintedWood008A	
+concrete/concretefloor016a	pbr_concrete_tiles_02	
+concrete/concretefloor009a	pbr_Concrete023	
+cs_italy/wfloor-sn00	pbr_old_planks_02	
+test_speakers/miwoodm	pbr_Planks018	

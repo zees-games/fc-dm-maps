@@ -1,0 +1,6 @@
+# pass 2: the arched windows, parked sedans, street lights and rubble read as the original
+props/cs_italy/it_wnda\.mdl$	lib/dm_windowpane	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py	Gamespice (modelled for map)	CC0-1.0
+props_vehicles/car00[23][ab](_physics)?\.mdl$	lib/dm_carsedan	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert	Gamespice (modelled for map)	CC0-1.0
+props_vehicles/car005[ab](_physics)?\.mdl$	lib/dm_carsedanred	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert	Gamespice (modelled for map)	CC0-1.0
+props/cs_assault/stoplight\.mdl$	lib/kenney_city-kit-roads_traffic-light	Kenney City Kit Roads	https://kenney.nl/assets/city-kit-roads	Kenney	CC0-1.0
+props_debris/(concrete_cornerpile01a|walldestroyed09[acfg])\.mdl$	lib/dm_rubbleheap	Gamespice	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
