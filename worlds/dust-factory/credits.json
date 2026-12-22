@@ -23,7 +23,7 @@
    "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 66
+   "uses": 58
   },
   {
    "kind": "texture",
@@ -214,6 +214,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground100",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground100",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "texture",
