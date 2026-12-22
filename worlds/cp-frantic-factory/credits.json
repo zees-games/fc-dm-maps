@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates001",
+   "name": "pbr_MetalPlates014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates001",
+   "url": "https://ambientcg.com/view?id=MetalPlates014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 79
+   "uses": 50
   },
   {
    "kind": "texture",
@@ -107,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_plate",
-   "author": "Rob Tuytel",
+   "name": "pbr_Metal021",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal021",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 20
   },
@@ -133,7 +133,7 @@
    "url": "https://polyhaven.com/a/concrete_debris",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 36
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -147,13 +147,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_grate_rusty",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_floor_tiles_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_grate_rusty",
+   "url": "https://polyhaven.com/a/floor_tiles_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 80
+   "uses": 26
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal047B",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal047B",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 122
   },
   {
    "kind": "texture",
@@ -167,13 +177,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal038",
+   "name": "pbr_MetalPlates013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal038",
+   "url": "https://ambientcg.com/view?id=MetalPlates013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 106
+   "uses": 104
   },
   {
    "kind": "texture",
@@ -197,13 +207,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal047B",
+   "name": "pbr_MetalPlates002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal047B",
+   "url": "https://ambientcg.com/view?id=MetalPlates002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 122
+   "uses": 30
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_metal_grate_rusty",
+   "author": "Rob Tuytel, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_grate_rusty",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 36
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rusty_metal_03",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rusty_metal_03",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 51
   },
   {
    "kind": "texture",
@@ -447,6 +477,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal038",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal038",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_DiamondPlate006B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -457,11 +497,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_mossy_sandstone",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Bricks076B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mossy_sandstone",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks076B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 51
   },
@@ -607,16 +647,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks104",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -642,16 +672,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/concrete_slab_wall",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates014",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

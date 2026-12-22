@@ -16,8 +16,7 @@
    "default": 9
   },
   "nearest_photo": [
-   "lights/white_fill",
-   "metal/floorplate01"
+   "lights/white_fill"
   ]
  },
  "models": {
