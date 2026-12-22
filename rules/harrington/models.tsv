@@ -1,0 +1,5 @@
+# Map tier for harrington (map-refill): shared picks drew open doorways as closed doors, bare trees as coconut palms, a plank fence as an orange ship fence.
+^props_doors/(doorframe_0[2567]a)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props_italian/anzio_church_doorway\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_island_tree_01	Poly Haven	https://polyhaven.com/a/island_tree_01	Rob Tuytel, Rico Cilliers	CC0-1.0
+^props_urban/flash_fence_planks\.mdl$	lib/dm_woodfence	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py	TMC (modelled for dot-map)	CC0-1.0

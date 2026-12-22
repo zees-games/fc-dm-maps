@@ -727,14 +727,6 @@
    "de_train/train_roofgreebles_03"
   ]
  },
- "harrington": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "wrong": [
-   "rubble/blend_donner_rubble1_dirtfloor013a"
-  ]
- },
  "hill-classic": {
   "unmapped": [
    "nature/cloud002",

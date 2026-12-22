@@ -8,8 +8,8 @@
   "drawn": 153,
   "by_tier": {
    "addon": 46,
-   "default": 98,
-   "map": 9
+   "default": 97,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 144,
@@ -17,12 +17,10 @@
   },
   "nearest_photo": [
    "bauer/bauer_ground_blend",
-   "bauer/bauer_rockwall001",
    "brick/brickwall007a",
    "brick/brickwall056b",
    "concrete/concretefloor008b",
    "concrete/concretewall001",
-   "concrete/concretewall043a",
    "concrete/concretewall056c",
    "ground/pi_ground_blend",
    "metal/metalbox001",
@@ -44,7 +42,6 @@
    "plaster/wallpaper004",
    "plaster/wallpaper006",
    "props/woodcrate005a",
-   "rubble/ava_edge1",
    "spineroyal/wallpaper/wallpaper17_spi",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt001a_avalanche",
@@ -73,6 +70,7 @@
    "stone/stonewall055a",
    "stone/stonewall_kalt01",
    "stone/stonewall_kalt02",
+   "surgeon/wood0004",
    "tile/marblefloor01",
    "tile/walltrim01",
    "wood/pi_wood3",
@@ -93,7 +91,6 @@
    "wood/wood_halftimber004",
    "wood/wood_halftimber005",
    "wood/woodbeam001",
-   "wood/wooddoor003a",
    "wood/wooddoor026a",
    "wood/woodfloor002",
    "wood/woodfloor03",
@@ -112,9 +109,10 @@
   "looked_up": 208,
   "by_tier": {
    "category": 43,
-   "default": 158,
+   "default": 150,
    "detail": 4,
    "fallback": 2,
+   "map": 8,
    "skybox": 1
   }
  },
@@ -248,10 +246,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 720,
-  "fits": 688,
-  "boxed": 23,
-  "fitted_in": 47,
+  "rescaled": 713,
+  "fits": 711,
+  "boxed": 7,
+  "fitted_in": 33,
   "unmeasured": 171
  }
 }
