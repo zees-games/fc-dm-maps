@@ -1,8 +1,8 @@
 # Map tier for radiactivno (Stalker textures with no original in the pak): picked by name and average colour; fence, roofing and floors were drawn as cobbles, gravel and mosaic tile.
-stalker/ston_zabor_02	pbr_concrete_slab_wall_02	
+stalker/ston_zabor_02	pbr_Concrete023	
 stalker/crete_floor_linol	pbr_floor_tiles_02	
 stalker/crete_schiffer2	pbr_CorrugatedSteel005	
-stalker/crete_podval	pbr_dirty_concrete	
+stalker/crete_podval	pbr_plastered_wall_03	
 stalker/crete_dirty1_gr	pbr_dirty_concrete	
 stalker/ston_ros_wall_03	pbr_concrete_wall_008	
 stalker/ston_briks_iov_dirt_01	pbr_Bricks082B	
@@ -11,3 +11,5 @@ de_dust/picrate1	pbr_dark_wooden_planks
 models/convertpwr3d/zver	pbr_Metal024	
 models/enemy/nogapka	pbr_Fabric070	
 models/razor/ecskovater01	pbr_rusty_painted_metal	
+stalker/blend_grass1_zemlya2	pbr_Ground023	
+stalker/grnd_asphalt_mp	pbr_Ground022	

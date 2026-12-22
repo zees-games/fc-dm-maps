@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_grass_path_3",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground023",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_path_3",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground023",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 21
   },
@@ -27,10 +27,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Asphalt030",
+   "name": "pbr_Ground022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt030",
+   "url": "https://ambientcg.com/view?id=Ground022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 12
@@ -47,33 +47,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall_02",
-   "author": "Amal Kumar",
+   "name": "pbr_Concrete023",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete023",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 8
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_pavers",
-   "author": "Amal Kumar",
+   "name": "pbr_stone_wall_05",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_pavers",
+   "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
   {
    "kind": "texture",
-   "name": "pbr_dirty_concrete",
+   "name": "pbr_plastered_wall_03",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/dirty_concrete",
+   "url": "https://polyhaven.com/a/plastered_wall_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -104,6 +104,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_dirty_concrete",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dirty_concrete",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -187,13 +197,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_litterflat",
+   "name": "lib/dm_gascylindertall",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 1
+   "uses": 7
   },
   {
    "kind": "model",
@@ -207,13 +217,33 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_135x66x64_7a8078",
+   "name": "lib/kenney_city-kit-roads_dumpster",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "source": "Kenney City Kit - Roads",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_cyl_430x48x48_6a6a68",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 30
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "model",
@@ -227,10 +257,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_industrial_pipe_lamp",
-   "author": "Mateusz Sadek",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 16
@@ -257,6 +287,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_metal_jerrycan_green",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_jerrycan_green",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_old_bed_frame",
    "author": "Luca B",
    "licence": "CC0-1.0",
@@ -264,6 +304,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 21
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wooden_military_crate",
+   "author": "Prabhjinder Singh",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_military_crate",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -284,16 +334,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_trash_can_3836ff",
-   "author": "bazz4r",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-3836ff67877248c2a820e6a969984aac",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
   },
   {
    "kind": "sound",

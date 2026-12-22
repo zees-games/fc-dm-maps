@@ -1,0 +1,6 @@
+# Map tier for radiactivno (map-refill pass 2): the gas cylinders, red barrels, jerrycans and green crates drew as rusty or tiled boxes, the closed dumpster as scattered trash cans.
+^models/razor/balon_nponah\.mdl$	lib/dm_gascylindertall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py	Gamespice (modelled for map)	CC0-1.0
+^models/razor/bo4ka0[12]\.mdl$	lib/ph_Barrel_01	Poly Haven	https://polyhaven.com/a/Barrel_01	Jorge Camacho	CC0-1.0
+^models/razor/kahuctpa\.mdl$	lib/ph_metal_jerrycan_green	Poly Haven	https://polyhaven.com/a/metal_jerrycan_green	Ulan Cabanilla	CC0-1.0
+^models/razor/chemicals\.mdl$	lib/ph_wooden_military_crate	Poly Haven	https://polyhaven.com/a/wooden_military_crate	Prabhjinder Singh	CC0-1.0
+^models/razor/mycopka0[12]\.mdl$	lib/kenney_city-kit-roads_dumpster	Kenney City Kit - Roads	https://kenney.nl/assets/city-kit-roads	Kenney	CC0-1.0

@@ -7,8 +7,8 @@
   "looked_up": 17,
   "drawn": 53,
   "by_tier": {
-   "default": 5,
-   "map": 12
+   "default": 3,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 51,
@@ -51,17 +51,16 @@
    "models/razor/mycopka2",
    "models/razor/pipes01",
    "models/razor/pipes02",
-   "models/razor/trunk",
-   "stalker/blend_grass1_zemlya2",
-   "stalker/grnd_asphalt_mp"
+   "models/razor/trunk"
   ]
  },
  "models": {
   "looked_up": 33,
   "by_tier": {
-   "category": 15,
-   "default": 16,
-   "detail": 2
+   "category": 9,
+   "default": 15,
+   "detail": 2,
+   "map": 7
   }
  },
  "sounds": {
@@ -124,10 +123,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 39,
+  "rescaled": 57,
+  "fits": 156,
   "fitted_in": 1,
-  "fits": 127,
   "boxed": 2,
-  "unmeasured": 30
+  "unmeasured": 5
  }
 }
