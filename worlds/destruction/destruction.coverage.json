@@ -7,31 +7,24 @@
   "looked_up": 80,
   "drawn": 80,
   "by_tier": {
-   "addon": 53,
-   "default": 17,
+   "addon": 48,
+   "default": 15,
    "fallback": 1,
-   "map": 9
+   "map": 16
   },
   "free_by_tier": {
    "addon": 76,
    "default": 3
   },
   "nearest_photo": [
-   "brick/morwllg",
    "cs_italy/tileroof01trim",
-   "de_chateau/brickiend01a",
-   "de_train/train_brick_wall_trim",
    "destruction/door_001",
    "metal/offroofa",
    "realworldtextures/new/woodfloor_a03",
-   "realworldtextures/newer/0/bricks_0_07",
-   "realworldtextures/newer/0/bricks_0_09",
-   "realworldtextures/newer/0/bricks_0_17",
-   "realworldtextures/newer/0/bricks_0_19",
    "realworldtextures/newer/1/grass_1_11",
    "wood/infflra",
    "wood/milbeams001",
-   "wood/wooddoor026a"
+   "wood/wooddoor028a"
   ]
  },
  "models": {
@@ -104,7 +97,7 @@
  },
  "prop_fit": {
   "rescaled": 73,
-  "fits": 115,
+  "fits": 121,
   "boxed": 2,
   "unmeasured": 2
  }
