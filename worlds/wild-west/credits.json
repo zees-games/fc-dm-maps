@@ -7,33 +7,33 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor056",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor056",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/old_planks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 15
   },
   {
    "kind": "texture",
-   "name": "pbr_Clay001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Clay001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 21
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks018",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_weathered_planks",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks018",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/weathered_planks",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -47,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_wood",
+   "name": "pbr_dark_planks",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_wood",
+   "url": "https://polyhaven.com/a/dark_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway011",
+   "name": "pbr_WoodSiding004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway011",
+   "url": "https://ambientcg.com/view?id=WoodSiding004",
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
@@ -84,16 +84,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 23
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_weathered_planks",
-   "author": "Dario Barresi, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/weathered_planks",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -117,21 +107,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_wood_plank_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/wood_plank_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal025",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_metal_plate_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal025",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/metal_plate_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -247,13 +237,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_106x113x13_8a8a88",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/fxtubestrip",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 24
+   "uses": 25
   },
   {
    "kind": "model",
@@ -284,16 +274,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 24
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
