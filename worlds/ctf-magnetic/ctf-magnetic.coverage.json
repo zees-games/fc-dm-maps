@@ -49,9 +49,10 @@
   "looked_up": 30,
   "by_tier": {
    "category": 9,
-   "default": 19,
+   "default": 18,
    "detail": 1,
-   "fallback": 1
+   "fallback": 1,
+   "map": 1
   }
  },
  "sounds": {
