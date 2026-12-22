@@ -143,7 +143,17 @@
    "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 40
+   "uses": 17
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_black_painted_planks",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/black_painted_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -207,11 +217,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_Paint001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Paint001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -237,10 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones058",
+   "name": "pbr_CorrugatedSteel005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones058",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -407,11 +417,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_sand_01",
-   "author": "Rob Tuytel",
+   "name": "pbr_Carpet001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/sand_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Carpet001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -427,13 +437,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Concrete034",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete034",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -477,13 +487,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete034",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -562,16 +572,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/grass_concrete_pavement",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Carpet001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Carpet001",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },

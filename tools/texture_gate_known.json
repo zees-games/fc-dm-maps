@@ -993,19 +993,8 @@
   ]
  },
  "operation-925": {
-  "unmapped": [
-   "cs_office/cs_whiteboard_01",
-   "overlays/urban_paintswatch_01a",
-   "realworldtextures/new/bigrug4",
-   "realworldtextures/new/wall_b04",
-   "realworldtextures/newer/1/building_1_03",
-   "realworldtextures/newer/1/building_1_04",
-   "realworldtextures/newer/1/floor_1_04",
-   "realworldtextures/newer/1/rollup_1_01"
-  ],
   "wrong": [
-   "realworldtextures/new/wall_b04",
-   "realworldtextures/walls/mysticblack"
+   "realworldtextures/new/wall_b04"
   ]
  },
  "oxe-battleground": {},
