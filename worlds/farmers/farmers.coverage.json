@@ -7,8 +7,9 @@
   "looked_up": 16,
   "drawn": 36,
   "by_tier": {
-   "addon": 4,
-   "default": 12
+   "addon": 3,
+   "default": 9,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 36
@@ -33,7 +34,6 @@
    "models/surgeon/citroen",
    "models/surgeon/citroen_int",
    "nature/plateau_blendgrassdirt",
-   "stone/castle01e",
    "stone/stonewall008",
    "stone/stonewall014b",
    "wood/blend_shingles004_snow",
@@ -41,7 +41,6 @@
    "wood/shingles003a",
    "wood/shingles004a",
    "wood/wallpaper02",
-   "wood/wood_halftimber004",
    "wood/woodbeam001",
    "wood/woodwall004b",
    "wood/woodwall028a"
@@ -50,10 +49,10 @@
  "models": {
   "looked_up": 34,
   "by_tier": {
-   "category": 9,
+   "category": 10,
    "default": 22,
    "detail": 1,
-   "map": 2
+   "map": 1
   }
  },
  "sounds": {
@@ -193,8 +192,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 113,
-  "fits": 1158,
+  "rescaled": 103,
+  "fits": 1168,
   "fitted_in": 1,
   "unmeasured": 39
  }
