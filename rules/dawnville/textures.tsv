@@ -1,0 +1,7 @@
+# Map tier for dawnville: cobbles were drawn as raw rock, plain dirty concrete floors as a tiled grid.
+stone/stonefloor006d_c17	pbr_cobblestone_pavement	
+stone/stonefloor006f_c17	pbr_cobblestone_pavement	
+concrete/concretefloor013a	pbr_Concrete044C	
+concrete/concretefloor013a_c17	pbr_Concrete044C	
+concrete/concretefloor013b	pbr_Concrete044C	
+concrete/concretefloor013c	pbr_Concrete044C	
