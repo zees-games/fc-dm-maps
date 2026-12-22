@@ -187,13 +187,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 31
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -257,6 +257,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -287,36 +297,6 @@
   },
   {
    "kind": "model",
-   "name": "crate",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 142
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_ceilinglightpanel",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -337,6 +317,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_latticetower",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/harbour_rooftop.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_pipestraight",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -354,6 +344,26 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_securityfence512",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_traincar",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -387,13 +397,33 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfloorlightbig",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 105
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_stairs-open",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 24
+   "uses": 26
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_city-kit-roads_electricity-pole-single",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "source": "Kenney City Kit - Roads",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -417,13 +447,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_nature-kit_cactus_tall",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 126
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_barrel",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 10
   },
   {
    "kind": "model",
@@ -434,16 +474,6 @@
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_134x47x6_c8a020",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 107
   },
   {
    "kind": "model",
@@ -537,6 +567,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_06",
+   "author": "Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_06",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_cabinet_02",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -564,6 +604,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "model",
@@ -604,6 +654,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -697,13 +757,13 @@
   },
   {
    "kind": "model",
-   "name": "radio",
+   "name": "signpost",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   }
  ]
 }
