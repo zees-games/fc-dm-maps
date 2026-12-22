@@ -615,12 +615,6 @@
   "flat": [
    "tools/toolsblack"
   ],
-  "unmapped": [
-   "linktexts/greycliff1",
-   "linktexts/greycliff2",
-   "linktexts/numbers",
-   "linktexts/thatch1"
-  ],
   "wrong": [
    "concrete/computerwall003b",
    "linktexts/thatch1",
