@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Plaster004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_broken_wall",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster004",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/broken_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 44
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -134,6 +134,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Plaster004",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster004",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -937,16 +947,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 37
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_armouredcarrier",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -1023,7 +1023,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 24
   },
   {
    "kind": "model",
@@ -1097,16 +1097,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_fantasy-town-kit_hedge",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/fantasy-town-kit",
-   "source": "Kenney Fantasy Town Kit",
-   "attribution": false,
-   "uses": 32
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_food-kit_cooking-knife",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -1153,7 +1143,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 16
+   "uses": 9
   },
   {
    "kind": "model",
@@ -1424,6 +1414,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_shrub_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 32
   },
   {
    "kind": "model",

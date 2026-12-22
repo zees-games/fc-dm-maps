@@ -898,15 +898,8 @@
  },
  "tunnel-rats": {},
  "vigilance": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "mapdesc/credits"
-  ],
-  "wrong": [
-   "nature/argentan_blendrubbledirt",
-   "rubble/blend_donner_rubble1_dirtfloor013a"
   ]
  },
  "ware": {},

@@ -1,0 +1,5 @@
+# Map tier for vigilance (map-refill): the floor rubble heaps drew no rock.
+^props_debris/floor_rubble1.mdl$	lib/dm_rubblepile	Gamespice (modelled for map)	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props_debris/floor_rubble3.mdl$	lib/dm_rubblepile	Gamespice (modelled for map)	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+# The hedges drew Kenney's teal block; a leafy shrub row reads as the original hedgerow.
+^props_foliage/hedge_(128|128_128high|256|256_128high).mdl$	lib/ph_shrub_02	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0

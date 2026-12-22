@@ -41,6 +41,7 @@
    "plaster/plasterwall010b",
    "plaster/plasterwall011a",
    "plaster/plasterwall011b",
+   "plaster/plasterwall012b",
    "plaster/plasterwall018d",
    "plaster/wallpaper001",
    "plaster/wallpaper002",
@@ -101,9 +102,10 @@
   "looked_up": 195,
   "by_tier": {
    "category": 35,
-   "default": 152,
+   "default": 146,
    "detail": 5,
    "fallback": 1,
+   "map": 6,
    "skybox": 2
   }
  },
@@ -278,10 +280,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 716,
+  "rescaled": 732,
   "boxed": 122,
-  "fits": 688,
-  "fitted_in": 8,
-  "unmeasured": 157
+  "fits": 672,
+  "fitted_in": 5,
+  "unmeasured": 171
  }
 }
