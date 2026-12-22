@@ -1,0 +1,6 @@
+# Map tier for anvil (2026-12-22). Doorway/arch props are open frames in the original; the shared picks draw closed orange doors and fence gates that block the view.
+^models/props_doors/doorway16_(wood|stone|stone_arched)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_doors/doorframe_0[2567]a\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_doors/(flash_arch[12]|arch192x32)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+# The original trees are bare winter deciduous, not palms; no CC0 bare tree in the library yet, so a small broadleaf.
+^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
