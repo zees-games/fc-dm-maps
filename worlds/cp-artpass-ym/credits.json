@@ -123,7 +123,7 @@
    "url": "https://ambientcg.com/view?id=WoodFloor035",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 99
+   "uses": 279
   },
   {
    "kind": "texture",
@@ -287,16 +287,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 180
-  },
-  {
-   "kind": "texture",
    "name": "pbr_patterned_clay_plaster",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -337,13 +327,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_patterned_brick_wall_03",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "url": "https://polyhaven.com/a/patterned_brick_wall_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -397,10 +387,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal063",
+   "name": "pbr_rough_plaster_brick_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_MetalWalkway003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal063",
+   "url": "https://ambientcg.com/view?id=MetalWalkway003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -683,7 +683,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 11
   },
   {
    "kind": "model",
@@ -773,7 +773,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 296
+   "uses": 297
   },
   {
    "kind": "model",

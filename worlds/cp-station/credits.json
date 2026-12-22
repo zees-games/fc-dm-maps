@@ -37,13 +37,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_patterned_brick_wall_03",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/patterned_brick_wall_03",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 28
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rough_plaster_brick_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 52
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -253,7 +263,7 @@
    "url": "https://ambientcg.com/view?id=Concrete022",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -304,16 +314,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 34
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 37
   },
   {
    "kind": "texture",
@@ -487,6 +487,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 30
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Planks004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -627,10 +637,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock022",
+   "name": "pbr_PavingStones004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock022",
+   "url": "https://ambientcg.com/view?id=PavingStones004",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -737,6 +747,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfluorotray",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 258
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_pipe-large-bump",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -757,16 +777,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 242
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_concrete_road_barrier",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -784,16 +794,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "model",

@@ -27,11 +27,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_marble_rock_02",
-   "author": "Amal Kumar",
+   "name": "pbr_Rock040",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_rock_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock040",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -83,7 +83,17 @@
    "url": "https://polyhaven.com/a/cobblestone_floor_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PavingStones067",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PavingStones067",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -317,10 +327,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_street_lamp_02",
-   "author": "Josh Dean",
+   "name": "lib/ph_portable_searchlight",
+   "author": "Elijah Cragg",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/street_lamp_02",
+   "url": "https://polyhaven.com/a/portable_searchlight",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6

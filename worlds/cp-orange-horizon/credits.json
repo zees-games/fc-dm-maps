@@ -447,13 +447,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-half",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 305
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_pipe-glass-large-junction",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 7
+   "uses": 5
   },
   {
    "kind": "model",
@@ -497,16 +507,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 277
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_CoffeeCart_01",
    "author": "Joe Seabuhr",
    "licence": "CC0-1.0",
@@ -544,16 +544,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 18
   },
   {
    "kind": "model",
@@ -634,16 +624,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "model",

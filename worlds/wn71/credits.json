@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001A",
+   "name": "pbr_Wallpaper001C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
+   "url": "https://ambientcg.com/view?id=Wallpaper001C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -51,6 +51,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Rock031",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wallpaper001A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -157,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones018",
+   "name": "pbr_PavingStones058",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones018",
+   "url": "https://ambientcg.com/view?id=PavingStones058",
    "source": "ambientCG",
    "attribution": false,
    "uses": 24
@@ -397,6 +407,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxhedgetall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 59
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_column-thin",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -407,16 +427,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_fantasy-town-kit_hedge-large",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/fantasy-town-kit",
-   "source": "Kenney Fantasy Town Kit",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_retro-urban-kit_tree-shrub",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -424,16 +434,6 @@
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_428x153x134_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 46
   },
   {
    "kind": "model",
@@ -457,10 +457,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_industrial_pipe_lamp",
-   "author": "Mateusz Sadek",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 37
@@ -473,7 +473,7 @@
    "url": "https://polyhaven.com/a/island_tree_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -624,16 +624,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",

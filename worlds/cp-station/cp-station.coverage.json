@@ -29,7 +29,6 @@
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall001b",
-   "concrete/concretewall001c",
    "concrete/concretewall001d",
    "concrete/concretewall001e",
    "concrete/concretewall002e",
@@ -223,10 +222,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 430,
+  "rescaled": 414,
   "boxed": 49,
   "fitted_in": 25,
-  "fits": 293,
-  "unmeasured": 242
+  "fits": 338,
+  "unmeasured": 213
  }
 }

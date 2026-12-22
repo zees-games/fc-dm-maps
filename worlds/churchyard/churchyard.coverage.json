@@ -37,21 +37,15 @@
    "stone/stonefloor002",
    "stone/stonestair001a",
    "stone/stonetrim001",
-   "stone/stonetrim001a",
    "stone/stonewall001a",
-   "stone/stonewall001b",
    "stone/stonewall002",
-   "stone/stonewall002a",
    "stone/stonewall002b",
    "stone/stonewall003a",
-   "stone/stonewall006b",
    "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall017",
-   "stone/stonewall025a",
    "stone/stonewall029b",
-   "stone/stonewall_kalt02",
    "wood/pwtrim1",
    "wood/pwtrim2",
    "wood/shingles001",
@@ -66,6 +60,7 @@
    "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodceiling002a",
+   "wood/wooddoor019a",
    "wood/woodfloor002",
    "wood/woodwall004b",
    "wood/woodwall028a"
@@ -236,11 +231,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 472,
-  "fits": 627,
+  "rescaled": 470,
+  "fits": 624,
   "fitted_in": 29,
   "boxed": 58,
   "rescaled_upright": 9,
-  "unmeasured": 145
+  "unmeasured": 150
  }
 }

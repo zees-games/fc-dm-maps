@@ -207,13 +207,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-half",
-   "author": "Kenney",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 2
+   "uses": 109
   },
   {
    "kind": "model",
@@ -227,40 +227,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_123x12x25_e8e8e0",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 97
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_painted_wooden_cabinet_02",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 8
