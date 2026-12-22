@@ -2,3 +2,17 @@
 mustafar/greenrocksbump	pbr_Rock031	
 complex/dys_trim3	pbr_Metal028	
 mustafar/extcable_d	pbr_Metal028	
+# pass 2: posters and screens were brick, paving, plank and terracotta walls (no free picture sets, so smooth panels in the source colour)
+mustafar/atlantis	pbr_Metal038	
+mustafar/colony	pbr_Metal038	
+mustafar/day	pbr_Metal038	
+mustafar/encompass	pbr_Metal038	
+mustafar/infernum	pbr_Metal038	
+mustafar/mustafar	pbr_Metal038	
+mustafar/sc_logo	pbr_Metal038	
+mustafar/scifiscreen001	pbr_Metal038	
+mustafar/scifiscreen002	pbr_Metal038	
+mustafar/customnightmare2	pbr_Metal038	
+mustafar/picon	pbr_Paint002	
+# wired trim was peeling wood
+mustafar/met_trim5	pbr_Metal028	

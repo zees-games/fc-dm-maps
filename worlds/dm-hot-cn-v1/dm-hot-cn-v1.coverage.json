@@ -8,12 +8,12 @@
   "drawn": 94,
   "by_tier": {
    "addon": 8,
-   "default": 83,
-   "map": 3
+   "default": 71,
+   "map": 15
   },
   "free_by_tier": {
-   "addon": 89,
-   "default": 4
+   "addon": 78,
+   "default": 15
   },
   "nearest_photo": [
    "complex/dys_trim3",
@@ -38,25 +38,20 @@
    "mustafar/asbase5",
    "mustafar/asdoor11",
    "mustafar/asdoor4",
-   "mustafar/atlantis",
    "mustafar/blackbarrel",
    "mustafar/boilertop",
    "mustafar/coldstairs",
-   "mustafar/colony",
    "mustafar/concretetest_s",
    "mustafar/cpubossdoor_s",
    "mustafar/cpupanels1b",
    "mustafar/ctile_05_unlit",
-   "mustafar/customnightmare2",
    "mustafar/d3elight2",
    "mustafar/d3g3pillar01",
    "mustafar/d3romdoor3",
    "mustafar/d3rometrim7",
    "mustafar/d3romewall3bump",
-   "mustafar/day",
    "mustafar/deldoorgutter2_enpro",
    "mustafar/deldoorgutter2_enpro_s",
-   "mustafar/encompass",
    "mustafar/enwall13a",
    "mustafar/enwall1a",
    "mustafar/enwall3a",
@@ -66,7 +61,6 @@
    "mustafar/ghotile3",
    "mustafar/gotbwall5",
    "mustafar/hall_striplight01l",
-   "mustafar/infernum",
    "mustafar/k7_efloor3",
    "mustafar/k7_esupport1",
    "mustafar/k7_ewall2b",
@@ -80,9 +74,7 @@
    "mustafar/metal2",
    "mustafar/metal3",
    "mustafar/metal5",
-   "mustafar/mustafar",
    "mustafar/outbuildings6",
-   "mustafar/picon",
    "mustafar/pmtesframe1",
    "mustafar/reactorfloor2",
    "mustafar/reactorfloor2b",
@@ -92,9 +84,6 @@
    "mustafar/romwall14",
    "mustafar/romwall3bump",
    "mustafar/rouge",
-   "mustafar/sc_logo",
-   "mustafar/scifiscreen001",
-   "mustafar/scifiscreen002",
    "mustafar/skpanel8",
    "mustafar/steribpanel1",
    "mustafar/steribpanel6",
@@ -106,7 +95,8 @@
   "looked_up": 30,
   "by_tier": {
    "category": 2,
-   "default": 28
+   "default": 24,
+   "map": 4
   }
  },
  "sounds": {
@@ -164,9 +154,9 @@
  },
  "prop_fit": {
   "rescaled": 599,
-  "boxed": 120,
   "fits": 428,
   "fitted_in": 10,
+  "boxed": 104,
   "unmeasured": 61
  }
 }

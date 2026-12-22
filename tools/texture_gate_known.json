@@ -616,11 +616,6 @@
    "rubble/ava_edge4"
   ]
  },
- "dm-hot-cn-v1": {
-  "wrong": [
-   "mustafar/concretetest_s"
-  ]
- },
  "dm-industrial-gamma": {
   "flat": [
    "tools/toolsblack"

@@ -1,0 +1,5 @@
+# Map tier for dm-hot-cn-v1 (map-refill): shared picks drew a blowtorch for the wall gas canisters, an antique table and an arcade cabinet for the combine consoles, an old TV for the monitor.
+^props_c17/canister01a\.mdl$	lib/dm_gascylindertall	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py	Gamespice (modelled for map)	CC0-1.0
+^props_combine/combine_interface002\.mdl$	lib/kenney_space-station-kit_computer-wide	Kenney Space Station Kit	https://kenney.nl/assets/space-station-kit	Kenney	CC0-1.0
+^props_combine/combine_interface003\.mdl$	lib/kenney_space-station-kit_computer-system	Kenney Space Station Kit	https://kenney.nl/assets/space-station-kit	Kenney	CC0-1.0
+^props_combine/combine_intmonitor003\.mdl$	lib/dm_controlmonitor	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
