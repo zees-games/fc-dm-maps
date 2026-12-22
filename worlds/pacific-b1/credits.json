@@ -47,13 +47,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Rock038",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock038",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_mossy_cobblestone",
    "author": "S\u01a1n Nguy\u1ec5n",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/mossy_cobblestone",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 57
+   "uses": 56
   },
   {
    "kind": "texture",
@@ -97,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_008",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_ThatchedRoof002A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_008",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=ThatchedRoof002A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 5
   },
@@ -183,7 +193,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 356
+   "uses": 132
   },
   {
    "kind": "model",
@@ -267,13 +277,13 @@
   },
   {
    "kind": "model",
-   "name": "plant",
+   "name": "pirate/palm",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 47
+   "uses": 271
   },
   {
    "kind": "model",

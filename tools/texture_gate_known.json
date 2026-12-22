@@ -983,10 +983,8 @@
  "oxe-battleground": {},
  "pacific-b1": {
   "unmapped": [
-   "dod_pacific/cs_cliff01",
    "dod_pacific/shermanclip",
-   "dod_pacific/treeclip",
-   "nature/hay001"
+   "dod_pacific/treeclip"
   ]
  },
  "poolhouse": {},

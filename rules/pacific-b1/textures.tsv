@@ -1,0 +1,5 @@
+# Map tier for pacific-b1: the island cliffs drew as mossy cobblestone and the hay as a concrete wall.
+dod_pacific/cs_cliff01	pbr_Rock038	
+dod_pacific/blendcliffgrass	pbr_Rock038	
+dod_pacific/blendcliffsand	pbr_Rock038	
+nature/hay001	pbr_ThatchedRoof002A	

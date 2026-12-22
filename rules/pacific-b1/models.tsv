@@ -1,0 +1,5 @@
+# Map tier for pacific-b1: a jungle island whose palms drew as broadleaf trees (the shared keyword row for tree wins over the palm row),
+# ground ferns and fronds as trees or potted plants and coconuts as tiny trees.
+palmy/(coconutpalm|nicepalma|palm03|palmabanan|palmachlup|palmahight|pearpalm)	pirate/palm	Kenney Pirate Kit	https://kenney.nl/assets/pirate-kit	Kenney	CC0-1.0
+palmy/(frond|kapradi|rostlina|plantpalm)	bush	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+palmy/kokos	rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0

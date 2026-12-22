@@ -8,8 +8,9 @@
   "drawn": 39,
   "by_tier": {
    "addon": 10,
-   "default": 5,
-   "fallback": 4
+   "default": 3,
+   "fallback": 2,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 36,
@@ -19,7 +20,6 @@
    "bg_bigrock_b2/cs_tent2",
    "dod_pacific/blendcliffgrass",
    "dod_pacific/blendcliffsand",
-   "dod_pacific/cs_cliff01",
    "models/cherokemodels/letadlo/sbd/sbd",
    "models/cherokemodels/palmy/bananatree_02",
    "models/cherokemodels/palmy/chlupypalm",
@@ -38,16 +38,16 @@
    "models/cherokemodels/palmy/tree_2meterpalmtrunk",
    "models/lduke/chicken/chicken2",
    "models/props/cs_office/clouds",
-   "models/props/cs_office/clouds2",
-   "nature/hay001"
+   "models/props/cs_office/clouds2"
   ]
  },
  "models": {
   "looked_up": 33,
   "by_tier": {
    "category": 3,
-   "default": 27,
+   "default": 12,
    "fallback": 1,
+   "map": 15,
    "skybox": 2
   }
  },
@@ -121,10 +121,8 @@
  },
  "lists": {
   "textures_unmapped": [
-   "DOD_PACIFIC/CS_CLIFF01",
    "DOD_PACIFIC/SHERMANCLIP",
-   "DOD_PACIFIC/TREECLIP",
-   "NATURE/HAY001"
+   "DOD_PACIFIC/TREECLIP"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -171,7 +169,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 2,
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 0,
