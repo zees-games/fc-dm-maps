@@ -7,23 +7,12 @@
   "looked_up": 14,
   "drawn": 14,
   "by_tier": {
-   "default": 9,
-   "map": 5
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 13
+   "addon": 14
   },
-  "nearest_photo": [
-   "customs/kk",
-   "customs/mck",
-   "my_lego/black_wall3d",
-   "my_lego/blue",
-   "my_lego/blue_block",
-   "my_lego/blue_wall3d",
-   "my_lego/orange",
-   "my_lego/orange_block",
-   "my_lego1/orange_wall3d"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,

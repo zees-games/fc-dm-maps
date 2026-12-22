@@ -561,15 +561,6 @@
    "cs_havana/white"
   ]
  },
- "gg-lego-arena": {
-  "wrong": [
-   "my_lego1/orange_wall3d",
-   "my_lego1/red",
-   "my_lego1/red_block",
-   "my_lego1/red_wall3d",
-   "my_lego1/white_wall3d"
-  ]
- },
  "gg-simpsons-x": {
   "flat": [
    "tools/toolsblack"

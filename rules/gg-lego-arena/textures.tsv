@@ -1,6 +1,15 @@
-# Map tier for gg-lego-arena: flat brick-toy colours drew as peeling ochre plaster, tan stone and grey; pin plain colour and brick-bond sets.
-my_lego1/red	pbr_Tiles037	
-my_lego1/red_block	pbr_Tiles037	
-my_lego1/red_wall3d	pbr_Tiles037	
-my_lego1/white_wall3d	pbr_Wallpaper001A	
-my_lego1/orange_wall3d	pbr_PaintedPlaster004	
+# Map tier for gg-lego-arena: brick-toy colours. The game draws a set's own colour (a pin's tint is not drawn), so every row takes a set already in the original's colour.
+my_lego1/red	pbr_PaintedWood003	
+my_lego1/red_block	pbr_PaintedWood003	
+my_lego1/red_wall3d	pbr_PaintedWood003	
+my_lego1/orange_wall3d	pbr_Paint001	
+my_lego/orange	pbr_Paint001	
+my_lego/orange_block	pbr_Paint001	
+my_lego/blue	pbr_Fabric074	
+my_lego/blue_block	pbr_Fabric074	
+my_lego/blue_wall3d	pbr_Fabric074	
+my_lego1/white	pbr_Tiles010	
+my_lego1/white_wall3d	pbr_Tiles136B	
+my_lego/black_wall3d	pbr_PaintedBricks005	
+customs/kk	pbr_Tiles058	
+customs/mck	pbr_Tiles058	
