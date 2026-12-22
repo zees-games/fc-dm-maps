@@ -7,10 +7,10 @@
   "looked_up": 162,
   "drawn": 164,
   "by_tier": {
-   "addon": 118,
-   "default": 37,
+   "addon": 110,
+   "default": 35,
    "fallback": 1,
-   "map": 6
+   "map": 16
   },
   "free_by_tier": {
    "addon": 153,
@@ -18,34 +18,27 @@
   },
   "nearest_photo": [
    "brick/brickwall040b",
-   "buildings/gen12",
-   "concrete/concretetrim001a",
+   "concrete/concretewall007d",
+   "concrete/concretewall061a",
+   "concrete/concretewall071f",
    "concrete/curbredaparking",
    "cs_assault/assault_brick2c",
    "cs_italy/cobble04",
    "cs_italy/pcon2trim",
-   "cs_italy/ptilefloor1",
    "de_aztec/trim32",
-   "de_cbble/cratebig01c",
-   "de_cbble/trim03",
    "de_chateau/brickhmrtr",
    "de_dust/picrate2",
    "de_train/blendgrassdirt001a",
-   "metal/metaldoor003a",
    "nature/blendcliffgrass001a",
    "nature/blendgrassdirt001a",
    "nature/grassfloor002a",
+   "plaster/milwall001",
    "props/signwarning001c",
    "shadertest/sphericalenvmap",
    "stone/infbasea",
    "stone/infbasec",
    "stone/stonewall029b",
-   "wood/milwall012",
-   "wood/milwndw003",
-   "wood/milwndw004",
    "wood/wooddoor010a",
-   "wood/woodwall020a",
-   "wood/woodwall037a",
    "wood/woodwall045a",
    "wood/woodwall045b",
    "wood/woodwall045c"
@@ -134,10 +127,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 372,
+  "rescaled": 368,
   "boxed": 33,
-  "fits": 294,
-  "fitted_in": 43,
+  "fits": 298,
+  "fitted_in": 39,
   "rescaled_upright": 11,
   "unmeasured": 17
  }
