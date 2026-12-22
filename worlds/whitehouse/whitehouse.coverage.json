@@ -7,19 +7,18 @@
   "looked_up": 51,
   "drawn": 52,
   "by_tier": {
-   "addon": 44,
-   "default": 5,
-   "fallback": 2
+   "addon": 38,
+   "default": 4,
+   "fallback": 1,
+   "map": 8
   },
   "free_by_tier": {
    "addon": 50,
    "default": 2
   },
   "nearest_photo": [
-   "cs_italy/marketwall04",
    "de_chateau/floor01",
    "de_piranesi/walltrim01",
-   "de_prodigy/floor05",
    "models/props/de_train/barrel0008",
    "nature/blendgrassgravel001a",
    "nature/grassfloor002a",
@@ -27,10 +26,11 @@
   ]
  },
  "models": {
-  "looked_up": 76,
+  "looked_up": 78,
   "by_tier": {
    "category": 1,
-   "default": 75
+   "default": 75,
+   "dropped": 2
   }
  },
  "sounds": {
@@ -75,7 +75,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "DE_PRODIGY/FLOOR05",
    "MODELS/PROPS/DE_TRAIN/BARREL0008"
   ],
   "textures_flat": [],
@@ -97,7 +96,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 1,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
