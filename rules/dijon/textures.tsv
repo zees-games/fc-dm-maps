@@ -1,6 +1,6 @@
 # Map tier for dijon: name-semantic picks where the automatic colour match chose a wrong kind (a floor on a climbing wall, wood shingles on painted planks).
 stone/stonefloor011a	pbr_cobblestone_floor_07	
-wood/woodshingles002a	pbr_grey_roof_tiles	
+wood/woodshingles002a	pbr_RoofingTiles003	
 stone/stonewall024a	pbr_stone_tile_wall	
 stone/stonewall044a	pbr_stone_wall_04	
 stone/stonewall025a	pbr_rough_block_wall	
@@ -8,12 +8,22 @@ stone/stonewall004a	pbr_white_sandstone_blocks_02
 plaster/cellarwall01c	pbr_stone_wall_04	
 wood/woodfloor006b	pbr_old_wood_floor	
 wood/woodfloor005a	pbr_old_wood_floor	
-ground/flash_ground_blend	pbr_Ground037	
+ground/flash_ground_blend	pbr_Grass001	
 stone/stonefloor006a	pbr_cobblestone_pavement	
-stone/stonefloor002b	pbr_stone_pavers	
+stone/stonefloor002b	pbr_rock_tile_floor	
 stone/stonewall036	pbr_stone_tile_wall	
-building_template/building_template028a	pbr_stone_block_wall	
+building_template/building_template028a	pbr_Bricks076B	
 wood/woodwall006a	pbr_old_planks_02	
-wood/shingles004	pbr_grey_roof_tiles	
-wood/shingles001	pbr_grey_roof_tiles	
-wood/shingles003	pbr_grey_roof_tiles	
+wood/shingles004	pbr_RoofingTiles003	
+wood/shingles001	pbr_RoofingTiles003	
+wood/shingles003	pbr_RoofingTiles003	
+plaster/wallpaper005	pbr_distressed_painted_planks	
+plaster/wallpaper002a	pbr_distressed_painted_planks	
+plaster/wallpaper003a	pbr_distressed_painted_planks	
+plaster/wallpaper004	pbr_distressed_painted_planks	
+plaster/wallpaper006	pbr_Plaster007	
+plaster/plasterwall004	pbr_Plaster007	
+plaster/plasterwall004b	pbr_Plaster007	
+plaster/plasterwall046c	pbr_Plaster007	
+plaster/plasterwall046b	pbr_Plaster007	
+plaster/plasterwall005c	pbr_Plaster007	

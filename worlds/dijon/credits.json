@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_Bricks076B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks076B",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=RoofingTiles013A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 45
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -57,30 +57,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
+   "name": "pbr_RoofingTiles003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "url": "https://ambientcg.com/view?id=RoofingTiles003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 80
+   "uses": 96
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_weathered_peeling_timber",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/weathered_peeling_timber",
+   "url": "https://polyhaven.com/a/old_planks_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 38
@@ -93,24 +83,24 @@
    "url": "https://ambientcg.com/view?id=Ground045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 3
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tiles_02",
+   "name": "pbr_rock_tile_floor",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tiles_02",
+   "url": "https://polyhaven.com/a/rock_tile_floor",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 19
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tiles_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_cobblestone_floor_07",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tiles_02",
+   "url": "https://polyhaven.com/a/cobblestone_floor_07",
    "source": "polyhaven",
    "attribution": false,
    "uses": 13
@@ -157,6 +147,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_stone_tiles_02",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_tiles_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Rocks004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -174,6 +174,26 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_RoofingTiles004",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 53
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_wood_peeling_paint_weathered",
+   "author": "Rob Tuytel, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -213,7 +233,7 @@
    "url": "https://polyhaven.com/a/stone_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 29
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -257,6 +277,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Grass001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_block_wall",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -273,17 +303,17 @@
    "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 42
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks008",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks008",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_pavement",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -337,16 +367,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_plastered_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -393,7 +413,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -473,7 +493,7 @@
    "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 44
+   "uses": 59
   },
   {
    "kind": "texture",
@@ -563,7 +583,7 @@
    "url": "https://polyhaven.com/a/distressed_painted_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -643,7 +663,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 18
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -653,7 +673,7 @@
    "url": "https://polyhaven.com/a/white_rough_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 18
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -664,16 +684,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wallpaper002C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
@@ -837,16 +847,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks076B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks076B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -937,6 +937,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Rocks008",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rocks008",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PaintedMetal018",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -967,16 +977,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_decrepit_wallpaper",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/decrepit_wallpaper",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PavingStones109",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -984,16 +984,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",
@@ -1027,6 +1017,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_patterned_plaster_wall",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/patterned_plaster_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PaintedPlaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1047,6 +1047,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_decrepit_wallpaper",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_herringbone_concrete_tile_03",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -1064,16 +1074,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_exterior_wall_cladding_03",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 10
   },
   {
    "kind": "texture",
@@ -1187,16 +1187,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1244,16 +1234,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 0
-  },
-  {
-   "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 141
   },
   {
    "kind": "model",
