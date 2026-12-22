@@ -12,8 +12,8 @@
    "map": 25
   },
   "free_by_tier": {
-   "addon": 130,
-   "default": 12
+   "addon": 126,
+   "default": 16
   },
   "nearest_photo": [
    "concrete/concretewall013d",
@@ -21,6 +21,7 @@
    "de_piranesi/walltrim01",
    "de_train/blendgraveldirt001a",
    "metal/metalwall061h",
+   "metal/metalwall065f",
    "metal/metalwall068a",
    "wood/infflra",
    "wood/woodwall037a"

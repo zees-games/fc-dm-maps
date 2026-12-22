@@ -113,7 +113,7 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 69
+   "uses": 62
   },
   {
    "kind": "texture",
@@ -293,7 +293,7 @@
    "url": "https://ambientcg.com/view?id=SheetMetal001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -427,16 +427,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_04",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_04",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal027",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -513,7 +503,7 @@
    "url": "https://ambientcg.com/view?id=MetalPlates007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -614,6 +604,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rusty_metal_04",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rusty_metal_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
