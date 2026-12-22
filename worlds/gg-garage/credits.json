@@ -43,7 +43,17 @@
    "url": "https://ambientcg.com/view?id=Concrete043A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 18
+   "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_block_wall",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_block_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -57,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal024",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_painted_metal_shutter",
+   "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal024",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/painted_metal_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 17
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -92,6 +102,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/concrete_wall_001",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal037",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal037",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 7
   },
@@ -147,7 +167,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_cinder_block",
+   "name": "lib/dm_cinder_block_upright",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/cinder_block.py",
