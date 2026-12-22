@@ -1,0 +1,13 @@
+# Map tier for cp-towerbridge: one 3D-skybox cloud sheet took paving; the how-to-play boards, computer panels, hazard strip and beams were unnamed.
+skybox/cloud001c	pbr_blue_plaster_wall	
+skybox/cloud001d	pbr_blue_plaster_wall	
+tb/tb1	pbr_Metal032	
+tb/tb2	pbr_Metal032	
+tb/tb3	pbr_Metal032	
+tb/tb4	pbr_Metal032	
+tb/tb5	pbr_Metal032	
+props/computer_panel_001b	pbr_Metal019	
+props/computer_panel_004b	pbr_Metal031	
+signs/hazard_yellow001	pbr_PaintedMetal009	
+metal/ibeam002	pbr_Metal019	
+metal/ibeam001b	pbr_Metal019	

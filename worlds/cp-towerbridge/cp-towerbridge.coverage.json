@@ -7,9 +7,9 @@
   "looked_up": 46,
   "drawn": 46,
   "by_tier": {
-   "addon": 11,
-   "default": 27,
-   "fallback": 8
+   "addon": 10,
+   "default": 24,
+   "map": 12
   },
   "free_by_tier": {
    "addon": 43,
@@ -30,22 +30,11 @@
    "concrete/concretewall013b",
    "metal/chicken_wire001",
    "metal/floorplate01",
-   "metal/ibeam001b",
    "metal/ibeam003b",
    "metal/imetal001b",
    "metal/imetal005",
    "metal/metalchrome002",
-   "metal/metalshutters001a",
    "metal/wall025",
-   "props/computer_panel_001b",
-   "props/computer_panel_004b",
-   "signs/hazard_yellow001",
-   "skybox/cloud001c",
-   "skybox/cloud001d",
-   "tb/tb1",
-   "tb/tb3",
-   "tb/tb4",
-   "tb/tb5",
    "tile/floor_tile_001a"
   ]
  },
@@ -104,16 +93,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "PROPS/COMPUTER_PANEL_001B",
-   "PROPS/COMPUTER_PANEL_004B",
-   "SIGNS/HAZARD_YELLOW001",
-   "TB/TB1",
-   "TB/TB2",
-   "TB/TB3",
-   "TB/TB4",
-   "TB/TB5"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_mining/minehead.mdl",
@@ -152,7 +132,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 8,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 2,

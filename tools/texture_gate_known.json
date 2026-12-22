@@ -418,19 +418,6 @@
    "tb/tb3",
    "tb/tb4",
    "tb/tb5"
-  ],
-  "unmapped": [
-   "props/computer_panel_001b",
-   "props/computer_panel_004b",
-   "signs/hazard_yellow001",
-   "tb/tb1",
-   "tb/tb2",
-   "tb/tb3",
-   "tb/tb4",
-   "tb/tb5"
-  ],
-  "wrong": [
-   "metal/ibeam002"
   ]
  },
  "cp-toystore": {
