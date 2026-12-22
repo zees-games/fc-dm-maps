@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground037",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gravel_floor",
+   "author": "Jenelle van Heerden, Matterfield",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground037",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/gravel_floor",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 47
+   "uses": 58
   },
   {
    "kind": "texture",
@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gravel_floor",
-   "author": "Jenelle van Heerden, Matterfield",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/gravel_floor",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood085B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -137,11 +127,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 3
   },
@@ -267,10 +257,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -477,6 +467,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxcattails",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 262
+  },
+  {
+   "kind": "model",
    "name": "lib/fxtowelrack",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -507,6 +507,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_furniture-kit_kitchenFridgeLarge",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_graveyard-kit_hay-bale",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -524,16 +534,6 @@
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_11x44x34_5a5e5c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 232
   },
   {
    "kind": "model",
@@ -587,26 +587,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_potted_plant_01",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -623,7 +603,7 @@
    "url": "https://polyhaven.com/a/potted_plant_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 26
+   "uses": 4
   },
   {
    "kind": "model",

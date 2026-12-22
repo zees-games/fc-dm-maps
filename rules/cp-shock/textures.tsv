@@ -4,3 +4,7 @@ wood/wall020b	pbr_Planks037A
 wood/wall001	pbr_PaintedWood009C	
 tile/tile_ceiling_001a	pbr_OfficeCeiling001	
 concrete/concretewall008b	pbr_Concrete030	
+# The dustbowl ground drew as green lawn (Ground037); the original is bare red-brown dirt. The hazard strip drew as rusty paint.
+nature/blendgroundtograss001	pbr_gravel_floor	
+nature/blendgroundtograss001_wvt_patch	pbr_gravel_floor	
+props/hazardstrip001a	pbr_gs_hazard_yellow	

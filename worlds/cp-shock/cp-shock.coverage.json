@@ -8,9 +8,9 @@
   "drawn": 59,
   "by_tier": {
    "addon": 2,
-   "default": 50,
+   "default": 47,
    "fallback": 2,
-   "map": 5
+   "map": 8
   },
   "free_by_tier": {
    "addon": 53,
@@ -41,15 +41,12 @@
    "metal/wall025",
    "metal/wall026",
    "nature/blendgroundtograss001",
-   "nature/blendgroundtograss001_wvt_patch",
    "nature/blendrockground004",
-   "nature/blendrockgroundwall003_wvt_patch",
    "nature/ground_01",
    "nature/ground_04",
    "nature/rockwall004",
    "props/cobweb001",
    "props/computer_panel_002b",
-   "props/hazardstrip001a",
    "tile/floor_tile_005a",
    "tile/floor_tile_007a",
    "wood/wood_beam02",
@@ -68,9 +65,10 @@
   "looked_up": 110,
   "by_tier": {
    "category": 34,
-   "default": 60,
+   "default": 59,
    "detail": 9,
    "fallback": 6,
+   "map": 1,
    "skybox": 1
   }
  },
@@ -193,8 +191,8 @@
  "prop_fit": {
   "rescaled": 433,
   "boxed": 56,
-  "fits": 379,
+  "fits": 389,
   "fitted_in": 40,
-  "unmeasured": 232
+  "unmeasured": 222
  }
 }
