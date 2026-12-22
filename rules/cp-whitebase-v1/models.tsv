@@ -1,0 +1,4 @@
+# Map tier for cp-whitebase-v1: the skybox tree, rock and boxcar drew flat stand-ins.
+^props_farm/tree001_skybox\.mdl$	lib/kenney_nature-kit_tree_simple	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props_mining/rock003_skybox\.mdl$	lib/ph_namaqualand_boulder_06	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_06	Greg Zaal, Jenelle van Heerden	CC0-1.0
+^props_skybox/train_boxcar_noladder_skybox\.mdl$	lib/dm_traincar	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py	Gamespice (modelled for map)	CC0-1.0

@@ -1,5 +1,5 @@
 # Map tier for cp-whitebase-v1: no VTF for these, so each is picked by the original's average colour; screens have no free screen set and get a plain painted or dark metal.
-nature/grass_02	pbr_Ground037	
+nature/grass_02	pbr_Ground077	
 nature/sewer_water001_bottom	pbr_Ground032	
 wood/wall020b	pbr_weathered_planks	
 concrete/concretewall006	pbr_PaintedWood004	
@@ -19,3 +19,12 @@ models/props_gameplay/cap_point_base_blue	pbr_Metal030
 models/props_farm/silo002	pbr_MetalPlates005	
 models/props_spytech/computer_radar	pbr_rusty_metal_04	
 concrete/concretewall008c	pbr_PaintedPlaster006	
+# Pass 2: the drawn set had the wrong structure (perforated, diamond plate or flat) against the original.
+metal/metalpipe005a	pbr_rusty_painted_metal	
+metal/metalwall101a	pbr_corrugated_iron_02	
+vehicle/metaltrain002d	pbr_corrugated_iron	
+props/metalfreezerstainless01a	pbr_Metal038	
+metal/metalgrate011a	pbr_MetalWalkway006	
+metal/metalgrate014a	pbr_MetalWalkway001	
+metal/metalpipe009a	pbr_MetalPlates001	
+metal/metalpipe001a	pbr_SheetMetal001	

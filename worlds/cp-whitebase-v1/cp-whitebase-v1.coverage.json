@@ -7,10 +7,10 @@
   "looked_up": 93,
   "drawn": 94,
   "by_tier": {
-   "addon": 27,
+   "addon": 19,
    "default": 42,
    "fallback": 4,
-   "map": 20
+   "map": 28
   },
   "free_by_tier": {
    "addon": 84,
@@ -35,7 +35,6 @@
    "metal/ibeam003b",
    "metal/imetal001",
    "metal/imetal001b",
-   "metal/imetal002",
    "metal/imetal003",
    "metal/imetal005",
    "metal/metalchrome001",
@@ -63,9 +62,10 @@
   "looked_up": 89,
   "by_tier": {
    "category": 18,
-   "default": 56,
+   "default": 53,
    "detail": 2,
    "fallback": 1,
+   "map": 3,
    "skybox": 12
   }
  },
@@ -211,9 +211,9 @@
  },
  "prop_fit": {
   "rescaled": 551,
-  "boxed": 64,
+  "boxed": 62,
   "fitted_in": 120,
-  "fits": 241,
+  "fits": 249,
   "unmeasured": 291
  }
 }
