@@ -1,0 +1,9 @@
+# Map tier for ctf-canyon-final (map-refill): shared picks drew a picnic table for the desk and a fire pit for a rock.
+^models/props_spytech/desk\.mdl$	lib/ph_metal_office_desk	Poly Haven	https://polyhaven.com/a/metal_office_desk	Ulan Cabanilla	CC0-1.0
+^models/props_spytech/spytech_hanging_light_52\.mdl$	lib/ph_hanging_industrial_lamp	Poly Haven	https://polyhaven.com/a/hanging_industrial_lamp	Kuutti Siitonen	CC0-1.0
+^models/props_spytech/control_room_console0[1-4]\.mdl$	lib/kenney_space-station-kit_computer-system	Kenney Space Station Kit	https://kenney.nl/assets/space-station-kit	Kenney	CC0-1.0
+^models/props_spytech/watercooler\.mdl$	lib/fxcooler	Modelled for dot-map	https://github.com/modcommunity/dot-map	TMC (modelled for dot-map)	CC0-1.0
+^models/props_gameplay/resupply_locker\.mdl$	lib/ph_utility_box_02	Poly Haven	https://polyhaven.com/a/utility_box_02	James Ray Cock	CC0-1.0
+^models/props_2fort/locker001\.mdl$	lib/ph_utility_box_01	Poly Haven	https://polyhaven.com/a/utility_box_01	James Ray Cock	CC0-1.0
+^models/props_nature/rock_worn001\.mdl$	lib/ph_namaqualand_boulder_06	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_06	Greg Zaal, Jenelle van Heerden	CC0-1.0
+^models/props_farm/wooden_barrel\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0

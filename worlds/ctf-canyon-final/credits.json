@@ -73,7 +73,7 @@
    "url": "https://polyhaven.com/a/stone_embedded_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -127,13 +127,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_008",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Plaster004",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_008",
+   "url": "https://ambientcg.com/view?id=Plaster004",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 24
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_floor_painted",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_floor_painted",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -217,16 +227,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -237,13 +237,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_white_plaster_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/white_plaster_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 17
+  },
+  {
+   "kind": "texture",
    "name": "pbr_plaster_stone_wall_01",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 26
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -307,13 +317,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete011",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete011",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -587,6 +597,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_plastered_wall_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plastered_wall_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_gs_hazard_yellow",
    "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
@@ -646,16 +666,6 @@
    "uses": 1
   },
   {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
    "kind": "model",
    "name": "factory/door",
    "author": "Kenney",
@@ -663,7 +673,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 32
+   "uses": 4
   },
   {
    "kind": "model",
@@ -673,7 +683,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 18
+   "uses": 4
   },
   {
    "kind": "model",
@@ -713,7 +723,7 @@
    "url": "https://github.com/modcommunity/dot-map",
    "source": "Modelled for dot-map",
    "attribution": false,
-   "uses": 8
+   "uses": 10
   },
   {
    "kind": "model",
@@ -723,7 +733,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 289
+   "uses": 287
   },
   {
    "kind": "model",
@@ -734,6 +744,16 @@
    "source": "Kenney Car Kit",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_space-station-kit_computer-system",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/space-station-kit",
+   "source": "Kenney Space Station Kit",
+   "attribution": false,
+   "uses": 28
   },
   {
    "kind": "model",
@@ -764,6 +784,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_hanging_industrial_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "model",
@@ -807,13 +837,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
+   "name": "lib/ph_metal_office_desk",
+   "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "url": "https://polyhaven.com/a/metal_office_desk",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 14
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_06",
+   "author": "Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_06",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -867,16 +907,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_stone_fire_pit",
-   "author": "Sebastian Platen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_fire_pit",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -887,13 +917,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_utility_box_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/utility_box_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_utility_box_02",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/utility_box_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 10
   },
   {
    "kind": "model",
@@ -917,10 +957,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_wooden_picnic_table",
-   "author": "Ulan Cabanilla",
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_picnic_table",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -1003,7 +1043,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "model",

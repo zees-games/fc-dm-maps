@@ -7,24 +7,19 @@
   "looked_up": 76,
   "drawn": 77,
   "by_tier": {
-   "addon": 5,
-   "default": 57,
-   "map": 14
+   "addon": 4,
+   "default": 52,
+   "map": 20
   },
   "free_by_tier": {
    "addon": 76,
    "default": 1
   },
   "nearest_photo": [
-   "brick/wall028",
    "brick/wall029",
    "concrete/computerwall002",
    "concrete/computerwall003c",
-   "concrete/computerwall004",
-   "concrete/computerwall005b",
    "concrete/computerwall005c",
-   "concrete/computerwall005e",
-   "concrete/computerwall006b",
    "concrete/computerwall010",
    "concrete/concretefloor003",
    "concrete/concretefloor004",
@@ -72,17 +67,17 @@
    "wood/grain_elevator_facade_02",
    "wood/grain_elevator_silo_01",
    "wood/grain_elevator_silo_07",
-   "wood/grain_elevator_silo_09",
-   "wood/wall009"
+   "wood/grain_elevator_silo_09"
   ]
  },
  "models": {
   "looked_up": 102,
   "by_tier": {
-   "category": 26,
-   "default": 65,
+   "category": 22,
+   "default": 59,
    "detail": 4,
-   "fallback": 7
+   "fallback": 6,
+   "map": 11
   }
  },
  "sounds": {
@@ -134,8 +129,7 @@
    "props_2fort/frog.mdl",
    "props_gameplay/weight_scale.mdl",
    "props_hydro/wall_map.mdl",
-   "props_spytech/fire_bell02.mdl",
-   "props_spytech/watercooler.mdl"
+   "props_spytech/fire_bell02.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -163,7 +157,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 6,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 5,
@@ -173,10 +167,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 329,
-  "fits": 356,
+  "rescaled": 373,
+  "fits": 344,
   "boxed": 34,
   "fitted_in": 12,
-  "unmeasured": 171
+  "unmeasured": 169
  }
 }
