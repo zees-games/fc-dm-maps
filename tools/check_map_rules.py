@@ -30,6 +30,12 @@ def norm(free):
     return free.split(":", 1)[-1].removeprefix("pbr_")
 
 
+def honoured(drawn, pin):
+    if pin == "devgrid":    # the converter's own grid is drawn as generated:devgrid:<the original's colour>
+        return drawn.startswith("generated:devgrid")
+    return norm(drawn) == norm(pin)
+
+
 def main(ids):
     bad = 0
     rules = os.path.join(ROOT, "rules")
@@ -46,7 +52,7 @@ def main(ids):
         seen = {}
         for s in json.load(open(world, encoding="utf-8")).get("surfaces", []):
             m = str(s.get("material", "")).lower()
-            if m in want and norm(str(s.get("free", ""))) != norm(want[m]):
+            if m in want and not honoured(str(s.get("free", "")), want[m]):
                 seen.setdefault((m, s.get("free")), 0)
                 seen[(m, s.get("free"))] += 1
         for (m, free), n in sorted(seen.items()):

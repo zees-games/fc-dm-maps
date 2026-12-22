@@ -1,7 +1,4 @@
 models/props_pipes/pipeset_metal	pbr_Metal036	
-metal/metalgrate002a	pbr_MetalWalkway014
-metal/metalgrate013b	pbr_MetalWalkway001
-metal/metalgrate014a	pbr_MetalWalkway001
 metal/metalfloor007a	pbr_MetalWalkway001
 nature/dirtfloor005b	pbr_tarred_gravel
 # the wooden crates stay wood (every other dev/ texture keeps the converter grid)
