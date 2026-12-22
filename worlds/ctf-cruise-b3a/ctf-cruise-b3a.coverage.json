@@ -8,24 +8,20 @@
   "drawn": 63,
   "by_tier": {
    "addon": 5,
-   "default": 49,
-   "fallback": 1,
-   "map": 9
+   "default": 47,
+   "map": 12
   },
   "free_by_tier": {
-   "addon": 57,
+   "addon": 56,
    "default": 5
   },
   "nearest_photo": [
    "brick/wall029",
-   "cable/cable",
    "concrete/computerwall003a",
    "concrete/computerwall005b",
    "concrete/computerwall011",
    "concrete/concretewall004",
    "concrete/concretewall015",
-   "ctf_cruise/metal_hull_01",
-   "ctf_cruise/metal_hull_03",
    "ctf_cruise/metal_hull_04",
    "metal/chicken_wire001",
    "metal/ibeam001b",
@@ -48,7 +44,6 @@
    "nature/dirtground002",
    "nature/grass_03",
    "props/metaldoor01_96_noentry",
-   "signs/hazard_yellow001",
    "skybox/card002",
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
@@ -121,9 +116,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "SIGNS/HAZARD_YELLOW001"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "props_2fort/frog.mdl",
@@ -159,7 +152,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 0,
@@ -171,10 +164,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 389,
-  "unmeasured": 161,
-  "fitted_in": 12,
-  "fits": 312,
+  "rescaled": 368,
+  "unmeasured": 141,
+  "fitted_in": 10,
+  "fits": 353,
   "boxed": 4
  }
 }

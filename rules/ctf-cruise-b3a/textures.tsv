@@ -1,10 +1,16 @@
-# Map tier for ctf-cruise-b3a: a ship interior. The name words picked pebble concrete for orange painted walls, stone tiles for the ceiling and diamond plate for the red hull; pin by the original colour and kind.
+# Map tier for ctf-cruise-b3a: a ship interior. The name words picked pebble concrete for orange painted walls, stone tiles for the ceiling and diamond plate for the hull; pin by the original colour and kind.
 tile/tile_ceiling_001a	pbr_PaintedPlaster006	
+# The hull and cabin walls are flat paint: white, deep red (red side) and navy (blue side). Library sets are drawn untinted
+# and have no plain dark red, so the red hull stays on the red-brown corrugated iron.
+ctf_cruise/metal_hull_01	pbr_Wallpaper001A	
 ctf_cruise/metal_hull_02	pbr_rusty_corrugated_iron	
+ctf_cruise/metal_hull_03	pbr_PaintedWood007A	
 concrete/computerwall003	pbr_Clay001	
 concrete/computerwall003b	pbr_Clay001	
 concrete/concretewall015	pbr_Plaster002	
 wood/wall019	pbr_Plaster002	
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
+# The hazard sign: mustard paint within the colour gate (the striped set is too dark for this yellow).
+signs/hazard_yellow001	pbr_PaintedPlaster007	
 dev/dev_measuregeneric01	pbr_Clay001	

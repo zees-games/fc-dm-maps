@@ -387,9 +387,6 @@
   ]
  },
  "ctf-cruise-b3a": {
-  "unmapped": [
-   "signs/hazard_yellow001"
-  ],
   "wrong": [
    "dev/dev_measuregeneric01"
   ]
