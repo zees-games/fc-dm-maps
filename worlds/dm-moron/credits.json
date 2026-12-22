@@ -17,53 +17,43 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Granite002A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_whitewashed_brick",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Granite002A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/whitewashed_brick",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_marble_rock_02",
-   "author": "Amal Kumar",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_rock_02",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 29
+   "uses": 48
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock040",
+   "name": "pbr_Bricks082B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock040",
+   "url": "https://ambientcg.com/view?id=Bricks082B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 19
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock049",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_wall",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock049",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones032",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones032",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -114,16 +104,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_marble_01",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   }
  ]
 }
