@@ -1,0 +1,4 @@
+# Map tier for mendrion: the militia crates are brown wooden crates (the shared pick draws green army ones).
+^models/props/cs_militia/crate_(extrasmall|extralarge|stack)mill\.mdl$	lib/dm_wood_crate_cube	Gamespice map Blender remodel	https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py	Gamespice (modelled for map)	CC0-1.0
+# The dryer cartons drew as a tiled block and a planter box.
+^models/props/cs_assault/dryer_box2?\.mdl$	lib/ph_cardboard_box_01	Poly Haven	https://polyhaven.com/a/cardboard_box_01	Rahul Chaudhary	CC0-1.0

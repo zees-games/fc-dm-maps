@@ -27,20 +27,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
   },
   {
    "kind": "texture",
-   "name": "pbr_decrepit_wallpaper",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_wall_008",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "url": "https://polyhaven.com/a/concrete_wall_008",
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_CorrugatedSteel007A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_corrugated_iron_02",
+   "author": "Jenelle van Heerden, Sergej Majboroda",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel007A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/corrugated_iron_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -106,36 +106,6 @@
    "uses": 2
   },
   {
-   "kind": "texture",
-   "name": "pbr_metal_plate_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_appliancebox",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/household.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_milcrate",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 23
-  },
-  {
    "kind": "model",
    "name": "lib/dm_pylontall",
    "author": "Gamespice (modelled for map)",
@@ -158,16 +128,16 @@
   {
    "kind": "model",
    "name": "lib/dm_wood_crate_cube",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
-   "source": "Gamespice map Blender remodel",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/wood_crate.py",
+   "source": "dot-map Blender remodel",
    "attribution": false,
-   "uses": 16
+   "uses": 39
   },
   {
    "kind": "model",
-   "name": "lib/own_set_225x96x10_2a4a7a_chaintrainstationsig932cfd",
+   "name": "lib/own_set_225x96x10_2a4a7a_chaintrainstationsig932cfdr7aaf",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
@@ -177,13 +147,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_planter_box_03",
-   "author": "James Ray Cock",
+   "name": "lib/ph_cardboard_box_01",
+   "author": "Rahul Chaudhary",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/planter_box_03",
+   "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 10
   },
   {
    "kind": "model",
