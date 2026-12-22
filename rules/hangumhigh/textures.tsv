@@ -1,0 +1,7 @@
+# Map tier for hangumhigh, picked against the originals: the mossy ground was drawn as planks, the plain concrete wall as mossy plaster, panel metal as diamond plate and corrugated iron.
+nature/blendprodconcgrass	pbr_Ground001	
+concrete/concretewall011c	pbr_concrete_wall_001	
+metal/metalfloor003a	pbr_concrete_tiles_02	
+metal/metalwall005b	pbr_concrete_tiles_02	
+concrete/concretefloor026a	pbr_Concrete017	
+cs_havana/white	pbr_OfficeCeiling001	
