@@ -7,8 +7,9 @@
   "looked_up": 45,
   "drawn": 44,
   "by_tier": {
-   "addon": 38,
-   "default": 7
+   "addon": 29,
+   "default": 7,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 42,
@@ -17,6 +18,7 @@
   "nearest_photo": [
    "building_template/building_template002b",
    "cs_italy/plasterwall04b",
+   "de_prodigy/ceiling01",
    "metal/metalroof008a_cheap",
    "metal/metalwall018a",
    "props/metalcrate004d"

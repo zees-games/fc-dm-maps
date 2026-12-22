@@ -37,23 +37,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_PavingStones025",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PavingStones025",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 126
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Bricks024",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Bricks024",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 35
+   "uses": 79
   },
   {
    "kind": "texture",
@@ -67,16 +67,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -87,13 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_exterior_wall_cladding_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete034",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete034",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 31
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -143,14 +133,14 @@
    "url": "https://ambientcg.com/view?id=Marble018",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 34
+   "uses": 10
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood080",
+   "name": "pbr_CorrugatedSteel009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood080",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 23
@@ -177,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones065",
+   "name": "pbr_Bricks084",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones065",
+   "url": "https://ambientcg.com/view?id=Bricks084",
    "source": "ambientCG",
    "attribution": false,
    "uses": 60
@@ -197,11 +187,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_herringbone_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_PavingStones087",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_herringbone_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PavingStones087",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 22
   },
@@ -267,11 +257,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rusty_metal_sheet",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rusty_metal_sheet",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 30
   },
@@ -377,6 +367,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Plaster007",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster007",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_CorrugatedSteel007C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -384,6 +384,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_exterior_wall_cladding_03",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -423,7 +433,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 36
+   "uses": 18
   },
   {
    "kind": "model",
@@ -564,6 +574,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 30
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "model",
