@@ -1,3 +1,4 @@
 # developer-textured map (owner 2026-12-22): dev/ surfaces keep the measurement grid in the original colour, the converter default.
-customs/schwarz_1	pbr_Fabric029	
+# Pass 2 (2026-12-22): the source black (Fabric029 drew dark olive).
+customs/schwarz_1	pbr_white_plaster_02	#050505
 customs/texweiss_1	pbr_OfficeCeiling001	
