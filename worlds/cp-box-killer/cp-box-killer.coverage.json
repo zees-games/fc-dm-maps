@@ -7,17 +7,15 @@
   "looked_up": 17,
   "drawn": 16,
   "by_tier": {
-   "addon": 7,
-   "default": 10
+   "addon": 3,
+   "default": 7,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 16
   },
   "nearest_photo": [
    "brick/brickwall002c",
-   "brick/brickwall004",
-   "brick/brickwall004d",
-   "concrete/computerwall005",
    "concrete/concretefloor003",
    "metal/metaldoor001",
    "metal/wall027",
@@ -108,6 +106,7 @@
  "prop_fit": {
   "rescaled": 28,
   "boxed": 6,
+  "fits": 4,
   "unmeasured": 29
  }
 }

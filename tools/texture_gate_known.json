@@ -175,12 +175,6 @@
    "models/props_pipes/pipeset_metal"
   ]
  },
- "cp-box-killer": {
-  "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall005d"
-  ]
- },
  "cp-degrootkeep-v2": {
   "flat": [
    "tools/toolsblack"

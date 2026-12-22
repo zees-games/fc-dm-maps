@@ -1,0 +1,8 @@
+# Map tier for cp-box-killer: painted team walls took grey or granular concrete, brick walls took plaster, block and floor concrete were swapped.
+concrete/computerwall003	pbr_Clay001	
+concrete/computerwall005	pbr_blue_plaster_wall	
+concrete/computerwall005d	pbr_painted_plaster_wall	
+brick/brickwall004	pbr_brick_wall_02	
+brick/brickwall004d	pbr_brick_wall_02	
+concrete/concretewall071a	pbr_brick_wall_08	
+concrete/concretefloor026a	pbr_Concrete030	
