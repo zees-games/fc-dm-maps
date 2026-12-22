@@ -1527,16 +1527,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_antenna",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -1663,7 +1653,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 7
+   "uses": 44
   },
   {
    "kind": "model",
@@ -1723,7 +1713,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 238
+   "uses": 217
   },
   {
    "kind": "model",
@@ -1733,7 +1723,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 79
+   "uses": 22
   },
   {
    "kind": "model",
@@ -1763,7 +1753,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 88
   },
   {
    "kind": "model",
@@ -1793,7 +1783,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 46
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1993,7 +1983,7 @@
    "url": "https://polyhaven.com/a/large_castle_door",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "model",
@@ -2264,16 +2254,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",

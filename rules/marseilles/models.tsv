@@ -1,0 +1,6 @@
+# Map tier for marseilles: the shared picks drew a closed orange door in open doorways, a coconut palm for a French tree, and nothing or cliff rocks for the rubble.
+^models/props_doors/(doorframe_0[1-7]a|doorway16_(wood|stone|stone_arched))\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_foliage/tree_deciduous_01a\.mdl$	lib/kenney_nature-kit_tree_default_fall	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^models/props_debris/(corner_rubble[12]|destroyed_floor_section1|edge_rubble1|floor_rubble[12]|wall_rubble[12])\.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/entarch1\.mdl$	lib/ph_large_castle_door	Poly Haven	https://polyhaven.com/a/large_castle_door	Tina	CC0-1.0
+^models/props_normandy/logpile\.mdl$	lib/kenney_nature-kit_log_stackLarge	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
