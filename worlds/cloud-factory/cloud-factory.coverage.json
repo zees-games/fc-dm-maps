@@ -7,29 +7,23 @@
   "looked_up": 144,
   "drawn": 142,
   "by_tier": {
-   "addon": 104,
-   "default": 30,
-   "map": 10
+   "addon": 94,
+   "default": 25,
+   "map": 25
   },
   "free_by_tier": {
-   "addon": 132,
-   "default": 10
+   "addon": 130,
+   "default": 12
   },
   "nearest_photo": [
-   "building_template/building_trainstation_template002b",
-   "building_template/building_trainstation_template002c",
-   "building_template/building_trainstation_template002p",
-   "building_template/building_trainstation_template003b",
    "concrete/concretewall013d",
    "concrete/prodflrb",
-   "cs_italy/marketwall01e",
    "de_piranesi/walltrim01",
    "de_train/blendgraveldirt001a",
-   "metal/metalwall058a_cheap",
    "metal/metalwall061h",
    "metal/metalwall068a",
-   "plaster/plasterwall042c_c17",
-   "wood/infflra"
+   "wood/infflra",
+   "wood/woodwall037a"
   ]
  },
  "models": {
@@ -83,10 +77,7 @@
    "trigger_multiple.OnUser1->smoke"
   ],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "building_template/building_trainstation_template003b",
-   "wood/woodwall019a"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)"
   ]
@@ -100,7 +91,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {

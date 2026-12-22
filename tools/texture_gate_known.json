@@ -101,12 +101,6 @@
    "wood/roof_broken2"
   ]
  },
- "cloud-factory": {
-  "opaque": [
-   "building_template/building_trainstation_template003b",
-   "wood/woodwall019a"
-  ]
- },
  "coire-rc3": {
   "opaque": [
    "rain",
