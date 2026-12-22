@@ -1,0 +1,3 @@
+^props_foliage/tree_deciduous_01a\.mdl$	lib/ph_island_tree_01	Poly Haven	https://polyhaven.com/a/island_tree_01	Rob Tuytel, Rico Cilliers	CC0-1.0
+^props_windows/inset_windowframe_small3_shuttered\.mdl$	lib/dm_shutterwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
+^props_windows/inset_windowframe_small4_closed\.mdl$	lib/dm_windowpane	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py	Gamespice (modelled for map)	CC0-1.0
