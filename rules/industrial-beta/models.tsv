@@ -1,0 +1,11 @@
+# Map tier for industrial-beta (map-refill): shared picks drew toy bottle crates, palms and pot plants on the snow yard, a Victorian lantern, atlas-rainbow awnings, a dance machine AC unit, a duck and statue snowman.
+^props/cs_office/awning_(short|long)\.mdl$	lib/dm_awningwide	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fork_station.py	Gamespice (modelled for map)	CC0-1.0
+^props/(cs_office/crates_(indoor|outdoor)|de_prodigy/prodcratesa)\.mdl$	lib/ph_wooden_crate_01	Poly Haven	https://polyhaven.com/a/wooden_crate_01	James Ray Cock	CC0-1.0
+^props/(de_prodigy/prodcratesb|de_dust/du_crate_64x80|cs_militia/crate_stackmill|de_nuke/crate_extra(small|large)|cs_militia/crate_extralargemill)\.mdl$	lib/kenney_retro-fantasy-kit_detail-crate	Kenney Retro Fantasy Kit	https://kenney.nl/assets/retro-fantasy-kit	Kenney	CC0-1.0
+^props_foliage/tree_deciduous_0[123][ab]?\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^props_foliage/shrub_01a\.mdl$	lib/ph_shrub_02_d	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0
+^props_c17/lamppost03a_on\.mdl$	lib/ph_street_lamp_01	Poly Haven	https://polyhaven.com/a/street_lamp_01	Josh Dean	CC0-1.0
+^props/cs_office/snowman_body\.mdl$	lib/kenney_holiday-kit_snowman	Kenney Holiday Kit	https://kenney.nl/assets/holiday-kit	Kenney	CC0-1.0
+^props/cs_office/snowman_face\.mdl$	lib/kenney_food-kit_carrot	Kenney Food Kit	https://kenney.nl/assets/food-kit	Kenney	CC0-1.0
+^props/de_train/acunit2\.mdl$	lib/ph_exterior_aircon_unit	Poly Haven	https://polyhaven.com/a/exterior_aircon_unit	Monsta3D	CC0-1.0
+^props_junk/garbage256_composite002[ab]\.mdl$	lib/kenney_retro-urban-kit_planks	Kenney Retro Urban Kit	https://kenney.nl/assets/retro-urban-kit	Kenney	CC0-1.0
