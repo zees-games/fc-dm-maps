@@ -7,9 +7,9 @@
   "looked_up": 33,
   "drawn": 32,
   "by_tier": {
-   "addon": 24,
+   "addon": 22,
    "default": 5,
-   "map": 4
+   "map": 6
   },
   "free_by_tier": {
    "addon": 31,
