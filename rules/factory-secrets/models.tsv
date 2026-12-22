@@ -1,0 +1,13 @@
+# Map tier for factory-secrets (map-refill): wooden CS crates drew as olive army crates, the winch as an air hockey table,
+# tanks and machines as a potted plant, a tree, a microwave and a bus station, fuel casks and the train tanker and engine as blocks.
+^props/(cs_militia/crate_(extrasmallmill|extralargemill)|de_nuke/crate_(extrasmall|extralarge))\.mdl$	lib/dm_wood_crate_cube	dot-map Blender remodel	https://github.com/modcommunity/dot-map/blob/main/tools/models/wood_crate.py	TMC (modelled for dot-map)	CC0-1.0
+^props_industrial/winch_deck\.mdl$	lib/dm_cablespool	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py	TMC (modelled for dot-map)	CC0-1.0
+^props/de_nuke/fuel_cask\.mdl$	lib/ph_Barrel_02	Poly Haven	https://polyhaven.com/a/Barrel_02	Jorge Camacho	CC0-1.0
+^props/de_train/pallet_barrels\.mdl$	lib/ph_Barrel_01	Poly Haven	https://polyhaven.com/a/Barrel_01	Jorge Camacho	CC0-1.0
+^props/de_nuke/powerplanttank\.mdl$	lib/ph_small_lpg_tank	Poly Haven	https://polyhaven.com/a/small_lpg_tank	Ulan Cabanilla	CC0-1.0
+^props/de_train/processor\.mdl$	lib/ph_old_military_compressor	Poly Haven	https://polyhaven.com/a/old_military_compressor	Brian Speight	CC0-1.0
+^props_wasteland/laundry_washer003\.mdl$	lib/kenney_furniture-kit_washer	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props_canal/generator01\.mdl$	lib/dm_generatortrailer	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+^props/de_nuke/craneb\.mdl$	lib/ph_overhead_crane	Poly Haven	https://polyhaven.com/a/overhead_crane	Timothy3D	CC0-1.0
+^props/de_train/tanker\.mdl$	lib/kenney_train-kit_train-carriage-tank-large	Kenney Train Kit	https://kenney.nl/assets/train-kit	Kenney	CC0-1.0
+^props/de_train/diesel\.mdl$	lib/kenney_train-kit_train-diesel-a	Kenney Train Kit	https://kenney.nl/assets/train-kit	Kenney	CC0-1.0

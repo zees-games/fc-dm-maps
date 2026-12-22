@@ -4,3 +4,31 @@ metal/metalroof006a	pbr_worn_shutter
 props/tarpaperroof002a	pbr_tarred_gravel	
 # Bare yard dirt.
 nature/dirtfloor013a	pbr_brown_mud	
+# Painted white block wall, drawn as smooth plain.
+concrete/concretewall041a	pbr_Bricks019	
+concrete/concretewall041b	pbr_Bricks019	
+concrete/concretewall041c	pbr_Bricks019	
+# Grey mottled roof, drawn as tan clay plaster.
+de_nuke/nukroofa	pbr_dirty_concrete	
+# Brown brick, drawn as yellow-green stone.
+brick/brickwall053a	pbr_Bricks003	
+brick/brickwall037a	pbr_Bricks003	
+brick/brickwall037c	pbr_Bricks003	
+brick/brickwall037d	pbr_Bricks003	
+# Red brick, drawn as tan plaster.
+brick/brickwall056a	pbr_Bricks030	
+# Dark grey block wall, drawn as flat concrete.
+concrete/concretewall071a	pbr_brick_wall_08	
+concrete/concretewall071b	pbr_brick_wall_08	
+concrete/concretewall071c	pbr_brick_wall_08	
+concrete/concretewall071d	pbr_brick_wall_08	
+# Tan siding like 070a, drawn grey.
+metal/metalwall070c	pbr_Metal042B	
+# Corrugated roof, drawn as walkway plate.
+metal/metalroof008a	pbr_corrugated_iron_02	
+# Gravelly dirt blend.
+nature/blenddirtdirt001a	pbr_Gravel013	
+# Dark mottled flat roof, drawn as brown clay.
+concrete/prodroofa	pbr_tarred_gravel	
+# Grey-green riveted truss with rust patches, drawn brown rust.
+metal/metaltruss016a	pbr_PaintedMetal014	
