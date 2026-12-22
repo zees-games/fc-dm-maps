@@ -3,3 +3,9 @@ wicked_custom/terrain/blend_dirtgrass_7_wvt_patch	pbr_grass_path_3
 wicked_custom/terrain/blend_dirtgrass_5_wvt_patch	pbr_Gravel022	
 wicked_custom/terrain/dirt_2	pbr_Gravel022	
 spineroyal/bunkerz/bunkerzhatch2_spi	pbr_rusty_metal_02	
+# Distant cut-out facades (no source image): dark hulls as matte metal, not peeling wood or leaves; blimp plain grey; rubble edge as gravel.
+wicked_custom/facade/lcvp_facade_1	pbr_Metal028	
+wicked_custom/facade/sherman_facade_1	pbr_Metal028	
+wicked_custom/facade/hedgehog_facade_1	pbr_Metal028	
+wicked_custom/facade/blimp_facade_1	pbr_Concrete023	
+rubble/debrisedge001	pbr_Gravel022	

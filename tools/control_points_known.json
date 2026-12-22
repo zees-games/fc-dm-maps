@@ -97,11 +97,5 @@
    "wrong_side": 2
   },
   "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
- },
- "wn71": {
-  "fails": {
-   "ends": 1
-  },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
  }
 }

@@ -9,8 +9,8 @@
   "by_tier": {
    "addon": 12,
    "default": 20,
-   "fallback": 9,
-   "map": 4
+   "fallback": 4,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 43,
@@ -23,16 +23,10 @@
    "rubble/debrisedge001",
    "stone/stairoutdoor01",
    "wicked_custom/concrete/concrete_1",
-   "wicked_custom/concrete/concrete_11",
    "wicked_custom/concrete/concrete_2",
-   "wicked_custom/facade/blimp_facade_1",
-   "wicked_custom/facade/hedgehog_facade_1",
-   "wicked_custom/facade/lcvp_facade_1",
    "wicked_custom/facade/lcvp_facade_3",
    "wicked_custom/facade/rock_facade_1",
-   "wicked_custom/facade/sherman_facade_1",
    "wicked_custom/facade/ship_facade_1",
-   "wicked_custom/facade/tanktrap_facade_1",
    "wicked_custom/terrain/blend_dirtgrass_5",
    "wicked_custom/terrain/blend_dirtgrass_5_wvt_patch",
    "wicked_custom/terrain/blend_dirtgrass_7",
@@ -169,12 +163,7 @@
  "lists": {
   "textures_unmapped": [
    "NATURE/CLOUD001D_SLOW",
-   "RUBBLE/DEBRISEDGE001",
-   "WICKED_CUSTOM/FACADE/BLIMP_FACADE_1",
-   "WICKED_CUSTOM/FACADE/HEDGEHOG_FACADE_1",
-   "WICKED_CUSTOM/FACADE/LCVP_FACADE_1",
    "WICKED_CUSTOM/FACADE/LCVP_FACADE_3",
-   "WICKED_CUSTOM/FACADE/SHERMAN_FACADE_1",
    "WICKED_CUSTOM/FACADE/SHIP_FACADE_1",
    "WICKED_CUSTOM/FACADE/TANKTRAP_FACADE_1"
   ],
@@ -271,7 +260,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 9,
+  "textures_unmapped": 4,
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 5,
