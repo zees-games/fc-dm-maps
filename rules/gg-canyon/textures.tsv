@@ -1,0 +1,6 @@
+# Tan desert canyon (the original material colour is brown); the default was a pale mossy rock.
+anb/canyon/rockface	pbr_aerial_ground_rock
+anb/canyon/blend_rocksandground2	pbr_rocks_ground_01
+anb/canyon/blend_rocksandground	pbr_sand_01
+# Water bed, not a blue plaster wall.
+dev/dev_waterbeneath2	pbr_sand_01

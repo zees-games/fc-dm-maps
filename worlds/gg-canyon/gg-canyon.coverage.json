@@ -7,8 +7,9 @@
   "looked_up": 10,
   "drawn": 12,
   "by_tier": {
-   "addon": 3,
-   "default": 7
+   "addon": 2,
+   "default": 4,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 10,
@@ -18,8 +19,7 @@
    "anb/canyon/blend_rocksandground",
    "anb/canyon/blend_rocksandground2",
    "anb/canyon/canyon_sign",
-   "anb/canyon/canyon_signs",
-   "anb/canyon/rockface"
+   "anb/canyon/canyon_signs"
   ]
  },
  "models": {
