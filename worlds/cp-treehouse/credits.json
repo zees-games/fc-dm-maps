@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood020",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_bark_willow",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood020",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/bark_willow",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 176
   },
@@ -77,11 +77,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal041C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rusty_corrugated_iron",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal041C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rusty_corrugated_iron",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 186
   },
