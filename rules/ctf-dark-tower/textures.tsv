@@ -1,0 +1,5 @@
+# Map tier for ctf-dark-tower: flat-colour materials with no source image; pin plain plaster of the same colour (the shared colour match drew red and blue as grates and tiles).
+blacknwhite/square	pbr_PaintedPlaster008	
+blacknwhite/white	pbr_Plaster002	
+customdev/dev_measuregeneric01blu	pbr_Concrete015	
+customdev/dev_measuregeneric01red	pbr_red_plaster_weathered	

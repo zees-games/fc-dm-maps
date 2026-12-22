@@ -17,30 +17,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grate002",
+   "name": "pbr_PaintedPlaster008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate002",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 19
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_grate_rusty",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_red_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_grate_rusty",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates016B",
+   "name": "pbr_Concrete015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates016B",
+   "url": "https://ambientcg.com/view?id=Concrete015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

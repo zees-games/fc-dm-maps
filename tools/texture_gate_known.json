@@ -532,11 +532,7 @@
   ],
   "unmapped": [
    "blacknwhite/black",
-   "blacknwhite/circle",
-   "blacknwhite/square",
-   "blacknwhite/white",
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red"
+   "blacknwhite/circle"
   ]
  },
  "ctf-freezers-v2": {

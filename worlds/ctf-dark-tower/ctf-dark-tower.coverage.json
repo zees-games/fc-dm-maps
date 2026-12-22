@@ -9,7 +9,8 @@
   "by_tier": {
    "addon": 1,
    "default": 1,
-   "fallback": 6
+   "fallback": 2,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 9,
@@ -18,10 +19,6 @@
   "nearest_photo": [
    "ammo_box1",
    "ammo_box2",
-   "blacknwhite/square",
-   "blacknwhite/white",
-   "customdev/dev_measuregeneric01blu",
-   "customdev/dev_measuregeneric01red",
    "medkit",
    "models/props_gameplay/resupply_darker"
   ]
@@ -82,11 +79,7 @@
  "lists": {
   "textures_unmapped": [
    "BLACKNWHITE/BLACK",
-   "BLACKNWHITE/CIRCLE",
-   "BLACKNWHITE/SQUARE",
-   "BLACKNWHITE/WHITE",
-   "CUSTOMDEV/DEV_MEASUREGENERIC01BLU",
-   "CUSTOMDEV/DEV_MEASUREGENERIC01RED"
+   "BLACKNWHITE/CIRCLE"
   ],
   "textures_flat": [
    "blacknwhite/black"
@@ -118,7 +111,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 6,
+  "textures_unmapped": 2,
   "textures_flat": 1,
   "models_unmapped": 1,
   "sounds_unmapped": 0,
