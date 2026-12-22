@@ -5,3 +5,6 @@ de_dust/templewall03	pbr_Bricks082B
 de_dust/sitebwall01	pbr_stone_wall
 de_dust/stonewall02	pbr_stone_wall
 de_dust/residwall05	pbr_whitewashed_brick
+de_dust/groundsand03	pbr_Gravel031
+de_dust/tilefloor01	pbr_concrete_pavement
+wood/woodfloor008a	pbr_dark_wooden_planks
