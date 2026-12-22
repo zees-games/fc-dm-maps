@@ -7,33 +7,23 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Rock031",
+   "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock031",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 70
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Grass004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass004",
+   "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 43
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock022",
+   "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock022",
+   "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 34
+   "uses": 32
   },
   {
    "kind": "texture",
@@ -44,6 +34,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 32
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock049",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock049",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Gravel021",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_mud_forest",
+   "author": "eye-candy.xyz",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel021",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/mud_forest",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },

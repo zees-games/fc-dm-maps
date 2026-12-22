@@ -1,6 +1,7 @@
-# Map tier for nature-survival: the cliff took a cobble wall, the grass took brown mud-patched ground, the sealing floor (solid black in the source) took grey ground.
-nature/blendrockdirt008d	pbr_Rock022	
-cs_havana/ground01grass	pbr_Grass004	
-gm_forest/3dm_rockbig_002	pbr_Rock022	
-cs_italy/black	pbr_Rock031	
+# Map tier for nature-survival, matched to the source colours: tan-grey broken cliff, dark green grass, dark brown dirt,
+# olive-brown rocks. The sealing floor is solid black in the source and stays black (no pin).
+nature/blendrockdirt008d	pbr_Rock038	
+cs_havana/ground01grass	pbr_Grass001	
+gm_forest/3dm_rockbig_002	pbr_Rock049	
+nature/dirtfloor005c	pbr_mud_forest	
 less/strawbrown	pbr_thatch_roof_angled	
