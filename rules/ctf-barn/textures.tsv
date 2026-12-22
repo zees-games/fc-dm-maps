@@ -1,8 +1,11 @@
 # Map tier for ctf-barn: red brick drew grey plaster, a cloud card paving stones, a tree card grated pavement, white boards rusty metal, hazard stripes orange dirt.
 brick/brickwall004c	pbr_Bricks030
 brick/brickwall004	pbr_Bricks030
-concrete/concretewall013a	pbr_Concrete009
+concrete/concretewall013a	pbr_Concrete025
 metal/metalwall003a	pbr_PaintedWood009C
 signs/hazard_yellow001	pbr_yellow_plaster
 skybox/cloud001c	pbr_blue_plaster_wall
 skybox/foliage_card01	pbr_Concrete034
+skybox/cloud001a	pbr_blue_plaster_wall
+skybox/cloud001b	pbr_PaintedPlaster017
+skybox/cloud001d	pbr_blue_plaster_wall

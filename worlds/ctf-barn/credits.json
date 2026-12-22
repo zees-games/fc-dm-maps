@@ -87,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 16
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -123,17 +123,17 @@
    "url": "https://ambientcg.com/view?id=Concrete025",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 7
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete009",
+   "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete009",
+   "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -257,10 +257,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -294,6 +294,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -377,6 +387,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_DiamondPlate008D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -427,33 +447,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal052A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal052A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_blue_plaster_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/blue_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -467,23 +477,13 @@
   },
   {
    "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
+   "name": "lib/dm_fencelogstack",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 18
-  },
-  {
-   "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 40
+   "uses": 12
   },
   {
    "kind": "model",
@@ -513,7 +513,7 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 36
+   "uses": 49
   },
   {
    "kind": "model",
@@ -557,6 +557,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_woodcart",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_woodshelves",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/fxadpanel",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -564,6 +584,16 @@
    "source": "Modelled for dot-map",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 246
   },
   {
    "kind": "model",
@@ -607,6 +637,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_graveyard-kit_hay-bale",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/graveyard-kit",
+   "source": "Kenney Graveyard Kit",
+   "attribution": false,
+   "uses": 27
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_retro-urban-kit_grass-corner",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -624,16 +664,6 @@
    "source": "Kenney Survival Kit",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 244
   },
   {
    "kind": "model",
@@ -664,6 +694,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_island_tree_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "model",
@@ -707,23 +747,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 25
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_potted_plant_02",
+   "name": "lib/ph_shrub_02_d",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
+   "url": "https://polyhaven.com/a/shrub_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 16
+   "uses": 24
   },
   {
    "kind": "model",
@@ -744,6 +774,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -823,7 +863,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 47
+   "uses": 39
   },
   {
    "kind": "model",

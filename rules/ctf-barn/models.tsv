@@ -1,0 +1,10 @@
+# Map tier for ctf-barn (map-refill): outdoor shrubs drew potted plants, the wooden barrel an oil drum, the log pile, mine cart and uniform lockers plain boxes (the locker with a tile pattern), the skybox pole a wall clock.
+^props_foliage/shrub_03c.mdl$	lib/ph_shrub_02_d	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0
+^props_foliage/shrub_03b.mdl$	lib/ph_shrub_02_d	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0
+^props_foliage/shrub_03_card_skybox.mdl$	lib/ph_shrub_02_d	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0
+^props_farm/wooden_barrel.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props_farm/wood_pile.mdl$	lib/dm_fencelogstack	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py	TMC (modelled for dot-map)	CC0-1.0
+^props_vehicles/mining_car_metal.mdl$	lib/dm_woodcart	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+^props_gameplay/uniform_locker.mdl$	lib/dm_woodshelves	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
+^props_2fort/telephonepole001_skybox.mdl$	lib/dm_utilitypole	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py	TMC (modelled for dot-map)	CC0-1.0
+^props_farm/tree001_skybox.mdl$	lib/ph_island_tree_02	Poly Haven	https://polyhaven.com/a/island_tree_02	Rob Tuytel, Rico Cilliers	CC0-1.0

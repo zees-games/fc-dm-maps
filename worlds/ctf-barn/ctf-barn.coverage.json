@@ -8,8 +8,8 @@
   "drawn": 77,
   "by_tier": {
    "addon": 5,
-   "default": 67,
-   "map": 7
+   "default": 64,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 74,
@@ -60,8 +60,6 @@
    "nature/blendrockground004",
    "nature/blendrockground007",
    "nature/rockwall012",
-   "skybox/cloud001a",
-   "skybox/cloud001b",
    "tile/floor_tile_006a",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14c",
@@ -84,9 +82,10 @@
   "looked_up": 152,
   "by_tier": {
    "category": 48,
-   "default": 83,
+   "default": 74,
    "detail": 9,
    "fallback": 4,
+   "map": 9,
    "skybox": 8
   }
  },
@@ -163,11 +162,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 462,
-  "fits": 348,
+  "rescaled": 459,
+  "fits": 403,
   "boxed": 83,
   "rescaled_upright": 4,
   "fitted_in": 14,
-  "unmeasured": 252
+  "unmeasured": 231
  }
 }
