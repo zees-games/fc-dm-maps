@@ -1,6 +1,6 @@
 # Map tier for dijon: name-semantic picks where the automatic colour match chose a wrong kind (a floor on a climbing wall, wood shingles on painted planks).
-stone/stonefloor011a	pbr_concrete_tiles_02	
-wood/woodshingles002a	pbr_RoofingTiles009	
+stone/stonefloor011a	pbr_cobblestone_floor_07	
+wood/woodshingles002a	pbr_grey_roof_tiles	
 stone/stonewall024a	pbr_stone_tile_wall	
 stone/stonewall044a	pbr_stone_wall_04	
 stone/stonewall025a	pbr_rough_block_wall	
@@ -8,3 +8,12 @@ stone/stonewall004a	pbr_white_sandstone_blocks_02
 plaster/cellarwall01c	pbr_stone_wall_04	
 wood/woodfloor006b	pbr_old_wood_floor	
 wood/woodfloor005a	pbr_old_wood_floor	
+ground/flash_ground_blend	pbr_Ground037	
+stone/stonefloor006a	pbr_cobblestone_pavement	
+stone/stonefloor002b	pbr_stone_pavers	
+stone/stonewall036	pbr_stone_tile_wall	
+building_template/building_template028a	pbr_stone_block_wall	
+wood/woodwall006a	pbr_old_planks_02	
+wood/shingles004	pbr_grey_roof_tiles	
+wood/shingles001	pbr_grey_roof_tiles	
+wood/shingles003	pbr_grey_roof_tiles	
