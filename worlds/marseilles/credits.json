@@ -807,16 +807,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_05",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_05",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 20
-  },
-  {
-   "kind": "texture",
    "name": "pbr_patterned_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -914,6 +904,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_wall_05",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_wall_05",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -1212,16 +1212,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=WoodFloor037",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_clay_roof_tiles_03",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_roof_tiles_03",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -1673,7 +1663,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 241
+   "uses": 255
   },
   {
    "kind": "model",
@@ -2274,16 +2264,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
-   "author": "G4AGamingLabs",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 14
   },
   {
    "kind": "model",

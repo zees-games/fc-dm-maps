@@ -12,8 +12,8 @@
    "map": 17
   },
   "free_by_tier": {
-   "addon": 267,
-   "default": 8
+   "addon": 265,
+   "default": 10
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -34,7 +34,6 @@
    "concrete/concretewall001",
    "concrete/concretewall039a",
    "concrete/concretewall056c",
-   "dev/dev_stonewall001a",
    "metal/metalbox001",
    "my_textures/wall2",
    "nature/anzio_grass_blend002",
@@ -144,7 +143,6 @@
    "wood/blend_shingles006_snow",
    "wood/pi_wood3",
    "wood/pwtrim2",
-   "wood/roof_broken2",
    "wood/shingles001",
    "wood/shingles001a",
    "wood/shingles003",
@@ -324,9 +322,7 @@
   "inputs_unimplemented": [
    "env_physexplosion.Explode"
   ],
-  "surfaces_opaque": [
-   "wood/roof_broken2"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "input_unimplemented:env_physexplosion.Explode"
   ]
@@ -340,12 +336,12 @@
   "keys_unmapped": 33,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 838,
-  "rescaled": 858,
+  "fits": 845,
+  "rescaled": 851,
   "boxed": 48,
   "fitted_in": 30,
   "unmeasured": 289,

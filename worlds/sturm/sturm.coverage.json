@@ -12,8 +12,9 @@
    "map": 21
   },
   "free_by_tier": {
-   "addon": 234,
-   "default": 5
+   "addon": 223,
+   "default": 15,
+   "nearest": 1
   },
   "nearest_photo": [
    "blitz3",
@@ -262,9 +263,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "dev/dev_measureladder01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (ignored)"
   ]
@@ -278,12 +277,12 @@
   "keys_unmapped": 27,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 786,
-  "fits": 762,
+  "rescaled": 783,
+  "fits": 765,
   "boxed": 42,
   "unmeasured": 162,
   "fitted_in": 52,

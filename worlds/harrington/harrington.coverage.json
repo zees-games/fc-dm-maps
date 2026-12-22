@@ -12,8 +12,8 @@
    "map": 10
   },
   "free_by_tier": {
-   "addon": 144,
-   "default": 8
+   "addon": 143,
+   "default": 9
   },
   "nearest_photo": [
    "bauer/bauer_ground_blend",
@@ -246,8 +246,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 713,
-  "fits": 711,
+  "rescaled": 708,
+  "fits": 716,
   "boxed": 7,
   "fitted_in": 33,
   "unmeasured": 171

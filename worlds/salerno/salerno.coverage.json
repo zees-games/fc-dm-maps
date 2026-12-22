@@ -4,12 +4,12 @@
  "map": "salerno",
  "sha256": "c66c3c3c45035fbe4a75fcc75d32b506cbb6aad599fcdb7ccc2a8439b4155089",
  "textures": {
-  "looked_up": 131,
+  "looked_up": 132,
   "drawn": 134,
   "by_tier": {
    "addon": 20,
    "default": 95,
-   "map": 16
+   "map": 17
   },
   "free_by_tier": {
    "addon": 127,
@@ -252,9 +252,7 @@
    "path_track.DisableAlternatePath",
    "path_track.EnableAlternatePath"
   ],
-  "surfaces_opaque": [
-   "wood/roof_broken2"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)",
    "input_unimplemented:path_track.DisableAlternatePath",
@@ -270,15 +268,15 @@
   "keys_unmapped": 32,
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 576,
-  "rescaled": 638,
+  "fits": 578,
+  "rescaled": 637,
   "fitted_in": 44,
   "boxed": 7,
-  "unmeasured": 170,
+  "unmeasured": 169,
   "rescaled_upright": 2
  }
 }

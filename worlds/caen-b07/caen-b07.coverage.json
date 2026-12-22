@@ -13,11 +13,12 @@
    "map": 20
   },
   "free_by_tier": {
-   "addon": 401,
-   "default": 14
+   "addon": 397,
+   "default": 18
   },
   "nearest_photo": [
    "brick/brickwall002",
+   "brick/brickwall002b",
    "brick/brickwall004c",
    "brick/brickwall007a",
    "brick/brickwall049b",
@@ -38,7 +39,6 @@
    "concrete/concretewall026l",
    "concrete/concretewall059e",
    "concrete/pcurb2",
-   "dev/dev_plasterwall001c",
    "ground/flash_ground_blend",
    "metal/metaldoor041a",
    "models/props_buildings/plasterwall021a",
@@ -110,7 +110,6 @@
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper006",
-   "rain",
    "rubble/ava_edge1",
    "rubble/ava_edge3",
    "rubble/ava_edge4",
@@ -489,9 +488,7 @@
    "env_shooter.Shoot",
    "prop_dynamic.Break"
   ],
-  "surfaces_opaque": [
-   "rain"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:dod_bomb_target",
    "class_unsupported:env_firesource (ignored)",
@@ -509,12 +506,12 @@
   "keys_unmapped": 50,
   "links_unresolved": 1,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 1080,
-  "fits": 816,
+  "rescaled": 1061,
+  "fits": 835,
   "boxed": 52,
   "fitted_in": 66,
   "rescaled_upright": 4,

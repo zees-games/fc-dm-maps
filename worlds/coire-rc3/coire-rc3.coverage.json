@@ -13,8 +13,8 @@
    "map": 15
   },
   "free_by_tier": {
-   "addon": 173,
-   "default": 4
+   "addon": 171,
+   "default": 6
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -70,7 +70,6 @@
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper006",
-   "rain",
    "rubble/blend_muddyrubble001",
    "stone/base_wall001",
    "stone/blendcobbledirt001a_argentan",
@@ -112,7 +111,6 @@
    "tile/tilefloor018a_c17",
    "tile/tileroof004_edge",
    "tile/walltrim01",
-   "wood/roof_broken2",
    "wood/shingles001",
    "wood/shingles002a",
    "wood/shingles003",
@@ -288,10 +286,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "rain",
-   "wood/roof_broken2"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": []
  },
  "counts": {
@@ -303,12 +298,12 @@
   "keys_unmapped": 39,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 570,
-  "fits": 890,
+  "rescaled": 569,
+  "fits": 891,
   "boxed": 16,
   "fitted_in": 26,
   "unmeasured": 140,
