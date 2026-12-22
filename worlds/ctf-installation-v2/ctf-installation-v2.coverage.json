@@ -7,20 +7,18 @@
   "looked_up": 68,
   "drawn": 68,
   "by_tier": {
-   "addon": 7,
-   "default": 53,
-   "map": 8
+   "addon": 6,
+   "default": 51,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 64,
    "default": 3
   },
   "nearest_photo": [
-   "brick/brickwall001",
    "brick/brickwall002",
    "brick/brickwall003",
    "cable/cable_back",
-   "concrete/computerwall002",
    "concrete/computerwall003a",
    "concrete/computerwall005a",
    "concrete/computerwall009",
@@ -71,8 +69,9 @@
   "looked_up": 94,
   "by_tier": {
    "category": 26,
-   "default": 56,
+   "default": 50,
    "fallback": 4,
+   "map": 6,
    "skybox": 8
   }
  },
@@ -156,10 +155,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 572,
-  "boxed": 30,
+  "fits": 580,
+  "rescaled": 549,
+  "boxed": 24,
   "fitted_in": 166,
-  "fits": 478,
-  "unmeasured": 226
+  "unmeasured": 186
  }
 }

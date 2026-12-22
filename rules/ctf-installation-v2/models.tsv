@@ -1,0 +1,7 @@
+# Map tier for ctf-installation-v2 (map-refill pass 2): shelves, roller doors and benches as the original draws them; skybox picks.
+^models/props_gameplay/uniform_locker\.mdl$	lib/ph_steel_frame_shelves_03	Poly Haven	https://polyhaven.com/a/steel_frame_shelves_03	Ulan Cabanilla	CC0-1.0
+^models/props_gameplay/door_slide_large_door\.mdl$	lib/ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
+^models/props_spytech/bench001a\.mdl$	lib/kenney_fantasy-town-kit_stall-bench	Kenney Fantasy Town Kit	https://kenney.nl/assets/fantasy-town-kit	Kenney	CC0-1.0
+^models/props_2fort/telephonepole001_skybox\.mdl$	lib/kenney_city-kit-roads_electricity-pole-single	Kenney City Kit - Roads	https://kenney.nl/assets/city-kit-roads	Kenney	CC0-1.0
+^models/props_farm/tree001_skybox\.mdl$	lib/kenney_nature-kit_tree_pineTallC	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^models/props_mining/rock003_skybox\.mdl$	lib/ph_namaqualand_boulder_06	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_06	Greg Zaal, Jenelle van Heerden	CC0-1.0

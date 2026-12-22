@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Concrete030",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 71
   },
   {
    "kind": "texture",
@@ -113,7 +113,7 @@
    "url": "https://polyhaven.com/a/concrete_wall_003",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 51
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -134,6 +134,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 35
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_white_planks_clean",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/white_planks_clean",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 46
   },
   {
    "kind": "texture",
@@ -287,16 +297,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_009",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_009",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 58
-  },
-  {
-   "kind": "texture",
    "name": "pbr_stone_tile_wall",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -327,20 +327,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_brick_pavement_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "url": "https://polyhaven.com/a/brick_pavement_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 19
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones098",
+   "name": "pbr_Asphalt018",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones098",
+   "url": "https://ambientcg.com/view?id=Asphalt018",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -414,16 +414,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal056B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal056B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -567,16 +557,6 @@
   },
   {
    "kind": "model",
-   "name": "graveyard/lamppost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_boardedwindow",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -614,16 +594,6 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_lighttroffer",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",
@@ -667,23 +637,53 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-half",
+   "name": "lib/fxfloorlight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 268
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_city-kit-roads_electricity-pole-single",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "source": "Kenney City Kit - Roads",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_factory-kit_machine",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 36
+   "uses": 30
   },
   {
    "kind": "model",
-   "name": "lib/own_box_11x44x34_5a5e5c",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
    "attribution": false,
-   "uses": 226
+   "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_nature-kit_tree_pineTallC",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 29
   },
   {
    "kind": "model",
@@ -747,6 +747,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_06",
+   "author": "Greg Zaal, Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_06",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_cabinet_02",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -764,16 +774,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_portable_searchlight",
-   "author": "Elijah Cragg",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_searchlight",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 40
   },
   {
    "kind": "model",
@@ -797,10 +797,30 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_rollershutter_door",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rollershutter_door",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_security_camera_01",
    "author": "Alexander Otterbeck, Yann Kervran",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/security_camera_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -877,16 +897,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_file_cabinet_f07427",
    "author": "Siberia",
    "licence": "CC-BY-4.0",
@@ -924,16 +934,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 31
-  },
-  {
-   "kind": "model",
-   "name": "rock",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 37
   }
  ]
 }

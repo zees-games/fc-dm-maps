@@ -429,9 +429,7 @@
   ]
  },
  "ctf-installation-v2": {
-  "flat": [
-   "tools/toolsblack"
-  ],
+  "flat": [],
   "unmapped": [],
   "wrong": [
    "nature/blendrockgroundwall002"
