@@ -27,7 +27,8 @@
  "models": {
   "looked_up": 23,
   "by_tier": {
-   "default": 23
+   "default": 21,
+   "map": 2
   }
  },
  "sounds": {
