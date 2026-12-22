@@ -1,0 +1,11 @@
+# Map tier for cp-treehouse (map-refill): wooden barrels drew oil drums; log piles, grate doors and the entrance drew boxes skinned in blue painted metal.
+^models/props_farm/wooden_barrel\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^models/props_hydro/water_barrel\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^models/props_hydro/keg_large\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^models/props_trainyard/beer_keg001\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^models/props_trainyard/distillery_barrel001\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^models/props_(farm|forest)/(wood_pile|wood_pile_short|woodpile_indoor)\.mdl$	lib/dm_fencelogstack	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py	TMC (modelled for dot-map)	CC0-1.0
+^models/props_gameplay/uniform_locker\.mdl$	lib/dm_woodshelves	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_gameplay/door_grate001_(top|bottom)\.mdl$	lib/ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
+^models/props_gameplay/door_grate001_floorplate\.mdl$	lib/dm_ibeam	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_well/main_entrance_door\.mdl$	lib/ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
