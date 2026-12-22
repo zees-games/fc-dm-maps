@@ -1,10 +1,16 @@
 # Map tier for ctf-outset: beach blends took grass pavers, grey cliffs wallpaper and thatch clay plaster; pin the kinds the names say.
-linktexts/blendgrasstest2_cliff2_wvt_patch	pbr_Rock046L
-linktexts/greycliff1	pbr_aerial_ground_rock
-linktexts/greycliff2	pbr_Rock046L
 linktexts/thatch1	pbr_ThatchedRoof002A	
 wood/wall001	pbr_wood_plank_wall	
 concrete/computerwall003b	pbr_SheetMetal001	
 linktexts/numbers	pbr_painted_plaster_wall	
-linktexts/blendgrasstest2_cliff2	pbr_Rock046L	
 linktexts/blendgrasstest2_sand	pbr_Ground097	
+# The cliff is the base texture of these blends (their colour is the greycliff colour), sand and grass the second;
+# one smooth tan-grey rock, where two speckled mossy ones drew the walls.
+linktexts/greycliff1	pbr_Rock038
+linktexts/greycliff2	pbr_rock_boulder_dry
+linktexts/blendgrasstest2_cliff2_wvt_patch	pbr_rock_boulder_dry
+linktexts/blendgrasstest2_cliff2	pbr_rock_boulder_dry+pbr_Grass005
+linktexts/blendgrasstest2_cliff1	pbr_Rock038+pbr_Grass005
+linktexts/blendsandtest2_cliff2	pbr_rock_boulder_dry+pbr_sand_01
+# Dark grey-green weathered boards; the brown set the converter took is far from the original colour.
+wood/woodwall014a	pbr_wood_planks_grey

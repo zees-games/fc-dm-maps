@@ -7,9 +7,8 @@
   "looked_up": 42,
   "drawn": 50,
   "by_tier": {
-   "addon": 1,
-   "default": 32,
-   "map": 9
+   "default": 30,
+   "map": 12
   },
   "free_by_tier": {
    "addon": 47,
@@ -19,14 +18,11 @@
    "concrete/computerwall005b",
    "concrete/concretefloor002",
    "concrete/concretefloor007b",
-   "linktexts/blendgrasstest2_cliff1",
-   "linktexts/blendgrasstest2_cliff2",
    "linktexts/blendgrasstest2_sand",
    "linktexts/blendgrasstest2_sand_wvt_patch",
    "linktexts/blendsandtest1_sand2",
    "linktexts/blendsandtest1_sand2_wvt_patch",
    "linktexts/blendsandtest2_cliff2",
-   "linktexts/grasstest2",
    "linktexts/sandtest2",
    "linktexts/sandtest3",
    "linktexts/zeldoor2",
@@ -49,15 +45,16 @@
    "wood/wood_wall002",
    "wood/wood_wall003",
    "wood/wood_wall004",
-   "wood/wood_wall006"
+   "wood/wood_wall006",
+   "wood/woodwall014b"
   ]
  },
  "models": {
   "looked_up": 20,
   "by_tier": {
    "category": 1,
-   "default": 17,
-   "map": 2
+   "default": 12,
+   "map": 7
   }
  },
  "sounds": {
@@ -133,8 +130,8 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 138,
-  "fits": 162,
+  "rescaled": 101,
+  "fits": 196,
   "boxed": 23,
   "fitted_in": 1,
   "unmeasured": 23

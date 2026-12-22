@@ -1,2 +1,6 @@
-# The banana plants drew as grey rocks; a banana spike is a plant as tall as a tree, not a stone.
-bananaspike(big\d*)?\.mdl$	tree	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+# A banana spike is a broad-leafed plant as tall as a tree: the leafy bush at its box, not a flat-colour tree.
+bananaspike(big\d*)?\.mdl$	lib/ph_shrub_02_d	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0
+# The beach drew its palms as pines, its shrubs as potted plants and its wooden barrels as oil drums.
+^props/de_dust/palm_tree_full\.mdl$	lib/kenney_pirate-kit_palm-detailed-straight	Kenney Pirate Kit	https://kenney.nl/assets/pirate-kit	Kenney	CC0-1.0
+^props_foliage/shrub_03[abc]\.mdl$	lib/ph_shrub_02_d	Poly Haven	https://polyhaven.com/a/shrub_02	Rico Cilliers	CC0-1.0
+^props_farm/wooden_barrel\.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
