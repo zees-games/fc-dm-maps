@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Bricks053",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks053",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 36
+   "uses": 59
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_white_sandstone_blocks_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 23
   },
   {
    "kind": "texture",
@@ -137,11 +127,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
-   "author": "Amal Kumar",
+   "name": "pbr_Bricks075A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks075A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 10
   },
@@ -167,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks076B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks076B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_wall_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 14
   },
@@ -247,6 +237,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_moneypallet",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_rockcluster1",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -307,23 +307,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_compost_bag_02",
-   "author": "Satyaki Mandal",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/compost_bag_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 15
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_namaqualand_boulder_04",
    "author": "Jenelle van Heerden",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "model",
@@ -337,13 +327,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 20
   },
   {
    "kind": "model",

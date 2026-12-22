@@ -1,3 +1,4 @@
-# Map tier for aim-forts: muted CC0 drums and dark barrel pots. Not regenerated or roamed yet.
-^props_c17/oildrum001.mdl$	lib/ph_barrel_03	Poly Haven	https://polyhaven.com/a/barrel_03	Serhii Khromov	CC0-1.0
+# Map tier for aim-forts: dark wooden barrels for the oil drums, barrel pots, a grey block pallet for the stone block stacks.
 ^props/de_dust/grainbasket01a.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props_c17/oildrum001.mdl$	lib/ph_wine_barrel_01	Poly Haven	https://polyhaven.com/a/wine_barrel_01	James Ray Cock	CC0-1.0
+^props/de_dust/stoneblock01a.mdl$	lib/dm_moneypallet	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
