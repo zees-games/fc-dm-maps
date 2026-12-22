@@ -7,7 +7,8 @@
   "looked_up": 14,
   "drawn": 14,
   "by_tier": {
-   "default": 14
+   "default": 9,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 14
@@ -21,12 +22,7 @@
    "my_lego/blue_wall3d",
    "my_lego/orange",
    "my_lego/orange_block",
-   "my_lego1/orange_wall3d",
-   "my_lego1/red",
-   "my_lego1/red_block",
-   "my_lego1/red_wall3d",
-   "my_lego1/white",
-   "my_lego1/white_wall3d"
+   "my_lego1/orange_wall3d"
   ]
  },
  "models": {
