@@ -3,7 +3,7 @@
  "_doc": "tools/check_wants_pick.py: per world, the keyword stand-ins (flat Kenney models) that have a library pick waiting, as of the 2026-12-15 regen (fc-video-1214-maps). The count may only shrink: pick a model in gs-map-convert rules/models (picks.tsv or categories.tsv), regen the world, lower its count. The category pick it names can be a poor match (a tank to a hydrant): judge it before adding a row.",
  "adanti": 54,
  "backyard": 1,
- "caen-b07": 81,
+ "caen-b07": 17,
  "cherbourg": 52,
  "churchyard": 32,
  "coire-rc3": 48,

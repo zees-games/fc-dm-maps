@@ -1917,16 +1917,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 112
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_antenna",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -2013,7 +2003,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 19
   },
   {
    "kind": "model",
@@ -2077,13 +2067,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_fantasy-town-kit_hedge",
+   "name": "lib/kenney_factory-kit_structure-window",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_wall-wood-window-round",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/fantasy-town-kit",
    "source": "Kenney Fantasy Town Kit",
    "attribution": false,
-   "uses": 14
+   "uses": 6
   },
   {
    "kind": "model",
@@ -2117,23 +2117,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_topDiagonal_rock",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 99
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_pirate-kit_castle-window",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 10
   },
   {
    "kind": "model",
@@ -2307,6 +2297,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_island_tree_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_ladder_sectioned_01",
    "author": "MP",
    "licence": "CC0-1.0",
@@ -2427,6 +2427,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_shrub_03",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_sofa_02",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -2487,6 +2497,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_wooden_military_crate",
+   "author": "Prabhjinder Singh",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_military_crate",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_table_02",
    "author": "Serhii Khromov",
    "licence": "CC0-1.0",
@@ -2504,16 +2524,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
   },
   {
    "kind": "model",
@@ -2604,6 +2614,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 97
   },
   {
    "kind": "sound",
