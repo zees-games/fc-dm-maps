@@ -53,7 +53,7 @@
    "url": "https://polyhaven.com/a/plaster_grey_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 13
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -773,7 +773,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 263
+   "uses": 297
   },
   {
    "kind": "model",
@@ -1321,26 +1321,6 @@
    "author": "Qwert Models",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-0383f31d095846e49772edd5fb7e1fb6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
-   "author": "G4AGamingLabs",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 33
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_ead563",
-   "author": "xylvnking",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-ead56376605b473693b902df2266d8d2",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1

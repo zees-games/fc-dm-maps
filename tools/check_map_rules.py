@@ -5,6 +5,10 @@ Every row `source texture<TAB>free material` pins that source texture; a surface
 source texture must draw the pinned material (`pbr:<material>` with or without the `pbr_` prefix). A rule added or changed
 without a regen, or a rule the converter did not honour, exits 1. Stdlib only.
 
+Also honoured: an `a+b` pin on a blend (`free` and `free2`), a `devgrid` or `flat` pin drawn as its generated image,
+`tools/toolsblack` drawn flat black, and a surface the material record makes a grate, glow or pane (`glass`). A leaf card
+on a pinned texture is not: that is a banner or a sign drawn as foliage.
+
     tools/check_map_rules.py [id ...]
 """
 
@@ -30,10 +34,22 @@ def norm(free):
     return free.split(":", 1)[-1].removeprefix("pbr_")
 
 
-def honoured(drawn, pin):
-    if pin == "devgrid":    # the converter's own grid is drawn as generated:devgrid:<the original's colour>
-        return drawn.startswith("generated:devgrid")
-    return norm(drawn) == norm(pin)
+DERIVED = ("fence", "grate", "bars", "ladder", "shield", "glow")    # plus glass*: the converter's see-through looks
+
+
+def honoured(surface, pin):
+    free = str(surface.get("free", ""))
+    glass = str(surface.get("glass", ""))
+    if glass.startswith("glass") or glass in DERIVED:
+        return True
+    if str(surface.get("material", "")).lower() == "tools/toolsblack" and free == "generated:flat:000000":
+        return True
+    first, _, second = pin.partition("+")
+    if first in ("devgrid", "flat"):
+        return free.startswith("generated:%s:" % first)
+    if second and surface.get("free2") and norm(str(surface["free2"])) != norm(second):
+        return False
+    return norm(free) == norm(first)
 
 
 def main(ids):
@@ -52,7 +68,7 @@ def main(ids):
         seen = {}
         for s in json.load(open(world, encoding="utf-8")).get("surfaces", []):
             m = str(s.get("material", "")).lower()
-            if m in want and not honoured(str(s.get("free", "")), want[m]):
+            if m in want and not honoured(s, want[m]):
                 seen.setdefault((m, s.get("free")), 0)
                 seen[(m, s.get("free"))] += 1
         for (m, free), n in sorted(seen.items()):

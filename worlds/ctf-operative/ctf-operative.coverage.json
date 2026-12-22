@@ -4,16 +4,17 @@
  "map": "ctf-operative",
  "sha256": "ad2352a700f73be8a956bd2ad0d5a796e53a3c5b1f8f048f28f08d1c66bfec35",
  "textures": {
-  "looked_up": 56,
+  "looked_up": 58,
   "drawn": 62,
   "by_tier": {
    "addon": 2,
    "default": 23,
-   "map": 31
+   "map": 33
   },
   "free_by_tier": {
-   "addon": 53,
-   "default": 8
+   "addon": 50,
+   "default": 9,
+   "nearest": 2
   },
   "nearest_photo": [
    "concrete/computerwall005",
@@ -23,6 +24,7 @@
    "concrete/concretewall011a",
    "metal/floorplate01",
    "metal/imetal001",
+   "metal/imetal002",
    "metal/metalchrome001",
    "metal/metalchrome002",
    "metal/officedoor001",
@@ -32,12 +34,11 @@
    "models/operativemodels/operativebeam02",
    "models/operativemodels/operativebeam03",
    "nature/blendrockgroundwallforest002",
+   "rintel/bluescroll",
    "rintel/concretewall011",
    "rintel/electronicsbkgb",
    "rintel/metaldoor01",
    "rintel/spawntile01",
-   "rintel/wchrome01",
-   "rintel/whitelight02",
    "tile/floor_tile_004b",
    "tile/floor_tile_004d"
   ]
@@ -145,7 +146,7 @@
   "rescaled": 369,
   "fitted_in": 22,
   "boxed": 6,
-  "unmeasured": 741,
-  "fits": 216
+  "unmeasured": 734,
+  "fits": 223
  }
 }

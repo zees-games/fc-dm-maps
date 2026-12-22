@@ -4,17 +4,18 @@
  "map": "ctf-bank-job",
  "sha256": "8c1f76bcaea8e1378bd079c45c4b0f958e6c58f4c7e8645fb986d4959cb5374d",
  "textures": {
-  "looked_up": 134,
-  "drawn": 146,
+  "looked_up": 139,
+  "drawn": 147,
   "by_tier": {
    "addon": 6,
-   "default": 84,
+   "default": 83,
    "fallback": 2,
-   "map": 42
+   "map": 48
   },
   "free_by_tier": {
-   "addon": 135,
-   "default": 10
+   "addon": 136,
+   "default": 9,
+   "nearest": 1
   },
   "nearest_photo": [
    "brick/brickwall001",
@@ -69,7 +70,6 @@
    "dumpstere",
    "dumpt",
    "goldbar",
-   "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
    "metal/ibeam003b",
@@ -186,10 +186,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "signs/world_map001",
-   "signs/world_map002"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -205,14 +202,14 @@
   "keys_unmapped": 1,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 733,
+  "rescaled": 729,
   "boxed": 117,
-  "fits": 364,
+  "fits": 486,
   "fitted_in": 56,
-  "unmeasured": 417
+  "unmeasured": 297
  }
 }

@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_square_tiles_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Gravel024",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/square_tiles_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Gravel024",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 9
   },
@@ -133,7 +133,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 72
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -567,16 +567,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal037",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal037",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal056C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -867,6 +857,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal037",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal037",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_patterned_clay_plaster",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -1047,10 +1047,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles058",
+   "name": "pbr_Asphalt025C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles058",
+   "url": "https://ambientcg.com/view?id=Asphalt025C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

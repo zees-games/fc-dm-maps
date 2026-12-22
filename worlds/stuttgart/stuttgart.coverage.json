@@ -4,13 +4,13 @@
  "map": "stuttgart",
  "sha256": "4b7dd21b91c13202a0f2df8e110cf3467ce67d179c401fb6965bedb2e0aa7951",
  "textures": {
-  "looked_up": 135,
+  "looked_up": 137,
   "drawn": 136,
   "by_tier": {
    "addon": 41,
    "default": 53,
    "fallback": 1,
-   "map": 40
+   "map": 42
   },
   "free_by_tier": {
    "addon": 124,
@@ -210,9 +210,7 @@
   "inputs_unimplemented": [
    "prop_dynamic.Break"
   ],
-  "surfaces_opaque": [
-   "wood/roof_broken2"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:dod_bomb_target",
    "class_unsupported:path_track (approximated)",
@@ -228,12 +226,12 @@
   "keys_unmapped": 34,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 577,
-  "fits": 570,
+  "rescaled": 571,
+  "fits": 576,
   "unmeasured": 82,
   "boxed": 10,
   "fitted_in": 33

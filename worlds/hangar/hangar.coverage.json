@@ -12,8 +12,9 @@
    "map": 59
   },
   "free_by_tier": {
-   "addon": 214,
-   "default": 13
+   "addon": 210,
+   "default": 15,
+   "nearest": 2
   },
   "nearest_photo": [
    "concrete/concretewall032c",
@@ -25,7 +26,6 @@
    "custom/concrete/concretefloor_sidewalk01",
    "custom/metal/metaldoor002",
    "custom/nature/blendgravelgrass001",
-   "de_train/blendgraveldirt001a",
    "de_train/blendgraveldirt001a_wvt_patch",
    "de_train/train_blinds_02",
    "de_train/train_cementwear_02",
@@ -36,7 +36,6 @@
    "de_train/train_window_blinds_01",
    "de_train/train_window_blinds_03",
    "file_box",
-   "mapspeciality/cs_seizure/cargo_silhouette",
    "metal/metaldoor008a",
    "metal/metaldoor011a",
    "metal/metaldoor032a",
@@ -150,9 +149,7 @@
    "env_tonemap_controller.SetTonemapRate",
    "prop_physics_multiplayer.Wake"
   ],
-  "surfaces_opaque": [
-   "de_nuke/nukskylighta"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:env_microphone (approximated)",
    "class_unsupported:func_buyzone (ignored)",
@@ -174,7 +171,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 4,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 9
  },
  "prop_fit": {

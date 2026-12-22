@@ -4,17 +4,17 @@
  "map": "daybreak",
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
-  "looked_up": 286,
+  "looked_up": 289,
   "drawn": 299,
   "by_tier": {
    "addon": 111,
    "default": 153,
    "fallback": 3,
-   "map": 19
+   "map": 22
   },
   "free_by_tier": {
-   "addon": 287,
-   "default": 11
+   "addon": 286,
+   "default": 12
   },
   "nearest_photo": [
    "brick/brickwall001",
@@ -32,17 +32,18 @@
    "building_template/building_template002i",
    "building_template/building_template002p",
    "building_template/building_template011c",
+   "building_template/building_template012g",
    "building_template/building_template017e",
-   "concrete/concretefloor018a",
+   "building_template/building_template020d",
    "concrete/concretewall015d",
    "concrete/pcurb2",
-   "dev/dev_cratewood01a",
    "ground/cobble07",
    "ground/flash_ground_skybox",
    "ground/flash_ground_skyboxtrees",
    "mcjewels/blendcobblegrasstwilight",
+   "mcjewels/falaisepainting",
    "mcjewels/falaisepainting2",
-   "mcjewels/mcjwallpaper1",
+   "mcjewels/mcjwallpaper2",
    "metal/metaldoor066a",
    "models/mcjewels/bottleskin",
    "models/props/cs_office/sofa",
@@ -56,17 +57,14 @@
    "nature/argentan_blendcliffgrass",
    "nature/argentan_blendgrassdirt",
    "nature/argentan_blendrubbledirt",
-   "overlays/gravelpath01b",
    "plaster/it_marketwall03",
    "plaster/marketwall06a",
    "plaster/plaster003wall40",
    "plaster/plaster007wall10",
-   "plaster/plasterceiling005b",
    "plaster/plasterwall004",
    "plaster/plasterwall004a",
    "plaster/plasterwall004b",
    "plaster/plasterwall006c",
-   "plaster/plasterwall007d",
    "plaster/plasterwall009b",
    "plaster/plasterwall011",
    "plaster/plasterwall011a",
@@ -129,7 +127,6 @@
    "wood/blend_shingles006_snow",
    "wood/pwtrim1",
    "wood/pwtrim2",
-   "wood/roof_broken2",
    "wood/shingles001",
    "wood/shingles001a",
    "wood/shingles002a",
@@ -159,7 +156,9 @@
    "wood/wooddoor044b",
    "wood/woodfence001",
    "wood/woodfloor002",
+   "wood/woodfloor007a",
    "wood/woodfloor03",
+   "wood/woodstair002b",
    "wood/woodstair02",
    "wood/woodtrim001",
    "wood/woodwall004b",
@@ -324,11 +323,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "overlays/donner_rubble01",
-   "overlays/gravelpath01b",
-   "wood/roof_broken2"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:dod_bomb_target"
   ]
@@ -342,15 +337,15 @@
   "keys_unmapped": 34,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 3,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 696,
-  "rescaled": 732,
+  "fits": 705,
+  "rescaled": 707,
   "boxed": 22,
-  "fitted_in": 40,
+  "fitted_in": 28,
   "rescaled_upright": 3,
-  "unmeasured": 136
+  "unmeasured": 152
  }
 }

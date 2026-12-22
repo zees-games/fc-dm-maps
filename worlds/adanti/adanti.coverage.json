@@ -4,18 +4,19 @@
  "map": "adanti",
  "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
  "textures": {
-  "looked_up": 101,
+  "looked_up": 102,
   "drawn": 104,
   "by_tier": {
    "addon": 28,
    "default": 49,
-   "map": 24
+   "map": 25
   },
   "free_by_tier": {
-   "addon": 97,
-   "default": 7
+   "addon": 98,
+   "default": 6
   },
   "nearest_photo": [
+   "adanti/credits",
    "adanti/shingles1",
    "ground/blendcobblesnow01",
    "ground/flash_ground_blend",
@@ -227,10 +228,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1057,
-  "fits": 1078,
+  "rescaled": 1052,
+  "fits": 1084,
   "fitted_in": 72,
-  "unmeasured": 381,
+  "unmeasured": 380,
   "rescaled_upright": 7,
   "boxed": 28
  }

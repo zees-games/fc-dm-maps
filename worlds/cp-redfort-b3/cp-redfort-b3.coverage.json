@@ -4,11 +4,11 @@
  "map": "cp-redfort-b3",
  "sha256": "9e338185753fb3537b6882ed07b49b95961490a5b0cb730a5267dcba807bdf26",
  "textures": {
-  "looked_up": 35,
+  "looked_up": 37,
   "drawn": 36,
   "by_tier": {
    "default": 25,
-   "map": 10
+   "map": 12
   },
   "free_by_tier": {
    "addon": 32,
@@ -18,7 +18,6 @@
    "brick/wall028",
    "brick/wall029",
    "concrete/concretefloor003",
-   "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/metaltrack001",
    "metal/wall019",
@@ -165,10 +164,10 @@
  },
  "prop_fit": {
   "rescaled": 198,
-  "fits": 180,
+  "fits": 185,
   "rescaled_upright": 9,
   "fitted_in": 2,
   "boxed": 5,
-  "unmeasured": 115
+  "unmeasured": 110
  }
 }

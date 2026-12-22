@@ -53,7 +53,7 @@
    "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 100
+   "uses": 81
   },
   {
    "kind": "texture",
@@ -657,6 +657,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Plaster003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PaintedPlaster016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -953,7 +963,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 87
+   "uses": 102
   },
   {
    "kind": "model",
@@ -1254,26 +1264,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
-   "author": "G4AGamingLabs",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 14
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_ead563",
-   "author": "xylvnking",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-ead56376605b473693b902df2266d8d2",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",
