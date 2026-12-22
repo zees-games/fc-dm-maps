@@ -607,16 +607,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 63
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_armouredcarrier",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -643,7 +633,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 26
+   "uses": 33
   },
   {
    "kind": "model",
@@ -733,7 +723,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 15
+   "uses": 55
   },
   {
    "kind": "model",
@@ -763,7 +753,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 237
+   "uses": 2
   },
   {
    "kind": "model",
@@ -793,7 +783,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 30
+   "uses": 7
   },
   {
    "kind": "model",
@@ -813,7 +803,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 82
+   "uses": 41
   },
   {
    "kind": "model",
@@ -827,13 +817,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_factory-kit_structure-window",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/factory-kit",
+   "source": "Kenney Factory Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_fantasy-town-kit_hedge",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/fantasy-town-kit",
    "source": "Kenney Fantasy Town Kit",
    "attribution": false,
-   "uses": 44
+   "uses": 302
   },
   {
    "kind": "model",
@@ -853,7 +853,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 106
   },
   {
    "kind": "model",
@@ -893,7 +893,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 82
+   "uses": 33
   },
   {
    "kind": "model",
@@ -1187,6 +1187,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_04",
+   "author": "Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_04",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_old_bed_frame",
    "author": "Luca B",
    "licence": "CC0-1.0",
@@ -1317,6 +1327,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tree_small_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tree_small_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_vintage_cabinet_01",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -1414,16 +1434,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 18
   },
   {
    "kind": "model",

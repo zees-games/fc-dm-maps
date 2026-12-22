@@ -4,3 +4,11 @@
 ^models/props_doors/(flash_arch[12]|arch192x32)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
 # The original trees are bare winter deciduous, not palms; no CC0 bare tree in the library yet, so a small broadleaf.
 ^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^models/props_doors/anzio_church_doorway\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+# The wnd* wall windows are louvred shutters in the original; the shared pick draws a block of glass panes.
+^models/props_windows/(wndb|wndc2?|wndx[12])(_interior)?\.mdl$	lib/kenney_fantasy-town-kit_wall-wood-window-shutters	Fantasy Town Kit wall-wood-window-shutters	https://kenney.nl/assets/fantasy-town-kit	Kenney	CC0-1.0
+^models/props_windows/inset_windowframe_(large[12]|small3)_(shuttered|closed)\.mdl$	lib/kenney_fantasy-town-kit_wall-wood-window-shutters	Fantasy Town Kit wall-wood-window-shutters	https://kenney.nl/assets/fantasy-town-kit	Kenney	CC0-1.0
+# Broken windows and rubble drew as a single grey rock.
+^models/props_debris/building_brokenwindow001[ab]\.mdl$	lib/dm_boardedwindow	Gamespice map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/(corner_rubble[12]|destroyed_floor_section1|edge_rubble1|floor_rubble2|wall_rubble1|wood_chunk01a)\.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/physics_debris_rock[26]\.mdl$	lib/ph_namaqualand_boulder_04	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_04	Jenelle van Heerden	CC0-1.0

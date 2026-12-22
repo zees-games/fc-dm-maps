@@ -4,12 +4,6 @@
    "shadertest/unlitalphatestedtexturedetail"
   ]
  },
- "anvil": {
-  "wrong": [
-   "nature/blenddirtgrass006a",
-   "rubble/blend_donner_rubble1_dirtfloor013a"
-  ]
- },
  "backyard": {
   "wrong": [
    "dev/dev_measuregeneric01",
