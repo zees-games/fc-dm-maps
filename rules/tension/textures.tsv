@@ -5,8 +5,8 @@ de_nuke/nukconcretewalla	pbr_Concrete034
 nature/dirtfloor008a	pbr_Gravel031	
 metal/metalroof008a_c17	pbr_MetalPlates005	
 # pass 2: corrugated siding drew as flat plaster, concrete floor and wall as wood planks, roller door as plain metal.
-cs_assault/metalwall001a	pbr_corrugated_iron	1,0.92,0.75
-cs_assault/metalwall001	pbr_corrugated_iron	0.98,0.86,0.71
+cs_assault/metalwall001a	pbr_worn_corrugated_iron	1.62,1.55,1.25
+cs_assault/metalwall001	pbr_worn_corrugated_iron	1.62,1.55,1.25
 metal/metalwall018b	pbr_corrugated_iron	0.82,0.82,0.85
 concrete/concretefloor038a	pbr_Concrete044D	
 concrete/concretewall037a	pbr_Concrete044D	

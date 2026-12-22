@@ -12,8 +12,8 @@
    "map": 11
   },
   "free_by_tier": {
-   "addon": 40,
-   "default": 5
+   "addon": 39,
+   "default": 6
   },
   "nearest_photo": [
    "cs_havana/tunnelplaster01a",
@@ -91,8 +91,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 267,
-  "fits": 212,
+  "rescaled": 259,
+  "fits": 220,
   "boxed": 27,
   "fitted_in": 17,
   "unmeasured": 14
