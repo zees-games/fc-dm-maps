@@ -587,16 +587,6 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_catenarypole",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -683,7 +673,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 17
+   "uses": 185
   },
   {
    "kind": "model",
@@ -693,7 +683,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 162
+   "uses": 156
   },
   {
    "kind": "model",
@@ -797,16 +787,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_potted_plant_02",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 195
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_propane_tank",
    "author": "Slinc",
    "licence": "CC0-1.0",
@@ -841,6 +821,36 @@
    "author": "Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rollershutter_door",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rollershutter_door",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_shrub_02_d",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 27
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
