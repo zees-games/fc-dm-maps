@@ -1,5 +1,8 @@
 # Map tier for pacific-b1: a jungle island whose palms drew as broadleaf trees (the shared keyword row for tree wins over the palm row),
-# ground ferns and fronds as trees or potted plants and coconuts as tiny trees.
-palmy/(coconutpalm|nicepalma|palm03|palmabanan|palmachlup|palmahight|pearpalm)	pirate/palm	Kenney Pirate Kit	https://kenney.nl/assets/pirate-kit	Kenney	CC0-1.0
-palmy/(frond|kapradi|rostlina|plantpalm)	bush	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
-palmy/kokos	rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+# ground ferns and fronds as trees or potted plants and coconuts as tiny trees. CC0 library picks: thin-trunk palms like the original's.
+palmy/coconutpalm	kenney_nature-kit_tree_palm	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+palmy/(palmabanan|palmahight|pearpalm)	kenney_nature-kit_tree_palmDetailedTall	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+palmy/(nicepalma|palm03|palmachlup)	kenney_nature-kit_tree_palmBend	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+palmy/(frond|kapradi)	kenney_nature-kit_grass_leafsLarge	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+palmy/(rostlina|plantpalm)	kenney_nature-kit_plant_bushDetailed	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+palmy/kokos	kenney_food-kit_coconut	Kenney Food Kit	https://kenney.nl/assets/food-kit	Kenney	CC0-1.0

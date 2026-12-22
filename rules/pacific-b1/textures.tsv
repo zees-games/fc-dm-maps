@@ -1,5 +1,6 @@
-# Map tier for pacific-b1: the island cliffs drew as mossy cobblestone and the hay as a concrete wall.
+# Map tier for pacific-b1: the island cliffs drew as mossy cobblestone, the hay as a concrete wall and the dark board huts as pale painted planks (the original is grey weathered vertical boards).
 dod_pacific/cs_cliff01	pbr_Rock038	
 dod_pacific/blendcliffgrass	pbr_Rock038	
 dod_pacific/blendcliffsand	pbr_Rock038	
 nature/hay001	pbr_ThatchedRoof002A	
+wood/woodwall043a	pbr_brown_planks_03	

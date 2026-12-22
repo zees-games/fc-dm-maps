@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_distressed_painted_planks",
+   "name": "pbr_brown_planks_03",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/distressed_painted_planks",
+   "url": "https://polyhaven.com/a/brown_planks_03",
    "source": "polyhaven",
    "attribution": false,
    "uses": 22
@@ -177,13 +177,13 @@
   },
   {
    "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
+   "name": "lib/dm_lcvp_closed",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/landingcraft.py",
+   "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 123
+   "uses": 6
   },
   {
    "kind": "model",
@@ -204,6 +204,26 @@
    "source": "dot-map Blender remodel",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_food-kit_coconut",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/food-kit",
+   "source": "Kenney Food Kit",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_nature-kit_cliff_topDiagonal_rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 379
   },
   {
    "kind": "model",
@@ -273,26 +293,6 @@
    "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "pirate/palm",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/pirate-kit",
-   "source": "Kenney Pirate Kit",
-   "attribution": false,
-   "uses": 271
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
    "uses": 6
   },
   {
