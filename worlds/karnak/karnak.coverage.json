@@ -8,23 +8,22 @@
   "drawn": 12,
   "by_tier": {
    "addon": 6,
-   "default": 4,
-   "map": 3
+   "default": 3,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 10,
    "default": 1
   },
   "nearest_photo": [
-   "models/props_wasteland/rockcliff02a",
    "nippertextures/westwood/nmcf_wall1"
   ]
  },
  "models": {
   "looked_up": 8,
   "by_tier": {
-   "default": 7,
-   "map": 1
+   "default": 3,
+   "map": 5
   }
  },
  "sounds": {
@@ -78,8 +77,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 82,
-  "fitted_in": 34,
-  "fits": 54
+  "rescaled": 88,
+  "fitted_in": 27,
+  "fits": 48
  }
 }

@@ -1,4 +1,6 @@
 # karnak: sand plaster drew as pink-green painted metal, a stacked stone wall as blue-grey paving, stair marble as penny-round tiles.
 dev/valuesand60	pbr_plastered_wall_02	
-stone/stonewall014a	pbr_stone_wall	
-de_piranesi/stairmarble01	pbr_marble_rock_02	
+stone/stonewall014a	pbr_stone_wall_04	
+de_piranesi/stairmarble01	pbr_concrete_slab_wall	
+# karnak pass 2: the dark brown cliff drew as pale lichen rock, the flat stacked wall as round cobble, the banded columns as cracked marble.
+models/props_wasteland/rockcliff02a	pbr_Rock060	

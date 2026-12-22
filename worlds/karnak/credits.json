@@ -27,20 +27,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_Rock060",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Rock060",
    "source": "ambientCG",
    "attribution": false,
    "uses": 49
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
+   "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
    "uses": 22
@@ -57,10 +57,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_marble_rock_02",
-   "author": "Amal Kumar",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_rock_02",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
@@ -107,13 +107,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_rockcluster1",
+   "name": "lib/dm_rockcliff2",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 23
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_rockcluster2",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 37
+   "uses": 27
   },
   {
    "kind": "model",
@@ -127,13 +137,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_cornerLarge_rock",
-   "author": "Kenney",
+   "name": "lib/ph_rock_face_01",
+   "author": "Dario Barresi",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://polyhaven.com/a/rock_face_01",
+   "source": "Poly Haven",
    "attribution": false,
-   "uses": 23
+   "uses": 10
   },
   {
    "kind": "model",

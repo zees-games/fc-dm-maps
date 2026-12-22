@@ -1,2 +1,8 @@
 # karnak: the stone crosses drew as thin slabs (dm_gravestonetall); the graveyard kit cross on its base fits the original box.
 gravestone_cross001b\.mdl$	lib/kenney_graveyard-kit_gravestone-cross-large	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+# karnak pass 2: the cliff clusters (01a) drew as flat blue-grey shapes; a scanned rock face against the walls.
+rockcliff_cluster01a\.mdl$	lib/ph_rock_face_01	Poly Haven	https://polyhaven.com/a/rock_face_01	Dario Barresi	CC0-1.0
+# the free-standing stones (01k, 06d, 07b) were Kenney nature-kit cliff tiles: teal grass tops and brick-brown sides. A closed low-poly rock.
+rockcliff01k\.mdl$	lib/dm_rockcliff2	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
+rockcliff06d\.mdl$	lib/dm_rockcliff2	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
+rockcliff07b\.mdl$	lib/dm_rockcliff2	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
