@@ -4,7 +4,7 @@ stone/base_wall003	pbr_stone_wall_05
 stone/pi_road	pbr_PavingStones067	
 # the mapper's own posters (no original in the pak): a plain wall, not corrugated steel or a green foliage card
 adanti/cthulhu	pbr_Fabric029	
-adanti/credits	pbr_plaster_grey_04	
+adanti/credits	pbr_Fabric036	0.00,1.00,0.00
 # roam compare: striped siding wallpaper drew rock mosaic and blank plaster, plain plaster drew brick, mossy ground drew slate tiles.
 plaster/wallpaper001	pbr_corrugated_iron	#e8d8b0
 plaster/wallpaper002	pbr_corrugated_iron	#9aa8bc

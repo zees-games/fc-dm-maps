@@ -19,7 +19,7 @@ rintel/operativehazard01r	pbr_PaintedPlaster001
 rintel/spawnwall01	pbr_PaintedPlaster017	
 rintel/spawnwall02	pbr_PaintedPlaster017	
 rintel/operativehazard01b	pbr_Metal032	
-rintel/bluescroll	pbr_Metal027	
+rintel/bluescroll	pbr_Fabric036	0.47,0.68,0.71
 props/monitor_world_red	pbr_Clay001	
 metal/metalgrate011a	pbr_MetalWalkway006	
 metal/metaldoor001	pbr_Metal038	
@@ -29,4 +29,4 @@ nature/blendrockgroundwallforest002	pbr_Rock062
 rintel/electronicsbkgr	pbr_metal_plate	1.0,0.4,0.4
 rintel/rchrome01	pbr_Metal041C	1.0,0.45,0.6
 rintel/rchrome02	pbr_Metal041C	1.0,0.45,0.6
-rintel/redscroll	pbr_Metal041C	1.0,0.35,0.35
+rintel/redscroll	pbr_Fabric036	0.91,0.29,0.26

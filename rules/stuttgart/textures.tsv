@@ -5,7 +5,7 @@ stone/pi_road	pbr_patterned_cobblestone_02
 fachwerk1/church2	pbr_Bricks040	
 fachwerk1/church3	pbr_stone_wall_05	
 fachwerk1/lagerlu4	pbr_old_planks_02	
-fachwerk1/gb6	pbr_Plaster003	
+fachwerk1/gb6	pbr_Plaster003	0.23,0.25,0.25
 spineroyal/tudor/tudora1_spi	pbr_Plaster004	
 spineroyal/tudor/tudord1_spi	pbr_plastered_wall_03	
 spineroyal/tudor/tudord2_spi	pbr_plastered_wall_03	

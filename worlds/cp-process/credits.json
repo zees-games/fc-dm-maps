@@ -193,7 +193,7 @@
    "url": "https://ambientcg.com/view?id=Metal026",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 54
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -214,16 +214,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 24
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal024",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal024",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 20
   },
   {
    "kind": "texture",

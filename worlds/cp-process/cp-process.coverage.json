@@ -12,8 +12,8 @@
    "map": 14
   },
   "free_by_tier": {
-   "addon": 82,
-   "default": 5
+   "addon": 80,
+   "default": 7
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -48,12 +48,10 @@
    "metal/imetal006",
    "metal/metalchrome001",
    "metal/metaldoor001",
-   "metal/metalgrate011a",
    "metal/metalpanel02",
    "metal/metaltrack001",
    "metal/metaltrim01",
    "metal/metaltrim02",
-   "metal/metaltruss001",
    "metal/officedoor002",
    "metal/steeldoor001",
    "metal/wall011d",

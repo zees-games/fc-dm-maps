@@ -15,6 +15,7 @@ brick/brickwall004a	pbr_red_bricks_04
 wood/wooddoor014b	pbr_old_planks_02	
 stone/stonewall002a	pbr_rock_wall_06	
 models/props_urban/railing04a	pbr_Metal027	
-mcjewels/naptapestry1	pbr_Fabric036	
-mcjewels/naptapestry2	pbr_Fabric036	
+mcjewels/naptapestry1	pbr_Fabric036	0.74,0.58,0.42
+mcjewels/naptapestry2	pbr_Fabric036	0.77,0.58,0.42
 models/ricochet/well_skin1024	pbr_Rock022	
+stone/stonewall014a	pbr_PavingStones046	0.83,0.76,0.69

@@ -7,7 +7,7 @@
 
 Entries not fixed yet are held in tools/texture_gate_known.json; a new one exits 1.
 gs-map-convert is a sibling checkout (`../gs-map-convert`, where gs-bootstrap clones it) or `$GS_MAP_CONVERT_PATH`.
-Without a PBR library manifest (`$GS_ART_LIBRARY`) the wrong and devgrid classes are empty, so CI checks the rest.
+Set colours are committed in gs-map-convert, so CI and a shell without `$GS_ART_LIBRARY` check the same classes.
 """
 
 import os

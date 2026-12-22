@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 56
+   "uses": 61
   },
   {
    "kind": "texture",
@@ -363,7 +363,7 @@
    "url": "https://ambientcg.com/view?id=Fabric054",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -477,23 +477,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric023",
+   "name": "pbr_Fabric036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric023",
+   "url": "https://ambientcg.com/view?id=Fabric036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric049",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric049",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 31
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -697,16 +687,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_trunk_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -747,6 +727,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Fabric049",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric049",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 29
+  },
+  {
+   "kind": "texture",
    "name": "pbr_grass_concrete_pavement",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -764,6 +754,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",

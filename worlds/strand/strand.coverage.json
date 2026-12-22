@@ -13,8 +13,9 @@
    "map": 21
   },
   "free_by_tier": {
-   "addon": 112,
-   "default": 10
+   "addon": 107,
+   "default": 14,
+   "nearest": 1
   },
   "nearest_photo": [
    "concrete/concretestair005a",
@@ -302,8 +303,8 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "fits": 683,
-  "rescaled": 477,
+  "fits": 688,
+  "rescaled": 472,
   "boxed": 69,
   "unmeasured": 148,
   "fitted_in": 21

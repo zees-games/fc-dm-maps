@@ -19,9 +19,9 @@ custom_textures/pyrowall	pbr_yellow_plaster
 custom_textures/safedeposit	pbr_PaintedMetal014	
 custom_textures/redcloth	pbr_Fabric054	
 custom_textures/bluecloth	pbr_Fabric023	
-custom_textures/redshirt	pbr_Fabric054	
-custom_textures/blueshirt	pbr_Fabric023	
-custom_textures/grayshirt	pbr_Fabric049	
+custom_textures/redshirt	pbr_Fabric036	0.94,0.10,0.06
+custom_textures/blueshirt	pbr_Fabric036	0.07,0.52,0.86
+custom_textures/grayshirt	pbr_Fabric036	0.94,0.93,0.93
 custom_textures/redcomputerwall	pbr_Fabric054	
 custom_textures/computersilver	pbr_Metal001	
 custom_textures/computerblack	pbr_Metal037	
@@ -41,5 +41,5 @@ props/monitor_world_blue	pbr_Metal030
 signs/hazard_yellow001	pbr_PaintedPlaster007	
 signs/world_map001	pbr_PaintedPlaster006	
 signs/world_map002	pbr_PaintedPlaster006	
-concrete/concretewall013a	pbr_PaintedPlaster014	
+concrete/concretewall013a	pbr_Concrete034	
 signs/hazard_yellow001_decal	pbr_gs_hazard_yellow

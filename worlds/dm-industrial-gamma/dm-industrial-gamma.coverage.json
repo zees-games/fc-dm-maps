@@ -7,13 +7,13 @@
   "looked_up": 142,
   "drawn": 143,
   "by_tier": {
-   "addon": 89,
+   "addon": 88,
    "default": 45,
-   "map": 8
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 125,
-   "default": 17
+   "addon": 121,
+   "default": 21
   },
   "nearest_photo": [
    "brick/offwllb",
@@ -34,7 +34,6 @@
    "ground/blendsnow_conc",
    "metal/metalcombine001",
    "metal/metalroof008a_cheap",
-   "metal/metaltruss003a",
    "metal/metaltruss017a",
    "metal/metalwall045a_nobump",
    "metal/prodibeama",
