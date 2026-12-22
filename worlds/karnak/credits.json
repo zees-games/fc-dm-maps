@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal058B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plastered_wall_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal058B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plastered_wall_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 48
   },
@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones046",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_wall",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones046",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 22
   },
@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles120",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_marble_rock_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles120",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/marble_rock_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 14
   },
@@ -117,16 +117,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_gravestonetall",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_rockcluster1",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -134,6 +124,16 @@
    "source": "gs-map Blender model",
    "attribution": false,
    "uses": 37
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_graveyard-kit_gravestone-cross-large",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/graveyard-kit",
+   "source": "Kenney Graveyard Kit",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
