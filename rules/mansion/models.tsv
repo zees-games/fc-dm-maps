@@ -1,0 +1,4 @@
+# Map tier for mansion (pass 2): stone blocks are blocks again (not a round boulder or a wooden crate), dark wooden bookcases (not orange steel shelving).
+^props/de_dust/stoneblock01a\.mdl$	lib/dm_moneypallet	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props/de_dust/du_crate_64x64_stone\.mdl$	lib/dm_moneypallet	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^props/cs_havana/bookcase_large\.mdl$	lib/ph_wooden_bookshelf_worn	Poly Haven	https://polyhaven.com/a/wooden_bookshelf_worn	Ulan Cabanilla	CC0-1.0

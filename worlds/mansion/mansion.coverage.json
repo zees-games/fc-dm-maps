@@ -7,22 +7,19 @@
   "looked_up": 46,
   "drawn": 45,
   "by_tier": {
-   "addon": 24,
-   "default": 19,
-   "map": 3
+   "addon": 16,
+   "default": 14,
+   "map": 16
   },
   "free_by_tier": {
    "addon": 38,
    "default": 7
   },
   "nearest_photo": [
-   "de_chateau/stairmarble01",
-   "de_piranesi/castle02a",
-   "de_piranesi/castle02d",
    "nature/infblendgrassdirt001a",
-   "road/road02",
    "road/road04",
    "source_studios/floortile01",
+   "source_studios/floortile03",
    "source_studios/wall_stone01",
    "source_studios/wallplaster01d"
   ]
@@ -30,7 +27,8 @@
  "models": {
   "looked_up": 17,
   "by_tier": {
-   "default": 17
+   "default": 14,
+   "map": 3
   }
  },
  "sounds": {
@@ -85,9 +83,7 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 55,
-  "boxed": 3,
-  "fits": 61,
-  "fitted_in": 4
+  "rescaled": 51,
+  "fits": 65
  }
 }
