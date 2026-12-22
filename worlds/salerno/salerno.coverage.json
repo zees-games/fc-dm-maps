@@ -8,8 +8,8 @@
   "drawn": 134,
   "by_tier": {
    "addon": 21,
-   "default": 98,
-   "map": 12
+   "default": 95,
+   "map": 15
   },
   "free_by_tier": {
    "addon": 127,
@@ -41,7 +41,6 @@
    "plaster/plasterwall006c",
    "plaster/plasterwall007",
    "plaster/plasterwall007a",
-   "plaster/plasterwall007b",
    "plaster/plasterwall008",
    "plaster/plasterwall008a",
    "plaster/plasterwall008b",
@@ -60,7 +59,6 @@
    "plaster/plasterwall014b",
    "plaster/plasterwall017",
    "plaster/plasterwall017b",
-   "plaster/wallpaper001",
    "plaster/wallpaper002a",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
@@ -109,10 +107,11 @@
   "looked_up": 196,
   "by_tier": {
    "category": 31,
-   "default": 147,
+   "default": 125,
    "detail": 11,
    "dropped": 1,
    "fallback": 1,
+   "map": 22,
    "skybox": 5
   }
  },
@@ -275,11 +274,11 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 506,
-  "rescaled": 661,
-  "fitted_in": 60,
+  "fits": 555,
+  "rescaled": 659,
+  "fitted_in": 56,
   "boxed": 7,
-  "rescaled_upright": 2,
-  "unmeasured": 141
+  "unmeasured": 170,
+  "rescaled_upright": 2
  }
 }

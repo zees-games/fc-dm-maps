@@ -1,0 +1,7 @@
+# Map tier for salerno. Columns: pattern<TAB>stand_in<TAB>source<TAB>url<TAB>author<TAB>licence
+# Open door surrounds drew closed doors or blocks in every archway, the armoured car an orange sedan, the big tree a coconut palm.
+props_doors/(doorway16_(wood|stone|stone_arched)|doorframe_0(1a|2a|3a|4a|5a|6a|7a)|entarch(1|2|3|3_cluster))\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+props_vehicles/222\.mdl$	lib/dm_armouredcarrier	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC	CC0-1.0
+props_foliage/tree_deciduous_01a\.mdl$	lib/ph_island_tree_01	Poly Haven	https://polyhaven.com/a/island_tree_01	Poly Haven	CC0-1.0
+props_debris/(corner|floor)_rubble[0-9]\.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+props_debris/destroyed_floor_section1\.mdl$	lib/dm_rubbleheap	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0

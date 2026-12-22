@@ -73,7 +73,17 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 86
+   "uses": 61
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_mossy_sandstone",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/mossy_sandstone",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -327,13 +337,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
+   "name": "pbr_plastered_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
+   "url": "https://polyhaven.com/a/plastered_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 86
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -394,6 +404,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 51
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_patterned_plaster_wall",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/patterned_plaster_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 67
   },
   {
    "kind": "texture",
@@ -477,13 +497,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper002C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_beige_wall_001",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/beige_wall_001",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 29
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -564,6 +584,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wallpaper002C",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper002C",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -757,13 +787,13 @@
   },
   {
    "kind": "model",
-   "name": "factory/door",
-   "author": "Kenney",
+   "name": "lib/dm_armouredcarrier",
+   "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 34
+   "uses": 2
   },
   {
    "kind": "model",
@@ -833,7 +863,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 38
   },
   {
    "kind": "model",
@@ -854,16 +884,6 @@
    "source": "Gamespice map Blender remodel",
    "attribution": false,
    "uses": 20
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_woodcart",
-   "author": "TMC (modelled for dot-map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
-   "source": "dot-map Blender model",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -903,7 +923,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 43
+   "uses": 4
   },
   {
    "kind": "model",
@@ -927,13 +947,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_furniture-kit_doorwayFront",
+   "name": "lib/kenney_furniture-kit_doorwayOpen",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 88
   },
   {
    "kind": "model",
@@ -973,7 +993,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 43
+   "uses": 22
   },
   {
    "kind": "model",
@@ -993,7 +1013,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 141
+   "uses": 128
   },
   {
    "kind": "model",
@@ -1104,6 +1124,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_island_tree_01",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -1294,16 +1324,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",
