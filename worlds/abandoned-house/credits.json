@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock062",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock062",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 14
   },
@@ -97,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_exterior_wall_cladding_03",
+   "name": "pbr_plastered_wall_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
+   "url": "https://polyhaven.com/a/plastered_wall_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -177,11 +177,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones011",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_03",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones011",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_03",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 8
   },
@@ -193,17 +193,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -507,7 +497,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_cyl_237x6x238_101012",
+   "name": "lib/own_set_237x6x238_101012_combinewire00298815f",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
@@ -584,6 +574,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_dining_table",
+   "author": "Aron \u0141yczek",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dining_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_drawer_cabinet",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/drawer_cabinet",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -667,6 +677,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_shelves",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_shelves",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_round_wooden_table_02",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -737,26 +757,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_wooden_display_shelves_01",
-   "author": "James Ray Cock",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_display_shelves_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_table_02",
-   "author": "Serhii Khromov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_table_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_coconut_tree_d14194",
    "author": "sujirour",
    "licence": "CC-BY-4.0",
@@ -764,16 +764,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",

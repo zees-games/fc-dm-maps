@@ -67,20 +67,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_granite_tile_04",
-   "author": "Amal Kumar",
+   "name": "pbr_square_tiled_wall",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/granite_tile_04",
+   "url": "https://polyhaven.com/a/square_tiled_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 4
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_stone_wall_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_grey_plaster_03",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
+   "url": "https://polyhaven.com/a/grey_plaster_03",
    "source": "polyhaven",
    "attribution": false,
    "uses": 54
@@ -147,6 +147,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_granite_tile_04",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/granite_tile_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rock_tile_floor",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -207,13 +217,43 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Tiles135D",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Tiles135D",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
    "name": "pbr_granite_tile",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/granite_tile",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete040",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete040",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_green_metal_rust",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/green_metal_rust",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -222,6 +262,16 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_plaster_stone_wall_01",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 0
   },
@@ -257,13 +307,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_107x6x123_7a7a70",
+   "name": "lib/own_box_109x110x110_6a6a60",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 70
+   "uses": 77
   },
   {
    "kind": "model",

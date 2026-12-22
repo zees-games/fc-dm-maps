@@ -7,10 +7,10 @@
   "looked_up": 201,
   "drawn": 234,
   "by_tier": {
-   "addon": 44,
-   "default": 126,
+   "addon": 43,
+   "default": 124,
    "fallback": 9,
-   "map": 22
+   "map": 25
   },
   "free_by_tier": {
    "addon": 221,
@@ -97,7 +97,6 @@
    "spineroyal/destruction/destruct_woodfloor2_spi",
    "spineroyal/destruction/destruct_woodfloor3_spi",
    "spineroyal/tudor/tudor_wood2_spi",
-   "spineroyal/wallpaper/wallpaper17_spi",
    "spineroyal/wallpaper/wallpaper20_spi",
    "spineroyal/wallpaper/wallpaper22_spi",
    "stone/base_wall001",
@@ -156,7 +155,6 @@
    "wood/shingles002a",
    "wood/shingles003",
    "wood/shingles004",
-   "wood/wallpaper02",
    "wood/wood_fence001a",
    "wood/wood_halftimber001",
    "wood/wood_halftimber002",
@@ -174,11 +172,12 @@
   ]
  },
  "models": {
-  "looked_up": 222,
+  "looked_up": 243,
   "by_tier": {
-   "category": 40,
-   "default": 165,
-   "fallback": 15,
+   "category": 52,
+   "default": 173,
+   "detail": 13,
+   "fallback": 3,
    "skybox": 2
   }
  },
@@ -283,20 +282,8 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "lostcoast/props_monastery/altar.mdl",
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_exteriors/chimney2.mdl",
-   "props_exteriors/chimney3.mdl",
-   "props_exteriors/chimney5.mdl",
    "props_exteriors/dormer1b.mdl",
-   "props_fortifications/dragonsteeth_large.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_furniture/church_pew.mdl",
    "props_italian/anzio_bell.mdl",
-   "props_italian/anzio_church_front.mdl",
-   "props_urban/donner_wall_160.mdl",
-   "surgeon/mortar34.mdl",
    "surgeon/wallcross.mdl"
   ],
   "sounds_unmapped": [
@@ -369,7 +356,7 @@
  "counts": {
   "textures_unmapped": 9,
   "textures_flat": 0,
-  "models_unmapped": 15,
+  "models_unmapped": 3,
   "sounds_unmapped": 7,
   "classes_unmapped": 5,
   "keys_unmapped": 40,
@@ -379,10 +366,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 1354,
-  "fits": 795,
+  "rescaled": 1269,
+  "fits": 1133,
   "boxed": 67,
   "fitted_in": 62,
-  "unmeasured": 43
+  "unmeasured": 234
  }
 }

@@ -42,8 +42,9 @@
   "looked_up": 79,
   "by_tier": {
    "category": 7,
-   "default": 71,
-   "skybox": 1
+   "default": 70,
+   "dropped": 1,
+   "map": 1
   }
  },
  "sounds": {
@@ -113,9 +114,9 @@
  },
  "prop_fit": {
   "rescaled": 219,
-  "fits": 196,
+  "fits": 195,
   "boxed": 13,
-  "fitted_in": 26,
-  "unmeasured": 6
+  "fitted_in": 33,
+  "unmeasured": 7
  }
 }

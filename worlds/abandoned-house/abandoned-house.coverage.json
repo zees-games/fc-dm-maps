@@ -7,9 +7,9 @@
   "looked_up": 40,
   "drawn": 40,
   "by_tier": {
-   "addon": 29,
-   "default": 10,
-   "map": 1
+   "addon": 26,
+   "default": 9,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 36,
@@ -18,7 +18,6 @@
   "nearest_photo": [
    "cs_italy/door_sn01",
    "metal/metalwall063a",
-   "perftest/dirtfloor006a",
    "perftest/rockcliff02b",
    "tile/tilefloor003a",
    "wood/milsteps001"
@@ -92,11 +91,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 149,
-  "unmeasured": 4,
-  "fits": 161,
+  "rescaled": 150,
+  "fits": 162,
   "boxed": 1,
   "fitted_in": 3,
-  "rescaled_upright": 1
+  "rescaled_upright": 1,
+  "unmeasured": 2
  }
 }

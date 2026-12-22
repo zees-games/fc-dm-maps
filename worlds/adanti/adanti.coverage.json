@@ -4,46 +4,35 @@
  "map": "adanti",
  "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
  "textures": {
-  "looked_up": 100,
-  "drawn": 106,
+  "looked_up": 101,
+  "drawn": 104,
   "by_tier": {
-   "addon": 35,
-   "default": 60,
-   "map": 5
+   "addon": 28,
+   "default": 49,
+   "map": 24
   },
   "free_by_tier": {
-   "addon": 99,
+   "addon": 97,
    "default": 7
   },
   "nearest_photo": [
    "adanti/shingles1",
    "ground/blendcobblesnow01",
    "ground/flash_ground_blend",
-   "nature/blendcobblegrass002",
    "nature/blendsandrock005b",
    "plaster/it_marketwall03b",
    "plaster/plasterwall004",
    "plaster/plasterwall005",
-   "plaster/plasterwall007",
    "plaster/plasterwall007d",
    "plaster/plasterwall008",
    "plaster/plasterwall010",
-   "plaster/plasterwall014",
    "plaster/plasterwall035d",
    "plaster/plasterwall11b",
-   "plaster/wallpaper001",
-   "plaster/wallpaper002",
-   "plaster/wallpaper003",
-   "plaster/wallpaper004",
-   "plaster/wallpaper005",
-   "plaster/wallpaper006",
-   "ranson/flak18a",
    "ranson/flak18b",
    "ranson/flak18c",
    "stone/base_wall001",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt002a",
-   "stone/blendcobblegrass002a",
    "stone/castle01",
    "stone/castle01d",
    "stone/castle01e",
@@ -67,11 +56,12 @@
   ]
  },
  "models": {
-  "looked_up": 192,
+  "looked_up": 207,
   "by_tier": {
-   "category": 25,
-   "default": 157,
-   "fallback": 10
+   "category": 34,
+   "default": 160,
+   "detail": 12,
+   "fallback": 1
   }
  },
  "sounds": {
@@ -161,16 +151,7 @@
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
-   "props_exteriors/blc_med.mdl",
-   "props_exteriors/blc_small.mdl",
-   "props_furniture/cafe_bar1.mdl",
-   "props_italian/ava_church_inner_entrance.mdl",
-   "props_italian/ava_stained_glass.mdl",
-   "props_misc/barn_crane.mdl",
-   "props_misc/flour_sack-2.mdl",
-   "props_misc/well-1.mdl",
-   "props_urban/canal_grating.mdl",
-   "ranson/ranson_flak18_static.mdl"
+   "props_italian/ava_stained_glass.mdl"
   ],
   "sounds_unmapped": [],
   "classes_unmapped": [
@@ -233,7 +214,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 10,
+  "models_unmapped": 1,
   "sounds_unmapped": 0,
   "classes_unmapped": 4,
   "keys_unmapped": 37,
@@ -243,10 +224,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1178,
-  "fits": 743,
+  "rescaled": 1121,
+  "fits": 1061,
   "fitted_in": 106,
-  "unmeasured": 228,
+  "unmeasured": 334,
   "rescaled_upright": 7,
   "boxed": 28
  }

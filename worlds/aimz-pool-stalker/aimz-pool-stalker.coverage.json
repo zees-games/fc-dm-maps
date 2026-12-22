@@ -4,21 +4,19 @@
  "map": "aimz-pool-stalker",
  "sha256": "c089d7b42c389af7df66a1bc14fd3e1dc6d2ca22966faa6467e52354eeea9e3f",
  "textures": {
-  "looked_up": 32,
-  "drawn": 53,
+  "looked_up": 34,
+  "drawn": 54,
   "by_tier": {
-   "addon": 1,
-   "default": 28,
-   "map": 3
+   "default": 26,
+   "map": 8
   },
   "free_by_tier": {
-   "addon": 49,
+   "addon": 50,
    "default": 4
   },
   "nearest_photo": [
    "models/z-o-m-b-i-e/stalker/crete/crete_beton_lom",
    "models/z-o-m-b-i-e/stalker/crete/crete_plitka1",
-   "models/z-o-m-b-i-e/stalker/crete/crete_plitka_iov_01",
    "models/z-o-m-b-i-e/stalker/crete/crete_walls_02",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_arm_1",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_arm_2",
@@ -26,6 +24,7 @@
    "models/z-o-m-b-i-e/stalker/mtl/mtl_bochka_01",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_luk_ch_01",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_rja_01",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_rust_dark_iov",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_shkaf",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_stena_ch_04",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_truba_pod_02",
@@ -41,7 +40,6 @@
    "z-o-m-b-i-e/stalker/briks/briks_br2",
    "z-o-m-b-i-e/stalker/crete/crete_beton_4",
    "z-o-m-b-i-e/stalker/crete/crete_beton_6",
-   "z-o-m-b-i-e/stalker/crete/crete_walls_01",
    "z-o-m-b-i-e/stalker/door/door_kotelna",
    "z-o-m-b-i-e/stalker/door/door_metal_02",
    "z-o-m-b-i-e/stalker/floor/floor_tile_02",
@@ -53,23 +51,17 @@
    "z-o-m-b-i-e/stalker/ston/ston_brickinside_iov",
    "z-o-m-b-i-e/stalker/ston/ston_stena_pod_02",
    "z-o-m-b-i-e/stalker/ston/ston_stucco_old_iov",
-   "z-o-m-b-i-e/stalker/tile/tile_plitka_y_02",
-   "z-o-m-b-i-e/stalker/tile/tile_walls_green_01",
    "z-o-m-b-i-e/stalker/tile/tile_walls_green_01_br",
-   "z-o-m-b-i-e/stalker/tile/tile_walls_pink_01",
    "z-o-m-b-i-e/stalker/tile/tile_walls_pink_01_br",
    "z-o-m-b-i-e/stalker/tile/tile_walls_white_01",
-   "z-o-m-b-i-e/stalker/tile/tile_white_01",
-   "z-o-m-b-i-e/stalker/tile/tile_white_blasted_01",
    "z-o-m-b-i-e/stalker/wood/wood_jasik2"
   ]
  },
  "models": {
   "looked_up": 54,
   "by_tier": {
-   "category": 29,
+   "category": 30,
    "default": 21,
-   "fallback": 1,
    "map": 3
   }
  },
@@ -109,9 +101,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "z-o-m-b-i-e/st/nastil/st_nastil_wood_proper_01.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -128,7 +118,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 1,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -142,6 +132,6 @@
   "fits": 35,
   "boxed": 12,
   "fitted_in": 2,
-  "unmeasured": 70
+  "unmeasured": 77
  }
 }

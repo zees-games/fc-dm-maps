@@ -2,6 +2,6 @@
 simianbanner	pbr_Fabric028	
 # roam compare: cobbled road drawn as a checker mosaic, rough rock as cut blocks, papered wall as siding.
 de_cbble/cobbleroad01	pbr_cobblestone_floor_03	
-de_dust/rockwall01	pbr_rock_wall_06	
+de_dust/rockwall01	pbr_Rock062	1.19,0.93,0.73
 cs_italy/wallpaper02	pbr_plastered_wall_02	
 perftest/dirtfloor006a	pbr_Grass001	0.7,0.65,0.75
