@@ -1,0 +1,5 @@
+# Map tier for ware: the shared picks drew a floodlight as a street lamp and a car axle as a rifle; the cask and control box drew as blocks.
+props/cs_assault/floodlight01\.mdl$	lib/ph_portable_searchlight	Poly Haven	https://polyhaven.com/a/portable_searchlight	Elijah Cragg	CC0-1.0
+props_vehicles/carparts_axel01a\.mdl$	lib/kenney_car-kit_debris-drivetrain-axle	Kenney Car Kit	https://kenney.nl/assets/car-kit	Kenney	CC0-1.0
+props/de_nuke/fuel_cask\.mdl$	lib/ph_Barrel_02	Poly Haven	https://polyhaven.com/a/Barrel_02	Jorge Camacho	CC0-1.0
+props/de_nuke/nuclearcontrolbox\.mdl$	lib/ph_power_box_01	Poly Haven	https://polyhaven.com/a/power_box_01	Rico Cilliers, Yann Kervran	CC0-1.0

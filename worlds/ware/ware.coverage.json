@@ -7,8 +7,9 @@
   "looked_up": 84,
   "drawn": 85,
   "by_tier": {
-   "addon": 71,
-   "default": 13
+   "addon": 66,
+   "default": 12,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 83,
@@ -16,7 +17,6 @@
   },
   "nearest_photo": [
    "brick/brickwall055a",
-   "brick/brickwall056a",
    "concrete/concretefloor031a",
    "concrete/prodflrb",
    "cs_havana/curb04",
@@ -35,11 +35,13 @@
   ]
  },
  "models": {
-  "looked_up": 96,
+  "looked_up": 102,
   "by_tier": {
    "category": 3,
-   "default": 90,
-   "parts": 3
+   "default": 88,
+   "detail": 6,
+   "map": 4,
+   "parts": 1
   }
  },
  "sounds": {
@@ -100,9 +102,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 243,
+  "rescaled": 247,
   "fitted_in": 2,
-  "fits": 190,
+  "fits": 192,
   "boxed": 30,
   "unmeasured": 10
  }

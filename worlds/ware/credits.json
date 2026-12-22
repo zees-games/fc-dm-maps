@@ -107,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks082B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks082B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 13
   },
@@ -147,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal020",
+   "name": "pbr_CorrugatedSteel005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal020",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 70
+   "uses": 68
   },
   {
    "kind": "texture",
@@ -237,21 +237,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_pavement_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/concrete_pavement_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_whitewashed_brick",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/whitewashed_brick",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 8
   },
@@ -454,6 +454,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal020",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal020",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -767,13 +777,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_car-kit_wheel-tractor-dark-back",
+   "name": "lib/kenney_car-kit_debris-drivetrain-axle",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "model",
@@ -817,6 +827,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_Barrel_02",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_ClassicConsole_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -834,16 +854,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_bolt_action_rifle_7_62",
-   "author": "Mateusz Sadek",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bolt_action_rifle_7_62",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -943,7 +953,17 @@
    "url": "https://polyhaven.com/a/portable_searchlight",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_power_box_01",
+   "author": "Rico Cilliers, Yann Kervran",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/power_box_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -993,7 +1013,7 @@
    "url": "https://polyhaven.com/a/street_lamp_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 1
   },
   {
    "kind": "model",
