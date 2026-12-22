@@ -3,4 +3,5 @@
 props_gameplay/resupply_locker\.mdl$	lib/kenney_furniture-kit_kitchenFridgeLarge	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
 # Pass 2: one console pick drew with a rainbow texture and the locker box drew a tiled pattern.
 props_spytech/control_room_console0[1-4]\.mdl$	lib/kenney_space-station-kit_computer-system	Kenney Space Station Kit	https://kenney.nl/assets/space-station-kit	Kenney	CC0-1.0
-props_gameplay/uniform_locker\.mdl$	lib/kenney_furniture-kit_kitchenCabinetUpperDouble	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+# The wooden kitchen cabinet drew as a tan crate stack; the original is a grey metal locker row.
+props_gameplay/uniform_locker\.mdl$	lib/dm_electricalbox	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py	TMC (modelled for dot-map)	CC0-1.0
