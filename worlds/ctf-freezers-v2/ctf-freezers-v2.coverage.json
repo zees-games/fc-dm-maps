@@ -7,9 +7,9 @@
   "looked_up": 87,
   "drawn": 88,
   "by_tier": {
-   "addon": 5,
-   "default": 70,
-   "map": 12
+   "addon": 4,
+   "default": 65,
+   "map": 18
   },
   "free_by_tier": {
    "addon": 85,
@@ -22,10 +22,7 @@
    "concrete/computerwall002",
    "concrete/concretefloor003",
    "concrete/concretefloor007b",
-   "concrete/concretewall001b",
-   "concrete/concretewall001d",
-   "concrete/concretewall002b",
-   "concrete/concretewall002c",
+   "concrete/concretewall001a",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
    "concrete/concretewall003c",
@@ -54,7 +51,6 @@
    "metal/wall017",
    "metal/wall025",
    "metal/wall026",
-   "metal/wall027",
    "metal/wall028",
    "models/props_skybox/concretefloor007",
    "models/props_skybox/concretewall003",
@@ -185,10 +181,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 241,
-  "fits": 202,
+  "rescaled": 240,
+  "fits": 238,
   "boxed": 6,
   "fitted_in": 24,
-  "unmeasured": 174
+  "unmeasured": 139
  }
 }

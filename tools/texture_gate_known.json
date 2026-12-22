@@ -432,14 +432,6 @@
    "blacknwhite/circle"
   ]
  },
- "ctf-freezers-v2": {
-  "wrong": [
-   "concrete/concretefloor002b",
-   "concrete/concretewall004c",
-   "nature/blendgrassground001",
-   "wood/wall015a"
-  ]
- },
  "ctf-hall-of-death": {
   "wrong": [
    "concrete/concretewall006",
