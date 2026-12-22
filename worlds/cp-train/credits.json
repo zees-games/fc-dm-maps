@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_WoodSiding004",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=WoodSiding004",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -147,23 +147,33 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_door-wide-half",
+   "name": "lib/kenney_factory-kit_pipe-large",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 8
+   "uses": 4
   },
   {
    "kind": "model",
-   "name": "lib/kenney_furniture-kit_stairs",
+   "name": "lib/kenney_furniture-kit_kitchenFridgeLarge",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_nature-kit_cactus_tall",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -177,13 +187,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_train-kit_train-locomotive-a",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/train-kit",
+   "source": "Kenney Train Kit",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/own_box_103x134x77_6a6c6c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 167
+   "uses": 166
   },
   {
    "kind": "model",
@@ -237,26 +257,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet_02",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_potted_plant_01",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_rock_face_01",
    "author": "Dario Barresi",
    "licence": "CC0-1.0",
@@ -274,6 +274,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rollershutter_door",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rollershutter_door",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",

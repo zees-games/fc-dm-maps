@@ -7,8 +7,8 @@
   "looked_up": 8,
   "drawn": 8,
   "by_tier": {
-   "default": 4,
-   "map": 4
+   "default": 3,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 8
@@ -16,16 +16,16 @@
   "nearest_photo": [
    "2train/road",
    "metal/ibeam001b",
-   "metal/imetal001b",
-   "wood/wood_wall004"
+   "metal/imetal001b"
   ]
  },
  "models": {
   "looked_up": 73,
   "by_tier": {
    "category": 28,
-   "default": 42,
-   "detail": 3
+   "default": 38,
+   "detail": 3,
+   "map": 4
   }
  },
  "sounds": {
@@ -112,10 +112,10 @@
   "gameplay_lost": 6
  },
  "prop_fit": {
-  "rescaled": 185,
+  "rescaled": 181,
   "fitted_in": 40,
+  "fits": 116,
   "boxed": 2,
-  "fits": 111,
-  "unmeasured": 167
+  "unmeasured": 166
  }
 }

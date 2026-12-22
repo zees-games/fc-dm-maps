@@ -1,0 +1,6 @@
+# Map tier for cp-train (map-refill): the shared tiers drew the spawn doors as orange half-open doors, the resupply
+# lockers as open shelves, the cactus as a potted plant and the engine as a flat block.
+^props_gameplay/door_slide_large_door.mdl$	lib/ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
+^props_gameplay/resupply_locker.mdl$	lib/kenney_furniture-kit_kitchenFridgeLarge	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^props_foliage/cactus01.mdl$	lib/kenney_nature-kit_cactus_tall	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props_vehicles/train_engine.mdl$	lib/kenney_train-kit_train-locomotive-a	Kenney Train Kit	https://kenney.nl/assets/train-kit	Kenney	CC0-1.0
