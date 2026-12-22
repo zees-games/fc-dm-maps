@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/flower_scattered_dirt",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -437,10 +437,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusted_shutter",
+   "name": "pbr_worn_shutter",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
+   "url": "https://polyhaven.com/a/worn_shutter",
    "source": "polyhaven",
    "attribution": false,
    "uses": 32
@@ -557,11 +557,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_brown_mud",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/brown_mud",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_tarred_gravel",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tarred_gravel",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
