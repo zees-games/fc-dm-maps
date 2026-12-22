@@ -7,9 +7,10 @@
   "looked_up": 35,
   "drawn": 36,
   "by_tier": {
-   "addon": 4,
+   "addon": 2,
    "default": 29,
-   "fallback": 2
+   "fallback": 2,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 32,
@@ -21,6 +22,7 @@
    "concrete/concretefloor003",
    "metal/chicken_wire001",
    "metal/ibeam001b",
+   "metal/metaltrack001",
    "metal/wall019",
    "metal/wall027",
    "nature/blendgroundtograss008",
@@ -176,7 +178,7 @@
  },
  "prop_fit": {
   "rescaled": 205,
-  "fits": 143,
+  "fits": 146,
   "rescaled_upright": 9,
   "boxed": 12,
   "fitted_in": 2,
