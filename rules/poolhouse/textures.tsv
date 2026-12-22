@@ -1,6 +1,11 @@
 # poolhouse: the ornate ceiling drew as flagstone paving, the floor tiles as roof tiles, dark brown plaster as barrel staves, a cement floor as mossy wall.
 plaster/plasterceiling005a	pbr_grey_plaster_03	
-tile/tilefloor013a	pbr_granite_tile_02	
+tile/tilefloor013a	pbr_patterned_terracotta_tiling	1.0,1.35,1.3
 cs_italy/pipe_wall4_3	pbr_hangar_concrete_floor	
 de_train/train_cement_floor_01	pbr_Concrete012	
 concrete/concretewall036a	pbr_Concrete043A	
+# pass 2: the yellow plaster drew as pitted cracked concrete, the painted white wall as ribbed cladding, brown dirt as grey-green gravel, the brown tiles with dark diamonds as a wide-grouted grid, orange rust plaster as bare brick.
+cs_italy/marketwall06	pbr_yellow_plaster	1.3,1.35,1.55
+concrete/concretewall026a	pbr_PaintedPlaster017	
+nature/dirtfloor001a	pbr_Ground045	
+plaster/plasterwall008a	pbr_red_plaster_weathered	

@@ -1,0 +1,3 @@
+# poolhouse: the flatbed truck drew as a box truck and the small white hatchback as a tarp-covered car.
+^models/props_vehicles/truck001a\.mdl$	lib/dm_flatbedtruck	Gamespice map Blender model	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_vehicles/car002a\.mdl$	lib/dm_carhatch	Gamespice map Blender model	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0

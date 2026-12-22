@@ -27,10 +27,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete013",
+   "name": "pbr_PaintedPlaster017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete013",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -57,16 +57,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_exterior_wall_cladding_03",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -77,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
+   "name": "pbr_red_plaster_weathered",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -107,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_preconcrete_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_yellow_plaster",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/preconcrete_wall_001",
+   "url": "https://polyhaven.com/a/yellow_plaster",
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
@@ -147,10 +137,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground002",
+   "name": "pbr_Ground045",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground002",
+   "url": "https://ambientcg.com/view?id=Ground045",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -167,10 +157,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_granite_tile_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_patterned_terracotta_tiling",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/granite_tile_02",
+   "url": "https://polyhaven.com/a/patterned_terracotta_tiling",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
@@ -207,13 +197,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_boxtruck",
+   "name": "lib/dm_carhatch",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_carsedanred",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 2
   },
   {
    "kind": "model",
@@ -237,16 +237,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_Camera_01",
-   "author": "Rajil Jose Macatangay",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/Camera_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_Shelf_01",
    "author": "Gabriel Radi\u0107",
    "licence": "CC0-1.0",
@@ -254,16 +244,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_covered_car",
-   "author": "MP",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/covered_car",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -297,6 +277,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_security_camera_01",
+   "author": "Alexander Otterbeck, Yann Kervran",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/security_camera_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_shrub_02_d",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_sofa_02",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -314,16 +314,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",
