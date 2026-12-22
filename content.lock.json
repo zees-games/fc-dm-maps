@@ -423,9 +423,9 @@
 			"id": "gamemann/ctf-barn",
 			"into": "maps/ctf-barn",
 			"kind": "store",
-			"manifest_sha256": "b19ee4a41419ad9db1f5163b3e8542b1ced73d7e56f49d9fc8c6161fced67981",
+			"manifest_sha256": "80baff23e94bcb475862cb753413fd8c17179f6a1c6428c6b9199a20dacba702",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.22"
 		},
 		{
 			"id": "gamemann/ctf-canyon-final",
