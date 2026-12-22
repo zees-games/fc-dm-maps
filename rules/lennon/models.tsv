@@ -1,0 +1,15 @@
+# Map tier for lennon (2026-12-22). Columns: pattern<TAB>stand_in<TAB>source<TAB>url<TAB>author<TAB>licence. Door arches are open frames, the wnd* windows louvred shutters,
+# the trees bare winter deciduous (small broadleaf: no CC0 bare tree yet), the crates olive military boxes.
+^models/props_doors/doorway16_(wood|stone|stone_arched)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_doors/doorframe_0[2567]a\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_doors/(flash_arch[12]|arch192x32|entarch(1|2|3|3_cluster))\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
+^models/props_doors/anzio_church_doorway\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^models/props_windows/((wndb|wndc2?|wndx1)(_interior)?|wndx2)\.mdl$	lib/dm_shutterwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/inset_windowframe_(large[12]|small3)_(shuttered|closed)\.mdl$	lib/dm_shutterwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/building_brokenwindow001[ab]\.mdl$	lib/dm_boardedwindow	Gamespice map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/(corner_rubble[12]|destroyed_floor_section1|edge_rubble1|floor_rubble2|wall_rubble1|wood_chunk01a)\.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/physics_debris_rock[26]\.mdl$	lib/ph_namaqualand_boulder_04	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_04	Jenelle van Heerden	CC0-1.0
+^models/props_crates/static_crate_(40|48|64)\.mdl$	lib/dm_milcrate	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models	Gamespice (modelled for map)	CC0-1.0
+^models/props_exteriors/dormer[123]\.mdl$	own_set_125x174x184_909088_dormer1b3be2c9	Gamespice generated model	https://github.com/gamespice-platform/map	Gamespice (generated for map)	CC0-1.0
+^models/props_foliage/hedge_(128|256|small)\.mdl$	lib/ph_shrub_03	Poly Haven	https://polyhaven.com/a/shrub_03	Rico Cilliers	CC0-1.0
