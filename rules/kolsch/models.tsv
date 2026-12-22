@@ -1,0 +1,6 @@
+# Map tier for kolsch (dod_kolsch): regex_on_model_path  stand_in  source  url  author  licence
+^dod_kolsch/brickrubble0\d.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^dod_kolsch/sky_tree.mdl$	lib/kenney_graveyard-kit_pine	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+^props_urban/railingspiked.mdl$	lib/dm_irongate	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py	Gamespice (modelled for map)	CC0-1.0
+^dod_kolsch/doorframe.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^dod_kolsch/(door_combined|brewery_door).mdl$	lib/kenney_furniture-kit_doorway	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
