@@ -1,3 +1,4 @@
-# wall was herringbone paving and the crate sides cobblestone (shared rows)
-stone/stonewall033f	pbr_stone_tile_wall	
+# wall was herringbone paving and the crate sides cobblestone (shared rows); wall blocks are large weathered ashlar (no tint: the set already reads like the original in game), snow a grey-white (tint = original average / set average)
+stone/stonewall033f	pbr_Bricks008	
+ground/blendsnow_asphault	pbr_Snow007C	0.97,0.943,0.89
 cs_italy/boxsides_t01	pbr_old_planks_02	
