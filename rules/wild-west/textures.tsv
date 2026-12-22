@@ -1,0 +1,12 @@
+# wild-west: flat red-brown dev ground drew as yellow sand; corrugated walls, roofs and containers drew as flat plate, clay plaster and dot tiles; a concrete wall drew as a climbing wall.
+dev/valuesand10	pbr_Clay001	
+de_tides/tides_roof_1	pbr_roof_tiles_14	
+metal/metalwall018a_cheap	pbr_corrugated_iron	
+concrete/metalwall001b_cheap	pbr_corrugated_iron	
+metal/milroof002	pbr_worn_corrugated_iron	
+cs_assault/assault_metalcrate001a_red	pbr_rusty_painted_metal	
+cs_assault/assault_metalcrate001b_red	pbr_rusty_painted_metal	
+cs_assault/assault_metalcrate001a	pbr_corrugated_iron_02	
+cs_assault/assault_metalcrate001b	pbr_corrugated_iron_02	
+concrete/concretewall004b	pbr_dirty_concrete	
+de_aztec/wood_plank_7	pbr_weathered_planks	

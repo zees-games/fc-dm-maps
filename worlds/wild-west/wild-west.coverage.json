@@ -7,17 +7,16 @@
   "looked_up": 22,
   "drawn": 22,
   "by_tier": {
-   "addon": 17,
-   "default": 5
+   "addon": 8,
+   "default": 3,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 21,
    "default": 1
   },
   "nearest_photo": [
-   "cs_assault/assault_metalcrate001b",
    "metal/metalwall014a_cheap",
-   "metal/metalwall018a_cheap",
    "wood/infflra"
   ]
  },
