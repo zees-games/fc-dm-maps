@@ -159,9 +159,9 @@
 			"id": "gamemann/cp-beach-invasion",
 			"into": "maps/cp-beach-invasion",
 			"kind": "store",
-			"manifest_sha256": "2615660eaa512b67af2af529499d10ca6bc285a1c714c2d04b5ebfeabf7e9519",
+			"manifest_sha256": "f47a580970b904d501ee43cb6bb79df3c14bd0906de1bd41efd54042a84e2709",
 			"optional": true,
-			"version": "1.0.22"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-box-killer",
@@ -295,9 +295,9 @@
 			"id": "gamemann/cp-redfort-b3",
 			"into": "maps/cp-redfort-b3",
 			"kind": "store",
-			"manifest_sha256": "315f88f47c930f2aa3a5aad11e9d1fd3926978a2d235bcbde5464366915b705f",
+			"manifest_sha256": "38faafa4d5364a781092d41756b47c3c82b29c19256a309b8aea6d8256efca3c",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/cp-science2",
@@ -447,17 +447,17 @@
 			"id": "gamemann/ctf-convoy-v2",
 			"into": "maps/ctf-convoy-v2",
 			"kind": "store",
-			"manifest_sha256": "bba8ceb974f9f54b39558d8fca056055d7cb185ef0de3d10f0cb2fcf737d9d60",
+			"manifest_sha256": "38bb446dfe2b3ddcfd0f8c399e1124235ab0dafb1bcec207d91b96f4bed8cd51",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/ctf-cruise-b3a",
 			"into": "maps/ctf-cruise-b3a",
 			"kind": "store",
-			"manifest_sha256": "70fc3207dd747825aa5f19f8270911bb99d708a319be41a0bb8bae53cb58cf7f",
+			"manifest_sha256": "61dfabdad4f965ee8a81456d0f39333372b7fce597f39d09ae622255354690f5",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/ctf-dark-tower",
@@ -479,9 +479,9 @@
 			"id": "gamemann/ctf-hall-of-death",
 			"into": "maps/ctf-hall-of-death",
 			"kind": "store",
-			"manifest_sha256": "4be4bf9b26241b40def5af0997a278e404d1b1a41447bf99543949dac2034868",
+			"manifest_sha256": "c20b2818bb83cfe8338a97d5285983c3cb831cd99cbd03771f5466ff1b01cbe4",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/ctf-installation-v2",
@@ -511,9 +511,9 @@
 			"id": "gamemann/ctf-outset",
 			"into": "maps/ctf-outset",
 			"kind": "store",
-			"manifest_sha256": "ee00a7a1ab00c6b3e8f868c779e8dd25baca7c28b332681dfee71ececb94c9f7",
+			"manifest_sha256": "a58d9ca6155c9280b2cae67806930f58f497816cfbb0c83ccf869183eebdc257",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/ctf-pirate-ship",
@@ -759,9 +759,9 @@
 			"id": "gamemann/hangar",
 			"into": "maps/hangar",
 			"kind": "store",
-			"manifest_sha256": "00cedc6f1b61ea47d8605c3ca621f4af1a7e9cc520211abecb0771005d63c7eb",
+			"manifest_sha256": "141d339b8360a261cccdf7e0d6634fcb3187361739d7e639a5edd97978601d6a",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/hangumhigh",
@@ -879,9 +879,9 @@
 			"id": "gamemann/operation-925",
 			"into": "maps/operation-925",
 			"kind": "store",
-			"manifest_sha256": "1adea0a33cf0d787265d8522a87602eb465bd730b63db52a5783643d730f8822",
+			"manifest_sha256": "b009a11d9efa6db6157eb0d301bd8cb01c1aa84a563144acdb8a6b3125175130",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.23"
 		},
 		{
 			"id": "gamemann/oxe-battleground",
