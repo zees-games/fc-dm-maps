@@ -3,3 +3,13 @@ signs/hazard_yellow001	pbr_PaintedMetal009
 tile/tile_ceiling_001a	pbr_PaintedPlaster006	
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
+# Pass 2: brick rooms drew a diamond lattice, the rubble walls whitewashed brick, tan gravel and orange cliff mossy green, brown wall sheet grey plaster.
+brick/brickwall001	pbr_Bricks030	
+brick/brickwall002	pbr_stone_wall	
+brick/brickwall002c	pbr_stone_wall	
+nature/blendgroundtogravel001	pbr_gravel_floor	
+nature/cliff_terrain03	pbr_aerial_ground_rock	
+wood/wood_floor001	pbr_Planks012	
+metal/wall027	pbr_rusty_metal_04	
+wood/wood_beam02	pbr_old_planks_02	
+metal/ibeam001b	pbr_Metal038	

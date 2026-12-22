@@ -1,0 +1,4 @@
+# Map tier for ctf-well2 (map-refill): flat rust-painted boxes stood in for the doors, fence and sink.
+^props_2fort/sink001\.mdl$	lib/dm_kitchensink	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/household.py	TMC (modelled for dot-map)	CC0-1.0
+^props_farm/fence_metal01a\.mdl$	lib/dm_securityfencebig	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fences.py	Gamespice (modelled for map)	CC0-1.0
+^props_well/main_entrance_door\.mdl$	lib/ph_rollershutter_door	Poly Haven	https://polyhaven.com/a/rollershutter_door	MP	CC0-1.0
