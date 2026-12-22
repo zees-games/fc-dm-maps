@@ -96,6 +96,7 @@ Every texture of this map is a free replacement; the original map's textures and
 - lib/own_set_132x108x195_909088_safe5a9ac4: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_134x84x6_c8a020_signgameplay01hangin7897c6r327b: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_254x283x303_7a7a78_siloroomscaffoldings5a170d: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
+- lib/own_set_366x244x23_6a6a68_slidingdoorframe021915: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_42x57x28_303030_securitycamerabracke9087e3: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_4x13x31_6a6c6c_nail002aabb55rd19e: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
 - lib/own_set_65x70x75_5a5e5c_coffeemachinec32168: Gamespice generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
@@ -115,7 +116,6 @@ Every texture of this map is a free replacement; the original map's textures and
 - lib/ph_painted_wooden_table: Poly Haven, Kirill Sannikov, CC0-1.0, https://polyhaven.com/a/painted_wooden_table
 - lib/ph_potted_plant_02: Poly Haven, Rico Cilliers, CC0-1.0, https://polyhaven.com/a/potted_plant_02
 - lib/ph_rock_face_02: Poly Haven, Dario Barresi, Rico Cilliers, CC0-1.0, https://polyhaven.com/a/rock_face_02
-- lib/ph_rollershutter_door: Poly Haven, MP, CC0-1.0, https://polyhaven.com/a/rollershutter_door
 - lib/ph_rollershutter_window_01: Poly Haven, MP, CC0-1.0, https://polyhaven.com/a/rollershutter_window_01
 - lib/ph_security_camera_01: Poly Haven, Alexander Otterbeck, Yann Kervran, CC0-1.0, https://polyhaven.com/a/security_camera_01
 - lib/ph_shrub_04: Poly Haven, Rico Cilliers, CC0-1.0, https://polyhaven.com/a/shrub_04

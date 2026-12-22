@@ -403,7 +403,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 105
+   "uses": 127
   },
   {
    "kind": "model",
@@ -614,16 +614,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_rollershutter_door",
-   "author": "MP",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rollershutter_door",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 22
   },
   {
    "kind": "model",

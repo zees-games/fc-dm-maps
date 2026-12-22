@@ -180,8 +180,8 @@
  },
  "prop_fit": {
   "fits": 321,
-  "rescaled": 313,
-  "unmeasured": 197,
+  "unmeasured": 191,
+  "rescaled": 307,
   "boxed": 149,
   "fitted_in": 9
  }

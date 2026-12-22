@@ -813,7 +813,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 382
+   "uses": 384
   },
   {
    "kind": "model",
@@ -1051,16 +1051,6 @@
    "author": "Berk Gedik",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_845565",
-   "author": "Rud_H",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-845565caed7644148b45d88c4e8987bb",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 2
