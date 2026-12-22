@@ -1,0 +1,8 @@
+# Map tier for dm-scarletdevilmansion (map-refill): library models for boats, signpost, bookcases, chairs, pumpkins and candelabra.
+^props_swamp/row_boat_ref\.mdl$	lib/kenney_nature-kit_canoe	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props_swamp/signpost001\.mdl$	lib/kenney_survival-kit_signpost-single	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props_manor/bookcase_132_0[123]\.mdl$	lib/ph_vintage_cabinet_01	Poly Haven	https://polyhaven.com/a/vintage_cabinet_01	Rico Cilliers	CC0-1.0
+^props_manor/chair_01\.mdl$	lib/ph_painted_wooden_chair_01	Poly Haven	https://polyhaven.com/a/painted_wooden_chair_01	Kuutti Siitonen	CC0-1.0
+^props_halloween/jackolantern_0[12]\.mdl$	lib/kenney_graveyard-kit_pumpkin-carved	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+^props_halloween/pumpkin_(01|explode)\.mdl$	lib/kenney_graveyard-kit_pumpkin	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
+^props_manor/(wall_)?candelabra_0[12]\.mdl$	lib/ph_brass_candleholders	Poly Haven	https://polyhaven.com/a/brass_candleholders	Tina	CC0-1.0

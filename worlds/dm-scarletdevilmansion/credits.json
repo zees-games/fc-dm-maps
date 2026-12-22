@@ -797,13 +797,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_candle-multiple",
+   "name": "lib/kenney_graveyard-kit_lantern-glass",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 103
+   "uses": 23
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_nature-kit_canoe",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -827,13 +837,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_100x92x99_d8d8c8",
+   "name": "lib/kenney_survival-kit_signpost-single",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "source": "Kenney Survival Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_157x129x33_c0c0c0",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "source": "TMC generated model",
    "attribution": false,
-   "uses": 219
+   "uses": 173
   },
   {
    "kind": "model",
@@ -844,6 +864,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_brass_candleholders",
+   "author": "Tina",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/brass_candleholders",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 100
   },
   {
    "kind": "model",
@@ -937,6 +967,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_chair_01",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_chair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_rock_face_01",
    "author": "Dario Barresi",
    "licence": "CC0-1.0",
@@ -974,6 +1014,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_cabinet_01",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_cabinet_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "model",
@@ -1044,16 +1094,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_a7fefb",
-   "author": "artvolodskikh",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a7fefb5dde954c84896949246dde5be6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "model",

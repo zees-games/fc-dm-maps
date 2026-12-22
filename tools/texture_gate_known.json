@@ -641,9 +641,6 @@
  "dm-morpheus": {},
  "dm-overwatch": {},
  "dm-scarletdevilmansion": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "wrong": [
    "sdm/batiments/slateroof"
   ]
