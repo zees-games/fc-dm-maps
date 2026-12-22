@@ -7,9 +7,9 @@
   "looked_up": 36,
   "drawn": 66,
   "by_tier": {
-   "addon": 25,
-   "default": 10,
-   "map": 1
+   "addon": 21,
+   "default": 8,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 63,
@@ -17,8 +17,6 @@
   },
   "nearest_photo": [
    "cs_havana/offroofa",
-   "de_nuke/nukmetwallc",
-   "de_nuke/nukmetwalld",
    "de_prodigy/concrete02",
    "ground/grass2cliff2",
    "ground/grass2sand",
@@ -60,9 +58,9 @@
   "looked_up": 58,
   "by_tier": {
    "category": 2,
-   "default": 46,
+   "default": 43,
    "detail": 4,
-   "map": 5,
+   "map": 8,
    "skybox": 1
   }
  },
@@ -138,9 +136,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 438,
-  "fits": 1081,
-  "rescaled_upright": 4,
+  "rescaled": 446,
+  "fits": 1073,
+  "rescaled_upright": 8,
   "boxed": 6,
   "fitted_in": 10,
   "unmeasured": 5

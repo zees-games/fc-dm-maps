@@ -3,3 +3,7 @@
 ^props_docks/canal_dock01a\.mdl$	lib/dm_dockbroken	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
 ^shiroko3/nm2_branch0[23]\.mdl$	lib/ph_dead_quiver_branch_01	Poly Haven	https://polyhaven.com/a/dead_quiver_branch_01	Greg Zaal, Jenelle van Heerden	CC0-1.0
 ^shiroko3/nm2_tower01\.mdl$	lib/dm_pylontall	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	TMC (modelled for dot-map)	CC0-1.0
+# tropic-wars stand-ins: the chain-link fence drawn as a picket fence, palms drawn as pines.
+^props_c17/fence03a\.mdl$	lib/dm_chainlinkfence	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py	TMC (modelled for dot-map)	CC0-1.0
+^foliage/palmtree00a(_small|_tall)?\.mdl$	lib/kenney_nature-kit_tree_palmDetailedTall	Kenney	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^de_dust2_remake/palme_final\.mdl$	lib/kenney_nature-kit_tree_palmDetailedTall	Kenney	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0

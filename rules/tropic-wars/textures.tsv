@@ -1,2 +1,9 @@
 # tropic-wars: cracked old concrete floor
 de_prodigy/floor05	pbr_concrete_floor_damaged_01	
+# tropic-wars: the sheet-metal walls are corrugated in the original.
+metal/metalwall026a	pbr_worn_corrugated_iron	
+de_nuke/nukmetwallab	pbr_CorrugatedSteel005	
+de_nuke/nukmetwallc	pbr_CorrugatedSteel005	
+de_nuke/nukmetwalld	pbr_CorrugatedSteel005	
+cs_assault/metalwall001	pbr_CorrugatedSteel005	
+dev/dev_corrugatedmetal	pbr_corrugated_iron_02	
