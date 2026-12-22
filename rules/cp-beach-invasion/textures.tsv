@@ -1,1 +1,9 @@
 models/props_pipes/pipeset_metal	pbr_Metal036	
+metal/metalgrate002a	pbr_MetalWalkway014
+metal/metalgrate013b	pbr_MetalWalkway001
+metal/metalgrate014a	pbr_MetalWalkway001
+metal/metalfloor007a	pbr_MetalWalkway001
+dev/dev_lowerwallmetal01a	pbr_green_metal_rust
+dev/dev_lowerwallmetal01d	pbr_Metal009
+dev/dev_corrugatedmetal	pbr_corrugated_iron_02
+nature/dirtfloor005b	pbr_tarred_gravel

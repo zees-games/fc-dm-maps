@@ -148,11 +148,6 @@
    "test/color_red"
   ]
  },
- "cp-beach-invasion": {
-  "wrong": [
-   "models/props_pipes/pipeset_metal"
-  ]
- },
  "cp-degrootkeep-v2": {
   "flat": [
    "tools/toolsblack"

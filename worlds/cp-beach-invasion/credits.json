@@ -37,21 +37,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Gravel021",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_tarred_gravel",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel021",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/tarred_gravel",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 41
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates015B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_green_metal_rust",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates015B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/green_metal_rust",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
@@ -67,20 +67,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal037",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_corrugated_iron_02",
+   "author": "Jenelle van Heerden, Sergej Majboroda",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal037",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/corrugated_iron_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 6
+   "uses": 10
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal013",
+   "name": "pbr_Metal009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal013",
+   "url": "https://ambientcg.com/view?id=Metal009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -107,13 +107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates013",
+   "name": "pbr_MetalWalkway014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates013",
+   "url": "https://ambientcg.com/view?id=MetalWalkway014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 16
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -177,13 +177,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grate001",
+   "name": "pbr_MetalWalkway001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate001",
+   "url": "https://ambientcg.com/view?id=MetalWalkway001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -307,16 +307,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal036",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal036",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete044D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -324,16 +314,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_corrugated_iron_02",
-   "author": "Jenelle van Heerden, Sergej Majboroda",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -377,6 +357,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal036",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal036",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_slab_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -384,16 +374,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -424,16 +404,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "model",
@@ -527,13 +497,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "name": "lib/kenney_car-kit_debris-tire",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/car-kit",
    "source": "Kenney Car Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -557,6 +527,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_nature-kit_cliff_rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 16
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_desk_lamp_arm_01",
    "author": "Yann Kervran, Kuutti Siitonen",
    "licence": "CC0-1.0",
@@ -571,6 +551,16 @@
    "author": "UM JOORIN",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_03",
+   "author": "Jenelle van Heerden, Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -621,26 +611,6 @@
    "author": "Alexander Otterbeck, Yann Kervran",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/security_camera_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_spinning_wheel_01",
-   "author": "Sofia Pahaoja",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/spinning_wheel_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_stone_fire_pit",
-   "author": "Sebastian Platen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_fire_pit",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
