@@ -7,10 +7,10 @@
   "looked_up": 162,
   "drawn": 164,
   "by_tier": {
-   "addon": 110,
-   "default": 35,
+   "addon": 107,
+   "default": 33,
    "fallback": 1,
-   "map": 16
+   "map": 21
   },
   "free_by_tier": {
    "addon": 153,
@@ -23,10 +23,8 @@
    "concrete/concretewall071f",
    "concrete/curbredaparking",
    "cs_assault/assault_brick2c",
-   "cs_italy/cobble04",
    "cs_italy/pcon2trim",
    "de_aztec/trim32",
-   "de_chateau/brickhmrtr",
    "de_dust/picrate2",
    "de_train/blendgrassdirt001a",
    "nature/blendcliffgrass001a",
@@ -40,8 +38,7 @@
    "stone/stonewall029b",
    "wood/wooddoor010a",
    "wood/woodwall045a",
-   "wood/woodwall045b",
-   "wood/woodwall045c"
+   "wood/woodwall045b"
   ]
  },
  "models": {

@@ -11,10 +11,16 @@ nature/blendgrassdirt001a	pbr_Ground059
 nature/blendcliffgrass001a	pbr_gray_rocks	
 de_aztec/stonework05	pbr_rough_block_wall	
 concrete/concretewall071d	pbr_concrete_wall_008	
-composite/buildingset047a	pbr_Facade020A	
 buildings/gen12	pbr_Facade018A	
 de_nuke/nukroofa	pbr_Concrete023	
 wood/woodwall020a	pbr_weathered_planks	
 stone/stonewall002a	pbr_stone_wall	
 concrete/concretefloor002b	pbr_Concrete030	
 stone/stonewall029c	pbr_rough_block_wall	
+# owner footage 2026-12-22 (black-noise wall, dark glass blocks) and the original-vs-drawn sheet
+de_chateau/brickh	pbr_red_bricks_04	#b08080
+wood/woodwall045c	pbr_distressed_painted_planks	#c06058
+wood/milroof005	pbr_clay_roof_tiles_03	#8a7468
+concrete/concreteceiling004a	pbr_Concrete030	0.50,0.50,0.46
+tile/tilewall009b	pbr_long_white_tiles	0.80,0.78,0.73
+metal/metalwall013d	pbr_Metal011	0.95,0.80,0.78
