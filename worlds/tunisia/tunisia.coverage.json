@@ -13,8 +13,8 @@
    "map": 9
   },
   "free_by_tier": {
-   "addon": 89,
-   "default": 2
+   "addon": 87,
+   "default": 4
   },
   "nearest_photo": [
    "brick/brickwall007a",
@@ -27,13 +27,14 @@
    "crate_64x64j",
    "de_dust/door05",
    "de_dust/marketwall02",
-   "de_dust/residbwall01",
    "de_dust/residbwall01a",
    "de_dust/residbwall01b",
    "de_dust/residbwall03",
+   "de_dust/residbwall04b",
    "de_dust/residwall05b",
    "de_dust/sitebwall05",
    "de_dust/sitebwall08a",
+   "de_dust/sitebwall11",
    "de_dust/sitebwall11a",
    "de_dust/sitebwall13b",
    "de_dust/sitebwall14",
@@ -48,9 +49,17 @@
    "jake/tunblend_sandrock",
    "jake/tunis_inlay",
    "metal/metaldoor041a",
+   "models/cherokemodels/palmy/coconutpalm",
    "models/cherokemodels/palmy/coconutpalm_09_leaves",
+   "models/cherokemodels/palmy/coconutpalm_burned",
    "models/cherokemodels/palmy/coconutpalm_leaves",
+   "models/cherokemodels/palmy/fern",
    "models/de_dust/crates/crate_64x64h",
+   "models/de_dust/dome_01/dome_01",
+   "models/de_dust/dome_01/dome_small3",
+   "models/de_dust/dustteeth",
+   "models/de_dust/objects/telephone_pole",
+   "models/props/torch_sheet",
    "stone/cellarfloor01",
    "stone/cobble04",
    "stone/pi_intrimt2",
@@ -65,10 +74,11 @@
  "models": {
   "looked_up": 179,
   "by_tier": {
-   "category": 24,
-   "default": 150,
+   "category": 23,
+   "default": 148,
    "detail": 3,
-   "fallback": 2
+   "fallback": 1,
+   "map": 4
   }
  },
  "sounds": {
@@ -178,8 +188,7 @@
   ],
   "textures_flat": [],
   "models_unmapped": [
-   "props_italian/anzio_bell.mdl",
-   "props_misc/pan-1.mdl"
+   "props_italian/anzio_bell.mdl"
   ],
   "sounds_unmapped": [
    "ambient/charge1.wav"
@@ -248,9 +257,7 @@
    "move_rope.Break",
    "prop_dynamic_override.Break"
   ],
-  "surfaces_opaque": [
-   "models/effects/vol_light001"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:dod_bomb_target",
    "class_unknown:dod_control_point",
@@ -268,20 +275,20 @@
  "counts": {
   "textures_unmapped": 1,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 1,
   "sounds_unmapped": 1,
   "classes_unmapped": 7,
   "keys_unmapped": 41,
   "links_unresolved": 3,
   "inputs_unimplemented": 5,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "rescaled": 512,
+  "rescaled": 507,
   "boxed": 17,
   "fitted_in": 21,
-  "fits": 731,
-  "unmeasured": 162
+  "fits": 733,
+  "unmeasured": 167
  }
 }

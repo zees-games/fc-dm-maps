@@ -1,0 +1,5 @@
+# tunisia: single picks the shared table gets wrong (a shopping cart for a wheelbarrow, a rifle for a shovel, a pot plant for a dome).
+^models/props_junk/wheebarrow01a\.mdl$	lib/dm_woodcart	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py	TMC (modelled for dot-map)	CC0-1.0
+^models/props_junk/shovel01a\.mdl$	lib/kenney_survival-kit_tool-shovel	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^models/props_rooftop/small_parliament_dome\.mdl$	lib/dm_dustdome	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_misc/pan-1\.mdl$	lib/kenney_food-kit_frying-pan	Kenney Food Kit	https://kenney.nl/assets/food-kit	Kenney	CC0-1.0
