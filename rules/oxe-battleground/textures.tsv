@@ -1,5 +1,5 @@
-# oxe-battleground: the white corrugated wall drew as a rust-stained sheet, dark floor and hull plates as a red walkway grid and blue shutter.
-metal/metalwall003a	pbr_CorrugatedSteel003	#dad1ca
+# oxe-battleground: the white corrugated wall needs vertical ribs (CorrugatedSteel003 read as blotched flat plate), dark floor and hull plates as a red walkway grid and blue shutter.
+metal/metalwall003a	pbr_corrugated_iron	#dad1ca
 metal/metalfloor010a	pbr_MetalPlates007	
 metal/metalhull003a	pbr_Metal028	
 metal/metalwall061f	pbr_Metal028	
