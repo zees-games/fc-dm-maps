@@ -1,3 +1,5 @@
-# Map tier for militia-anticover (map-refill 2026-12-22): the shared cliff-cluster picks (dm_rockcluster1/2) draw a grid-lined block texture; neutral grey CC0 rocks of the right bulk stand for the original dark grey upright rocks.
-^props_wasteland/rockcliff_cluster0[12][abc]\.mdl$	lib/ph_moon_rock_05	Poly Haven	https://polyhaven.com/a/moon_rock_05	Greg Zaal, Rico Cilliers, Jenelle van Heerden	CC0-1.0
-^props_wasteland/rockcliff_cluster03[abc]\.mdl$	lib/ph_moon_rock_02	Poly Haven	https://polyhaven.com/a/moon_rock_02	Rico Cilliers, Greg Zaal, Jenelle van Heerden	CC0-1.0
+# Map tier for militia-anticover (map-refill 2026-12-22): closed, textured CC0 scans only. The shared cliff picks draw grid-lined blocks or an
+# open one-sided scan that reads as a floating slab; dm_rockcliff and the moon rocks rendered near white. Picked per source box for the fit:
+# long boxes a boulder, cube boxes the textured scan that fills them best.
+^props_wasteland/rockcliff_cluster01[abc]\.mdl$	lib/ph_boulder_01	Poly Haven	https://polyhaven.com/a/boulder_01	Rico Cilliers	CC0-1.0
+^props_wasteland/(rockcliff_cluster0[23][abc]|rockcliff07e)\.mdl$	lib/ph_namaqualand_boulder_04	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_04	Jenelle van Heerden	CC0-1.0

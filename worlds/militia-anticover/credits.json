@@ -7,16 +7,6 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_mossy_sandstone",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mossy_sandstone",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock060",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -144,16 +134,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -307,6 +287,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_boulder_01",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/boulder_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_concrete_road_barrier",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -317,33 +307,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_moon_rock_02",
-   "author": "Rico Cilliers, Greg Zaal, Jenelle van Heerden",
+   "name": "lib/ph_namaqualand_boulder_04",
+   "author": "Jenelle van Heerden",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/moon_rock_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_moon_rock_05",
-   "author": "Greg Zaal, Rico Cilliers, Jenelle van Heerden",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/moon_rock_05",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 20
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_rock_face_02",
-   "author": "Dario Barresi, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_face_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   }
  ]
 }

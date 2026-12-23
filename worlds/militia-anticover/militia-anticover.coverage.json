@@ -5,15 +5,15 @@
  "sha256": "4a37d5c8b2aa0101c87ce41a967951ce0a36e92b5e9c7a7acba0e063c9b3b0d0",
  "textures": {
   "looked_up": 45,
-  "drawn": 49,
+  "drawn": 45,
   "by_tier": {
    "addon": 15,
    "default": 18,
    "map": 12
   },
   "free_by_tier": {
-   "addon": 47,
-   "default": 2
+   "addon": 42,
+   "default": 3
   },
   "nearest_photo": [
    "concrete/milwall004",
@@ -42,8 +42,8 @@
   "looked_up": 9,
   "by_tier": {
    "category": 1,
-   "default": 4,
-   "map": 4
+   "default": 3,
+   "map": 5
   }
  },
  "sounds": {
@@ -104,7 +104,7 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 64,
-  "fits": 20
+  "rescaled": 46,
+  "fits": 38
  }
 }
