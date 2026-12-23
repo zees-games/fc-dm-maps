@@ -17,3 +17,4 @@ rubble/ava_edge1	pbr_rocks_ground_01
 ranson/flak18	pbr_green_metal_rust	
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
 stone/stonewall014a	pbr_PavingStones032	
+metal/metalwall013d	pbr_Metal011	0.95,0.80,0.78

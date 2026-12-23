@@ -7,9 +7,9 @@
   "looked_up": 268,
   "drawn": 275,
   "by_tier": {
-   "addon": 90,
+   "addon": 89,
    "default": 161,
-   "map": 17
+   "map": 18
   },
   "free_by_tier": {
    "addon": 265,
@@ -48,6 +48,7 @@
    "plaster/it_marketwall03a",
    "plaster/marketwall01e",
    "plaster/plaster004wall30",
+   "plaster/plasterceiling003a",
    "plaster/plasterceiling006a",
    "plaster/plasterwall003d",
    "plaster/plasterwall004a",
@@ -165,6 +166,7 @@
    "wood/wooddoor035a",
    "wood/woodfence001",
    "wood/woodfloor002",
+   "wood/woodfloor03",
    "wood/woodhalftimber007c",
    "wood/woodhalftimber007d",
    "wood/woodhalftimber007e",
