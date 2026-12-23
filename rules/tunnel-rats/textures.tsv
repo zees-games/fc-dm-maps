@@ -6,6 +6,11 @@ cs_havana/tunnelplaster02d	pbr_plastered_wall_02
 concrete/concretewall037a	pbr_concrete_wall_004	
 concrete/concretewall037b	pbr_concrete_wall_004	
 concrete/concretewall037c	pbr_concrete_wall_004	
-cs_italy/picrate2	pbr_brown_planks_03	
 cs_italy/boxsides_t01	pbr_old_planks_02	
 metal/metalpipe009b	pbr_MetalPlates010	
+# pass 2: white painted walls drew as clapboard siding and a grey tile grid, riveted plate as a grey blur.
+concrete/concretewall013m	pbr_Concrete034	
+concrete/concretewall013a	pbr_Concrete034	
+concrete/concretewall007f	pbr_concrete_wall_009	
+metal/metalpipe009a	pbr_MetalPlates001	
+cs_italy/picrate2	pbr_brown_planks_03	

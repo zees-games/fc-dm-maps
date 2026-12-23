@@ -7,17 +7,15 @@
   "looked_up": 38,
   "drawn": 37,
   "by_tier": {
-   "addon": 18,
-   "default": 10,
-   "map": 10
+   "addon": 15,
+   "default": 9,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 35,
    "default": 2
   },
   "nearest_photo": [
-   "concrete/concreteceiling003a",
-   "concrete/concretewall013m",
    "cs_assault/assault_vent_decal01",
    "de_prodigy/tunnelplaster01",
    "de_prodigy/tunnelplaster01b",
@@ -28,7 +26,8 @@
  "models": {
   "looked_up": 13,
   "by_tier": {
-   "default": 13
+   "default": 11,
+   "map": 2
   }
  },
  "sounds": {

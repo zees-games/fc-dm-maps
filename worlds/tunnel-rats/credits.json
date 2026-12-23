@@ -23,17 +23,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 40
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 28
+   "uses": 54
   },
   {
    "kind": "texture",
@@ -74,6 +64,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 32
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete013",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete013",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -147,10 +147,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates009",
+   "name": "pbr_MetalPlates001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates009",
+   "url": "https://ambientcg.com/view?id=MetalPlates001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
@@ -163,17 +163,7 @@
    "url": "https://polyhaven.com/a/concrete_wall_009",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete036",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete036",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -257,10 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
+   "name": "pbr_Metal063",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
+   "url": "https://ambientcg.com/view?id=Metal063",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -307,13 +297,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_wood_crate_cube",
+   "name": "lib/fxdomelight",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/wood_crate.py",
-   "source": "Gamespice map Blender remodel",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 7
+   "uses": 5
   },
   {
    "kind": "model",
@@ -327,6 +317,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_platformer-kit_crate",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/platformer-kit",
+   "source": "Kenney Platformer Kit",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_Sofa_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -334,16 +334,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_pipe_lamp",
-   "author": "Mateusz Sadek",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "model",
