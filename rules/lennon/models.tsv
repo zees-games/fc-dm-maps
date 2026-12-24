@@ -1,15 +1,55 @@
-# Map tier for lennon (2026-12-22). Columns: pattern<TAB>stand_in<TAB>source<TAB>url<TAB>author<TAB>licence. Door arches are open frames, the wnd* windows louvred shutters,
-# the trees bare winter deciduous (small broadleaf: no CC0 bare tree yet), the crates olive military boxes.
-^models/props_doors/doorway16_(wood|stone|stone_arched)\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
-^models/props_doors/doorframe_0[2567]a\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
-^models/props_doors/(flash_arch[12]|arch192x32|entarch(1|2|3|3_cluster))\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
-^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/ph_tree_small_02	Poly Haven	https://polyhaven.com/a/tree_small_02	Rico Cilliers	CC0-1.0
-^models/props_doors/anzio_church_doorway\.mdl$	lib/kenney_furniture-kit_doorwayOpen	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
-^models/props_windows/((wndb|wndc2?|wndx1)(_interior)?|wndx2)\.mdl$	lib/dm_shutterwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
-^models/props_windows/inset_windowframe_(large[12]|small3)_(shuttered|closed)\.mdl$	lib/dm_shutterwindow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
+# Map tier for lennon. Columns: pattern<TAB>stand_in<TAB>source<TAB>url<TAB>author<TAB>licence. Doors, arches, windows, wire railing and the parasol table are
+# gs-map-convert's tools/models/village_frames.py, each drawn to its original's box and paint; wndb and wndc keep the shared picks (brown shutters).
+# The trees are bare winter deciduous, the crates olive military boxes.
+^models/props_doors/doorframe_02a\.mdl$	lib/fxdoorglazed	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorframe_04a\.mdl$	lib/fxdoorironarch	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorframe_05a\.mdl$	lib/fxdoorarch	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorframe_06a\.mdl$	lib/fxdoorwood	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorframe_07a\.mdl$	lib/fxdoorstone	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/dod_door2\.mdl$	lib/fxdoorplank	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/entarch1\.mdl$	lib/fxdoorsteps	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/anzio_church_doorway\.mdl$	lib/fxdoorchurch	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorway16_stone\.mdl$	lib/fxwaystone	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorway16_stone_arched\.mdl$	lib/fxwayarched	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/doorway16_wood\.mdl$	lib/fxwaywood	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/entarch3\.mdl$	lib/fxarchtall	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/flash_arch1\.mdl$	lib/fxarchlow	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_doors/arch192x32\.mdl$	lib/fxarchround	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/windowframe_05a\.mdl$	lib/fxwinarch	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/windowframe_05b\.mdl$	lib/fxwinarchbare	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/windowframe_01a\.mdl$	lib/fxwinlow	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/windowframe_02a\.mdl$	lib/fxwinbluelouvre	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/inset_windowframe_small3_closed\.mdl$	lib/fxwinsash	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/inset_windowframe_small3_shuttered\.mdl$	lib/fxwindarklouvre	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/inset_windowframe_large1_shuttered\.mdl$	lib/fxwingreentall	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/inset_windowframe_large1_closed\.mdl$	lib/fxwingreenopen	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/inset_windowframe_large2_shuttered\.mdl$	lib/fxwinwhite	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/wndx1(_interior)?\.mdl$	lib/fxwingreensmall	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/wndx2(_interior)?\.mdl$	lib/fxwingreen	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/wndx1open\.mdl$	lib/fxwinajarsmall	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/wndx2open\.mdl$	lib/fxwinajar	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_windows/ava_church_small_window\.mdl$	lib/fxwinchurch	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_urban/railing04\.mdl$	lib/fxrailwire	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_urban/railing04small\.mdl$	lib/fxrailwiresmall	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_urban/railing04long\.mdl$	lib/fxrailwirelong	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_urban/patio_table2\.mdl$	lib/fxtableparasol	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_foliage/tree_deciduous_0[12]a\.mdl$	lib/fxbaretreewide	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
 ^models/props_debris/building_brokenwindow001[ab]\.mdl$	lib/dm_boardedwindow	Gamespice map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py	Gamespice (modelled for map)	CC0-1.0
 ^models/props_debris/(corner_rubble[12]|destroyed_floor_section1|edge_rubble1|floor_rubble2|wall_rubble1|wood_chunk01a)\.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
 ^models/props_debris/physics_debris_rock[26]\.mdl$	lib/ph_namaqualand_boulder_04	Poly Haven	https://polyhaven.com/a/namaqualand_boulder_04	Jenelle van Heerden	CC0-1.0
 ^models/props_crates/static_crate_(40|48|64)\.mdl$	lib/dm_milcrate	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models	Gamespice (modelled for map)	CC0-1.0
 ^models/props_exteriors/dormer[123]\.mdl$	own_set_125x174x184_909088_dormer1b3be2c9	Gamespice generated model	https://github.com/gamespice-platform/map	Gamespice (generated for map)	CC0-1.0
 ^models/props_foliage/hedge_(128|256|small)\.mdl$	lib/ph_shrub_03	Poly Haven	https://polyhaven.com/a/shrub_03	Rico Cilliers	CC0-1.0
+^models/props_exteriors/chimney1\.mdl$	lib/fxchimneystone	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_exteriors/chimney2\.mdl$	lib/fxchimneybrick	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_exteriors/chimney3\.mdl$	lib/fxchimneythree	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_exteriors/chimney4\.mdl$	lib/fxchimneytwo	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_exteriors/chimney5\.mdl$	lib/fxchimneysquare	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_urban/donner_wall_post\.mdl$	lib/fxpostrender	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_italian/monastery_pillar_short\.mdl$	lib/fxpillarcloister	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/barricade_short02a\.mdl$	lib/fxwallbroken	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/barricade_short03a\.mdl$	lib/fxwallbrokenlong	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_normandy/logpile\.mdl$	lib/fxlogpile	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^models/props_debris/broken_pile001a\.mdl$	lib/dm_rubblepile	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+^models/props_urban/flash_fence_planks\.mdl$	lib/dm_woodfence	dot-map Blender model	https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py	TMC (modelled for dot-map)	CC0-1.0
+^models/props_furniture/cupboard1\.mdl$	ph_painted_wooden_cabinet	Poly Haven	https://polyhaven.com/a/painted_wooden_cabinet	Kirill Sannikov	CC0-1.0

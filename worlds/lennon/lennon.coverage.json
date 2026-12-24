@@ -52,6 +52,7 @@
    "plaster/plasterwall008a",
    "plaster/plasterwall008b",
    "plaster/plasterwall009",
+   "plaster/plasterwall009b",
    "plaster/plasterwall010a",
    "plaster/plasterwall010b",
    "plaster/plasterwall011",
@@ -88,7 +89,6 @@
    "tile/walltrim01",
    "winerack_small",
    "wire2",
-   "wood/blend_shingles004_snow",
    "wood/pwtrim2",
    "wood/shingles002a",
    "wood/shingles003a",
@@ -96,7 +96,6 @@
    "wood/wallpaper02",
    "wood/wood_fence001a",
    "wood/woodfloor002",
-   "wood/woodfloor03",
    "wood/woodstair02",
    "wood/woodtrim001",
    "wood/woodwall004b",
@@ -106,11 +105,11 @@
  "models": {
   "looked_up": 190,
   "by_tier": {
-   "category": 39,
-   "default": 100,
+   "category": 32,
+   "default": 87,
    "detail": 7,
    "fallback": 2,
-   "map": 42
+   "map": 62
   }
  },
  "sounds": {
@@ -252,11 +251,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "fits": 449,
-  "rescaled": 834,
-  "boxed": 37,
-  "fitted_in": 76,
-  "unmeasured": 182,
+  "fits": 875,
+  "rescaled": 377,
+  "boxed": 13,
+  "fitted_in": 57,
+  "unmeasured": 242,
   "rescaled_upright": 5
  }
 }
