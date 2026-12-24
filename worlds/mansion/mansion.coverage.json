@@ -1,15 +1,15 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "mansion",
+ "map": "cs_mansion",
  "sha256": "d573c39c2a76f59ced0d46ec5af7d5507341a2d8230ef7407a52a4a93dc184bc",
  "textures": {
   "looked_up": 46,
   "drawn": 45,
   "by_tier": {
-   "addon": 16,
-   "default": 14,
-   "map": 16
+   "addon": 14,
+   "default": 12,
+   "map": 20
   },
   "free_by_tier": {
    "addon": 38,
@@ -18,9 +18,6 @@
   "nearest_photo": [
    "nature/infblendgrassdirt001a",
    "road/road04",
-   "source_studios/floortile01",
-   "source_studios/floortile03",
-   "source_studios/wall_stone01",
    "source_studios/wallplaster01d"
   ]
  },
