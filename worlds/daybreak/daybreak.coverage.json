@@ -7,10 +7,10 @@
   "looked_up": 289,
   "drawn": 299,
   "by_tier": {
-   "addon": 110,
+   "addon": 108,
    "default": 153,
    "fallback": 3,
-   "map": 23
+   "map": 25
   },
   "free_by_tier": {
    "addon": 286,
@@ -22,13 +22,12 @@
    "brick/brickwall002a",
    "brick/brickwall002b",
    "brick/brickwall004b",
+   "brick/brickwall020a",
    "building_template/building_template001a",
    "building_template/building_template001b",
    "building_template/building_template001d",
    "building_template/building_template001i",
    "building_template/building_template002f",
-   "building_template/building_template002g",
-   "building_template/building_template002h",
    "building_template/building_template002i",
    "building_template/building_template002p",
    "building_template/building_template011c",
@@ -67,8 +66,6 @@
    "plaster/plasterwall006c",
    "plaster/plasterwall009b",
    "plaster/plasterwall011",
-   "plaster/plasterwall011a",
-   "plaster/plasterwall011b",
    "plaster/plasterwall014b",
    "plaster/plasterwall034a_c17",
    "plaster/plasterwall049c",
@@ -156,7 +153,6 @@
    "wood/wooddoor044b",
    "wood/woodfence001",
    "wood/woodfloor002",
-   "wood/woodfloor007a",
    "wood/woodfloor03",
    "wood/woodstair002b",
    "wood/woodstair02",
@@ -174,9 +170,10 @@
   "looked_up": 292,
   "by_tier": {
    "category": 44,
-   "default": 228,
+   "default": 222,
    "detail": 10,
    "fallback": 4,
+   "map": 6,
    "skybox": 6
   }
  },
@@ -341,11 +338,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 705,
+  "fits": 614,
   "rescaled": 707,
   "boxed": 22,
   "fitted_in": 28,
   "rescaled_upright": 3,
-  "unmeasured": 152
+  "unmeasured": 243
  }
 }

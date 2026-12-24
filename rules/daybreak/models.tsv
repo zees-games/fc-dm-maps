@@ -1,0 +1,4 @@
+# daybreak pass 3: the deciduous trees are leafless in this map, and two doors drew as flat coloured slabs.
+props_foliage/tree_deciduous_0[13][ab]\.mdl$	lib/fxbaretreewide	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+props_foliage/tree_deciduous_02a\.mdl$	lib/fxbaretreetall	Modelled for Gamespice map	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+(props_doors/dod_door2|props_c17/gate_door01a)\.mdl$	lib/sf_wooden_door_8726b6	Sketchfab	https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e	HASSAN	CC-BY-4.0
