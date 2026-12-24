@@ -5,15 +5,15 @@
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
   "looked_up": 289,
-  "drawn": 297,
+  "drawn": 299,
   "by_tier": {
-   "addon": 111,
-   "default": 150,
+   "addon": 109,
+   "default": 146,
    "fallback": 3,
-   "map": 25
+   "map": 31
   },
   "free_by_tier": {
-   "addon": 284,
+   "addon": 286,
    "default": 12
   },
   "nearest_photo": [
@@ -27,11 +27,8 @@
    "building_template/building_template001b",
    "building_template/building_template001d",
    "building_template/building_template001i",
-   "building_template/building_template002f",
    "building_template/building_template002g",
    "building_template/building_template002h",
-   "building_template/building_template002i",
-   "building_template/building_template002p",
    "building_template/building_template011c",
    "building_template/building_template012g",
    "building_template/building_template017e",
@@ -52,6 +49,8 @@
    "models/props_animated_breakable/smokestack/brickwall002a",
    "models/props_debris/woodfloor_composite",
    "models/props_foliage/leaf_ncweeping02de_de",
+   "models/props_foliage/tree_deciduous_01a_branches",
+   "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_wasteland/wood_fence01a",
    "nature/argentan_blendcliffgrass",
    "nature/argentan_blendgrassdirt",
@@ -71,10 +70,7 @@
    "plaster/plasterwall014b",
    "plaster/plasterwall034a_c17",
    "plaster/plasterwall049c",
-   "plaster/wallpaper002",
    "plaster/wallpaper003",
-   "plaster/wallpaper005a",
-   "plaster/wallpaper006",
    "props/papermap002a",
    "props/rubberroof002a",
    "rubble/blend_donner_rubble1_dirtfloor013a",
@@ -135,7 +131,6 @@
    "wood/shingles005a",
    "wood/shingles006",
    "wood/shingles006a",
-   "wood/wallpaper02",
    "wood/wood_fence001a",
    "wood/wood_halftimber001",
    "wood/wood_halftimber002",

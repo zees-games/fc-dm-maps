@@ -22,3 +22,10 @@ stone/stonewall014a	pbr_PavingStones046	0.83,0.76,0.69
 # pass 3: the ceiling and the paving are much darker than their shared picks.
 concrete/concreteceiling004a	pbr_Concrete030	0.66,0.66,0.61
 stone/stonefloor006a	pbr_cobblestone_floor_08	0.68,0.66,0.7
+brick/brickwall001a	pbr_brick_wall_08	0.86,0.78,0.70
+# r4: Wallpaper002C is cloud noise at this texel scale (judge blocker); peeling plaster instead.
+wood/wallpaper02	pbr_PaintedPlaster015	0.88,0.82,0.70
+plaster/wallpaper002	pbr_PaintedPlaster015	0.88,0.82,0.70
+plaster/wallpaper005a	pbr_PaintedPlaster015	0.88,0.82,0.70
+plaster/wallpaper006	pbr_PaintedPlaster015	0.88,0.82,0.70
+building_template/building_template002i	pbr_PaintedPlaster015	0.88,0.82,0.70
