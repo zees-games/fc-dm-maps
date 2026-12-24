@@ -8,15 +8,15 @@
   "drawn": 30,
   "by_tier": {
    "addon": 16,
-   "default": 7,
-   "map": 8
+   "default": 6,
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 29,
-   "default": 1
+   "addon": 28,
+   "default": 1,
+   "nearest": 1
   },
   "nearest_photo": [
-   "building_template/building_template022c",
    "de_dust/crate_128x128",
    "metal/metalwall061h",
    "models/props/cs_office/table_meeting",

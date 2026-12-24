@@ -7,21 +7,21 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_patterned_clay_plaster",
+   "name": "pbr_plastered_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_clay_plaster",
+   "url": "https://polyhaven.com/a/plastered_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Gravel024",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Gravel024",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 24
   },
@@ -117,10 +117,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate008D",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -147,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grey_plaster_03",
-   "author": "Rob Tuytel",
+   "name": "pbr_red_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grey_plaster_03",
+   "url": "https://polyhaven.com/a/red_plaster_weathered",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 11
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -207,10 +207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks029L",
+   "name": "pbr_Wood002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks029L",
+   "url": "https://ambientcg.com/view?id=Wood002",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -234,16 +234,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_red_plaster_weathered",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_plaster_weathered",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 9
   },
   {
    "kind": "texture",

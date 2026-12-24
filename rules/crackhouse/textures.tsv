@@ -1,9 +1,10 @@
-# Map tier for crackhouse: plaster drew bare brick (tan set: the gate colour is cream, the stock art orange), pale stone-block facades drew mottled wallpaper and flat or spotted plaster, clean white plaster drew patched (map-refill, sheet-picked).
-plaster/plasterwall008a	pbr_grey_plaster_03	
-building_template/courtyard_template005c	pbr_red_plaster_weathered	
+# Map tier for crackhouse: the stock art is orange weathered plaster indoors and in the courtyard (the gate colour of plasterwall008a is cream, hence the tint), smooth cream plaster on 022c, pale stone blocks and clean white plaster on the rest (map-refill, sheet-picked). The stock facades' painted windows are not reproduced by any set.
+plaster/plasterwall008a	pbr_red_plaster_weathered	1,0.98,0.8
+building_template/courtyard_template005c	pbr_red_plaster_weathered	1,0.98,0.8
 building_template/building_template002b	pbr_white_sandstone_blocks_02	
 building_template/building_template002p	pbr_white_sandstone_blocks_02	
 building_template/building_template002g	pbr_white_sandstone_blocks_02	
-building_template/building_template002e	pbr_white_sandstone_blocks_02	
+building_template/building_template002e	pbr_white_sandstone_blocks_02	0.85,0.88,0.92
 building_template/building_template029a	pbr_white_sandstone_blocks_02	
 building_template/building_template007d	pbr_PaintedPlaster017	
+building_template/building_template022c	pbr_plastered_wall	0.94,0.91,0.75
