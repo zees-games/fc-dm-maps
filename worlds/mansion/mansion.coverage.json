@@ -1,7 +1,7 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "cs_mansion",
+ "map": "mansion",
  "sha256": "d573c39c2a76f59ced0d46ec5af7d5507341a2d8230ef7407a52a4a93dc184bc",
  "textures": {
   "looked_up": 46,
