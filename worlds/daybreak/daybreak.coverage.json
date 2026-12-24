@@ -5,7 +5,7 @@
  "sha256": "1d96869991264576ca2c1f6a30dc675925ec46e4a0ac21131411e586a23f11c0",
  "textures": {
   "looked_up": 289,
-  "drawn": 299,
+  "drawn": 297,
   "by_tier": {
    "addon": 111,
    "default": 150,
@@ -13,7 +13,7 @@
    "map": 25
   },
   "free_by_tier": {
-   "addon": 286,
+   "addon": 284,
    "default": 12
   },
   "nearest_photo": [
@@ -28,6 +28,8 @@
    "building_template/building_template001d",
    "building_template/building_template001i",
    "building_template/building_template002f",
+   "building_template/building_template002g",
+   "building_template/building_template002h",
    "building_template/building_template002i",
    "building_template/building_template002p",
    "building_template/building_template011c",
@@ -50,8 +52,6 @@
    "models/props_animated_breakable/smokestack/brickwall002a",
    "models/props_debris/woodfloor_composite",
    "models/props_foliage/leaf_ncweeping02de_de",
-   "models/props_foliage/tree_deciduous_01a_branches",
-   "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_wasteland/wood_fence01a",
    "nature/argentan_blendcliffgrass",
    "nature/argentan_blendgrassdirt",
@@ -66,7 +66,10 @@
    "plaster/plasterwall006c",
    "plaster/plasterwall009b",
    "plaster/plasterwall011",
+   "plaster/plasterwall011a",
+   "plaster/plasterwall011b",
    "plaster/plasterwall014b",
+   "plaster/plasterwall034a_c17",
    "plaster/plasterwall049c",
    "plaster/wallpaper002",
    "plaster/wallpaper003",
@@ -167,10 +170,10 @@
   "looked_up": 292,
   "by_tier": {
    "category": 44,
-   "default": 222,
+   "default": 220,
    "detail": 10,
    "fallback": 4,
-   "map": 6,
+   "map": 8,
    "skybox": 6
   }
  },
@@ -335,11 +338,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 645,
-  "rescaled": 707,
-  "boxed": 22,
+  "fits": 667,
+  "rescaled": 706,
+  "boxed": 18,
   "fitted_in": 25,
   "rescaled_upright": 3,
-  "unmeasured": 272
+  "unmeasured": 255
  }
 }

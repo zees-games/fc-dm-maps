@@ -407,13 +407,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster007",
+   "name": "pbr_Plaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster007",
+   "url": "https://ambientcg.com/view?id=Plaster006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 40
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -687,6 +687,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Plaster007",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster007",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 20
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PavingStones039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -753,7 +763,7 @@
    "url": "https://ambientcg.com/view?id=Plaster005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -1606,16 +1616,6 @@
    "uses": 0
   },
   {
-   "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
    "kind": "model",
    "name": "lib/dm_antenna",
    "author": "TMC (modelled for dot-map)",
@@ -1653,7 +1653,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 13
+   "uses": 26
   },
   {
    "kind": "model",
@@ -1663,7 +1663,7 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 9
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1724,6 +1724,16 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_handrailrise",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1793,7 +1803,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 24
+   "uses": 11
   },
   {
    "kind": "model",
@@ -1813,7 +1823,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 408
+   "uses": 391
   },
   {
    "kind": "model",
@@ -1853,7 +1863,7 @@
    "url": "https://kenney.nl/assets/food-kit",
    "source": "Kenney Food Kit",
    "attribution": false,
-   "uses": 2
+   "uses": 20
   },
   {
    "kind": "model",
@@ -1873,7 +1883,7 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 7
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1893,7 +1903,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1993,7 +2003,7 @@
    "url": "https://polyhaven.com/a/bleach_bottle",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 19
+   "uses": 1
   },
   {
    "kind": "model",
@@ -2137,6 +2147,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_modern_ceiling_lamp_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_modular_chainlink_fence",
    "author": "James Ray Cock, Amal Kumar",
    "licence": "CC0-1.0",
@@ -2183,7 +2203,7 @@
    "url": "https://polyhaven.com/a/painted_wooden_cabinet",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 14
   },
   {
    "kind": "model",
