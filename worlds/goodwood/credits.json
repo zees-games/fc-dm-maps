@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 30
+   "uses": 35
   },
   {
    "kind": "texture",
@@ -133,7 +133,7 @@
    "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 12
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -233,7 +233,7 @@
    "url": "https://ambientcg.com/view?id=Concrete043A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -1154,16 +1154,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
