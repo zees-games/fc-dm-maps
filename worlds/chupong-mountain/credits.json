@@ -37,6 +37,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxbaretreetall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 39
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_rock_face_02",
    "author": "Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -44,26 +54,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 31
   }
  ]
 }
