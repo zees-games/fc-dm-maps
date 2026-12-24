@@ -307,13 +307,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_05",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_05",
+   "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 3
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -364,16 +364,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 21
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_wall_04",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 11
   },
   {
    "kind": "texture",
