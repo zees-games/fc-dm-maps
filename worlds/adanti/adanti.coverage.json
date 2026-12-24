@@ -5,14 +5,14 @@
  "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
  "textures": {
   "looked_up": 102,
-  "drawn": 104,
+  "drawn": 103,
   "by_tier": {
-   "addon": 28,
-   "default": 49,
-   "map": 25
+   "addon": 24,
+   "default": 48,
+   "map": 30
   },
   "free_by_tier": {
-   "addon": 98,
+   "addon": 97,
    "default": 6
   },
   "nearest_photo": [
@@ -52,9 +52,6 @@
    "wood/wood_ladder001",
    "wood/woodfence001",
    "wood/woodfloor002",
-   "wood/woodfloor007a",
-   "wood/woodfloor007a_c17",
-   "wood/woodfloor03",
    "wood/woodtrim001"
   ]
  },

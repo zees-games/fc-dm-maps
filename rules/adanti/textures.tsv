@@ -5,16 +5,17 @@ stone/pi_road	pbr_PavingStones067
 # the mapper's own posters (no original in the pak): a plain wall, not corrugated steel or a green foliage card
 adanti/cthulhu	pbr_Fabric029	
 adanti/credits	pbr_Fabric036	0.00,1.00,0.00
-# roam compare: striped siding wallpaper drew rock mosaic and blank plaster, plain plaster drew brick, mossy ground drew slate tiles.
-plaster/wallpaper001	pbr_corrugated_iron	#e8d8b0
-plaster/wallpaper002	pbr_corrugated_iron	#9aa8bc
-plaster/wallpaper002a	pbr_CorrugatedSteel009	0.84,0.89,0.91
+# painted paper (footage 12-23): corrugated iron/steel drew rusty sheet on inner walls; a ribbed paper set tinted to the drawn colour.
+# roam compare: plain plaster drew brick, mossy ground drew slate tiles.
+plaster/wallpaper001	pbr_Fabric045	0.92,0.85,0.71
+plaster/wallpaper002	pbr_Fabric045	1.04,0.98,0.92
+plaster/wallpaper002a	pbr_Fabric045	0.52,0.55,0.58
 plaster/wallpaper003	pbr_Wallpaper002B	1.02,0.96,0.86
-plaster/wallpaper003a	pbr_CorrugatedSteel009	1.10,1.09,0.83
-plaster/wallpaper004	pbr_CorrugatedSteel009	0.95,0.95,0.81
-plaster/wallpaper005	pbr_CorrugatedSteel009	1.03,1.03,1.00
-plaster/wallpaper006	pbr_corrugated_iron	#b0b488
-plaster/plasterwallpaper004a	pbr_corrugated_iron	#f0dca0
+plaster/wallpaper003a	pbr_Fabric045	0.69,0.69,0.53
+plaster/wallpaper004	pbr_Fabric045	0.62,0.62,0.53
+plaster/wallpaper005	pbr_Fabric045	0.61,0.63,0.64
+plaster/wallpaper006	pbr_Fabric045	0.99,0.94,0.84
+plaster/plasterwallpaper004a	pbr_Fabric045	1.00,0.94,0.81
 plaster/marketwall03	pbr_grey_plaster_02	
 plaster/plasterwall007	pbr_preconcrete_wall_001	1.19,1.13,0.86
 plaster/plasterwall009	pbr_PaintedPlaster007	1.08,1.11,1.21
@@ -25,3 +26,10 @@ plaster/plasterwall022a	pbr_PaintedPlaster007	1.01,1.06,1.11
 nature/blendcobblegrass002	pbr_Grass001	0.7,0.65,0.75
 stone/blendcobblegrass002a	pbr_Grass001	0.7,0.65,0.75
 ranson/flak18a	pbr_PaintedMetal006	
+plaster/wallpaper003b	pbr_Fabric045	0.79,0.78,0.59
+# ceilings and floor boards are straight dark planks, not basket-weave parquet.
+wood/woodfloor03	pbr_dark_wooden_planks	
+wood/woodfloor007a	pbr_dark_wooden_planks	
+wood/woodfloor007a_c17	pbr_dark_wooden_planks	
+# the gate: a smooth concrete ceiling drawn as block wall.
+concrete/concreteceiling004a	pbr_Concrete043A	
