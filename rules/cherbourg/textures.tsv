@@ -1,8 +1,6 @@
 # Map tier for cherbourg: picks against the original source textures (texture_sheet).
 rubble/blend_donner_rubble1_rubble001	pbr_rocks_ground_01	
 stone/stonewall002a	pbr_rock_wall_06	
-stone/stonewall005	pbr_cobblestone_floor_08	
-stone/stonewall005b	pbr_cobblestone_floor_08	
 stone/stonewall036	pbr_rock_tile_floor	
 stone/stonewall036b	pbr_rock_tile_floor	
 stone/stonefloor002	pbr_rock_tile_floor	
@@ -11,17 +9,23 @@ spineroyal/tudor/tudora1_spi	pbr_plaster_grey_04
 spineroyal/tudor/tudora2_spi	pbr_plastered_wall	
 spineroyal/tudor/tudora3_spi	pbr_plastered_wall	
 spineroyal/tudor/tudora4_spi	pbr_plastered_wall	
-spineroyal/wallpaper/wallpaper07_spi	pbr_plastered_wall_02	
-spineroyal/wallpaper/wallpaper12_spi	pbr_plastered_wall_02	
-spineroyal/wallpaper/wallpaper21_spi	pbr_plastered_wall_02	
-spineroyal/wallpaper/wallpaper22_spi	pbr_yellow_plaster	
 wood/woodshingles002a	pbr_RoofingTiles009	
 wood/shingles006	pbr_roof_tiles_14	
 wood/shingles005	pbr_clay_roof_tiles_03	
-# roam compare: the coloured wallpapers were all drawn grey-brown, the dado paper as mould.
-spineroyal/wallpaper/wallpaper06_spi	pbr_patterned_clay_plaster	0.94,0.91,0.77
-spineroyal/wallpaper/wallpaper09_spi	pbr_grey_plaster_03	0.9,0.86,0.73
-spineroyal/wallpaper/wallpaper17_spi	pbr_red_plaster_weathered	1.02,0.94,1.04
-spineroyal/wallpaper/wallpaper19_spi	pbr_grey_plaster_03	0.88,0.88,0.79
-spineroyal/wallpaper/wallpaper20_spi	pbr_grey_plaster_02	1.03,1.02,0.91
-wood/wallpaper02	pbr_plastered_wall_02	
+# 12-24 roam compare: wallpapers read as mould, cream plaster as speckle, rubble limestone as laid setts.
+# Smooth, streaked (stripes) and spotted (motifs) paper sets, tinted to each original's average colour.
+spineroyal/wallpaper/wallpaper20_spi	pbr_Wallpaper001C	0.66,0.59,0.45
+spineroyal/wallpaper/wallpaper22_spi	pbr_Wallpaper001C	0.62,0.56,0.38
+spineroyal/wallpaper/wallpaper17_spi	pbr_Wallpaper001C	0.68,0.44,0.39
+plaster/wallpaper005	pbr_Wallpaper001C	0.61,0.6,0.6
+spineroyal/wallpaper/wallpaper06_spi	pbr_Wallpaper002B	0.8,0.73,0.59
+spineroyal/wallpaper/wallpaper07_spi	pbr_Wallpaper002B	0.9,0.88,0.71
+spineroyal/wallpaper/wallpaper09_spi	pbr_Wallpaper002B	0.76,0.7,0.58
+spineroyal/wallpaper/wallpaper12_spi	pbr_Wallpaper002B	0.81,0.79,0.59
+spineroyal/wallpaper/wallpaper19_spi	pbr_Wallpaper002B	0.75,0.71,0.6
+spineroyal/wallpaper/wallpaper21_spi	pbr_Wallpaper002B	0.91,0.84,0.78
+wood/wallpaper02	pbr_Wallpaper002B	0.8,0.77,0.74
+plaster/plasterwall011b	pbr_Plaster002	0.94,0.94,0.86
+stone/stonewall005	pbr_stone_wall	0.91,0.96,1.01
+stone/stonewall005a	pbr_stone_wall	0.88,0.92,0.96
+stone/stonewall005b	pbr_stone_wall	0.83,0.88,0.92
