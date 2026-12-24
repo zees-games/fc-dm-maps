@@ -5,7 +5,7 @@
  "sha256": "4b7dd21b91c13202a0f2df8e110cf3467ce67d179c401fb6965bedb2e0aa7951",
  "textures": {
   "looked_up": 137,
-  "drawn": 136,
+  "drawn": 135,
   "by_tier": {
    "addon": 41,
    "default": 53,
@@ -14,7 +14,7 @@
   },
   "free_by_tier": {
    "addon": 124,
-   "default": 12
+   "default": 11
   },
   "nearest_photo": [
    "brick/brickwall014c",
@@ -231,8 +231,8 @@
  },
  "prop_fit": {
   "rescaled": 571,
-  "fits": 576,
-  "unmeasured": 82,
+  "fits": 597,
+  "unmeasured": 101,
   "boxed": 10,
   "fitted_in": 33
  }

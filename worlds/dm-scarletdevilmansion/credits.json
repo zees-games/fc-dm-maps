@@ -253,7 +253,7 @@
    "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -267,13 +267,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_04",
+   "name": "pbr_rough_plaster_brick_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -447,16 +447,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks030",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -567,10 +557,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal063",
+   "name": "pbr_Metal022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal063",
+   "url": "https://ambientcg.com/view?id=Metal022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -787,6 +777,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxbaretreetall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 193
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_box-large",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -847,16 +847,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_157x129x33_c0c0c0",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
-   "attribution": false,
-   "uses": 173
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_Chandelier_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -897,6 +887,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_fir_tree_01",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fir_tree_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 38
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_gothic_statue",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -924,6 +924,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_island_tree_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1057,16 +1067,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_coconut_tree_d14194",
-   "author": "sujirour",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 39
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_door_wood_afed97",
    "author": "DiggenDigga",
    "licence": "CC-BY-4.0",
@@ -1074,16 +1074,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "model",
@@ -1104,16 +1094,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 11
   },
   {
    "kind": "model",

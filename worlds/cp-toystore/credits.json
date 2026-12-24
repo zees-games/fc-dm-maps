@@ -123,7 +123,7 @@
    "url": "https://ambientcg.com/view?id=Wood002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 91
+   "uses": 98
   },
   {
    "kind": "texture",
@@ -167,6 +167,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Plaster007",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster007",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 21
+  },
+  {
+   "kind": "texture",
    "name": "pbr_whitewashed_brick",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -174,6 +184,26 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 26
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal040",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal040",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 57
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal027",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal027",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 64
   },
   {
    "kind": "texture",
@@ -267,26 +297,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal040",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal040",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 26
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal027",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal027",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood096",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -373,17 +383,7 @@
    "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Plaster007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 13
+   "uses": 33
   },
   {
    "kind": "texture",
@@ -454,16 +454,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal020",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal020",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -757,6 +747,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxsignarrowl",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 371
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_car-kit_debris-plate-a",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -814,16 +814,6 @@
    "source": "Kenney Pirate Kit",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_100x238x91_7a6a58",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 371
   },
   {
    "kind": "model",

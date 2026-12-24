@@ -723,7 +723,7 @@
    "url": "https://polyhaven.com/a/brick_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 34
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -1203,7 +1203,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/household.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 14
   },
   {
    "kind": "model",
@@ -1543,7 +1543,7 @@
    "url": "https://polyhaven.com/a/planter_box_03",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 7
+   "uses": 3
   },
   {
    "kind": "model",

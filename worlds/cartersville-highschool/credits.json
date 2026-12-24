@@ -173,7 +173,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -342,16 +342,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Rocks021",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_jolcham_oak_bark_01",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/jolcham_oak_bark_01",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 7
   },

@@ -5,7 +5,7 @@
  "sha256": "82e17083fe53cc256075248afefe2747b8dbb4be423774028cc73993594eca6f",
  "textures": {
   "looked_up": 196,
-  "drawn": 229,
+  "drawn": 228,
   "by_tier": {
    "addon": 88,
    "default": 49,
@@ -14,7 +14,7 @@
   "free_by_tier": {
    "addon": 210,
    "default": 15,
-   "nearest": 2
+   "nearest": 1
   },
   "nearest_photo": [
    "concrete/concretewall032c",
@@ -175,11 +175,11 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 824,
+  "rescaled": 823,
   "boxed": 99,
   "fitted_in": 58,
   "fits": 826,
   "rescaled_upright": 1,
-  "unmeasured": 97
+  "unmeasured": 98
  }
 }

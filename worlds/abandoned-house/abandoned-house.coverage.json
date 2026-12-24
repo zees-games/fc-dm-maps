@@ -12,8 +12,8 @@
    "map": 5
   },
   "free_by_tier": {
-   "addon": 36,
-   "default": 4
+   "addon": 34,
+   "default": 6
   },
   "nearest_photo": [
    "cs_italy/door_sn01",

@@ -247,13 +247,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Tiles010",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Tiles010",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -317,6 +317,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Plaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_slab_wall_02",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -334,36 +344,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric063",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric063",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates015B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates015B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal020",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal020",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -387,10 +367,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate008D",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

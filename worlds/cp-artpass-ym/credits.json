@@ -83,7 +83,7 @@
    "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 23
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -147,31 +147,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_weathered_planks",
    "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/weathered_planks",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },
@@ -512,16 +492,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/grass_concrete_pavement",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 0
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones001",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },

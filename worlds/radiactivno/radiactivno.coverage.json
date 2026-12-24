@@ -11,11 +11,10 @@
    "map": 14
   },
   "free_by_tier": {
-   "addon": 51,
-   "default": 2
+   "addon": 50,
+   "default": 3
   },
   "nearest_photo": [
-   "dev/dev_stonewall001a",
    "models/enemy/bus",
    "models/purvisdavid2/vehicles/stalker/moskovitch/veh_moskvitch_01",
    "models/purvisdavid2/vehicles/stalker/niva/veh_niva2",

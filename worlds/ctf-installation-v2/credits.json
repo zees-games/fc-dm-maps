@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_wall_06",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_rock_boulder_dry",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_wall_06",
+   "url": "https://polyhaven.com/a/rock_boulder_dry",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 129
+   "uses": 115
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=Metal040",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 131
+   "uses": 77
   },
   {
    "kind": "texture",
@@ -93,7 +93,7 @@
    "url": "https://polyhaven.com/a/wood_trunk_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 61
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -147,6 +147,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_rock_wall_06",
+   "author": "Dario Barresi, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_wall_06",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "texture",
    "name": "pbr_aerial_ground_rock",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -163,7 +173,7 @@
    "url": "https://ambientcg.com/view?id=DiamondPlate008D",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 96
+   "uses": 93
   },
   {
    "kind": "texture",
@@ -317,11 +327,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Metal036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal036",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 21
   },
@@ -423,7 +433,7 @@
    "url": "https://ambientcg.com/view?id=MetalWalkway002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 22
   },
   {
    "kind": "texture",

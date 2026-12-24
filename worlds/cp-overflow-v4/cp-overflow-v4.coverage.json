@@ -5,16 +5,16 @@
  "sha256": "e1563a4f607327cb9e5dd7180d214237b2512e2265ae367202ce1f14f63679ee",
  "textures": {
   "looked_up": 87,
-  "drawn": 88,
+  "drawn": 87,
   "by_tier": {
-   "addon": 7,
-   "default": 50,
+   "addon": 8,
+   "default": 49,
    "fallback": 5,
    "map": 25
   },
   "free_by_tier": {
-   "addon": 81,
-   "default": 6
+   "addon": 77,
+   "default": 9
   },
   "nearest_photo": [
    "concrete/computerwall003e",
@@ -31,7 +31,6 @@
    "concrete/prodwlla",
    "concrete/wall025",
    "cp_floodway_b1/bsod",
-   "dev/valuesand80",
    "metal/imetal001",
    "metal/imetal002",
    "metal/imetal004",
@@ -55,8 +54,6 @@
    "nature/rockwall001",
    "nature/rockwall005",
    "props/metaldoor01_96_noentry",
-   "shadertest/translucentspecularsphericalenvmapwithmaskedbase",
-   "skybox/card001",
    "skybox/foliage_card01",
    "wood/grain_elevator_facade_03",
    "wood/grain_elevator_facade_14a",
@@ -192,9 +189,7 @@
    "team_round_timer.AddTime",
    "team_round_timer.Pause"
   ],
-  "surfaces_opaque": [
-   "shadertest/translucentspecularsphericalenvmapwithmaskedbase"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -220,15 +215,15 @@
   "keys_unmapped": 12,
   "links_unresolved": 1,
   "inputs_unimplemented": 4,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 13
  },
  "prop_fit": {
   "rescaled": 452,
-  "fits": 693,
+  "fits": 697,
   "fitted_in": 72,
   "boxed": 26,
-  "unmeasured": 396,
+  "unmeasured": 392,
   "rescaled_upright": 6
  }
 }

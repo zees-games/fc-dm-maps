@@ -13,8 +13,8 @@
    "map": 8
   },
   "free_by_tier": {
-   "addon": 53,
-   "default": 4
+   "addon": 50,
+   "default": 7
   },
   "nearest_photo": [
    "brick/wall028",
@@ -26,7 +26,6 @@
    "concrete/concretewall008",
    "concrete/concretewall011",
    "concrete/concretewall011a",
-   "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
    "metal/ibeam003b",
@@ -45,7 +44,6 @@
    "nature/ground_01",
    "nature/ground_04",
    "nature/rockwall004",
-   "props/cobweb001",
    "props/computer_panel_002b",
    "tile/floor_tile_005a",
    "tile/floor_tile_007a",
@@ -163,9 +161,7 @@
    "game_round_win.RoundWin",
    "team_round_timer.AddTeamTime"
   ],
-  "surfaces_opaque": [
-   "props/cobweb001"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -185,7 +181,7 @@
   "keys_unmapped": 6,
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 7
  },
  "prop_fit": {

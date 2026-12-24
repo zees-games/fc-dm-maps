@@ -117,13 +117,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxcattails",
+   "name": "lib/fxbaretreetall",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 22
+   "uses": 27
   },
   {
    "kind": "model",
@@ -194,16 +194,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
   }
  ]
 }

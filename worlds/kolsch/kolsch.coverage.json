@@ -4,16 +4,17 @@
  "map": "kolsch",
  "sha256": "8d3734ab7ee7994f8d6f9bb58ecc0edb5be396521fb7fc8a0a9fb42de74dc1c7",
  "textures": {
-  "looked_up": 56,
-  "drawn": 55,
+  "looked_up": 75,
+  "drawn": 107,
   "by_tier": {
    "addon": 3,
-   "default": 23,
-   "map": 30
+   "default": 28,
+   "fallback": 13,
+   "map": 31
   },
   "free_by_tier": {
-   "addon": 49,
-   "default": 5
+   "addon": 99,
+   "default": 7
   },
   "nearest_photo": [
    "dod_kolsch/blend_ground03_ground03b",
@@ -32,7 +33,56 @@
    "dod_kolsch/indoorwall05b",
    "dod_kolsch/tiles01",
    "dod_kolsch/wood01",
-   "dod_kolsch/wood02"
+   "dod_kolsch/wood02",
+   "models/dod_kolsch/88",
+   "models/dod_kolsch/barbwire",
+   "models/dod_kolsch/bark01a",
+   "models/dod_kolsch/bark02a",
+   "models/dod_kolsch/bark02b",
+   "models/dod_kolsch/beerbarrel",
+   "models/dod_kolsch/brewery_deco",
+   "models/dod_kolsch/brewery_lamp",
+   "models/dod_kolsch/brewery_table",
+   "models/dod_kolsch/brewerysign",
+   "models/dod_kolsch/chimney",
+   "models/dod_kolsch/cupoladown256",
+   "models/dod_kolsch/dom_cathedral",
+   "models/dod_kolsch/domhotel_sign",
+   "models/dod_kolsch/foam_mask",
+   "models/dod_kolsch/glas",
+   "models/dod_kolsch/hotel_entry",
+   "models/dod_kolsch/lamp01",
+   "models/dod_kolsch/leaves01a",
+   "models/dod_kolsch/leaves01b",
+   "models/dod_kolsch/leaves01c",
+   "models/dod_kolsch/leaves02",
+   "models/dod_kolsch/menu",
+   "models/dod_kolsch/mercedes700k",
+   "models/dod_kolsch/naziflag",
+   "models/dod_kolsch/panzerkampfwagen",
+   "models/dod_kolsch/panzerkampfwagen_tracks",
+   "models/dod_kolsch/prop_brau_kessel_01",
+   "models/dod_kolsch/prop_bridge_metal_girder_01",
+   "models/dod_kolsch/prop_bridge_tower_01",
+   "models/dod_kolsch/prop_tram_01",
+   "models/dod_kolsch/railing01",
+   "models/dod_kolsch/railing02",
+   "models/dod_kolsch/railing03",
+   "models/dod_kolsch/railing04",
+   "models/dod_kolsch/roof_pans_01",
+   "models/dod_kolsch/roofdownside",
+   "models/dod_kolsch/rooftrim01",
+   "models/dod_kolsch/sky_details",
+   "models/dod_kolsch/teh_34s73r_366",
+   "models/dod_kolsch/trainstopper",
+   "models/dod_kolsch/wall03a",
+   "models/dod_kolsch/wall12a",
+   "models/dod_kolsch/walledge",
+   "models/dod_kolsch/walledge01b",
+   "models/dod_kolsch/walledge01c",
+   "models/dod_kolsch/well_mid",
+   "models/dod_kolsch/well_mid_strut",
+   "models/dod_kolsch/well_wall"
   ]
  },
  "models": {
@@ -126,7 +176,21 @@
   }
  },
  "lists": {
-  "textures_unmapped": [],
+  "textures_unmapped": [
+   "MODELS/DOD_KOLSCH/88",
+   "MODELS/DOD_KOLSCH/CHIMNEY",
+   "MODELS/DOD_KOLSCH/CUPOLADOWN256",
+   "MODELS/DOD_KOLSCH/FOAM_MASK",
+   "MODELS/DOD_KOLSCH/HOTEL_ENTRY",
+   "MODELS/DOD_KOLSCH/NAZIFLAG",
+   "MODELS/DOD_KOLSCH/PROP_BRAU_KESSEL_01",
+   "MODELS/DOD_KOLSCH/PROP_BRIDGE_TOWER_01",
+   "MODELS/DOD_KOLSCH/PROP_TRAM_01",
+   "MODELS/DOD_KOLSCH/TEH_34S73R_366",
+   "MODELS/DOD_KOLSCH/TRIM03_FOR_MODELS",
+   "MODELS/DOD_KOLSCH/WALLEDGE",
+   "MODELS/DOD_KOLSCH/WELL_MID_STRUT"
+  ],
   "textures_flat": [],
   "models_unmapped": [
    "dod_kolsch/brewery_deco.mdl",
@@ -187,15 +251,13 @@
    "path_track.OnPass->bomber_shake"
   ],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "dod_kolsch/credits"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
-  "textures_unmapped": 0,
+  "textures_unmapped": 13,
   "textures_flat": 0,
   "models_unmapped": 11,
   "sounds_unmapped": 2,
@@ -203,14 +265,14 @@
   "keys_unmapped": 30,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "unmeasured": 966,
-  "rescaled": 253,
-  "fits": 214,
-  "boxed": 17,
-  "fitted_in": 7
+  "rescaled": 694,
+  "fits": 655,
+  "unmeasured": 56,
+  "fitted_in": 106,
+  "boxed": 33
  }
 }

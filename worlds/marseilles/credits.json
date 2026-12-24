@@ -143,7 +143,7 @@
    "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 24
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -193,7 +193,7 @@
    "url": "https://polyhaven.com/a/rough_block_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -213,7 +213,7 @@
    "url": "https://ambientcg.com/view?id=RoofingTiles004",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 28
+   "uses": 27
   },
   {
    "kind": "texture",
@@ -283,7 +283,7 @@
    "url": "https://polyhaven.com/a/grey_plaster_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 23
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -334,16 +334,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_pavers",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_pavers",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 33
   },
   {
    "kind": "texture",
@@ -414,6 +404,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_pavers",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_pavers",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -673,7 +673,7 @@
    "url": "https://ambientcg.com/view?id=Concrete035",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -793,7 +793,7 @@
    "url": "https://ambientcg.com/view?id=WoodFloor041",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 55
+   "uses": 53
   },
   {
    "kind": "texture",
@@ -983,7 +983,7 @@
    "url": "https://ambientcg.com/view?id=WoodSiding010",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -1103,7 +1103,7 @@
    "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -1233,7 +1233,7 @@
    "url": "https://polyhaven.com/a/rough_wood",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -1284,6 +1284,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Plaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -1457,6 +1467,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_broken_wall",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/broken_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_green_metal_rust",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -1553,7 +1573,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/fireplace.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1623,7 +1643,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 1
+   "uses": 44
   },
   {
    "kind": "model",
@@ -1643,7 +1663,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/gallery_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 253
+   "uses": 117
   },
   {
    "kind": "model",
@@ -1663,17 +1683,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/detail_fixtures.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 32
+   "uses": 23
   },
   {
    "kind": "model",
-   "name": "lib/fxbracketarm",
+   "name": "lib/fxbaretreewide",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 255
+   "uses": 364
   },
   {
    "kind": "model",
@@ -1683,7 +1703,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 22
+   "uses": 15
   },
   {
    "kind": "model",
@@ -1723,17 +1743,7 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_holiday-kit_cabin-roof-dormer",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/holiday-kit",
-   "source": "Kenney Holiday Kit",
-   "attribution": false,
-   "uses": 2
+   "uses": 7
   },
   {
    "kind": "model",
@@ -1787,16 +1797,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_bar_chair_round_01",
-   "author": "Dairon Sanchez",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bar_chair_round_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_bolt_action_rifle_7_62",
    "author": "Mateusz Sadek",
    "licence": "CC0-1.0",
@@ -1843,7 +1843,7 @@
    "url": "https://polyhaven.com/a/covered_car",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1927,6 +1927,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_modern_ceiling_lamp_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_modular_chainlink_fence",
    "author": "James Ray Cock, Amal Kumar",
    "licence": "CC0-1.0",
@@ -1967,20 +1977,20 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_stool",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_stool",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_table",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/painted_wooden_table",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_pipe_wrench",
-   "author": "Will Evarts",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/pipe_wrench",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -2093,7 +2103,7 @@
    "url": "https://polyhaven.com/a/vintage_oil_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "model",
@@ -2104,6 +2114,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wine_barrel_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wine_barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "model",
@@ -2233,7 +2253,7 @@
    "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 15
+   "uses": 10
   },
   {
    "kind": "model",
@@ -2254,16 +2274,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",

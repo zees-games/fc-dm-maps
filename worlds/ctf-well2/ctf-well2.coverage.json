@@ -12,8 +12,8 @@
    "map": 13
   },
   "free_by_tier": {
-   "addon": 58,
-   "default": 3
+   "addon": 56,
+   "default": 5
   },
   "nearest_photo": [
    "brick/brickwall001d",
@@ -33,7 +33,6 @@
    "concrete/concretewall003",
    "concrete/concretewall003c",
    "concrete/concretewall011",
-   "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal002",

@@ -437,16 +437,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_embedded_asphalt",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

@@ -153,7 +153,7 @@
    "url": "https://polyhaven.com/a/concrete_wall_004",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 6
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -967,6 +967,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rusty_metal_shutter",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -977,11 +987,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -1044,16 +1054,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Asphalt025C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt025C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -1337,13 +1337,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxfluorotray",
+   "name": "lib/fxbaretreetall",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 106
+   "uses": 108
   },
   {
    "kind": "model",
@@ -1373,7 +1373,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 6
+   "uses": 5
   },
   {
    "kind": "model",
@@ -1577,16 +1577,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_fire_hydrant",
-   "author": "Gon\u00e7alo Fel\u00edcio",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/fire_hydrant",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_flower_empodium",
    "author": "Jenelle van Heerden, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -1783,7 +1773,7 @@
    "url": "https://polyhaven.com/a/portable_generator",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "model",
@@ -2141,16 +2131,6 @@
    "author": "sergeilihandristov",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1

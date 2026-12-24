@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=Wood045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 74
+   "uses": 73
   },
   {
    "kind": "texture",
@@ -33,14 +33,14 @@
    "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 231
+   "uses": 228
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_wall_06",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_rock_boulder_dry",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_wall_06",
+   "url": "https://polyhaven.com/a/rock_boulder_dry",
    "source": "polyhaven",
    "attribution": false,
    "uses": 107
@@ -174,16 +174,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
   },
   {
    "kind": "texture",
@@ -367,16 +357,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock050",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock050",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_inlaid_stone_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -394,16 +374,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",

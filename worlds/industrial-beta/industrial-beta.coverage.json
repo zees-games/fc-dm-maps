@@ -12,8 +12,8 @@
    "map": 19
   },
   "free_by_tier": {
-   "addon": 106,
-   "default": 15
+   "addon": 102,
+   "default": 19
   },
   "nearest_photo": [
    "brick/offwllb",
@@ -23,7 +23,6 @@
    "de_train/train_blinds_03",
    "de_train/train_metal_door_01",
    "ground/blendsnow_conc",
-   "metal/metaltruss003a",
    "metal/metalwall045a_nobump",
    "metal/stairsafrnt",
    "props/metalcrate002a"

@@ -12,8 +12,8 @@
    "map": 47
   },
   "free_by_tier": {
-   "addon": 59,
-   "default": 4
+   "addon": 56,
+   "default": 7
   },
   "nearest_photo": [
    "ware_house/inner_door",

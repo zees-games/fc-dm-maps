@@ -7,8 +7,8 @@
   "looked_up": 268,
   "drawn": 275,
   "by_tier": {
-   "addon": 89,
-   "default": 161,
+   "addon": 91,
+   "default": 159,
    "map": 18
   },
   "free_by_tier": {
@@ -48,7 +48,6 @@
    "plaster/it_marketwall03a",
    "plaster/marketwall01e",
    "plaster/plaster004wall30",
-   "plaster/plasterceiling003a",
    "plaster/plasterceiling006a",
    "plaster/plasterwall003d",
    "plaster/plasterwall004a",
@@ -118,13 +117,11 @@
    "stone/stonewall008",
    "stone/stonewall009",
    "stone/stonewall01",
-   "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall013",
    "stone/stonewall014",
    "stone/stonewall014b",
-   "stone/stonewall015",
    "stone/stonewall015b",
    "stone/stonewall017",
    "stone/stonewall017a",
@@ -342,11 +339,11 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 845,
-  "rescaled": 851,
+  "fits": 773,
+  "rescaled": 844,
   "boxed": 48,
   "fitted_in": 30,
-  "unmeasured": 289,
+  "unmeasured": 368,
   "rescaled_upright": 1
  }
 }

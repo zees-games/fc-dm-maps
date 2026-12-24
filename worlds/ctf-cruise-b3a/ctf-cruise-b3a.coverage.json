@@ -5,14 +5,14 @@
  "sha256": "39d7e33694788fb4f630d4964e36ed3068771ffc73448a578a2cc56401a1845d",
  "textures": {
   "looked_up": 64,
-  "drawn": 63,
+  "drawn": 62,
   "by_tier": {
    "addon": 6,
    "default": 47,
    "map": 11
   },
   "free_by_tier": {
-   "addon": 52,
+   "addon": 51,
    "default": 9
   },
   "nearest_photo": [
@@ -43,7 +43,6 @@
    "nature/dirtground002",
    "nature/grass_03",
    "props/metaldoor01_96_noentry",
-   "skybox/card002",
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tile_006a",

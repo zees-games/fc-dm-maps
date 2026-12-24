@@ -5,19 +5,18 @@
  "sha256": "883804cc3889899096318bb61f02399f2559c30f828d57ebc60d201a825f0095",
  "textures": {
   "looked_up": 413,
-  "drawn": 416,
+  "drawn": 415,
   "by_tier": {
-   "addon": 147,
-   "default": 218,
+   "addon": 149,
+   "default": 216,
    "fallback": 28,
    "map": 20
   },
   "free_by_tier": {
    "addon": 397,
-   "default": 18
+   "default": 17
   },
   "nearest_photo": [
-   "brick/brickwall002",
    "brick/brickwall002b",
    "brick/brickwall004c",
    "brick/brickwall007a",
@@ -30,14 +29,16 @@
    "building_template/building_template004b",
    "building_template/building_template004d",
    "building_template/building_template004f",
+   "building_template/building_template004h",
    "building_template/building_template020g",
    "building_template/building_template020h",
+   "concrete/concrete_sidewalk001a",
    "concrete/concretefloor020b",
    "concrete/concretewall008a",
    "concrete/concretewall013g",
    "concrete/concretewall026h",
-   "concrete/concretewall026l",
    "concrete/concretewall059e",
+   "concrete/concretewall065b",
    "concrete/pcurb2",
    "ground/flash_ground_blend",
    "metal/metaldoor041a",
@@ -52,6 +53,7 @@
    "nature/blendrocksgrass005a",
    "nature/cobblegrass001",
    "nature/rockfloor003a",
+   "nature/rockwall006a",
    "nature/rockwall011d",
    "nature/rockwall021b",
    "nature/rockwall021e",
@@ -88,7 +90,6 @@
    "plaster/plasterwall011",
    "plaster/plasterwall011a",
    "plaster/plasterwall011b",
-   "plaster/plasterwall012",
    "plaster/plasterwall012b",
    "plaster/plasterwall013c",
    "plaster/plasterwall013e",
@@ -98,6 +99,7 @@
    "plaster/plasterwall016a",
    "plaster/plasterwall021a",
    "plaster/plasterwall023a",
+   "plaster/plasterwall029a",
    "plaster/plasterwall035a",
    "plaster/plasterwall035b",
    "plaster/plasterwall048a",
@@ -117,6 +119,7 @@
    "rubble/debrisedge001",
    "rubble/k_rubble1",
    "rubble/rubble001",
+   "spineroyal/bunkerz/bunkerzdoor2_spi",
    "spineroyal/destruction/destruct_brokend1_spi",
    "spineroyal/destruction/destruct_brokend2_spi",
    "spineroyal/destruction/destruct_brokend3_spi",
@@ -185,7 +188,6 @@
    "stone/stonewall006",
    "stone/stonewall009",
    "stone/stonewall01",
-   "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall013",
@@ -202,7 +204,6 @@
    "stone/stonewall055a",
    "temp/brickfloor001a",
    "tile/tilefloor018a_c17",
-   "tile/tileroof003b",
    "tile/tilewall007e",
    "tile/walltrim01",
    "wood/blend_shingles003_snow",
@@ -235,7 +236,6 @@
    "wood/wooddoor035a",
    "wood/woodfence001",
    "wood/woodfloor002",
-   "wood/woodfloor007a",
    "wood/woodfloor007a_c17",
    "wood/woodfloor03",
    "wood/woodshingles002a",
@@ -245,8 +245,7 @@
    "wood/woodwall030a",
    "wood/woodwall044a",
    "wood/woodwall045a",
-   "wood/woodwall045b",
-   "wood/woodwall045c"
+   "wood/woodwall045b"
   ]
  },
  "models": {
@@ -510,11 +509,11 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 1061,
-  "fits": 835,
+  "rescaled": 1053,
+  "fits": 803,
   "boxed": 52,
-  "fitted_in": 66,
+  "fitted_in": 58,
   "rescaled_upright": 4,
-  "unmeasured": 222
+  "unmeasured": 356
  }
 }

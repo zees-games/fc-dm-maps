@@ -57,10 +57,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal022",
+   "name": "pbr_Metal015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal022",
+   "url": "https://ambientcg.com/view?id=Metal015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -217,10 +217,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Concrete044D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -407,13 +407,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_blockSlope_rock",
+   "name": "lib/kenney_nature-kit_tree_palmDetailedTall",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 27
+   "uses": 26
   },
   {
    "kind": "model",
@@ -533,7 +533,7 @@
    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 7
   },
   {
    "kind": "model",

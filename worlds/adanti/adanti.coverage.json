@@ -7,8 +7,8 @@
   "looked_up": 102,
   "drawn": 103,
   "by_tier": {
-   "addon": 24,
-   "default": 48,
+   "addon": 25,
+   "default": 47,
    "map": 30
   },
   "free_by_tier": {
@@ -45,7 +45,6 @@
    "stone/stonewall005",
    "stone/stonewall006b",
    "stone/stonewall01",
-   "stone/stonewall010",
    "wood/pwtrim1",
    "wood/pwtrim2",
    "wood/wood_halftimber006e",
@@ -224,10 +223,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1052,
-  "fits": 1084,
+  "rescaled": 1048,
+  "fits": 1037,
   "fitted_in": 72,
-  "unmeasured": 380,
+  "unmeasured": 488,
   "rescaled_upright": 7,
   "boxed": 28
  }

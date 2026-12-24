@@ -13,8 +13,8 @@
    "map": 15
   },
   "free_by_tier": {
-   "addon": 163,
-   "default": 4
+   "addon": 158,
+   "default": 9
   },
   "nearest_photo": [
    "brick/brickwall001",
@@ -30,7 +30,6 @@
    "concrete/concretewall009",
    "custom_models/tractor/tractor_red",
    "deadtree01",
-   "dev/dev_plasterwall001c",
    "halloween/ash_01",
    "halloween/blendgroundtograss",
    "halloween/blendgroundtograss_nodetail",
@@ -41,7 +40,6 @@
    "halloween/wood_floor01",
    "halloween/wood_shingles01",
    "metal/bridgebeam001",
-   "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
    "metal/imetal001b",
@@ -136,9 +134,6 @@
    "models/props_halloween/wall_candelabra_01",
    "models/props_halloween/wall_candelabra_02",
    "nature/blendgroundtomud001",
-   "props/cobweb001",
-   "props/cobweb002",
-   "props/cobweb004",
    "tile/floor_tile_001a",
    "tractor_blue",
    "tractor_neutral",
@@ -272,11 +267,7 @@
    "game_round_win.RoundWin",
    "team_round_timer.AddTime"
   ],
-  "surfaces_opaque": [
-   "props/cobweb001",
-   "props/cobweb002",
-   "props/cobweb004"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -297,7 +288,7 @@
   "keys_unmapped": 7,
   "links_unresolved": 4,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 3,
+  "surfaces_opaque": 0,
   "gameplay_lost": 8
  },
  "prop_fit": {

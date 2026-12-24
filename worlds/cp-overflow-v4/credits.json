@@ -17,16 +17,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -63,7 +53,7 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 116
+   "uses": 79
   },
   {
    "kind": "texture",
@@ -104,6 +94,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 50
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock038",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock038",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 43
   },
   {
    "kind": "texture",
@@ -367,16 +367,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_mossy_cobblestone",
-   "author": "S\u01a1n Nguy\u1ec5n",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mossy_cobblestone",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Gravel031",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -537,16 +527,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric032",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric032",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_patterned_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -577,30 +557,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PaintedMetal014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=PaintedMetal014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_CorrugatedSteel008C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel008C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

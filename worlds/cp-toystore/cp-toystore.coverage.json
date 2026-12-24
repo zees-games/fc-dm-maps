@@ -12,8 +12,8 @@
    "map": 39
   },
   "free_by_tier": {
-   "addon": 184,
-   "default": 4
+   "addon": 183,
+   "default": 5
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -22,7 +22,6 @@
    "concrete/concretefloor007",
    "metal/metalchrome001",
    "metal/metalchrome002",
-   "metal/metalgrate011b",
    "metal/wall019b",
    "metal/wall030",
    "nature/dirtground003",
@@ -305,9 +304,9 @@
  },
  "prop_fit": {
   "rescaled": 379,
-  "fits": 136,
+  "fits": 148,
   "fitted_in": 28,
   "boxed": 51,
-  "unmeasured": 371
+  "unmeasured": 359
  }
 }

@@ -57,10 +57,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_pavement_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/concrete_pavement_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Plaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Plaster006",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -227,16 +227,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 22
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_inlaid_concrete_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -244,16 +234,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 9
   },
   {
    "kind": "texture",
@@ -366,16 +346,6 @@
    "uses": 1
   },
   {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
    "kind": "model",
    "name": "lib/dm_armouredcarrier",
    "author": "TMC (modelled for dot-map)",
@@ -394,6 +364,16 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_fireplace",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fireplace.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -417,43 +397,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_bench-damaged",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_mini-arcade_wall",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/mini-arcade",
-   "source": "Kenney Mini Arcade",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_nature-kit_rock_tallD",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_162x256x47_7a5040",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/fxbaretreewide",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 117
+   "uses": 125
   },
   {
    "kind": "model",
@@ -497,6 +447,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_modern_ceiling_lamp_01",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_namaqualand_boulder_03",
    "author": "Jenelle van Heerden, Dario Barresi",
    "licence": "CC0-1.0",
@@ -517,6 +477,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_bench",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_bench",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_pine_tree_01",
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -527,10 +497,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_plastic_crate_02",
-   "author": "Fabi_G",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastic_crate_02",
+   "url": "https://polyhaven.com/a/rock_face_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -563,7 +533,7 @@
    "url": "https://polyhaven.com/a/wooden_crate_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -594,26 +564,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 15
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
-   "author": "G4AGamingLabs",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
   },
   {
    "kind": "sound",

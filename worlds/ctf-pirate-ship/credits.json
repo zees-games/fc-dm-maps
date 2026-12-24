@@ -227,11 +227,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor022",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_weathered_planks",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor022",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/weathered_planks",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 13
   },

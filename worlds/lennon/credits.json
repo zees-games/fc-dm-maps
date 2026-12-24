@@ -163,7 +163,7 @@
    "url": "https://polyhaven.com/a/wood_planks_grey",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 34
+   "uses": 33
   },
   {
    "kind": "texture",
@@ -203,7 +203,7 @@
    "url": "https://polyhaven.com/a/rough_block_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 13
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -223,7 +223,7 @@
    "url": "https://polyhaven.com/a/stone_pavers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 19
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -807,6 +807,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_fireplace",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fireplace.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_handrail",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -873,7 +883,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 17
+   "uses": 30
   },
   {
    "kind": "model",
@@ -903,7 +913,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 559
+   "uses": 556
   },
   {
    "kind": "model",
@@ -937,16 +947,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_lantern-glass",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_Barrel_01",
    "author": "Jorge Camacho",
    "licence": "CC0-1.0",
@@ -974,16 +974,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_bar_chair_round_01",
-   "author": "Dairon Sanchez",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bar_chair_round_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",
@@ -1097,6 +1087,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_stool",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_stool",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_planter_box_03",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -1154,6 +1154,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_oil_lamp",
+   "author": "Monsta3D",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_oil_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1263,7 +1273,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 19
+   "uses": 6
   }
  ]
 }

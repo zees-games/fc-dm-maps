@@ -55,6 +55,7 @@
    "stone/stonetrim002",
    "stone/stonewall036",
    "strand/strand_blendcliffgrass",
+   "strand/strand_cliffdirt001",
    "strand/strand_grass001gravel004a",
    "strand/strand_grass002dirt001",
    "strand/strand_ground_blend_low2",
@@ -303,10 +304,10 @@
   "gameplay_lost": 15
  },
  "prop_fit": {
-  "fits": 688,
-  "rescaled": 472,
+  "fits": 685,
+  "rescaled": 479,
   "boxed": 69,
-  "unmeasured": 148,
-  "fitted_in": 21
+  "unmeasured": 146,
+  "fitted_in": 20
  }
 }

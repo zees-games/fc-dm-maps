@@ -53,7 +53,17 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 63
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock038",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock038",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 60
   },
   {
    "kind": "texture",
@@ -103,7 +113,7 @@
    "url": "https://ambientcg.com/view?id=Metal002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -227,6 +237,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal059C",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal059C",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_painted_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -303,7 +323,7 @@
    "url": "https://ambientcg.com/view?id=Metal063",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -317,16 +337,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_clay_plaster",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -334,16 +344,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -387,26 +387,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal020",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal020",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal059C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal059C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PaintedWood001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -437,10 +417,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal055B",
+   "name": "pbr_Metal011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal055B",
+   "url": "https://ambientcg.com/view?id=Metal011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4

@@ -7,9 +7,9 @@
   "looked_up": 53,
   "drawn": 54,
   "by_tier": {
-   "addon": 15,
+   "addon": 18,
    "default": 31,
-   "map": 7
+   "map": 4
   },
   "free_by_tier": {
    "addon": 44,
@@ -22,13 +22,13 @@
    "concrete/computerwall003a",
    "concrete/computerwall005a",
    "concrete/concretefloor006",
-   "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall001c",
    "concrete/concretewall003c",
    "concrete/concretewall011a",
    "metal/imetal001b",
    "metal/imetal005",
+   "metal/metalpipe005a",
    "nature/blendgroundtograss001_wvt_patch",
    "nature/blendgroundtograss003",
    "nature/blendgroundtograss003_nodetail",
@@ -157,10 +157,10 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 137,
-  "fits": 84,
+  "rescaled": 141,
+  "fits": 80,
   "boxed": 26,
-  "fitted_in": 5,
+  "fitted_in": 9,
   "unmeasured": 95
  }
 }

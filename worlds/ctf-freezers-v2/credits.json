@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Metal002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/granite_tile",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 94
+   "uses": 88
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 34
+   "uses": 31
   },
   {
    "kind": "texture",
@@ -83,7 +83,7 @@
    "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 52
+   "uses": 50
   },
   {
    "kind": "texture",
@@ -207,16 +207,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete040",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -233,7 +223,7 @@
    "url": "https://ambientcg.com/view?id=Wood096",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -264,16 +254,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal020",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal020",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",
@@ -457,16 +437,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal036",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal036",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood042",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -474,16 +444,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",

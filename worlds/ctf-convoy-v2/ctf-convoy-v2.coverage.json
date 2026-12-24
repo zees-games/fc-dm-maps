@@ -12,8 +12,8 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 16,
-   "default": 3
+   "addon": 15,
+   "default": 4
   },
   "nearest_photo": [
    "metal/ibeam001b",
@@ -140,7 +140,7 @@
   "rescaled": 771,
   "fitted_in": 159,
   "boxed": 210,
-  "fits": 373,
-  "unmeasured": 340
+  "fits": 377,
+  "unmeasured": 336
  }
 }

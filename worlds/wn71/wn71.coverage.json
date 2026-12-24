@@ -4,17 +4,17 @@
  "map": "wn71",
  "sha256": "2826fbc9aef2453a8ed6e618400246de1f0447dee39106910e0d2ef8d7f3d8c8",
  "textures": {
-  "looked_up": 45,
+  "looked_up": 46,
   "drawn": 45,
   "by_tier": {
    "addon": 12,
    "default": 20,
    "fallback": 4,
-   "map": 9
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 43,
-   "default": 1
+   "addon": 42,
+   "default": 2
   },
   "nearest_photo": [
    "concrete/concretefloor028a_c17",
@@ -243,9 +243,7 @@
    "env_physexplosion.Explode",
    "prop_dynamic.DisableCollision"
   ],
-  "surfaces_opaque": [
-   "spineroyal/bunkerz/bunkerzhatch2_spi"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:dod_bomb_target",
    "class_unknown:dod_control_point",
@@ -268,14 +266,14 @@
   "keys_unmapped": 46,
   "links_unresolved": 0,
   "inputs_unimplemented": 3,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 10
  },
  "prop_fit": {
-  "rescaled": 226,
+  "rescaled": 241,
   "boxed": 16,
-  "fits": 209,
-  "unmeasured": 299,
+  "fits": 194,
+  "unmeasured": 301,
   "fitted_in": 5
  }
 }

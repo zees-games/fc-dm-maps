@@ -4,17 +4,17 @@
  "map": "omaha-v2",
  "sha256": "0868012ca1d4f44729b03792aa5e92449be17e4ba705dde60e779e62cfe3d429",
  "textures": {
-  "looked_up": 44,
+  "looked_up": 45,
   "drawn": 44,
   "by_tier": {
-   "addon": 17,
-   "default": 16,
+   "addon": 19,
+   "default": 15,
    "fallback": 2,
    "map": 9
   },
   "free_by_tier": {
-   "addon": 41,
-   "default": 3
+   "addon": 38,
+   "default": 6
   },
   "nearest_photo": [
    "concrete/concretefloor020b",
@@ -197,9 +197,7 @@
   "inputs_unimplemented": [
    "env_physexplosion.Explode"
   ],
-  "surfaces_opaque": [
-   "decals/decalmetalspeaker002a"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)",
    "input_unimplemented:env_physexplosion.Explode"
@@ -214,15 +212,15 @@
   "keys_unmapped": 38,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 176,
+  "rescaled": 175,
   "boxed": 2,
-  "fits": 64,
+  "fits": 70,
   "fitted_in": 1,
   "rescaled_upright": 3,
-  "unmeasured": 317
+  "unmeasured": 313
  }
 }

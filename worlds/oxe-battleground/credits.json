@@ -77,11 +77,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_block_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete030",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_block_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete030",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 11
   },

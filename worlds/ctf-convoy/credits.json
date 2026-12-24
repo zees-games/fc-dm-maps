@@ -13,7 +13,17 @@
    "url": "https://polyhaven.com/a/rock_wall_06",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 137
+   "uses": 136
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rock_boulder_dry",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_boulder_dry",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -84,16 +94,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 21
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal026",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal026",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 28
   },
   {
    "kind": "texture",

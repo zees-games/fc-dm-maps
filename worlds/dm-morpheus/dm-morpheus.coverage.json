@@ -16,7 +16,6 @@
    "default": 5
   },
   "nearest_photo": [
-   "concrete/concretefloor008a",
    "models/props/de_nuke/nukconcretewalla",
    "morpheus/base05",
    "morpheus/base06"

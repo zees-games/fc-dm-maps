@@ -67,26 +67,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Asphalt009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 32
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric036",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric036",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
    "name": "pbr_stone_pavers",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -164,16 +144,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 18
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",

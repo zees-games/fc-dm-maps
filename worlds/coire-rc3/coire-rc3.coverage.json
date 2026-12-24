@@ -7,8 +7,8 @@
   "looked_up": 175,
   "drawn": 177,
   "by_tier": {
-   "addon": 42,
-   "default": 116,
+   "addon": 43,
+   "default": 115,
    "fallback": 2,
    "map": 15
   },
@@ -31,7 +31,6 @@
    "dart/plaster/plasterwalldart001a",
    "dart/stone/dartstonefloor001",
    "models/props_debris/ava_edge1",
-   "nature/blendcliffgrass001a",
    "nature/blendcobbledirt001",
    "plaster/cellarwall01b",
    "plaster/it_marketwall03",
@@ -97,7 +96,6 @@
    "stone/stonewall006",
    "stone/stonewall008",
    "stone/stonewall01",
-   "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall013",
@@ -302,11 +300,11 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 569,
-  "fits": 891,
+  "rescaled": 550,
+  "fits": 953,
   "boxed": 16,
   "fitted_in": 26,
-  "unmeasured": 140,
+  "unmeasured": 124,
   "rescaled_upright": 1
  }
 }

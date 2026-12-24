@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 100
+   "uses": 105
   },
   {
    "kind": "texture",
@@ -97,13 +97,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
+   "name": "pbr_MetalPlates014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
+   "url": "https://ambientcg.com/view?id=MetalPlates014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 25
+   "uses": 29
   },
   {
    "kind": "texture",
@@ -127,23 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates014",
+   "name": "pbr_Metal027",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates014",
+   "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_SheetMetal001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 18
+   "uses": 61
   },
   {
    "kind": "texture",
@@ -173,7 +163,7 @@
    "url": "https://ambientcg.com/view?id=Fabric082B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -207,16 +197,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal027",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal027",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 43
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -227,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gs_hazard_blue_white",
+   "name": "pbr_gs_hazard_yellow",
    "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 21
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -277,11 +257,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wooden_barrel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_WoodFloor039",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_barrel",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=WoodFloor039",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 18
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal025",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal025",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 11
   },
@@ -367,16 +357,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway005",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -402,26 +382,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Grate001",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_WoodFloor039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -461,16 +421,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Wood085B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood007A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood007A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

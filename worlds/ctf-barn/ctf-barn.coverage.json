@@ -5,15 +5,15 @@
  "sha256": "5759a96aece4d755914f22aea32e292e241ddcce4d50c637a69fdf58ca186e01",
  "textures": {
   "looked_up": 79,
-  "drawn": 77,
+  "drawn": 72,
   "by_tier": {
    "addon": 5,
    "default": 64,
    "map": 10
   },
   "free_by_tier": {
-   "addon": 74,
-   "default": 2
+   "addon": 67,
+   "default": 4
   },
   "nearest_photo": [
    "brick/brickwall002c",
@@ -31,7 +31,6 @@
    "concrete/concretewall013",
    "concrete/concretewall013a",
    "concrete/concretewall013b",
-   "metal/chicken_wire001",
    "metal/ibeam001b",
    "metal/ibeam003",
    "metal/ibeam003b",
@@ -163,10 +162,10 @@
  },
  "prop_fit": {
   "rescaled": 459,
-  "fits": 403,
+  "fits": 421,
   "boxed": 83,
   "rescaled_upright": 4,
   "fitted_in": 14,
-  "unmeasured": 231
+  "unmeasured": 213
  }
 }

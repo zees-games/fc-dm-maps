@@ -13,8 +13,8 @@
    "map": 28
   },
   "free_by_tier": {
-   "addon": 122,
-   "default": 7
+   "addon": 120,
+   "default": 9
   },
   "nearest_photo": [
    "brick/cobblewall001_snow",
@@ -44,7 +44,6 @@
    "cp_glacier/glaciersign2",
    "lights/gradient_window",
    "lights/gradient_window_warm001",
-   "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/ibeam001_medium",
    "metal/ibeam001b",

@@ -5,15 +5,15 @@
  "sha256": "37a26fbd95a21f10de326d76c7b2f61fba2624df3c260c399ecc0137735b4cce",
  "textures": {
   "looked_up": 94,
-  "drawn": 94,
+  "drawn": 95,
   "by_tier": {
    "addon": 8,
    "default": 71,
    "map": 15
   },
   "free_by_tier": {
-   "addon": 78,
-   "default": 15
+   "addon": 77,
+   "default": 16
   },
   "nearest_photo": [
    "complex/dys_trim3",
@@ -22,7 +22,6 @@
    "complex/dys_vactrim2light",
    "complex/dys_vactrim5light",
    "de_train/train_metalceiling_02",
-   "effects/bluelaser1",
    "metal/citadel_metalwall076a",
    "metal/citadel_metalwall091a_cheap",
    "metal/citadel_metalwall101a",
@@ -80,6 +79,7 @@
    "mustafar/reactorfloor2b",
    "mustafar/reactortrim3",
    "mustafar/reactorwalk1a_s",
+   "mustafar/rockwall021c",
    "mustafar/romarmor1",
    "mustafar/romwall14",
    "mustafar/romwall3bump",

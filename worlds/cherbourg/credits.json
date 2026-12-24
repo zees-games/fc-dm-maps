@@ -133,7 +133,7 @@
    "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 35
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -317,6 +317,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Plaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 20
+  },
+  {
+   "kind": "texture",
    "name": "pbr_clay_plaster",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -353,7 +363,7 @@
    "url": "https://polyhaven.com/a/wood_textured_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 37
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -363,7 +373,7 @@
    "url": "https://ambientcg.com/view?id=Wallpaper002B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 120
+   "uses": 118
   },
   {
    "kind": "texture",
@@ -413,7 +423,7 @@
    "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 25
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -523,7 +533,7 @@
    "url": "https://polyhaven.com/a/stone_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 107
+   "uses": 97
   },
   {
    "kind": "texture",
@@ -1163,7 +1173,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 68
+   "uses": 31
   },
   {
    "kind": "model",
@@ -1247,6 +1257,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_fireplace",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fireplace.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_handrail",
    "author": "TMC (modelled for dot-map)",
    "licence": "CC0-1.0",
@@ -1254,6 +1274,16 @@
    "source": "dot-map Blender model",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_handrailrise",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1303,7 +1333,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 5
+   "uses": 42
   },
   {
    "kind": "model",
@@ -1357,13 +1387,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxdomelight",
+   "name": "lib/fxarchlow",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 630
+   "uses": 737
   },
   {
    "kind": "model",
@@ -1373,7 +1403,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 101
+   "uses": 83
   },
   {
    "kind": "model",
@@ -1403,27 +1433,7 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 15
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_holiday-kit_cabin-roof-dormer",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/holiday-kit",
-   "source": "Kenney Holiday Kit",
-   "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_mini-arcade_wall",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/mini-arcade",
-   "source": "Kenney Mini Arcade",
-   "attribution": false,
-   "uses": 2
+   "uses": 11
   },
   {
    "kind": "model",
@@ -1433,7 +1443,7 @@
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 16
+   "uses": 13
   },
   {
    "kind": "model",
@@ -1497,16 +1507,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_bar_chair_round_01",
-   "author": "Dairon Sanchez",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bar_chair_round_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_bleach_bottle",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -1543,7 +1543,7 @@
    "url": "https://polyhaven.com/a/covered_car",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1633,7 +1633,17 @@
    "url": "https://polyhaven.com/a/painted_wooden_cabinet",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 23
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_painted_wooden_stool",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_stool",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1644,16 +1654,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_plastic_crate_02",
-   "author": "Fabi_G",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastic_crate_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",
@@ -1743,7 +1743,7 @@
    "url": "https://polyhaven.com/a/wooden_crate_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 9
   },
   {
    "kind": "model",

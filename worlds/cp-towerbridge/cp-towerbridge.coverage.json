@@ -5,15 +5,15 @@
  "sha256": "33b480b69337b8c15aa483641d58d6a7035586af774333fb819584a858fa2263",
  "textures": {
   "looked_up": 46,
-  "drawn": 46,
+  "drawn": 43,
   "by_tier": {
    "addon": 8,
    "default": 22,
    "map": 16
   },
   "free_by_tier": {
-   "addon": 43,
-   "default": 3
+   "addon": 39,
+   "default": 4
   },
   "nearest_photo": [
    "building_template/building_template007m",
@@ -26,7 +26,6 @@
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall013b",
-   "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/ibeam003b",
    "metal/imetal001b",
@@ -140,7 +139,7 @@
   "rescaled": 78,
   "fitted_in": 4,
   "boxed": 18,
-  "unmeasured": 26,
-  "fits": 64
+  "unmeasured": 22,
+  "fits": 68
  }
 }

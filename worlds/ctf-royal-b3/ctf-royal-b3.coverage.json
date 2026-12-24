@@ -5,14 +5,13 @@
  "sha256": "46385f3a595bd91f53b9b3f577730b4ae75ed46ed8ddbae2268de7d7c8e84738",
  "textures": {
   "looked_up": 78,
-  "drawn": 78,
+  "drawn": 77,
   "by_tier": {
    "default": 11,
    "map": 67
   },
   "free_by_tier": {
-   "addon": 76,
-   "default": 1
+   "addon": 76
   },
   "nearest_photo": [
    "concrete/computerwall003a",

@@ -65,7 +65,6 @@
    "plaster/cellarwall01b",
    "plaster/marketwall01c",
    "plaster/marketwall06c",
-   "plaster/plasterceiling003a",
    "plaster/plasterwall006",
    "plaster/plasterwall006b",
    "plaster/plasterwall006c",
@@ -364,10 +363,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 1190,
-  "fits": 998,
+  "rescaled": 1195,
+  "fits": 1102,
   "boxed": 67,
-  "fitted_in": 60,
-  "unmeasured": 448
+  "fitted_in": 57,
+  "unmeasured": 468
  }
 }

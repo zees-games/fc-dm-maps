@@ -12,7 +12,8 @@
    "map": 9
   },
   "free_by_tier": {
-   "addon": 28
+   "addon": 27,
+   "default": 1
   },
   "nearest_photo": [
    "ground/blenddirtsnow01",
@@ -208,10 +209,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 53,
+  "rescaled": 49,
   "fitted_in": 8,
-  "fits": 425,
+  "fits": 433,
   "boxed": 12,
-  "unmeasured": 20
+  "unmeasured": 16
  }
 }

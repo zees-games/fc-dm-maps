@@ -12,8 +12,8 @@
    "map": 16
   },
   "free_by_tier": {
-   "addon": 40,
-   "default": 1
+   "addon": 39,
+   "default": 2
   },
   "nearest_photo": [
    "building_template/building_template012l",

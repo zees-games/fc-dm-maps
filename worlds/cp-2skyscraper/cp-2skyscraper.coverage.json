@@ -12,8 +12,8 @@
    "map": 35
   },
   "free_by_tier": {
-   "addon": 85,
-   "default": 3
+   "addon": 84,
+   "default": 4
   },
   "nearest_photo": [
    "brick/brickwall001",
@@ -28,7 +28,6 @@
    "concrete/computerwall009",
    "concrete/concretefloor004",
    "concrete/concretewall008",
-   "metal/chicken_wire001",
    "metal/imetal001",
    "metal/imetal001b",
    "metal/imetal002",
@@ -179,8 +178,8 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "fits": 321,
-  "unmeasured": 191,
+  "fits": 327,
+  "unmeasured": 185,
   "rescaled": 307,
   "boxed": 149,
   "fitted_in": 9

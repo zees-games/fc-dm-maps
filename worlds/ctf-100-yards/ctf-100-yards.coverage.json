@@ -12,8 +12,8 @@
    "map": 19
   },
   "free_by_tier": {
-   "addon": 78,
-   "default": 5
+   "addon": 77,
+   "default": 6
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -170,8 +170,8 @@
  },
  "prop_fit": {
   "rescaled": 514,
-  "fits": 358,
-  "unmeasured": 357,
+  "fits": 374,
+  "unmeasured": 341,
   "boxed": 82,
   "fitted_in": 34
  }

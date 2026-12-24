@@ -12,7 +12,8 @@
    "map": 12
   },
   "free_by_tier": {
-   "addon": 84
+   "addon": 82,
+   "default": 2
   },
   "nearest_photo": [
    "brick/brickwall003",
@@ -58,9 +59,11 @@
    "metal/wall014c",
    "metal/wall015e",
    "metal/wall026",
-   "models/props_gameplay/door_grate001_metalgrate",
    "nature/blendgroundtogravel001",
    "nature/blendgroundtogravel001_wvt_patch",
+   "nature/rockwall001",
+   "nature/rockwall008",
+   "nature/rockwall012",
    "nature/snowrockwall005",
    "plaster/plasterwall041a",
    "props/metaldoor01_96",
@@ -203,9 +206,9 @@
  },
  "prop_fit": {
   "rescaled": 166,
-  "fits": 116,
+  "fits": 120,
   "fitted_in": 6,
   "boxed": 6,
-  "unmeasured": 142
+  "unmeasured": 138
  }
 }

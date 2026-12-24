@@ -1,7 +1,7 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "dm_dust_factory",
+ "map": "dust-factory",
  "sha256": "02c0ad8dace0a6cdadbf576b6ce8a05b71e4975d9fb28ce57f7b57ed4c626b70",
  "textures": {
   "looked_up": 60,

@@ -87,16 +87,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 64
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalPlates001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -114,16 +104,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 51
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock050",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock050",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
   },
   {
    "kind": "texture",
@@ -253,7 +233,7 @@
    "url": "https://ambientcg.com/view?id=Concrete015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 67
+   "uses": 69
   },
   {
    "kind": "texture",
@@ -313,7 +293,7 @@
    "url": "https://polyhaven.com/a/rusty_metal_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 72
+   "uses": 70
   },
   {
    "kind": "texture",
@@ -507,13 +487,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway001",
+   "name": "pbr_MetalWalkway006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway001",
+   "url": "https://ambientcg.com/view?id=MetalWalkway006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -574,26 +554,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones035",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones035",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wallpaper002B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -697,16 +657,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_graveyard-kit_iron-fence-border-gate",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/graveyard-kit",
-   "source": "Kenney Graveyard Kit",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_mini-arcade_arcade-machine",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -784,6 +734,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_old_military_compressor",
+   "author": "Brian Speight",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/old_military_compressor",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "model",

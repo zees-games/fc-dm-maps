@@ -12,8 +12,8 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 16,
-   "default": 2
+   "addon": 15,
+   "default": 3
   },
   "nearest_photo": [
    "metal/imetal001",
@@ -144,7 +144,7 @@
   "rescaled": 831,
   "fitted_in": 190,
   "boxed": 208,
-  "fits": 393,
-  "unmeasured": 350
+  "fits": 397,
+  "unmeasured": 346
  }
 }

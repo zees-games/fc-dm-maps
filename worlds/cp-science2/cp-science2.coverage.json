@@ -12,8 +12,8 @@
    "map": 13
   },
   "free_by_tier": {
-   "addon": 107,
-   "default": 8
+   "addon": 105,
+   "default": 10
   },
   "nearest_photo": [
    "brick/wall028",
@@ -33,6 +33,7 @@
    "concrete/concretefloor006",
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
+   "concrete/concretefloor008a",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
    "concrete/concretewall002",
@@ -60,7 +61,6 @@
    "metal/metalchrome001",
    "metal/metalchrome002",
    "metal/metaldoor001",
-   "metal/metalgrate011b",
    "metal/metalpanel01",
    "metal/metalpanel02",
    "metal/metaltrack001",
@@ -249,8 +249,8 @@
  },
  "prop_fit": {
   "rescaled": 710,
-  "unmeasured": 293,
-  "fits": 369,
+  "unmeasured": 279,
+  "fits": 383,
   "boxed": 110,
   "fitted_in": 137
  }

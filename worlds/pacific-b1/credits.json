@@ -207,6 +207,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxsandbagcorner2",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 17
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_food-kit_coconut",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -217,23 +227,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_topDiagonal_rock",
+   "name": "lib/kenney_nature-kit_grass_leafsLarge",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 379
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_set_231x218x254_5a4a40_hedgehoglarge2e292b5",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 11
+   "uses": 378
   },
   {
    "kind": "model",
@@ -267,6 +267,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_rock_face_02",
+   "author": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_face_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_light_ceiling_lamp_15mb_eaaab0",
    "author": "Mehdi Shahsavan",
    "licence": "CC-BY-4.0",
@@ -284,16 +294,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_sandbag_barrier_ready_for_unreal_engine_593800",
-   "author": "G4AGamingLabs",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-593800671c8e45eca93b8b7c765c0f77",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "sound",

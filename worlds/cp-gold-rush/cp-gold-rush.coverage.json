@@ -13,8 +13,8 @@
    "map": 31
   },
   "free_by_tier": {
-   "addon": 93,
-   "default": 3
+   "addon": 91,
+   "default": 5
   },
   "nearest_photo": [
    "brick/wall028",
@@ -29,7 +29,6 @@
    "concrete/concretewall011a",
    "concrete/concretewall013b",
    "concrete/concretewall014a",
-   "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/imetal001",
@@ -56,7 +55,6 @@
    "nature/rockwall011",
    "nature/rockwall012",
    "nature/rockwall013",
-   "props/cobweb001",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
    "props/monitor_world_red",
@@ -197,9 +195,7 @@
    "tf_gamerules.setredteamrespawnwavetime",
    "trigger_multiple.TouchTest"
   ],
-  "surfaces_opaque": [
-   "props/cobweb001"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -243,14 +239,14 @@
   "keys_unmapped": 2,
   "links_unresolved": 0,
   "inputs_unimplemented": 18,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 31
  },
  "prop_fit": {
   "rescaled": 1299,
   "fitted_in": 143,
-  "fits": 943,
+  "fits": 956,
   "boxed": 108,
-  "unmeasured": 737
+  "unmeasured": 724
  }
 }

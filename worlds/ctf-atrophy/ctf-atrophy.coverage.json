@@ -5,7 +5,7 @@
  "sha256": "71f94d3131eec9b257b6c71a354884beaa327763ce8976a6dbcd19038c2abf51",
  "textures": {
   "looked_up": 70,
-  "drawn": 87,
+  "drawn": 88,
   "by_tier": {
    "addon": 5,
    "default": 56,
@@ -13,7 +13,7 @@
    "map": 8
   },
   "free_by_tier": {
-   "addon": 81,
+   "addon": 82,
    "default": 4
   },
   "nearest_photo": [
@@ -28,6 +28,7 @@
    "concrete/concretewall012d",
    "cp_atrophy/stonewall01",
    "egypt/ground_brick_01",
+   "harvest/tree/tree_lighting",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/metalchrome002",

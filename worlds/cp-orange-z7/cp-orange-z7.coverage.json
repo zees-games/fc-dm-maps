@@ -13,8 +13,8 @@
    "map": 28
   },
   "free_by_tier": {
-   "addon": 75,
-   "default": 19
+   "addon": 74,
+   "default": 20
   },
   "nearest_photo": [
    "composite/citymap001d",
@@ -26,10 +26,8 @@
    "concrete/concretefloor008",
    "concrete/concretewall005",
    "cp_manor/wood_floor01",
-   "dev/dev_prisontvoverlay001",
    "lights/blue001",
    "medieval/woodtrim001",
-   "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal002",
    "metal/metalpipe006a",

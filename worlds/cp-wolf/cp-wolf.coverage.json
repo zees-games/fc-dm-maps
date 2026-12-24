@@ -12,10 +12,11 @@
    "map": 11
   },
   "free_by_tier": {
-   "addon": 74,
-   "default": 5
+   "addon": 71,
+   "default": 8
   },
   "nearest_photo": [
+   "brick/brickwall002b",
    "brick/brickwall004",
    "brick/brickwall004c",
    "brick/wall029",
@@ -62,7 +63,6 @@
    "models/props_mining/wooden_rail01",
    "nature/blendrockground001",
    "nature/ground_01",
-   "nature/rockground007",
    "nature/rockwall003",
    "nature/rockwall007",
    "tile/floor_tile_007a",
@@ -180,7 +180,7 @@
   "rescaled": 206,
   "boxed": 25,
   "fitted_in": 26,
-  "fits": 166,
-  "unmeasured": 67
+  "fits": 182,
+  "unmeasured": 51
  }
 }

@@ -4,12 +4,12 @@
  "map": "churchyard",
  "sha256": "e7c030b42aa09353d1815c0b4d3e732720d66fa8f09552dbcd81d326532edd83",
  "textures": {
-  "looked_up": 91,
+  "looked_up": 92,
   "drawn": 96,
   "by_tier": {
-   "addon": 32,
-   "default": 48,
-   "map": 11
+   "addon": 33,
+   "default": 47,
+   "map": 12
   },
   "free_by_tier": {
    "addon": 93,
@@ -41,7 +41,6 @@
    "stone/stonewall002",
    "stone/stonewall002b",
    "stone/stonewall003a",
-   "stone/stonewall010",
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall017",
@@ -211,9 +210,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "wood/roof_broken2"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:env_firesource (ignored)"
   ]
@@ -227,15 +224,15 @@
   "keys_unmapped": 34,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 466,
-  "fits": 624,
+  "rescaled": 445,
+  "fits": 634,
   "fitted_in": 29,
   "boxed": 58,
   "rescaled_upright": 9,
-  "unmeasured": 154
+  "unmeasured": 172
  }
 }

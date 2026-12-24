@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 46
+   "uses": 69
   },
   {
    "kind": "texture",
@@ -53,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=Bricks024",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 79
+   "uses": 107
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 53
+   "uses": 65
   },
   {
    "kind": "texture",
@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 28
+   "uses": 29
   },
   {
    "kind": "texture",
@@ -117,13 +117,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Gravel021",
+   "name": "pbr_Ground045",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel021",
+   "url": "https://ambientcg.com/view?id=Ground045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -174,16 +174,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 60
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground045",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 30
   },
   {
    "kind": "texture",
@@ -247,10 +237,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal022",
+   "name": "pbr_Metal015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal022",
+   "url": "https://ambientcg.com/view?id=Metal015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
@@ -267,10 +257,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal001",
+   "name": "pbr_Metal027",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
+   "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -304,16 +294,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_corrugated_iron",
-   "author": "Jenelle van Heerden, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -447,6 +427,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_concretewall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 34
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_electricalbox",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -507,16 +497,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_rubbleheap",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 28
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_windowpane",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -573,7 +553,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 10
+   "uses": 6
   },
   {
    "kind": "model",
@@ -593,7 +573,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 121
+   "uses": 123
   },
   {
    "kind": "model",
@@ -714,16 +694,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 14
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_concrete_barriers_96f1e7",
-   "author": "Arsen Ismailov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96f1e7a248a44137b5943c0fb57c36a8",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "model",

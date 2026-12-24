@@ -22,9 +22,13 @@
    "brick/brickwall002",
    "brick/brickwall056c",
    "building_template/anvilbuilding_template020c",
+   "concrete/concrete_sidewalk001a",
+   "concrete/concretefloor_koln01",
    "concrete/concretewall001",
    "concrete/concretewall026f",
    "concrete/concretewall026h",
+   "concrete/concretewall037d",
+   "concrete/concretewall055b",
    "concrete/pcon2trim",
    "dod_sturm/wooden_gate",
    "ground/cobble03",
@@ -114,7 +118,6 @@
    "wood/woodbeam001",
    "wood/woodfence001",
    "wood/woodfloor002",
-   "wood/woodfloor007a",
    "wood/woodfloor007a_c17",
    "wood/woodfloor03",
    "wood/woodstair002a_cheap",
@@ -281,10 +284,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 783,
-  "fits": 765,
+  "rescaled": 773,
+  "fits": 774,
   "boxed": 42,
-  "unmeasured": 162,
+  "unmeasured": 193,
   "fitted_in": 52,
   "rescaled_upright": 1
  }

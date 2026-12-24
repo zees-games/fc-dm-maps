@@ -13,8 +13,8 @@
    "map": 37
   },
   "free_by_tier": {
-   "addon": 103,
-   "default": 14
+   "addon": 99,
+   "default": 18
   },
   "nearest_photo": [
    "brick/brickwall001c",
@@ -49,7 +49,6 @@
    "lights/fluorescentcool001b",
    "metal/metalchrome001",
    "metal/metaldoor001",
-   "metal/metaltruss003a",
    "metal/officedoor002",
    "metal/steeldoor001",
    "metal/wall027",
@@ -210,9 +209,7 @@
   "inputs_unimplemented": [
    "game_text_tf.Display"
   ],
-  "surfaces_opaque": [
-   "overlays/drain001"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -232,15 +229,15 @@
   "keys_unmapped": 20,
   "links_unresolved": 3,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 310,
+  "rescaled": 312,
   "rescaled_upright": 8,
-  "fits": 243,
+  "fits": 249,
   "boxed": 29,
   "fitted_in": 16,
-  "unmeasured": 69
+  "unmeasured": 61
  }
 }

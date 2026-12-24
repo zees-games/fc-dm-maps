@@ -7,8 +7,8 @@
   "looked_up": 153,
   "drawn": 153,
   "by_tier": {
-   "addon": 46,
-   "default": 97,
+   "addon": 47,
+   "default": 96,
    "map": 10
   },
   "free_by_tier": {
@@ -60,7 +60,6 @@
    "stone/stonewall005",
    "stone/stonewall005a",
    "stone/stonewall005b",
-   "stone/stonewall010",
    "stone/stonewall010b",
    "stone/stonewall013",
    "stone/stonewall014",
@@ -246,10 +245,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 708,
-  "fits": 716,
+  "rescaled": 674,
+  "fits": 595,
   "boxed": 7,
   "fitted_in": 33,
-  "unmeasured": 171
+  "unmeasured": 364
  }
 }

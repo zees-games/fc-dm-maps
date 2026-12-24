@@ -273,7 +273,7 @@
    "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 19
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -347,11 +347,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_block_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete030",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_block_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete030",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 12
   },
@@ -397,6 +397,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal011",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal011",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 24
+  },
+  {
+   "kind": "texture",
    "name": "pbr_yellow_plaster",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -427,11 +437,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_floor_pattern_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Rock026",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/floor_pattern_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock026",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -547,16 +557,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "texture",
    "name": "pbr_WoodSiding012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -663,7 +663,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 7
+   "uses": 8
   },
   {
    "kind": "model",
@@ -703,7 +703,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 14
+   "uses": 15
   },
   {
    "kind": "model",
@@ -722,16 +722,6 @@
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_pirate-kit_structure-fence",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/pirate-kit",
-   "source": "Kenney Pirate Kit",
    "attribution": false,
    "uses": 1
   },

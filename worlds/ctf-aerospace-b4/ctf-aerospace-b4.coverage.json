@@ -13,8 +13,8 @@
    "map": 20
   },
   "free_by_tier": {
-   "addon": 99,
-   "default": 11
+   "addon": 95,
+   "default": 15
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -31,10 +31,8 @@
    "concrete/concretewall002",
    "concrete/concretewall007",
    "concrete/concretewall011",
-   "dev/dev_measuregeneric01b",
    "hangardoor/skyboxhangardoor",
    "hangardoor/skyboxhangardoorred",
-   "metal/chicken_wire001",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -206,9 +204,9 @@
  "prop_fit": {
   "rescaled": 692,
   "boxed": 164,
-  "fits": 678,
+  "fits": 715,
   "fitted_in": 20,
-  "unmeasured": 537,
+  "unmeasured": 500,
   "rescaled_upright": 34
  }
 }

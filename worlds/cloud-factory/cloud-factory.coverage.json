@@ -12,8 +12,9 @@
    "map": 25
   },
   "free_by_tier": {
-   "addon": 126,
-   "default": 16
+   "addon": 124,
+   "default": 17,
+   "nearest": 1
   },
   "nearest_photo": [
    "concrete/concretewall013d",

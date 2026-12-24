@@ -12,28 +12,28 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 76,
-   "default": 1
+   "addon": 75,
+   "default": 2
   },
   "nearest_photo": [
-   "building_template/building_template002b",
    "building_template/building_template002d",
    "building_template/building_template003c",
    "building_template/building_template003d",
+   "building_template/building_template003h",
+   "building_template/building_template003i",
+   "building_template/building_template003j",
+   "building_template/building_template003k",
    "building_template/building_template012g",
+   "building_template/building_template013f",
    "building_template/building_template013g",
    "building_template/building_template013n",
-   "building_template/building_template015b",
    "building_template/building_template015c",
    "building_template/building_template015f",
    "building_template/building_template015i",
-   "building_template/building_template019d",
+   "building_template/building_template019c",
    "building_template/building_template019h",
    "building_template/building_template024a",
    "metal/metalwall012b",
-   "plaster/plasterwall030a",
-   "plaster/plasterwallpaper005a",
-   "props/sign_hotel01a",
    "stone/stonefloor006f",
    "storefront_template/storefront_template001a"
   ]
@@ -113,10 +113,10 @@
   "links_dangling": 1
  },
  "prop_fit": {
-  "rescaled": 219,
-  "fits": 195,
+  "rescaled": 211,
+  "fits": 203,
   "boxed": 13,
-  "fitted_in": 33,
-  "unmeasured": 7
+  "fitted_in": 31,
+  "unmeasured": 8
  }
 }

@@ -5,16 +5,16 @@
  "sha256": "5d9132522874691ab4c2280488943102c7df9b255db71f990e562a047a00280c",
  "textures": {
   "looked_up": 136,
-  "drawn": 149,
+  "drawn": 146,
   "by_tier": {
-   "addon": 49,
-   "default": 66,
+   "addon": 50,
+   "default": 65,
    "fallback": 1,
    "map": 20
   },
   "free_by_tier": {
-   "addon": 145,
-   "default": 3
+   "addon": 141,
+   "default": 4
   },
   "nearest_photo": [
    "brick/brickwall007a",
@@ -62,7 +62,6 @@
    "stone/stonewall005b",
    "stone/stonewall006",
    "stone/stonewall008",
-   "stone/stonewall010",
    "stone/stonewall013_snow",
    "stone/stonewall017",
    "stone/stonewall055a",
@@ -278,10 +277,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 729,
+  "rescaled": 724,
   "boxed": 122,
-  "fits": 671,
+  "fits": 649,
   "fitted_in": 5,
-  "unmeasured": 175
+  "unmeasured": 235
  }
 }

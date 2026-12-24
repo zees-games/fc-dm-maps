@@ -12,8 +12,8 @@
    "map": 12
   },
   "free_by_tier": {
-   "addon": 56,
-   "default": 2
+   "addon": 54,
+   "default": 4
   },
   "nearest_photo": [
    "beetle/beetle_blu_0",

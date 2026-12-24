@@ -13,8 +13,8 @@
    "map": 28
   },
   "free_by_tier": {
-   "addon": 84,
-   "default": 6
+   "addon": 78,
+   "default": 12
   },
   "nearest_photo": [
    "concrete/computerwall003a",
@@ -35,6 +35,7 @@
    "metal/ibeam003b",
    "metal/imetal001",
    "metal/imetal001b",
+   "metal/imetal002",
    "metal/imetal003",
    "metal/imetal005",
    "metal/metalchrome001",
@@ -178,9 +179,7 @@
    "point_servercommand.addredteamrespawnwavetime",
    "team_round_timer.AddTeamTime"
   ],
-  "surfaces_opaque": [
-   "models/props_spytech/computer_radar"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
@@ -205,14 +204,14 @@
   "keys_unmapped": 6,
   "links_unresolved": 8,
   "inputs_unimplemented": 6,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 532,
   "boxed": 62,
   "fitted_in": 120,
-  "fits": 276,
-  "unmeasured": 285
+  "fits": 277,
+  "unmeasured": 284
  }
 }
