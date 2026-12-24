@@ -1,7 +1,7 @@
 {
  "format": "gs-bsp-coverage",
  "version": 1,
- "map": "dust-factory",
+ "map": "dm_dust_factory",
  "sha256": "02c0ad8dace0a6cdadbf576b6ce8a05b71e4975d9fb28ce57f7b57ed4c626b70",
  "textures": {
   "looked_up": 60,
@@ -12,8 +12,8 @@
    "map": 1
   },
   "free_by_tier": {
-   "addon": 54,
-   "default": 5
+   "addon": 51,
+   "default": 8
   },
   "nearest_photo": [
    "de_dust/groundsand_blend",
@@ -26,9 +26,9 @@
   "looked_up": 165,
   "by_tier": {
    "category": 19,
-   "default": 126,
+   "default": 123,
    "detail": 4,
-   "map": 11,
+   "map": 14,
    "skybox": 5
   }
  },
@@ -92,8 +92,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 338,
-  "rescaled": 448,
+  "fits": 326,
+  "rescaled": 460,
   "boxed": 61,
   "fitted_in": 34,
   "unmeasured": 33
