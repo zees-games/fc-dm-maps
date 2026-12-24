@@ -538,31 +538,20 @@
   ]
  },
  "gg-simpsons-x": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "wrong": [
-   "simpsons/aztec",
-   "simpsons/burns",
-   "simpsons/burnsdoorb",
-   "simpsons/bus",
-   "simpsons/bushs",
    "simpsons/car",
    "simpsons/car_front",
+   "simpsons/door",
    "simpsons/flanderroof",
-   "simpsons/flandersdoor2",
    "simpsons/flandersgarage",
-   "simpsons/flandersroof",
-   "simpsons/grass",
-   "simpsons/homerroof2",
+   "simpsons/flanderswindow2",
+   "simpsons/kwikimartside2",
    "simpsons/moesw",
+   "simpsons/nucwall",
    "simpsons/nukecan",
-   "simpsons/plex",
    "simpsons/plexband",
    "simpsons/plexband2",
-   "simpsons/purple",
    "simpsons/sodaside",
-   "simpsons/trailer",
    "simpsons/window",
    "simpsons/window1"
   ]
