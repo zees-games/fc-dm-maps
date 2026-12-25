@@ -183,9 +183,9 @@
 			"id": "gamemann/cp-degrootkeep-v2",
 			"into": "maps/cp-degrootkeep-v2",
 			"kind": "store",
-			"manifest_sha256": "1fe8e2a9717b54c7740a49d46b0a123f1d7d83e0db0b7bbee7f4b9dc738a0536",
+			"manifest_sha256": "1db8703ceeeb7d41f63d32f8ddd90717a4c8b3629bdb78c11ff0867cd3a05c98",
 			"optional": true,
-			"version": "1.0.29-dev.1"
+			"version": "1.0.29-dev.2"
 		},
 		{
 			"id": "gamemann/cp-frantic-factory",
@@ -647,9 +647,9 @@
 			"id": "gamemann/dm-scarletdevilmansion",
 			"into": "maps/dm-scarletdevilmansion",
 			"kind": "store",
-			"manifest_sha256": "573eba9318d74ecf707423fd0e9ebc307cc09c5bd270152ea499a339e0525156",
+			"manifest_sha256": "21ebc10802dd7af62bc40545d5a0a0b5547fde754779d94592976851ae232e2d",
 			"optional": true,
-			"version": "1.0.27-dev.4"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/dust-factory",
@@ -783,9 +783,9 @@
 			"id": "gamemann/hill-classic",
 			"into": "maps/hill-classic",
 			"kind": "store",
-			"manifest_sha256": "9e8b69aeb40550d9f07742fd5e6c80efd9297c7b06f3a1fbf7d8484077c03bb5",
+			"manifest_sha256": "2547d5efe10f5a51b1ea0522a346deb65febc434f5d2f38c52455d9a193c804c",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/industrial-beta",
@@ -871,9 +871,9 @@
 			"id": "gamemann/omaha-v2",
 			"into": "maps/omaha-v2",
 			"kind": "store",
-			"manifest_sha256": "89f74579e3275f2789097158bf81d18ef7db88bb18b519faa9068fae0dd0d050",
+			"manifest_sha256": "74e1a6eccc545476a4761fa004546e2deb2d18338c9b572f9eb0de169b25d4e1",
 			"optional": true,
-			"version": "1.0.27-dev.4"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/operation-925",
@@ -959,9 +959,9 @@
 			"id": "gamemann/sturm",
 			"into": "maps/sturm",
 			"kind": "store",
-			"manifest_sha256": "acd0467dfba0bd2560c6f92812142e6228c3299a7e9682e473f6f088af637793",
+			"manifest_sha256": "a64d0aa00d5e34556792dba3604aea2e2dd7aed4dc1b43303007a80e6a573708",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/stuttgart",
