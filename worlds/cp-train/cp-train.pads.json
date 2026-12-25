@@ -1,0 +1,62 @@
+{
+ "format": "gs-vehicle-pads",
+ "version": 1,
+ "vehicle_pads": [
+  {
+   "id": "pad-1",
+   "vehicle": "tank",
+   "pos": [
+    -140.1,
+    0.08,
+    -9.1
+   ],
+   "yaw": 270,
+   "team": "",
+   "respawn_sec": 30,
+   "abandon_sec": 60,
+   "enabled": true
+  },
+  {
+   "id": "pad-2",
+   "vehicle": "tank",
+   "pos": [
+    115.9,
+    0.08,
+    14.9
+   ],
+   "yaw": 90,
+   "team": "",
+   "respawn_sec": 30,
+   "abandon_sec": 60,
+   "enabled": true
+  },
+  {
+   "id": "pad-3",
+   "vehicle": "humvee",
+   "pos": [
+    -108.1,
+    0.08,
+    10.9
+   ],
+   "yaw": 270,
+   "team": "",
+   "respawn_sec": 30,
+   "abandon_sec": 60,
+   "enabled": true
+  },
+  {
+   "id": "pad-4",
+   "vehicle": "humvee",
+   "pos": [
+    91.9,
+    0.08,
+    -13.1
+   ],
+   "yaw": 90,
+   "team": "",
+   "respawn_sec": 30,
+   "abandon_sec": 60,
+   "enabled": true
+  }
+ ]
+}
