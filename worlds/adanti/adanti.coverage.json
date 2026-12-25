@@ -5,20 +5,20 @@
  "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
  "textures": {
   "looked_up": 102,
-  "drawn": 103,
+  "drawn": 104,
   "by_tier": {
    "addon": 25,
    "default": 47,
    "map": 30
   },
   "free_by_tier": {
-   "addon": 97,
+   "addon": 98,
    "default": 6
   },
   "nearest_photo": [
    "adanti/shingles1",
    "ground/blendcobblesnow01",
-   "ground/flash_ground_blend",
+   "nature/blendcobblegrass002",
    "nature/blendsandrock005b",
    "plaster/it_marketwall03b",
    "plaster/plasterwall004",
@@ -42,8 +42,8 @@
    "stone/pi_htrim32",
    "stone/stonefloor001",
    "stone/stonefloor002",
+   "stone/stonefloor003a",
    "stone/stonewall005",
-   "stone/stonewall006b",
    "stone/stonewall01",
    "wood/pwtrim1",
    "wood/pwtrim2",
