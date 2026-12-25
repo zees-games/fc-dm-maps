@@ -5,13 +5,13 @@
  "sha256": "8c8f5bdb1fc2725cf3ae4555034453e3142e28a85ca62059f80151f0dbdaf086",
  "textures": {
   "looked_up": 17,
-  "drawn": 53,
+  "drawn": 54,
   "by_tier": {
    "default": 3,
    "map": 14
   },
   "free_by_tier": {
-   "addon": 50,
+   "addon": 51,
    "default": 3
   },
   "nearest_photo": [
@@ -50,7 +50,8 @@
    "models/razor/mycopka2",
    "models/razor/pipes01",
    "models/razor/pipes02",
-   "models/razor/trunk"
+   "models/razor/trunk",
+   "stalker/blend_grass1_zemlya2"
   ]
  },
  "models": {

@@ -5,7 +5,7 @@
  "sha256": "c66c3c3c45035fbe4a75fcc75d32b506cbb6aad599fcdb7ccc2a8439b4155089",
  "textures": {
   "looked_up": 132,
-  "drawn": 134,
+  "drawn": 136,
   "by_tier": {
    "addon": 24,
    "default": 91,
@@ -13,7 +13,8 @@
   },
   "free_by_tier": {
    "addon": 127,
-   "default": 6
+   "default": 6,
+   "nearest": 2
   },
   "nearest_photo": [
    "brick/brickwall002",

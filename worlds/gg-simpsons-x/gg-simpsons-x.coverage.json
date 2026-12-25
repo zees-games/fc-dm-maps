@@ -12,7 +12,7 @@
    "map": 16
   },
   "free_by_tier": {
-   "addon": 77,
+   "addon": 61,
    "default": 6
   },
   "nearest_photo": [
@@ -37,12 +37,7 @@
    "simpsons/krustystore",
    "simpsons/kwikimart",
    "simpsons/kwikimartroof",
-   "simpsons/kwikimartsign",
-   "simpsons/kwikimartsign2",
-   "simpsons/light",
-   "simpsons/mapbyair",
    "simpsons/moes2",
-   "simpsons/moesign",
    "simpsons/moesside",
    "simpsons/nucwall",
    "simpsons/nukecan",
@@ -54,29 +49,18 @@
    "simpsons/plexband2",
    "simpsons/plexbooth",
    "simpsons/plexbothside",
-   "simpsons/plexposter",
-   "simpsons/plexposter2",
    "simpsons/redblazer",
    "simpsons/sidewalk",
-   "simpsons/simpsonsmatrix",
-   "simpsons/simpsonsmovie",
-   "simpsons/simpsonssopranos",
    "simpsons/smallwindow",
    "simpsons/sodamachine",
    "simpsons/sodaside",
-   "simpsons/springfieldbill",
    "simpsons/street",
-   "simpsons/theandroidsdung",
    "simpsons/tires",
    "simpsons/trailer",
    "simpsons/treebark",
    "simpsons/window",
    "simpsons/window1",
-   "simpsons/wood",
-   "simpsons/{99store",
-   "simpsons/{bowlsign",
-   "simpsons/{javaserver",
-   "simpsons/{plexflash"
+   "simpsons/wood"
   ]
  },
  "models": {

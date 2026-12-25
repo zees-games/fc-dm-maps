@@ -17,6 +17,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground002",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground002",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 21
+  },
+  {
+   "kind": "texture",
    "name": "pbr_floor_tiles_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
