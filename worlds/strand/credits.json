@@ -17,16 +17,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_worn_plaster_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
