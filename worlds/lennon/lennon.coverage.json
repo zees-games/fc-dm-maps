@@ -5,14 +5,14 @@
  "sha256": "94b8b2c09947a28497afcd7f4447550ea1e03ec3b47034be6913b0511f8cb6c7",
  "textures": {
   "looked_up": 120,
-  "drawn": 151,
+  "drawn": 153,
   "by_tier": {
    "addon": 34,
    "default": 54,
    "map": 32
   },
   "free_by_tier": {
-   "addon": 145,
+   "addon": 147,
    "default": 6
   },
   "nearest_photo": [
@@ -28,6 +28,7 @@
    "furniturechair001a",
    "furnituredrawer002a",
    "german_radio",
+   "ground/pi_ground_blend",
    "inn_frontdesk1",
    "lamp-1",
    "metal/ironmetal01",
@@ -60,6 +61,7 @@
    "plaster/plasterwall04b",
    "plaster/stuccowall01",
    "props/rubberroof002a",
+   "rubble/blendrubblegrass001b_avalanche",
    "shelf-2",
    "standard_crates",
    "standard_crates_ger",
@@ -75,11 +77,8 @@
    "stone/stonetrim002",
    "stone/stonewall001",
    "stone/stonewall005",
-   "stone/stonewall005a",
    "stone/stonewall005b",
    "stone/stonewall006",
-   "stone/stonewall006a",
-   "stone/stonewall006b",
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall013",

@@ -23,7 +23,11 @@ plaster/wallpaper003a	pbr_distressed_painted_planks
 plaster/wallpaper004	pbr_distressed_painted_planks	
 plaster/wallpaper006	pbr_Plaster007	
 plaster/plasterwall004	pbr_Plaster007	
-plaster/plasterwall004b	pbr_Plaster007	
+plaster/plasterwall004b	pbr_Plaster007	0.88,0.84,0.76
 plaster/plasterwall046c	pbr_Plaster007	
-plaster/plasterwall046b	pbr_Plaster007	
-plaster/plasterwall005c	pbr_Plaster007	
+plaster/plasterwall046b	pbr_Plaster007	0.88,0.84,0.76
+plaster/plasterwall005c	pbr_Plaster007	0.88,0.84,0.76
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40

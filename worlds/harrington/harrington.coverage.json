@@ -5,15 +5,16 @@
  "sha256": "9ef1a278b33f044533d4062830dd495c293d2fd85cfab69d6b664dc2d8ba42c9",
  "textures": {
   "looked_up": 153,
-  "drawn": 153,
+  "drawn": 155,
   "by_tier": {
    "addon": 49,
-   "default": 94,
-   "map": 10
+   "default": 83,
+   "map": 21
   },
   "free_by_tier": {
-   "addon": 143,
-   "default": 9
+   "addon": 144,
+   "default": 9,
+   "nearest": 1
   },
   "nearest_photo": [
    "bauer/bauer_ground_blend",
@@ -33,9 +34,7 @@
    "plaster/plasterwall007",
    "plaster/plasterwall008",
    "plaster/plasterwall008b",
-   "plaster/plasterwall010",
    "plaster/plasterwall010a",
-   "plaster/plasterwall011b",
    "plaster/plasterwall021a",
    "plaster/plasterwall11b",
    "plaster/wallpaper004",
@@ -50,6 +49,7 @@
    "stone/pi_htrim32",
    "stone/stairoutdoor02",
    "stone/stone_trimv",
+   "stone/stonefloor001",
    "stone/stonefloor002",
    "stone/stonefloor002b",
    "stone/stonetrim002",
@@ -77,20 +77,10 @@
    "wood/shingles005a",
    "wood/wallpaper02",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber003",
-   "wood/wood_halftimber004",
-   "wood/wood_halftimber005",
    "wood/woodbeam001",
    "wood/wooddoor026a",
    "wood/woodfloor002",
    "wood/woodfloor03",
-   "wood/woodhalftimber007a",
-   "wood/woodhalftimber007b",
-   "wood/woodhalftimber007c",
-   "wood/woodhalftimber007d",
-   "wood/woodhalftimber007e",
    "wood/woodstair002a_cheap",
    "wood/woodstair02",
    "wood/woodtrim001",

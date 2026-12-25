@@ -227,6 +227,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_aerial_mud_1",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_mud_1",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "texture",
    "name": "pbr_old_planks_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -453,7 +463,7 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -497,10 +507,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
@@ -607,6 +617,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_stone_pavers",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_pavers",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 42
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Marble016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -634,16 +654,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_pavers",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_pavers",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 28
   },
   {
    "kind": "texture",
@@ -747,11 +757,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_textured_concrete",
-   "author": "Dimitrios Savva",
+   "name": "pbr_gs_halftimber_braced",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_textured_concrete",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/halftimber_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 2
   },
@@ -797,10 +807,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
+   "name": "pbr_tarred_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "url": "https://polyhaven.com/a/tarred_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1

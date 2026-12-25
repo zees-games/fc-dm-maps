@@ -40,3 +40,5 @@ tile/tileroof003a	pbr_roof_tiles_14
 wood/shingles006	pbr_roof_tiles_14	
 brick/brickwall045d	pbr_brick_wall_08	
 tile/tileroof003b	pbr_roof_tiles_14	
+# Half-timbered fronts keep their beams.
+wood/woodhalftimber007a	pbr_gs_halftimber_braced	1.05,1.20,1.45

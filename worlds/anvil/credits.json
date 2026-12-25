@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
+   "name": "pbr_stone_pavers",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
+   "url": "https://polyhaven.com/a/stone_pavers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 42
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -44,6 +44,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_wall_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -283,17 +293,17 @@
    "url": "https://ambientcg.com/view?id=Wood046",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 40
+   "uses": 9
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood033",
+   "name": "pbr_Plaster007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood033",
+   "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -427,13 +437,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood080",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_halftimber_braced",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood080",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/halftimber_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 10
+   "uses": 48
   },
   {
    "kind": "texture",

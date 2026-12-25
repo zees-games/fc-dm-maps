@@ -21,3 +21,11 @@ concrete/concretefloor002b	pbr_Concrete028
 concrete/concretewall002b	pbr_Concrete028	
 spineroyal/wallpaper/wallpaper06_spi	pbr_patterned_clay_plaster	
 spineroyal/wallpaper/wallpaper14_spi	pbr_patterned_clay_plaster	
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006c	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40

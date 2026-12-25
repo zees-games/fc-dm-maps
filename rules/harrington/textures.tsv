@@ -10,3 +10,16 @@ metal/ironmetal01	pbr_black_painted_planks
 wood/wooddoor014b	pbr_dark_wooden_planks	
 # the cliff displacement: the shared colour match now picks a paved tile floor, which reads as brown masonry.
 bauer/bauer_rockwall001	pbr_Rock050
+# Half-timbered fronts, picked against the originals.
+wood/woodhalftimber007a	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/woodhalftimber007c	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/woodhalftimber007d	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/woodhalftimber007e	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber003	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/wood_halftimber005	pbr_Plaster007	
+plaster/plasterwall010	pbr_yellow_plaster	
+# Half-timbered fronts keep their beams.
+wood/woodhalftimber007b	pbr_gs_halftimber_post	1.02,1.15,1.40

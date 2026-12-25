@@ -40,3 +40,11 @@ spineroyal/tudor/tudorf1_spi	pbr_beige_wall_001
 spineroyal/tudor/tudorf2_spi	pbr_plastered_wall_02	
 spineroyal/tudor/tudorc2_spi	pbr_clay_plaster	
 nature/dirtfloor013a	pbr_Ground023	
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber005	pbr_Plaster007	
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/woodhalftimber007a	pbr_gs_halftimber_braced	1.05,1.20,1.45

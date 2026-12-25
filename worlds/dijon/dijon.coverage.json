@@ -8,9 +8,9 @@
   "drawn": 206,
   "by_tier": {
    "addon": 55,
-   "default": 76,
+   "default": 73,
    "fallback": 44,
-   "map": 28
+   "map": 31
   },
   "free_by_tier": {
    "addon": 191,
@@ -109,6 +109,7 @@
    "stone/castle01d",
    "stone/pi_curbb",
    "stone/stairoutdoor01",
+   "stone/stonefloor001",
    "stone/stonewall001",
    "stone/stonewall010a",
    "stone/stonewall010b",
@@ -124,9 +125,6 @@
    "wood/pwtrim2",
    "wood/shingles006",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber004",
    "wood/woodbeam001",
    "wood/woodfloor002",
    "wood/woodfloor03",

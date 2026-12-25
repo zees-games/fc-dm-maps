@@ -8,12 +8,13 @@
   "drawn": 96,
   "by_tier": {
    "addon": 33,
-   "default": 47,
-   "map": 12
+   "default": 44,
+   "map": 15
   },
   "free_by_tier": {
-   "addon": 93,
-   "default": 2
+   "addon": 92,
+   "default": 2,
+   "nearest": 1
   },
   "nearest_photo": [
    "brick/brickwall014b",
@@ -53,13 +54,9 @@
    "wood/shingles003a",
    "wood/shingles004a",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber004",
    "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodceiling002a",
-   "wood/wooddoor019a",
    "wood/woodfloor002",
    "wood/woodwall004b",
    "wood/woodwall028a"

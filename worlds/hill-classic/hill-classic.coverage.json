@@ -8,9 +8,9 @@
   "drawn": 71,
   "by_tier": {
    "addon": 18,
-   "default": 25,
+   "default": 23,
    "fallback": 2,
-   "map": 13
+   "map": 15
   },
   "free_by_tier": {
    "addon": 70,
@@ -40,7 +40,6 @@
    "nature/cloud002",
    "nature/mountain001",
    "plaster/marketwall06c",
-   "rubble/ava_edge1",
    "stone/pi_archt32b",
    "stone/stairoutdoor02",
    "stone/stonefloor002",
@@ -51,8 +50,6 @@
    "wicked_custom/blend_grassdirt2",
    "wicked_custom/blend_grassrock2",
    "wood/shingles006a",
-   "wood/wood_halftimber004",
-   "wood/wood_halftimber005",
    "wood/woodbeam001",
    "wood/woodfloor002",
    "wood/woodstair02"

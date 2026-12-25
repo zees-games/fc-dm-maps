@@ -30,3 +30,10 @@ stone/stonewall005	pbr_stone_wall	0.91,0.96,1.01
 stone/stonewall005a	pbr_stone_wall	0.88,0.92,0.96
 stone/stonewall005b	pbr_stone_wall	0.83,0.88,0.92
 tile/tilewall009b	pbr_Tiles079
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/woodhalftimber007a	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/woodhalftimber007c	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/woodhalftimber007e	pbr_gs_halftimber_post	1.02,1.15,1.40

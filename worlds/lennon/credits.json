@@ -107,13 +107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
+   "name": "pbr_stone_pavers",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
+   "url": "https://polyhaven.com/a/stone_pavers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 28
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -217,13 +217,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_pavers",
+   "name": "pbr_stone_wall_04",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_pavers",
+   "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -417,6 +417,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground045",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground045",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
    "name": "pbr_plastered_wall_04",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -587,11 +597,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_corrugated_iron",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_corrugated_iron",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -677,10 +687,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground045",
+   "name": "pbr_Gravel022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground045",
+   "url": "https://ambientcg.com/view?id=Gravel022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

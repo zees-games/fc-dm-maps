@@ -8,10 +8,10 @@ rubble/ava_edge4	pbr_dark_wooden_planks
 plaster/plasterwall008a	pbr_red_plaster_weathered	
 plaster/stuccowall01	pbr_grey_plaster_02	
 phonepole1a	pbr_Wood016	
-wood/wood_halftimber006	pbr_gs_halftimber_braced	
-wood/wood_halftimber006b	pbr_gs_halftimber_braced	
-wood/wood_halftimber006c	pbr_gs_halftimber_braced	
-wood/wood_halftimber006d	pbr_gs_halftimber_post	
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006c	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40
 wood/wood_halftimber006e	pbr_plastered_wall	
 plaster/plasterwall006c	pbr_Bricks003	
 plaster/wallpaper002a	pbr_blue_painted_planks	

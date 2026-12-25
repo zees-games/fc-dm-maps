@@ -5,16 +5,17 @@
  "sha256": "fdb4c46ba3e0ee5cafa8420d0bd1de61cebd9ca8621f0acc14df94004b3b112e",
  "textures": {
   "looked_up": 201,
-  "drawn": 234,
+  "drawn": 236,
   "by_tier": {
    "addon": 46,
-   "default": 120,
+   "default": 114,
    "fallback": 6,
-   "map": 29
+   "map": 35
   },
   "free_by_tier": {
    "addon": 220,
-   "default": 13
+   "default": 13,
+   "nearest": 2
   },
   "nearest_photo": [
    "baum01a",
@@ -90,7 +91,6 @@
    "spineroyal/tudor/tudor_wood2_spi",
    "spineroyal/tudor/tudora1_spi",
    "stone/base_wall001",
-   "stone/base_wall003",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobblegrass002a",
    "stone/castle01",
@@ -148,17 +148,11 @@
    "wood/shingles003",
    "wood/shingles004",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber006",
    "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodfloor001a",
    "wood/woodfloor002",
    "wood/woodfloor03",
-   "wood/woodhalftimber007a",
-   "wood/woodhalftimber007c",
-   "wood/woodhalftimber007e",
    "wood/woodshingles002a",
    "wood/woodstair02",
    "wood/woodwall004b",

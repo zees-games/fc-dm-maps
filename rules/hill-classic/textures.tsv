@@ -14,3 +14,6 @@ wood/woodfloor001a	pbr_brown_planks_03
 wood/woodfloor005a	pbr_brown_planks_03	
 ground/cobble_flash001	pbr_cobblestone_floor_07	
 wood/shingles006	pbr_grey_roof_tiles	
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/wood_halftimber005	pbr_Plaster007	

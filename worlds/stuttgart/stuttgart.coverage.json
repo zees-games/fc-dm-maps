@@ -5,15 +5,15 @@
  "sha256": "4b7dd21b91c13202a0f2df8e110cf3467ce67d179c401fb6965bedb2e0aa7951",
  "textures": {
   "looked_up": 137,
-  "drawn": 135,
+  "drawn": 136,
   "by_tier": {
    "addon": 41,
-   "default": 53,
+   "default": 52,
    "fallback": 1,
-   "map": 42
+   "map": 43
   },
   "free_by_tier": {
-   "addon": 124,
+   "addon": 125,
    "default": 11
   },
   "nearest_photo": [
@@ -51,7 +51,6 @@
    "wood/shingles004",
    "wood/wallpaper02",
    "wood/woodfloor002",
-   "wood/woodhalftimber007a",
    "wood/woodwall027b",
    "wood/woodwall032e"
   ]

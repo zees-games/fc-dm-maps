@@ -8,9 +8,9 @@
   "drawn": 146,
   "by_tier": {
    "addon": 52,
-   "default": 63,
+   "default": 53,
    "fallback": 1,
-   "map": 20
+   "map": 30
   },
   "free_by_tier": {
    "addon": 141,
@@ -35,7 +35,6 @@
    "models/surgeon/citroen_int",
    "nature/argentan_blendrubbledirt",
    "nature/blendsandweed005a",
-   "plaster/marketwall06a",
    "plaster/plasterceiling006a",
    "plaster/plasterwall010b",
    "plaster/plasterwall011a",
@@ -77,18 +76,8 @@
    "wood/shingles004a",
    "wood/wallpaper02",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber004",
-   "wood/wood_halftimber006",
-   "wood/wood_halftimber006b",
-   "wood/wood_halftimber006d",
    "wood/woodbeam001",
    "wood/woodfloor002",
-   "wood/woodhalftimber007a",
-   "wood/woodhalftimber007c",
-   "wood/woodhalftimber007d",
-   "wood/woodhalftimber007e",
    "wood/woodstair02",
    "wood/woodwall004b"
   ]

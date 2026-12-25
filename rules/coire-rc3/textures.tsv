@@ -14,4 +14,23 @@ nature/hay001	pbr_ThatchedRoof002A
 wood/wooddoor014b	pbr_weathered_planks	
 ground/flash_ground_blend	pbr_Grass001	
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
-stone/stonewall014a	pbr_PavingStones032	
+# Plain walls: the pitted, honeycomb and grid sets read as a stamped pattern on big faces (roam, against the originals).
+plaster/plasterwall010	pbr_yellow_plaster	
+plaster/plasterwall014b	pbr_yellow_plaster	1.25,1.30,1.50
+plaster/plasterwall014a	pbr_plaster_grey_04	
+plaster/plasterwall005	pbr_grey_plaster_02	
+plaster/plasterwall003b	pbr_plaster_grey_04	
+plaster/it_marketwall03b	pbr_plaster_grey_04	0.80,0.76,0.72
+stone/castle01e	pbr_rough_block_wall	
+stone/stonewall006	pbr_rough_block_wall	
+stone/stonewall001a	pbr_brick_wall_08	
+stone/stonewall001	pbr_rough_plaster_brick_04	
+stone/stonewall014	pbr_rough_plaster_brick_04	
+stone/stonewall014a	pbr_rough_block_wall	
+dart/dplasterwall04	pbr_yellow_plaster	
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
+nature/blendcliffgrass001a	pbr_Rock038	1.20,1.22,1.30

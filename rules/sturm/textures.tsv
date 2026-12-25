@@ -23,3 +23,13 @@ wwii/wallpaper/wallpaper	pbr_grey_plaster_02
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
 concrete/concretewall002b	pbr_Concrete028	
 stone/stonewall014a	pbr_PavingStones032	
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber003	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/wood_halftimber005	pbr_Plaster007	
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006c	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40

@@ -5,16 +5,16 @@
  "sha256": "7b8282701d84186f40638f02f83131be83f68236c0a5c44ae67cbe0fe39b73a8",
  "textures": {
   "looked_up": 219,
-  "drawn": 240,
+  "drawn": 241,
   "by_tier": {
    "addon": 90,
-   "default": 108,
-   "map": 21
+   "default": 99,
+   "map": 30
   },
   "free_by_tier": {
    "addon": 223,
    "default": 15,
-   "nearest": 1
+   "nearest": 2
   },
   "nearest_photo": [
    "blitz3",
@@ -104,15 +104,6 @@
    "tile/tileroof004a_c17",
    "wood/pwtrim1",
    "wood/shingles004a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber003",
-   "wood/wood_halftimber004",
-   "wood/wood_halftimber005",
-   "wood/wood_halftimber006",
-   "wood/wood_halftimber006b",
-   "wood/wood_halftimber006c",
-   "wood/wood_halftimber006d",
    "wood/wood_ladder001",
    "wood/woodbeam001",
    "wood/woodfence001",

@@ -5,15 +5,16 @@
  "sha256": "92fdf8da96db4489832bb4884af81b4d6ab7c06f72588766dce5e97d26b7a93d",
  "textures": {
   "looked_up": 268,
-  "drawn": 275,
+  "drawn": 278,
   "by_tier": {
    "addon": 94,
-   "default": 157,
-   "map": 17
+   "default": 147,
+   "map": 27
   },
   "free_by_tier": {
-   "addon": 265,
-   "default": 10
+   "addon": 266,
+   "default": 10,
+   "nearest": 2
   },
   "nearest_photo": [
    "brick/brickwall002",
@@ -30,6 +31,7 @@
    "building_template/courtyard_template002d",
    "building_template/courtyard_template005i",
    "concrete/concretefloor006a",
+   "concrete/concretefloor018a",
    "concrete/concretefloor020a_c17",
    "concrete/concretewall001",
    "concrete/concretewall039a",
@@ -85,7 +87,6 @@
    "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/blendrubblegrass001b_avalanche",
-   "stone/base_wall003",
    "stone/blendcobbledirt001a_avalanche",
    "stone/blendcobbledirt002a",
    "stone/blendcobblegrass002a",
@@ -150,13 +151,6 @@
    "wood/shingles006",
    "wood/shingles006a",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber004",
-   "wood/wood_halftimber006",
-   "wood/wood_halftimber006b",
-   "wood/wood_halftimber006c",
-   "wood/wood_halftimber006d",
    "wood/wood_halftimber006e",
    "wood/wood_ladder001",
    "wood/wooddoor026a",
@@ -164,9 +158,6 @@
    "wood/woodfence001",
    "wood/woodfloor002",
    "wood/woodfloor03",
-   "wood/woodhalftimber007c",
-   "wood/woodhalftimber007d",
-   "wood/woodhalftimber007e",
    "wood/woodstair002b",
    "wood/woodtrim001",
    "wood/woodwall027b",

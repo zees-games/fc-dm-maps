@@ -10,3 +10,7 @@ wood/woodfence001	pbr_wood_planks_grey
 wood/woodfloor005a	pbr_old_planks_02	
 wood/woodfloor006b	pbr_old_planks_02	
 wood/roof_broken2	pbr_weathered_planks	
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40

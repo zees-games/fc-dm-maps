@@ -28,3 +28,12 @@ plaster/wallpaper002	pbr_PaintedPlaster006
 plaster/wallpaper005a	pbr_PaintedPlaster015	0.88,0.82,0.70
 plaster/wallpaper006	pbr_PaintedPlaster006	
 building_template/building_template002i	pbr_PaintedPlaster015	0.88,0.82,0.70
+# Half-timbered fronts keep their beams.
+wood/wood_halftimber001	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber002	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber003	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber004	pbr_gs_halftimber_post	1.02,1.15,1.40
+wood/wood_halftimber005	pbr_Plaster007	
+wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
+wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40

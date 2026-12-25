@@ -8,9 +8,9 @@
   "drawn": 415,
   "by_tier": {
    "addon": 158,
-   "default": 213,
+   "default": 206,
    "fallback": 23,
-   "map": 19
+   "map": 26
   },
   "free_by_tier": {
    "addon": 397,
@@ -41,7 +41,6 @@
    "metal/metaldoor041a",
    "models/props_buildings/plasterwall021a",
    "models/props_c17/door01a_skin2",
-   "models/props_debris/plasterwall009d",
    "models/props_wasteland/rockcliff02c",
    "nature/anzio_grass_blend",
    "nature/argentan_blendcliffgrass",
@@ -100,7 +99,9 @@
    "plaster/plasterwall035b",
    "plaster/plasterwall048a",
    "plaster/plasterwall048c",
+   "plaster/plasterwall048d",
    "plaster/plasterwall052a",
+   "plaster/plasterwall052b",
    "plaster/plasterwall052c",
    "plaster/stuccowall_italy01",
    "plaster/wallpaper002b",
@@ -210,13 +211,6 @@
    "wood/shingles006",
    "wood/wallpaper02",
    "wood/wood_fence001a",
-   "wood/wood_halftimber001",
-   "wood/wood_halftimber002",
-   "wood/wood_halftimber004",
-   "wood/wood_halftimber006",
-   "wood/wood_halftimber006b",
-   "wood/wood_halftimber006c",
-   "wood/wood_halftimber006d",
    "wood/wood_halftimber006e",
    "wood/woodbeam001",
    "wood/wooddoor004a",
@@ -232,7 +226,6 @@
    "wood/woodwall004b",
    "wood/woodwall024a",
    "wood/woodwall028a",
-   "wood/woodwall030a",
    "wood/woodwall044a",
    "wood/woodwall045a",
    "wood/woodwall045b"
