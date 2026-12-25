@@ -3,3 +3,7 @@
 ^models/props_junk/shovel01a\.mdl$	lib/kenney_survival-kit_tool-shovel	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^models/props_rooftop/small_parliament_dome\.mdl$	lib/dm_dustdome	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/fc_details.py	Gamespice (modelled for map)	CC0-1.0
 ^models/props_misc/pan-1\.mdl$	lib/kenney_food-kit_frying-pan	Kenney Food Kit	https://kenney.nl/assets/food-kit	Kenney	CC0-1.0
+# Ferns drew as white blocks, palms as green boxes, the pillars in a blue kit colour.
+^models/cherokemodels/palmy/coconutpalm03b?\.mdl$	lib/sf_coconut_palm_26e787	Sketchfab	https://sketchfab.com/3d-models/none-26e787f2ff2e4c0fb004c3b0210805a3	evolveduk	CC-BY-4.0
+^models/cherokemodels/palmy/kapradi05\.mdl$	lib/ph_fern_02	Poly Haven	https://polyhaven.com/a/fern_02	Rob Tuytel, Rico Cilliers	CC0-1.0
+^models/props_italian/monastery_pillar_medium\.mdl$	lib/kenney_fantasy-town-kit_pillar-stone	Kenney Fantasy Town Kit	https://kenney.nl/assets/fantasy-town-kit	Kenney	CC0-1.0

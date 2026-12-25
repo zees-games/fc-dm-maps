@@ -8,3 +8,24 @@ de_dust/groundsand_blend	pbr_sand_01
 rubble/ava_edge1	pbr_rocks_ground_01	
 nature/argentan_blendrubbledirt	pbr_rocks_ground_04	
 jake/tunisia_sign	pbr_plastered_wall	
+# The dust walls are pale rubble stone, not the dark-squared stand-in.
+de_dust/door05	pbr_plaster_stone_wall_02	0.58,0.55,0.55
+de_dust/marketwall02	pbr_plaster_stone_wall_02	1.32,1.43,1.45
+de_dust/residbwall01	pbr_plaster_stone_wall_02	1.00,0.96,0.87
+de_dust/residbwall01a	pbr_plaster_stone_wall_02	1.00,0.97,0.88
+de_dust/residbwall01b	pbr_plaster_stone_wall_02	1.05,1.04,0.96
+de_dust/residbwall03	pbr_plaster_stone_wall_02	1.27,1.34,1.35
+de_dust/residbwall04b	pbr_plaster_stone_wall_02	1.17,1.20,1.15
+de_dust/residwall05b	pbr_plaster_stone_wall_02	1.14,1.20,1.31
+de_dust/sitebwall05	pbr_plaster_stone_wall_02	1.01,1.03,1.02
+de_dust/sitebwall08a	pbr_plaster_stone_wall_02	1.43,1.45,1.45
+de_dust/sitebwall10	pbr_plaster_stone_wall_02	1.27,1.27,1.12
+de_dust/sitebwall11	pbr_plaster_stone_wall_02	1.17,1.10,0.99
+de_dust/sitebwall11a	pbr_plaster_stone_wall_02	1.16,1.09,0.96
+de_dust/sitebwall13b	pbr_plaster_stone_wall_02	1.31,1.32,1.22
+de_dust/sitebwall14	pbr_plaster_stone_wall_02	1.45,1.45,1.45
+de_dust/stonestep01	pbr_plaster_stone_wall_02	0.84,0.87,0.88
+de_dust/stonestep03	pbr_plaster_stone_wall_02	0.92,0.98,0.98
+de_dust/templewall02a	pbr_plaster_stone_wall_02	1.28,1.29,1.26
+de_dust/templewall03	pbr_plaster_stone_wall_02	0.70,0.70,0.68
+de_dust/templewall03b	pbr_plaster_stone_wall_02	0.81,0.82,0.80
