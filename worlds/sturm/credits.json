@@ -1313,7 +1313,17 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 12
+   "uses": 9
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_armytruck",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/vehicles.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
