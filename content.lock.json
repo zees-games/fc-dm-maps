@@ -783,9 +783,9 @@
 			"id": "gamemann/hill-classic",
 			"into": "maps/hill-classic",
 			"kind": "store",
-			"manifest_sha256": "2547d5efe10f5a51b1ea0522a346deb65febc434f5d2f38c52455d9a193c804c",
+			"manifest_sha256": "f61568f123aade812e800000fd53a7cc4f76e7ab7f60107119cf0e840aa2f184",
 			"optional": true,
-			"version": "1.0.27-dev.5"
+			"version": "1.0.27-dev.6"
 		},
 		{
 			"id": "gamemann/industrial-beta",
@@ -951,9 +951,9 @@
 			"id": "gamemann/strand",
 			"into": "maps/strand",
 			"kind": "store",
-			"manifest_sha256": "cb9c78577c07d74299c74117a71cf5c0f26318c6bda5aafa338fcc688cf66835",
+			"manifest_sha256": "85f1485694023f1a1b79403de2730d3fbac0c92bddc9d31c94166cac9cf99d73",
 			"optional": true,
-			"version": "1.0.27-dev.4"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/sturm",
@@ -1063,9 +1063,9 @@
 			"id": "gamemann/wn71",
 			"into": "maps/wn71",
 			"kind": "store",
-			"manifest_sha256": "d01039bb70d12e13197f525006ef9f219b3fd502f82d8cad34116515acf8a964",
+			"manifest_sha256": "34e063409dfa0c310d6726f91e513cb32387e9c3e3aba623e089b9b8b851e574",
 			"optional": true,
-			"version": "1.0.27-dev.7"
+			"version": "1.0.27-dev.8"
 		}
 	]
 }
