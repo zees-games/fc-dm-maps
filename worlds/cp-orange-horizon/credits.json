@@ -23,6 +23,16 @@
    "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_pavers",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_pavers",
+   "source": "polyhaven",
+   "attribution": false,
    "uses": 2
   },
   {
@@ -53,7 +63,7 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 11
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -67,13 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock008",
+   "name": "pbr_Ground002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock008",
+   "url": "https://ambientcg.com/view?id=Ground002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -234,16 +244,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 22
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground002",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground002",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 9
   },
   {
    "kind": "texture",

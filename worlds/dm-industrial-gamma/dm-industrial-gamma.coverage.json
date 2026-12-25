@@ -5,22 +5,24 @@
  "sha256": "49b2af29e89c790e6da80e1af748e3b4ddd3677a02fd4ba125a423b0797c02f2",
  "textures": {
   "looked_up": 142,
-  "drawn": 143,
+  "drawn": 144,
   "by_tier": {
    "addon": 88,
    "default": 45,
    "map": 9
   },
   "free_by_tier": {
-   "addon": 121,
+   "addon": 122,
    "default": 21
   },
   "nearest_photo": [
+   "black_hawk_maps/map_stamp",
    "brick/offwllb",
    "brick/offwllbedge",
    "brick/offwllc",
    "buildings/gen22",
    "buildings/gen23",
+   "concrete/concretefloor038b",
    "concrete/concretewall021a",
    "concrete/concretewall021b",
    "concrete/concretewall021c",
@@ -31,6 +33,7 @@
    "de_train/train_blinds_01",
    "de_train/train_blinds_03",
    "de_train/train_metal_door_01",
+   "ground/blendsnow_asphault",
    "ground/blendsnow_conc",
    "metal/metalcombine001",
    "metal/metalroof008a_cheap",

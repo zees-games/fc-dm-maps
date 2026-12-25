@@ -107,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Tiles136B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Tiles136B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 20
   },
@@ -317,10 +317,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_block_wall_02",
+   "name": "pbr_pebble_embedded_concrete_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_block_wall_02",
+   "url": "https://polyhaven.com/a/pebble_embedded_concrete_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 17

@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 113
+   "uses": 123
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Grass005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 82
+   "uses": 116
   },
   {
    "kind": "texture",
@@ -62,16 +62,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Ground097",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 34
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_damp_beach_sand_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/damp_beach_sand_02",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 34
   },

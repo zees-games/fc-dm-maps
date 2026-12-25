@@ -37,31 +37,41 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_path_3",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground077",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_path_3",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground077",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 44
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Grass001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 33
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
+   "name": "pbr_gravel_floor",
+   "author": "Jenelle van Heerden, Matterfield",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "url": "https://polyhaven.com/a/gravel_floor",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 79
+   "uses": 12
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground037",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_bicolour_gravel",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground037",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
@@ -97,13 +107,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground100",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground100",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 30
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 43
+   "uses": 66
   },
   {
    "kind": "texture",
@@ -154,16 +174,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground077",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground077",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
   },
   {
    "kind": "texture",
@@ -467,16 +477,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gravel_floor",
-   "author": "Jenelle van Heerden, Matterfield",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/gravel_floor",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_CorrugatedSteel005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -544,16 +544,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground100",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground100",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
