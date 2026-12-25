@@ -53,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 59
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -334,6 +334,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 15
   },
   {
    "kind": "texture",

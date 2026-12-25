@@ -1107,13 +1107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper002C",
+   "name": "pbr_PaintedPlaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002C",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -1134,16 +1134,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

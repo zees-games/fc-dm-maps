@@ -7,8 +7,8 @@
   "looked_up": 219,
   "drawn": 240,
   "by_tier": {
-   "addon": 89,
-   "default": 109,
+   "addon": 90,
+   "default": 108,
    "map": 21
   },
   "free_by_tier": {
@@ -63,7 +63,6 @@
    "plaster/plasterwall010a",
    "plaster/plasterwall021a",
    "plaster/plasterwall11b",
-   "plaster/wallpaper002",
    "rubble/blend_muddyrubble001",
    "rubble/k_gravel4",
    "stone/base_wall001",

@@ -337,23 +337,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_wall_12",
-   "author": "Amal Kumar",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_wall_12",
+   "url": "https://polyhaven.com/a/old_planks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 68
+   "uses": 37
   },
   {
    "kind": "texture",
-   "name": "pbr_Road008A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_weathered_planks",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Road008A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/weathered_planks",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 25
+   "uses": 27
   },
   {
    "kind": "texture",
@@ -507,6 +507,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_rock_wall_12",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rock_wall_12",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 31
+  },
+  {
+   "kind": "texture",
    "name": "pbr_cobblestone_pavement",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -603,7 +613,7 @@
    "url": "https://ambientcg.com/view?id=Wallpaper002C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -787,6 +797,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_PaintedPlaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Rocks024L",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -934,16 +954,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_weathered_planks",
-   "author": "Dario Barresi, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/weathered_planks",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

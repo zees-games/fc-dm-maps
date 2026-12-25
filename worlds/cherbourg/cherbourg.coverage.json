@@ -7,9 +7,9 @@
   "looked_up": 201,
   "drawn": 234,
   "by_tier": {
-   "addon": 41,
-   "default": 122,
-   "fallback": 9,
+   "addon": 46,
+   "default": 120,
+   "fallback": 6,
    "map": 29
   },
   "free_by_tier": {
@@ -81,12 +81,7 @@
    "plaster/plasterwall017a",
    "plaster/plasterwall032a",
    "plaster/wallpaper001",
-   "plaster/wallpaper002",
    "plaster/wallpaper004",
-   "plaster/wallpaper006",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
    "rubble/blendrubblegrass001b_avalanche",
    "spineroyal/destruction/destruct_brokend1_spi",
    "spineroyal/destruction/destruct_woodfloor1_spi",
@@ -269,9 +264,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "RUBBLE/AVA_EDGE1",
-   "RUBBLE/AVA_EDGE3",
-   "RUBBLE/AVA_EDGE4",
    "SPINEROYAL/BUNKERZ/BUNKERZCAMO1_SPI",
    "SPINEROYAL/DESTRUCTION/DESTRUCT_BROKEND1_SPI",
    "SURGEON/ALLIEDBANNER",
@@ -351,7 +343,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 9,
+  "textures_unmapped": 6,
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 7,

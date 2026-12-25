@@ -403,7 +403,7 @@
    "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 24
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -564,6 +564,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_MetalPlates001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",

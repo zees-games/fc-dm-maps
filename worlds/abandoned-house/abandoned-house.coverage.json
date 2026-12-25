@@ -7,8 +7,8 @@
   "looked_up": 40,
   "drawn": 40,
   "by_tier": {
-   "addon": 26,
-   "default": 9,
+   "addon": 27,
+   "default": 8,
    "map": 5
   },
   "free_by_tier": {
@@ -18,7 +18,6 @@
   "nearest_photo": [
    "cs_italy/door_sn01",
    "metal/metalwall063a",
-   "perftest/rockcliff02b",
    "tile/tilefloor003a",
    "wood/milsteps001"
   ]

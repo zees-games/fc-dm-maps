@@ -7,8 +7,8 @@
   "looked_up": 94,
   "drawn": 95,
   "by_tier": {
-   "addon": 8,
-   "default": 71,
+   "addon": 9,
+   "default": 70,
    "map": 15
   },
   "free_by_tier": {
@@ -21,7 +21,6 @@
    "complex/dys_vactrim2",
    "complex/dys_vactrim2light",
    "complex/dys_vactrim5light",
-   "de_train/train_metalceiling_02",
    "metal/citadel_metalwall076a",
    "metal/citadel_metalwall091a_cheap",
    "metal/citadel_metalwall101a",
@@ -79,7 +78,6 @@
    "mustafar/reactorfloor2b",
    "mustafar/reactortrim3",
    "mustafar/reactorwalk1a_s",
-   "mustafar/rockwall021c",
    "mustafar/romarmor1",
    "mustafar/romwall14",
    "mustafar/romwall3bump",

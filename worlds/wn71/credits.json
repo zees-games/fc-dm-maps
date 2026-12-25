@@ -47,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock050",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock050",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -184,6 +184,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 25
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock050",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock050",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",

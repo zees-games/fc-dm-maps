@@ -623,7 +623,7 @@
    "url": "https://ambientcg.com/view?id=Wallpaper002C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -634,6 +634,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",

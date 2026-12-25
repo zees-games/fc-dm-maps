@@ -7,8 +7,8 @@
   "looked_up": 175,
   "drawn": 177,
   "by_tier": {
-   "addon": 43,
-   "default": 115,
+   "addon": 44,
+   "default": 114,
    "fallback": 2,
    "map": 15
   },
@@ -68,7 +68,6 @@
    "plaster/wallpaper001",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
-   "plaster/wallpaper006",
    "rubble/blend_muddyrubble001",
    "stone/base_wall001",
    "stone/blendcobbledirt001a_argentan",

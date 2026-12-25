@@ -193,7 +193,7 @@
    "url": "https://ambientcg.com/view?id=Ground020",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -287,6 +287,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_rocks_ground_01",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rocks_ground_01",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_RoofingTiles004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -357,13 +367,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper002C",
+   "name": "pbr_PaintedPlaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002C",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 17
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -604,6 +614,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wallpaper002C",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper002C",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",

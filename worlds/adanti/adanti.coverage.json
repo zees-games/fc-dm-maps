@@ -133,12 +133,10 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
-   "input_unimplemented": 2
+   "class_unsupported": 1
   },
   "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
    "approximated": 2,
@@ -199,15 +197,10 @@
    "func_team_wall.warn"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "point_spotlight.LightOff",
-   "point_spotlight.LightOn"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:path_track (approximated)",
-   "input_unimplemented:point_spotlight.LightOff",
-   "input_unimplemented:point_spotlight.LightOn"
+   "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
@@ -218,9 +211,9 @@
   "classes_unmapped": 4,
   "keys_unmapped": 37,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "rescaled": 1048,

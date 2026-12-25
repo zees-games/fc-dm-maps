@@ -177,10 +177,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock050",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock050",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -473,7 +473,7 @@
    "url": "https://ambientcg.com/view?id=Ground020",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -513,7 +513,7 @@
    "url": "https://polyhaven.com/a/rocks_ground_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 13
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -577,13 +577,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper002C",
+   "name": "pbr_PaintedPlaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper002C",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -752,6 +752,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/roof_tiles_14",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Wallpaper002C",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper002C",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

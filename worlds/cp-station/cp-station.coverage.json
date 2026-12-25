@@ -7,8 +7,8 @@
   "looked_up": 105,
   "drawn": 104,
   "by_tier": {
-   "addon": 5,
-   "default": 85,
+   "addon": 6,
+   "default": 84,
    "map": 15
   },
   "free_by_tier": {
@@ -62,7 +62,6 @@
    "nature/dirtground003",
    "nature/rockwall001",
    "nature/rockwall003",
-   "nature/rockwall007",
    "props/metaldoor01_192",
    "props/metaldoor01_96_noentry",
    "tile/floor_tile_002a",

@@ -7,8 +7,8 @@
   "looked_up": 132,
   "drawn": 134,
   "by_tier": {
-   "addon": 21,
-   "default": 94,
+   "addon": 24,
+   "default": 91,
    "map": 17
   },
   "free_by_tier": {
@@ -30,7 +30,6 @@
    "nature/blendcobbledirt001",
    "nature/blendcobblegrass002",
    "nature/blendsandsand007a",
-   "nature/rockwall021e",
    "plaster/marketwall01c",
    "plaster/marketwall06c",
    "plaster/plaster007wall10",
@@ -61,8 +60,6 @@
    "plaster/plasterwall017b",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
-   "plaster/wallpaper006",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "stone/blendcobbledirt001a_argentan",
    "stone/cobble001",
    "stone/pi_htrim32",

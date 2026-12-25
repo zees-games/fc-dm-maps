@@ -7,8 +7,8 @@
   "looked_up": 153,
   "drawn": 153,
   "by_tier": {
-   "addon": 47,
-   "default": 96,
+   "addon": 49,
+   "default": 94,
    "map": 10
   },
   "free_by_tier": {
@@ -38,9 +38,7 @@
    "plaster/plasterwall011b",
    "plaster/plasterwall021a",
    "plaster/plasterwall11b",
-   "plaster/wallpaper002",
    "plaster/wallpaper004",
-   "plaster/wallpaper006",
    "props/woodcrate005a",
    "spineroyal/wallpaper/wallpaper17_spi",
    "stone/blendcobbledirt001a_argentan",

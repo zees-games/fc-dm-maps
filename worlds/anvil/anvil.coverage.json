@@ -7,8 +7,8 @@
   "looked_up": 86,
   "drawn": 87,
   "by_tier": {
-   "addon": 23,
-   "default": 50,
+   "addon": 25,
+   "default": 48,
    "map": 13
   },
   "free_by_tier": {
@@ -32,9 +32,7 @@
    "plaster/plasterwall035d",
    "plaster/plasterwall037e",
    "plaster/wallpaper004",
-   "plaster/wallpaper006",
    "rubble/anvil_blend3",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "stone/castle01",
    "stone/castle01e",
    "stone/cobble_donner001",
