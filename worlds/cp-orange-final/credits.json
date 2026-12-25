@@ -17,6 +17,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Gravel022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Gravel022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "texture",
    "name": "pbr_hangar_concrete_floor",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -37,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal027",
+   "name": "pbr_MetalPlates001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal027",
+   "url": "https://ambientcg.com/view?id=MetalPlates001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 20
@@ -163,7 +173,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 21
+   "uses": 42
   },
   {
    "kind": "texture",
@@ -267,10 +277,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_block_wall_02",
+   "name": "pbr_pebble_embedded_concrete_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_block_wall_02",
+   "url": "https://polyhaven.com/a/pebble_embedded_concrete_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7

@@ -153,7 +153,7 @@
    "url": "https://ambientcg.com/view?id=Concrete022",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -184,16 +184,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_slab_wall_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 18
   },
   {
    "kind": "texture",
