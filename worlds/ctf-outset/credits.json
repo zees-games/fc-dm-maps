@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal001",
+   "name": "pbr_Clay001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
+   "url": "https://ambientcg.com/view?id=Clay001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -147,11 +147,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_plank_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Wallpaper001A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_plank_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wallpaper001A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },

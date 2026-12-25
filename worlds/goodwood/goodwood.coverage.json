@@ -7,10 +7,10 @@
   "looked_up": 328,
   "drawn": 337,
   "by_tier": {
-   "addon": 115,
+   "addon": 116,
    "default": 171,
    "fallback": 1,
-   "map": 41
+   "map": 40
   },
   "free_by_tier": {
    "addon": 321,

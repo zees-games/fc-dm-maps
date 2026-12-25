@@ -357,13 +357,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood003",
+   "name": "pbr_Plaster003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood003",
+   "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 16
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -381,16 +381,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=PaintedMetal013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4

@@ -117,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_plaster_weathered",
-   "author": "Amal Kumar",
+   "name": "pbr_Clay001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_plaster_weathered",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Clay001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 56
   },
@@ -773,17 +773,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 410
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_factory-kit_machine-connection-pipe",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/factory-kit",
-   "source": "Kenney Factory Kit",
-   "attribution": false,
-   "uses": 6
+   "uses": 416
   },
   {
    "kind": "model",

@@ -7,10 +7,10 @@
   "looked_up": 289,
   "drawn": 299,
   "by_tier": {
-   "addon": 109,
-   "default": 146,
+   "addon": 111,
+   "default": 145,
    "fallback": 3,
-   "map": 31
+   "map": 30
   },
   "free_by_tier": {
    "addon": 286,
@@ -73,7 +73,6 @@
    "plaster/wallpaper003",
    "props/papermap002a",
    "props/rubberroof002a",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
    "rubble/blend_muddyrubble001",
    "rubble/blendk_gravel4m_rubble3",
    "stone/base_wall001",

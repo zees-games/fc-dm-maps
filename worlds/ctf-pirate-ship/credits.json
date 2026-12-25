@@ -167,23 +167,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood001",
+   "name": "pbr_Plaster003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood001",
+   "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
+   "uses": 15
   },
   {
    "kind": "texture",

@@ -7,14 +7,14 @@
   "looked_up": 59,
   "drawn": 59,
   "by_tier": {
-   "addon": 2,
+   "addon": 4,
    "default": 47,
    "fallback": 2,
-   "map": 8
+   "map": 6
   },
   "free_by_tier": {
    "addon": 50,
-   "default": 7
+   "default": 6
   },
   "nearest_photo": [
    "brick/wall028",

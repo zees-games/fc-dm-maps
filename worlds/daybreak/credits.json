@@ -373,7 +373,7 @@
    "url": "https://ambientcg.com/view?id=Ground020",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -383,7 +383,7 @@
    "url": "https://polyhaven.com/a/rocks_ground_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -1197,11 +1197,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_bricks_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_bricks_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },

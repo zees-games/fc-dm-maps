@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 42
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -114,6 +114,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 89
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Clay001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Clay001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 40
   },
   {
    "kind": "texture",

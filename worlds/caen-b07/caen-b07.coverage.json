@@ -7,10 +7,10 @@
   "looked_up": 413,
   "drawn": 415,
   "by_tier": {
-   "addon": 149,
-   "default": 216,
-   "fallback": 28,
-   "map": 20
+   "addon": 156,
+   "default": 215,
+   "fallback": 23,
+   "map": 19
   },
   "free_by_tier": {
    "addon": 397,
@@ -36,7 +36,6 @@
    "concrete/concretewall008a",
    "concrete/concretewall013g",
    "concrete/concretewall026h",
-   "concrete/concretewall059e",
    "concrete/concretewall065b",
    "concrete/pcurb2",
    "ground/flash_ground_blend",
@@ -111,12 +110,8 @@
    "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper006",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/debrisedge001",
-   "rubble/k_rubble1",
    "rubble/rubble001",
    "spineroyal/bunkerz/bunkerzdoor2_spi",
    "spineroyal/destruction/destruct_brokend1_spi",
@@ -373,11 +368,6 @@
   "textures_unmapped": [
    "NINJA/MADE",
    "RAIN",
-   "RUBBLE/AVA_EDGE1",
-   "RUBBLE/AVA_EDGE3",
-   "RUBBLE/AVA_EDGE4",
-   "RUBBLE/DEBRISEDGE001",
-   "RUBBLE/K_RUBBLE1",
    "SPINEROYAL/BUNKERZ/BUNKERZCAMO1_SPI",
    "SPINEROYAL/DESTRUCTION/DESTRUCT_BROKEND1_SPI",
    "SPINEROYAL/DESTRUCTION/DESTRUCT_BROKEND2_SPI",
@@ -496,7 +486,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 28,
+  "textures_unmapped": 23,
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 12,

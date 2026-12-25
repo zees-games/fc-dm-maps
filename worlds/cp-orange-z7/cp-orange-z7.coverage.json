@@ -7,10 +7,10 @@
   "looked_up": 98,
   "drawn": 95,
   "by_tier": {
-   "addon": 26,
+   "addon": 27,
    "default": 42,
    "fallback": 2,
-   "map": 28
+   "map": 27
   },
   "free_by_tier": {
    "addon": 74,
@@ -28,6 +28,7 @@
    "cp_manor/wood_floor01",
    "lights/blue001",
    "medieval/woodtrim001",
+   "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal002",
    "metal/metalpipe006a",
