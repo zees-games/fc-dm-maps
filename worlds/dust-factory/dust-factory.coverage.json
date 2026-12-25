@@ -5,21 +5,21 @@
  "sha256": "02c0ad8dace0a6cdadbf576b6ce8a05b71e4975d9fb28ce57f7b57ed4c626b70",
  "textures": {
   "looked_up": 60,
-  "drawn": 59,
+  "drawn": 60,
   "by_tier": {
    "addon": 51,
    "default": 8,
    "map": 1
   },
   "free_by_tier": {
-   "addon": 51,
+   "addon": 52,
    "default": 8
   },
   "nearest_photo": [
+   "de_dust/groundsand03a",
    "de_dust/groundsand_blend",
    "de_dust/groundsand_blend_wvt_patch",
-   "de_prodigy/concrete01a",
-   "de_tides/blend_concrete_dirt"
+   "de_prodigy/concrete01a"
   ]
  },
  "models": {
