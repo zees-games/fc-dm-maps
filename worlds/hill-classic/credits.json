@@ -817,16 +817,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_pine_tree_01",
-   "author": "Rob Tuytel, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/pine_tree_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 15
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_propane_tank",
    "author": "Slinc",
    "licence": "CC0-1.0",
@@ -994,6 +984,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_pine_tree_e52769",
+   "author": "Andriy Shekh",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-e52769d653cd4e52a4acff3041961e65",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 15
   },
   {
    "kind": "model",
