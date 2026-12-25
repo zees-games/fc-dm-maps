@@ -383,9 +383,9 @@
 			"id": "gamemann/crackhouse",
 			"into": "maps/crackhouse",
 			"kind": "store",
-			"manifest_sha256": "59504fa0fcc59c85cdf55b9c0fbba2eb217cc25b23767933bc298b635d48e872",
+			"manifest_sha256": "1a960bb4e1cc37780fd4509b9d17ee8dbc640c402694e55019d6ad0891b9b452",
 			"optional": true,
-			"version": "1.0.18"
+			"version": "1.0.27-dev.4"
 		},
 		{
 			"id": "gamemann/ctf-100-yards",
@@ -655,9 +655,9 @@
 			"id": "gamemann/dust-factory",
 			"into": "maps/dust-factory",
 			"kind": "store",
-			"manifest_sha256": "1ca4b7913c133b8376f506736d163449ea1665ae9009b606c278ceb6287b8a77",
+			"manifest_sha256": "bacce697e50b874dfa59ba4f926cd4a364e9a48cb1fe418a7b25c406a366eb88",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.4"
 		},
 		{
 			"id": "gamemann/factory-secrets",
@@ -679,9 +679,9 @@
 			"id": "gamemann/frostfire",
 			"into": "maps/frostfire",
 			"kind": "store",
-			"manifest_sha256": "ad4b6ad44d5619d38946e5195cd37c767bc3e01ace42e33023ab4724962cd206",
+			"manifest_sha256": "8310790bc86081aaf54d77848c671edbfefb29e4c54de24bf89544b9eb82c0cd",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.4"
 		},
 		{
 			"id": "gamemann/gg-canyon",
