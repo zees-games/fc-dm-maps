@@ -177,13 +177,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_wood",
+   "name": "pbr_brown_planks_04",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_wood",
+   "url": "https://polyhaven.com/a/brown_planks_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 90
+   "uses": 314
   },
   {
    "kind": "texture",
@@ -207,11 +207,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_concrete_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_Planks012",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_concrete_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Planks012",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 154
   },
@@ -227,16 +227,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 250
-  },
-  {
-   "kind": "texture",
    "name": "pbr_granite_tile_04",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -244,6 +234,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Planks023A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Planks023A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -277,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodSiding001",
+   "name": "pbr_Planks023B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodSiding001",
+   "url": "https://ambientcg.com/view?id=Planks023B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 137
+   "uses": 136
   },
   {
    "kind": "texture",
@@ -324,6 +324,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 29
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_WoodSiding001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=WoodSiding001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",

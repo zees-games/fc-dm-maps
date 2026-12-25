@@ -533,7 +533,7 @@
    "url": "https://polyhaven.com/a/weathered_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 3
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -584,16 +584,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Road008A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Road008A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -1453,17 +1443,17 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 1505
+   "uses": 1598
   },
   {
    "kind": "model",
-   "name": "lib/kenney_building-kit_column",
+   "name": "lib/kenney_building-kit_door-rotate-square-c",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 95
+   "uses": 2
   },
   {
    "kind": "model",

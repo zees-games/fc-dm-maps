@@ -8,9 +8,9 @@
   "drawn": 107,
   "by_tier": {
    "addon": 3,
-   "default": 28,
+   "default": 22,
    "fallback": 13,
-   "map": 31
+   "map": 37
   },
   "free_by_tier": {
    "addon": 99,
@@ -26,14 +26,8 @@
    "dod_kolsch/ground03",
    "dod_kolsch/ground04",
    "dod_kolsch/indoorwall01",
-   "dod_kolsch/indoorwall02",
-   "dod_kolsch/indoorwall03",
-   "dod_kolsch/indoorwall04",
    "dod_kolsch/indoorwall05",
-   "dod_kolsch/indoorwall05b",
    "dod_kolsch/tiles01",
-   "dod_kolsch/wood01",
-   "dod_kolsch/wood02",
    "models/dod_kolsch/88",
    "models/dod_kolsch/barbwire",
    "models/dod_kolsch/bark01a",

@@ -7,8 +7,8 @@
   "looked_up": 413,
   "drawn": 415,
   "by_tier": {
-   "addon": 156,
-   "default": 215,
+   "addon": 158,
+   "default": 213,
    "fallback": 23,
    "map": 19
   },
@@ -29,7 +29,6 @@
    "building_template/building_template004b",
    "building_template/building_template004d",
    "building_template/building_template004f",
-   "building_template/building_template004h",
    "building_template/building_template020g",
    "building_template/building_template020h",
    "concrete/concrete_sidewalk001a",
@@ -97,7 +96,6 @@
    "plaster/plasterwall016a",
    "plaster/plasterwall021a",
    "plaster/plasterwall023a",
-   "plaster/plasterwall029a",
    "plaster/plasterwall035a",
    "plaster/plasterwall035b",
    "plaster/plasterwall048a",
@@ -105,11 +103,9 @@
    "plaster/plasterwall052a",
    "plaster/plasterwall052c",
    "plaster/stuccowall_italy01",
-   "plaster/wallpaper002",
    "plaster/wallpaper002b",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
-   "plaster/wallpaper006",
    "rubble/blendk_gravel4m_rubble3",
    "rubble/debrisedge001",
    "rubble/rubble001",
@@ -245,12 +241,12 @@
  "models": {
   "looked_up": 287,
   "by_tier": {
-   "category": 47,
+   "category": 45,
    "default": 212,
    "detail": 10,
    "dropped": 2,
    "fallback": 1,
-   "map": 8,
+   "map": 10,
    "skybox": 7
   }
  },
@@ -498,8 +494,8 @@
   "gameplay_lost": 5
  },
  "prop_fit": {
-  "rescaled": 1053,
-  "fits": 803,
+  "rescaled": 1055,
+  "fits": 821,
   "boxed": 52,
   "fitted_in": 58,
   "rescaled_upright": 4,

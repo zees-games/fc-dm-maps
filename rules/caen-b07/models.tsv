@@ -3,3 +3,6 @@
 ^props_foliage/hedge_(128|medium|small)\.mdl$	lib/ph_shrub_03	Poly Haven	https://polyhaven.com/a/shrub_03	Rico Cilliers	CC0-1.0
 ^props_crates/tnt_dump\.mdl$	lib/ph_wooden_military_crate	Poly Haven	https://polyhaven.com/a/wooden_military_crate	Prabhjinder Singh	CC0-1.0
 ^props_debris/walldestroyed0[23]a\.mdl$	lib/dm_rubbleheap	Gamespice	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+# Roam QA 12-24: the Kenney column stand-ins drew as white-blue blocks where the source has grey stone posts and pillars.
+^props_urban/donner_wall_post\.mdl$	lib/fxpillarcloister	Gamespice	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^props_italian/monastery_pillar_(medium|short)\.mdl$	lib/fxpillarcloister	Gamespice	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0

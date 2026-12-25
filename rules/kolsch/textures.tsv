@@ -30,3 +30,10 @@ dod_kolsch/wall10c	pbr_worn_plaster_wall
 dod_kolsch/wall12a	pbr_concrete_wall_001	
 dod_kolsch/wall12c	pbr_white_rough_plaster	
 dod_kolsch/wall13	pbr_plaster_grey_04	
+# Roam QA 12-24: interior plank walls drew brick-and-carving, dark bark or flat brown; horizontal planks as in the source.
+dod_kolsch/wood01	pbr_brown_planks_04	
+dod_kolsch/wood02	pbr_Planks023A	
+dod_kolsch/indoorwall02	pbr_Planks023B	
+dod_kolsch/indoorwall03	pbr_Planks012	
+dod_kolsch/indoorwall04	pbr_brown_planks_04	
+dod_kolsch/indoorwall05b	pbr_Planks023B	

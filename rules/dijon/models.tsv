@@ -1,0 +1,4 @@
+# Map tier for dijon.
+# Roam QA 12-24: the Kenney column stand-ins drew as white-blue blocks where the source has grey stone posts and pillars.
+^props_urban/donner_wall_post\.mdl$	lib/fxpillarcloister	Gamespice	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0
+^props_italian/monastery_pillar_(medium|short)\.mdl$	lib/fxpillarcloister	Gamespice	https://github.com/gamespice-platform/map	Gamespice (modelled for map)	CC0-1.0

@@ -7,9 +7,9 @@
   "looked_up": 203,
   "drawn": 206,
   "by_tier": {
-   "addon": 54,
+   "addon": 55,
    "default": 76,
-   "fallback": 45,
+   "fallback": 44,
    "map": 28
   },
   "free_by_tier": {
@@ -104,7 +104,6 @@
    "plaster/plasterwall04a",
    "plaster/plasterwall04b",
    "plaster/wallpaper006",
-   "rubble/ava_edge4",
    "stone/castle01",
    "stone/castle01a",
    "stone/castle01d",
@@ -138,11 +137,12 @@
  "models": {
   "looked_up": 280,
   "by_tier": {
-   "category": 57,
+   "category": 54,
    "default": 188,
    "detail": 20,
    "dropped": 2,
    "fallback": 8,
+   "map": 3,
    "skybox": 5
   }
  },
@@ -275,8 +275,7 @@
    "LOSTCOAST/MONASTERY/MONASTERY_FLOOR001C",
    "LOSTCOAST/MONASTERY/MONASTERY_FRESCO001H",
    "LOSTCOAST/MONASTERY/MONASTERY_FRESCO001O",
-   "LOSTCOAST/MONASTERY/MONASTERY_WALL004A",
-   "RUBBLE/AVA_EDGE4"
+   "LOSTCOAST/MONASTERY/MONASTERY_WALL004A"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -349,7 +348,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 45,
+  "textures_unmapped": 44,
   "textures_flat": 0,
   "models_unmapped": 8,
   "sounds_unmapped": 3,
@@ -361,8 +360,8 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 1328,
-  "fits": 1421,
+  "rescaled": 1363,
+  "fits": 1479,
   "boxed": 44,
   "fitted_in": 62,
   "unmeasured": 542,
