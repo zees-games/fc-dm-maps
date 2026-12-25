@@ -453,17 +453,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_clay_roof_tiles_03",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_roof_tiles_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -507,11 +497,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_Paint002",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Paint002",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 0
   },

@@ -5,7 +5,7 @@
  "sha256": "0868012ca1d4f44729b03792aa5e92449be17e4ba705dde60e779e62cfe3d429",
  "textures": {
   "looked_up": 45,
-  "drawn": 44,
+  "drawn": 45,
   "by_tier": {
    "addon": 19,
    "default": 15,
@@ -13,7 +13,7 @@
    "map": 9
   },
   "free_by_tier": {
-   "addon": 38,
+   "addon": 39,
    "default": 6
   },
   "nearest_photo": [

@@ -13,6 +13,16 @@
    "url": "https://ambientcg.com/view?id=Ground001",
    "source": "ambientCG",
    "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground045",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground045",
+   "source": "ambientCG",
+   "attribution": false,
    "uses": 1
   },
   {
@@ -67,10 +77,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "url": "https://polyhaven.com/a/grass_path_3",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9

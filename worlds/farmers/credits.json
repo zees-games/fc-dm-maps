@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
+   "name": "pbr_tarred_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "url": "https://polyhaven.com/a/tarred_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 56
@@ -107,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow012",
+   "name": "pbr_Snow006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow012",
+   "url": "https://ambientcg.com/view?id=Snow006",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
