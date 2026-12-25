@@ -787,16 +787,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles106",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles106",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_brick_wall_02",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -853,7 +843,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 30
+   "uses": 22
   },
   {
    "kind": "model",
@@ -933,7 +923,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 445
+   "uses": 453
   },
   {
    "kind": "model",

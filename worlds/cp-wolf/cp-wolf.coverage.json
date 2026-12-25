@@ -7,13 +7,13 @@
   "looked_up": 81,
   "drawn": 79,
   "by_tier": {
-   "addon": 8,
-   "default": 62,
+   "addon": 9,
+   "default": 61,
    "map": 11
   },
   "free_by_tier": {
    "addon": 71,
-   "default": 8
+   "default": 7
   },
   "nearest_photo": [
    "brick/brickwall002b",
@@ -64,7 +64,6 @@
    "nature/blendrockground001",
    "nature/ground_01",
    "nature/rockwall003",
-   "nature/rockwall007",
    "tile/floor_tile_007a",
    "wood/wood_beam02",
    "wood/wood_beam03",
@@ -177,10 +176,10 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 206,
+  "rescaled": 202,
   "boxed": 25,
-  "fitted_in": 26,
+  "fitted_in": 22,
   "fits": 182,
-  "unmeasured": 51
+  "unmeasured": 55
  }
 }

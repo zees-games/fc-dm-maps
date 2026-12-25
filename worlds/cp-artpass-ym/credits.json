@@ -277,16 +277,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 38
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Planks012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -533,7 +523,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 11
   },
   {
    "kind": "model",
@@ -743,7 +733,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 299
+   "uses": 306
   },
   {
    "kind": "model",

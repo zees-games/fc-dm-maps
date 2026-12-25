@@ -553,7 +553,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 246
+   "uses": 248
   },
   {
    "kind": "model",
@@ -577,13 +577,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_factory-kit_machine-connection-pipe",
+   "name": "lib/kenney_factory-kit_pipe-large",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "model",

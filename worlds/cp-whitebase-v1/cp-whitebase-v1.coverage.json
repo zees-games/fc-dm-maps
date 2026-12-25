@@ -14,7 +14,7 @@
   },
   "free_by_tier": {
    "addon": 78,
-   "default": 12
+   "default": 9
   },
   "nearest_photo": [
    "concrete/computerwall003a",
@@ -208,10 +208,10 @@
   "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 532,
+  "rescaled": 483,
   "boxed": 62,
-  "fitted_in": 120,
+  "fitted_in": 71,
   "fits": 277,
-  "unmeasured": 284
+  "unmeasured": 333
  }
 }

@@ -137,10 +137,10 @@
  },
  "prop_fit": {
   "rescaled": 446,
-  "fits": 1073,
+  "fits": 1012,
   "rescaled_upright": 8,
   "boxed": 6,
   "fitted_in": 10,
-  "unmeasured": 5
+  "unmeasured": 66
  }
 }

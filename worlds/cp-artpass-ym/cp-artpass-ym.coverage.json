@@ -13,7 +13,7 @@
    "map": 15
   },
   "free_by_tier": {
-   "addon": 158,
+   "addon": 157,
    "default": 9
   },
   "nearest_photo": [
@@ -35,7 +35,6 @@
    "halloween/blendgroundtograss_nodetail",
    "halloween/wallpaper_01",
    "halloween/wallpaper_03",
-   "halloween/white_plaster01",
    "halloween/wood_burnt",
    "halloween/wood_floor01",
    "halloween/wood_shingles01",
@@ -292,10 +291,10 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 517,
-  "unmeasured": 693,
+  "rescaled": 516,
+  "unmeasured": 694,
   "boxed": 48,
   "fits": 906,
-  "fitted_in": 28
+  "fitted_in": 27
  }
 }

@@ -248,10 +248,10 @@
   "gameplay_lost": 17
  },
  "prop_fit": {
-  "rescaled": 710,
-  "unmeasured": 279,
+  "rescaled": 686,
+  "unmeasured": 303,
   "fits": 383,
   "boxed": 110,
-  "fitted_in": 137
+  "fitted_in": 113
  }
 }

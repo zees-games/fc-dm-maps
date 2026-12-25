@@ -4,16 +4,16 @@
  "map": "ctf-bank-job",
  "sha256": "8c1f76bcaea8e1378bd079c45c4b0f958e6c58f4c7e8645fb986d4959cb5374d",
  "textures": {
-  "looked_up": 139,
+  "looked_up": 138,
   "drawn": 147,
   "by_tier": {
    "addon": 6,
    "default": 83,
    "fallback": 2,
-   "map": 48
+   "map": 47
   },
   "free_by_tier": {
-   "addon": 136,
+   "addon": 135,
    "default": 9,
    "nearest": 1
   },
@@ -53,7 +53,6 @@
    "concrete/concretewall015a",
    "concrete/wall025",
    "custom_textures/asphalttf2",
-   "custom_textures/blueclothlogo",
    "custom_textures/grass",
    "custom_textures/orangebrick",
    "custom_textures/orangebrickdarker",
@@ -207,10 +206,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 729,
+  "rescaled": 721,
   "boxed": 117,
   "fits": 486,
-  "fitted_in": 56,
-  "unmeasured": 297
+  "fitted_in": 48,
+  "unmeasured": 305
  }
 }

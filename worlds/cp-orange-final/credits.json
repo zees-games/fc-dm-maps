@@ -463,7 +463,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "model",
@@ -503,7 +503,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 207
+   "uses": 208
   },
   {
    "kind": "model",
