@@ -327,9 +327,9 @@
 			"id": "gamemann/cp-towerbridge",
 			"into": "maps/cp-towerbridge",
 			"kind": "store",
-			"manifest_sha256": "886b6d94a18841df291a1c353f3a3c378cfa94c8b8e0f33947c7531c6094edba",
+			"manifest_sha256": "b7002bbd20bf95e6711830607b1961c435923f12e864cae85d547a74bfb9d5ee",
 			"optional": true,
-			"version": "1.0.24"
+			"version": "1.0.27-dev.3"
 		},
 		{
 			"id": "gamemann/cp-toystore",
@@ -351,9 +351,9 @@
 			"id": "gamemann/cp-treehouse",
 			"into": "maps/cp-treehouse",
 			"kind": "store",
-			"manifest_sha256": "9c5fc8e30ea2d42c3e33a7ee2a432c955f9f9b3a1c46c8ae04461fdfc5d0ff97",
+			"manifest_sha256": "eb0f98df12a5ef2839e74c3d7fd5c37377dd0c30b78ce01701df69b3c6a36d77",
 			"optional": true,
-			"version": "1.0.24"
+			"version": "1.0.27-dev.4"
 		},
 		{
 			"id": "gamemann/cp-warpath2",
@@ -559,9 +559,9 @@
 			"id": "gamemann/dawnville",
 			"into": "maps/dawnville",
 			"kind": "store",
-			"manifest_sha256": "338542240cabb77eceece7c1fef1877ff176e606c32617e85bae79120884af37",
+			"manifest_sha256": "a038e2a9857e942a4e5d39ea7be1a52b01c7dec98767003469cb022934940395",
 			"optional": true,
-			"version": "1.0.24"
+			"version": "1.0.27-dev.4"
 		},
 		{
 			"id": "gamemann/daybreak",
