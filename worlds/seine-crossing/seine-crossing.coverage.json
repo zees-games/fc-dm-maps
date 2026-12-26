@@ -28,10 +28,10 @@
   "looked_up": 97,
   "by_tier": {
    "category": 9,
-   "default": 70,
+   "default": 77,
    "detail": 2,
    "fallback": 1,
-   "map": 14,
+   "map": 7,
    "parts": 1
   }
  },
@@ -95,8 +95,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 580,
-  "fits": 1763,
+  "rescaled": 578,
+  "fits": 1765,
   "boxed": 16,
   "rescaled_upright": 35,
   "unmeasured": 175,

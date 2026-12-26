@@ -983,17 +983,17 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 386
+   "uses": 432
   },
   {
    "kind": "model",
-   "name": "lib/kenney_building-kit_column",
+   "name": "lib/kenney_building-kit_column-thin",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 49
+   "uses": 3
   },
   {
    "kind": "model",
