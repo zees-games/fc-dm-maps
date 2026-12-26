@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock060",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock060",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_pavers",
-   "author": "Amal Kumar",
+   "name": "pbr_cobblestone_floor_07",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_pavers",
+   "url": "https://polyhaven.com/a/cobblestone_floor_07",
    "source": "polyhaven",
    "attribution": false,
    "uses": 50
@@ -137,10 +137,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood077",
+   "name": "pbr_RoofingTiles007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood077",
+   "url": "https://ambientcg.com/view?id=RoofingTiles007",
    "source": "ambientCG",
    "attribution": false,
    "uses": 18

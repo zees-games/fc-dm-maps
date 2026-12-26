@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brushed_concrete",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brushed_concrete",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -324,6 +324,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_brushed_concrete",
+   "author": "Dario Barresi, Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/brushed_concrete",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",

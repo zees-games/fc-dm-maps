@@ -1,9 +1,9 @@
 # Map tier for marseilles: picks by eye against the original where the colour match chose the wrong kind (plaster on a tiled roof, pebbles on cut stone, paving on rubble walls).
-wood/shingles005	pbr_roof_tiles_14	
+wood/shingles005	pbr_RoofingTiles007	1,1,1
 nature/blendcobbledirt001	pbr_cobblestone_floor_03	
-stone/stonefloor002b	pbr_rock_tile_floor	
+stone/stonefloor002b	pbr_cobblestone_floor_08	0.88,0.87,0.85
 stone/stonewall044b	pbr_rough_block_wall	
-wood/woodwall004b	pbr_worn_shutter	
+wood/woodwall004b	pbr_dark_planks	0.5,0.47,0.46
 plaster/plasterwall008a	pbr_red_plaster_weathered	
 stone/stonewall002a	pbr_stone_wall	
 stone/stonewall004a	pbr_white_sandstone_blocks_02	

@@ -7,8 +7,8 @@
   "looked_up": 16,
   "drawn": 36,
   "by_tier": {
-   "addon": 3,
-   "default": 9,
+   "addon": 5,
+   "default": 7,
    "map": 4
   },
   "free_by_tier": {
@@ -40,10 +40,7 @@
    "wood/shingles003",
    "wood/shingles003a",
    "wood/shingles004a",
-   "wood/wallpaper02",
-   "wood/woodbeam001",
-   "wood/woodwall004b",
-   "wood/woodwall028a"
+   "wood/wallpaper02"
   ]
  },
  "models": {

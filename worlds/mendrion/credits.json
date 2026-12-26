@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_whitewashed_brick",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Bricks061",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/whitewashed_brick",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks061",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 13
   },
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 11
   },
@@ -97,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
+   "name": "pbr_Ground023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
+   "url": "https://ambientcg.com/view?id=Ground023",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

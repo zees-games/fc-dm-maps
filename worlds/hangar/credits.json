@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete032",
+   "name": "pbr_Metal047B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete032",
+   "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 32
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -184,6 +184,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete032",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete032",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 23
   },
   {
    "kind": "texture",
@@ -504,16 +514,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 24
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal047B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal047B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",

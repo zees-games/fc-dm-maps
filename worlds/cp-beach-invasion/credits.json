@@ -33,17 +33,17 @@
    "url": "https://polyhaven.com/a/flower_scattered_dirt",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 54
+   "uses": 28
   },
   {
    "kind": "texture",
-   "name": "pbr_tarred_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/tarred_gravel",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 41
+   "uses": 67
   },
   {
    "kind": "texture",
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_plate_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Metal047B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal047B",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 29
+   "uses": 35
   },
   {
    "kind": "texture",
@@ -147,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete022",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_plastered_wall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete022",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/plastered_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 19
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -184,6 +184,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -282,16 +292,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/corrugated_iron",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal047B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal047B",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },

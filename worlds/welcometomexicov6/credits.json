@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass004",
+   "name": "pbr_Ground023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass004",
+   "url": "https://ambientcg.com/view?id=Ground023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 32
+   "uses": 24
   },
   {
    "kind": "texture",
@@ -74,6 +74,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 32
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Grass004",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass004",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -187,10 +197,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
+   "name": "pbr_Concrete044D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -203,7 +213,7 @@
    "url": "https://ambientcg.com/view?id=Metal020",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -297,13 +307,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 31
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -467,11 +477,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_brick_plaster_patch_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks011",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks011",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -504,16 +514,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground023",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground023",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",
@@ -557,13 +557,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_shutter",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Ground001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_shutter",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground001",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -573,7 +573,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -747,11 +747,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rectangular_parquet",
-   "author": "Jenelle van Heerden, Sergej Majboroda",
+   "name": "pbr_WoodFloor035",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_parquet",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=WoodFloor035",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -777,10 +777,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal063",
+   "name": "pbr_Metal024",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal063",
+   "url": "https://ambientcg.com/view?id=Metal024",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -793,7 +793,7 @@
    "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -847,10 +847,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plank_flooring",
-   "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plank_flooring",
+   "url": "https://polyhaven.com/a/worn_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -934,16 +934,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway005",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

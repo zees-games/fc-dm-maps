@@ -33,17 +33,7 @@
    "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_tiles_02",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tiles_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 12
+   "uses": 29
   },
   {
    "kind": "texture",
@@ -77,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal036",
+   "name": "pbr_Metal047B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal036",
+   "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -93,14 +83,14 @@
    "url": "https://ambientcg.com/view?id=Ground002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 7
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall_02",
-   "author": "Amal Kumar",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 21
@@ -214,6 +204,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 17
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal036",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal036",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -563,7 +563,17 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 8
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_shard_strips",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -581,16 +591,6 @@
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3

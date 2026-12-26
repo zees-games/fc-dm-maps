@@ -19,7 +19,7 @@ brick/brickwall037d	pbr_Bricks003
 brick/brickwall056a	pbr_Bricks030	
 # Dark grey block wall, drawn as flat concrete.
 concrete/concretewall071a	pbr_brick_wall_08	
-concrete/concretewall071b	pbr_brick_wall_08	
+concrete/concretewall071b	pbr_Bricks043	0.82,0.78,0.76
 concrete/concretewall071c	pbr_brick_wall_08	
 concrete/concretewall071d	pbr_brick_wall_08	
 # Tan siding like 070a, drawn grey.

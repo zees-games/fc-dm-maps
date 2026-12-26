@@ -7,8 +7,8 @@
   "looked_up": 136,
   "drawn": 146,
   "by_tier": {
-   "addon": 52,
-   "default": 53,
+   "addon": 57,
+   "default": 48,
    "fallback": 1,
    "map": 30
   },
@@ -69,17 +69,14 @@
    "wood/blend_shingles003_snow",
    "wood/blend_shingles004_snow",
    "wood/pwtrim2",
-   "wood/shingles001",
    "wood/shingles001a",
    "wood/shingles003",
    "wood/shingles003a",
    "wood/shingles004a",
    "wood/wallpaper02",
    "wood/wood_fence001a",
-   "wood/woodbeam001",
    "wood/woodfloor002",
-   "wood/woodstair02",
-   "wood/woodwall004b"
+   "wood/woodstair02"
   ]
  },
  "models": {
@@ -264,9 +261,9 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 724,
+  "rescaled": 716,
   "boxed": 122,
-  "fits": 649,
+  "fits": 657,
   "fitted_in": 5,
   "unmeasured": 235
  }

@@ -8,13 +8,13 @@ stone/stonewall004a	pbr_white_sandstone_blocks_02
 plaster/cellarwall01c	pbr_stone_wall_04	
 wood/woodfloor006b	pbr_old_wood_floor	
 wood/woodfloor005a	pbr_old_wood_floor	
-ground/flash_ground_blend	pbr_Grass001	
+ground/flash_ground_blend	pbr_Ground023	0.58,0.73,0.62
 stone/stonefloor006a	pbr_cobblestone_pavement	
-stone/stonefloor002b	pbr_rock_tile_floor	
+stone/stonefloor002b	pbr_cobblestone_floor_08	0.88,0.87,0.85
 stone/stonewall036	pbr_stone_tile_wall	
 building_template/building_template028a	pbr_Bricks076B	
 wood/woodwall006a	pbr_old_planks_02	
-wood/shingles004	pbr_RoofingTiles003	
+wood/shingles004	pbr_RoofingTiles007	0.44,0.73,1
 wood/shingles001	pbr_RoofingTiles003	
 wood/shingles003	pbr_RoofingTiles003	
 plaster/wallpaper005	pbr_distressed_painted_planks	

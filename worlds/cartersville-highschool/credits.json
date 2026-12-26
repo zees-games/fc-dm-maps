@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks082B",
+   "name": "pbr_Bricks061",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks082B",
+   "url": "https://ambientcg.com/view?id=Bricks061",
    "source": "ambientCG",
    "attribution": false,
    "uses": 85
@@ -147,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground047",
+   "name": "pbr_Ground023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground047",
+   "url": "https://ambientcg.com/view?id=Ground023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 38
   },
   {
    "kind": "texture",
@@ -167,16 +167,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
    "name": "pbr_grass_path_3",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -187,11 +177,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_granite_tile",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rocks008",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/granite_tile",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rocks008",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 39
   },
@@ -307,11 +297,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rectangular_parquet",
-   "author": "Jenelle van Heerden, Sergej Majboroda",
+   "name": "pbr_WoodFloor035",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_parquet",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=WoodFloor035",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },

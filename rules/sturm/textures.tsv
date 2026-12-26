@@ -8,8 +8,8 @@ rubble/anvil_blend3_wvt_patch	pbr_gravel_concrete_04
 wwii/wallpaper/wallpaper03	pbr_yellow_plaster	
 models/surgeon/blitzgrey	pbr_Metal024	
 # Pass 2: the distant hills drew brown dirt, wallpapers drew mottled mould or peeling paint.
-ground/flash_ground_skybox	pbr_Grass001	
-ground/flash_ground_skyboxtrees	pbr_Grass001	0.89,0.72,1
+ground/flash_ground_skybox	pbr_Ground023	0.58,0.73,0.62
+ground/flash_ground_skyboxtrees	pbr_Ground023	0.58,0.73,0.62
 wood/woodwall006a	pbr_old_planks_02	
 tile/tileroof002a	pbr_roof_tiles_14	
 plaster/wallpaper001	pbr_plastered_wall	

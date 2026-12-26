@@ -24,7 +24,7 @@ wood/woodbeam001	pbr_wood_planks_grey
 wood/woodwall006a	pbr_brown_planks_03	
 wood/woodfloor005a	pbr_old_planks_02	
 wood/woodfloor008a	pbr_dark_wooden_planks	
-ground/pi_ground_blend	pbr_Grass001	
+ground/pi_ground_blend	pbr_Ground023	0.66,0.73,0.49
 rubble/blendrubblegrass001b_avalanche	pbr_Ground045	
 stone/stonewall006a	pbr_stone_wall_04	
 stone/castle01e	pbr_rough_block_wall	

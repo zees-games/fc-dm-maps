@@ -2,8 +2,8 @@
 nature/cliffface002a	pbr_rock_boulder_dry	
 cs_havana/floor02	pbr_Ground094A	
 cs_havana/floor03	pbr_brown_mud	
-cs_havana/dirtfloor009c	pbr_Ground001	
-cs_havana/ground01grass	pbr_Grass004	
+cs_havana/dirtfloor009c	pbr_aerial_ground_rock	0.56,0.6,0.45
+cs_havana/ground01grass	pbr_Ground023	0.71,0.86,0.48
 nature/blenddirtgrass001b	pbr_Ground001	
 nature/blenddirtgrass001b_wvt_patch	pbr_Ground001	
 metal/metalwall070f	pbr_Planks004	

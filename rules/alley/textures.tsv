@@ -4,4 +4,4 @@ shadertest/unlitalphatestedtexturedetail	pbr_MetalWalkway009
 models/de_dust/crates/crate_128x128b	pbr_plywood	
 de_cbble/cratebig01c	pbr_weathered_planks	
 # roam compare: the whitewashed brick walls were drawn as blank speckled plaster.
-brick/brickwall020a	pbr_white_sandstone_blocks_02	
+brick/brickwall020a	pbr_Bricks061	1,1,0.96

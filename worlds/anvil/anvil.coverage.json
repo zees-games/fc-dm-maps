@@ -7,8 +7,8 @@
   "looked_up": 86,
   "drawn": 87,
   "by_tier": {
-   "addon": 25,
-   "default": 44,
+   "addon": 32,
+   "default": 37,
    "map": 17
   },
   "free_by_tier": {
@@ -40,22 +40,16 @@
    "stone/pi_intrimt1",
    "stone/stairoutdoor02",
    "stone/stone_trimv",
-   "stone/stonefloor001",
-   "stone/stonefloor002",
-   "stone/stonefloor002b",
    "stone/stonewall003a",
    "stone/stonewall017",
    "stone/stonewall036",
    "tile/tileroof004_edge",
    "tile/walltrim01",
    "wood/pi_wood3",
-   "wood/shingles001",
    "wood/shingles003",
    "wood/shingles003a",
-   "wood/shingles004",
    "wood/shingles004a",
    "wood/wood_fence001a",
-   "wood/woodbeam001",
    "wood/woodfloor002",
    "wood/woodstair02"
   ]

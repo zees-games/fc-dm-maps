@@ -5,7 +5,7 @@ metal/metalwall018b_cheap	pbr_CorrugatedSteel005
 metal/metalwall018f_cheap	pbr_CorrugatedSteel005	
 cs_assault/metalwall001a	pbr_CorrugatedSteel005	
 metal/metalpipe003a_cheap	pbr_rusty_metal_04	
-cs_assault/assault_brick1	pbr_whitewashed_brick	
+cs_assault/assault_brick1	pbr_Bricks061	1,1,1
 brick/offwlld	pbr_Bricks061	
 brick/offwllbedge	pbr_Bricks061	
 concrete/offflrasnow	pbr_snow_02	

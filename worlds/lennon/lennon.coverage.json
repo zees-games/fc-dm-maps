@@ -7,8 +7,8 @@
   "looked_up": 120,
   "drawn": 153,
   "by_tier": {
-   "addon": 34,
-   "default": 54,
+   "addon": 40,
+   "default": 48,
    "map": 32
   },
   "free_by_tier": {
@@ -60,7 +60,6 @@
    "plaster/plasterwall011b",
    "plaster/plasterwall04b",
    "plaster/stuccowall01",
-   "props/rubberroof002a",
    "rubble/blendrubblegrass001b_avalanche",
    "shelf-2",
    "standard_crates",
@@ -70,9 +69,6 @@
    "stone/cobble_donner001",
    "stone/pi_htrim32",
    "stone/stairoutdoor02",
-   "stone/stonefloor001",
-   "stone/stonefloor002",
-   "stone/stonefloor002b",
    "stone/stonefloor006a2",
    "stone/stonetrim002",
    "stone/stonewall001",
@@ -82,7 +78,6 @@
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall013",
-   "stone/stonewall017",
    "stone/stonewall_kalt02",
    "tile/walltrim01",
    "winerack_small",
@@ -96,7 +91,6 @@
    "wood/woodfloor002",
    "wood/woodstair02",
    "wood/woodtrim001",
-   "wood/woodwall004b",
    "wood/woodwall032e"
   ]
  },

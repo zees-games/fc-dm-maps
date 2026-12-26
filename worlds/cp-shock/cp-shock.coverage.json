@@ -7,8 +7,8 @@
   "looked_up": 59,
   "drawn": 60,
   "by_tier": {
-   "addon": 4,
-   "default": 47,
+   "addon": 6,
+   "default": 45,
    "fallback": 2,
    "map": 6
   },
@@ -54,9 +54,7 @@
    "wood/wood_floor001",
    "wood/wood_wall001",
    "wood/wood_wall002",
-   "wood/wood_wall002b",
-   "wood/wood_wall005b",
-   "wood/wood_wall005d"
+   "wood/wood_wall005b"
   ]
  },
  "models": {

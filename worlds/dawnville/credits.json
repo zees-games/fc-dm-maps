@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete022",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete022",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete043A",
+   "name": "pbr_Rock008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete043A",
+   "url": "https://ambientcg.com/view?id=Rock008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -167,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
+   "name": "pbr_Concrete044D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -197,13 +197,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor056",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor056",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_planks",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -251,16 +251,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Planks037B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Planks018",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks018",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1

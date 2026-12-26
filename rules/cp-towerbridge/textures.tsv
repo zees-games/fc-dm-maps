@@ -13,7 +13,7 @@ metal/ibeam002	pbr_Metal019
 metal/ibeam001b	pbr_Metal019	
 # Pass 2: dark concrete ground, not sandstone paving; smooth brown wall, not pebbles; dark grey buildings, not peeling wood
 # (window facade sets are blocked in the converter, so the distant buildings stay flat).
-concrete/concretefloor010a	pbr_brushed_concrete	
+concrete/concretefloor010a	pbr_Concrete035	0.72,0.66,0.63
 concrete/computerwall004	pbr_clay_plaster	
-building_template/building_template006b	pbr_Concrete044C	
+building_template/building_template006b	pbr_Facade006	0.67,0.62,0.6
 building_template/building_template021e	pbr_Metal027	

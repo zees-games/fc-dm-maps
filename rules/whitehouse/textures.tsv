@@ -3,14 +3,14 @@ brick/brickwall001a	pbr_Bricks003
 stone/stonefloor011a	pbr_PavingStones151	
 nature/cliffface001a	pbr_Rock038	
 cs_italy/marketwall04	pbr_plastered_wall	
-building_template/building_template021a	pbr_Concrete041A	
+building_template/building_template021a	pbr_Concrete044C	0.87,0.88,0.87
 de_cbble/cratebig01	pbr_brown_planks_03	
 stone/stonewall013a	pbr_Bricks024	
 # pass 2: clean concrete for the pink paint patches, textured lawns for the flat grass, dark mottled concrete for the tan cracked floor.
 building_template/building_template007a	pbr_Concrete034	
 building_template/building_template010a	pbr_Concrete034	
-nature/grassfloor002a	pbr_Grass004	
-nature/blendgrassgravel001a	pbr_Grass004	
+nature/grassfloor002a	pbr_Ground023	0.74,0.92,0.64
+nature/blendgrassgravel001a	pbr_Ground023	0.75,0.94,0.67
 de_prodigy/floor05	pbr_Concrete044D	
 # grainy tan plaster above for the room walls (plastered_wall_02 showed panel seams); grey tiles for the kitchen walls (drawn as peeling camo).
 de_piranesi/walltrim01	pbr_granite_tile_04	

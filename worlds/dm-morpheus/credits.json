@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_metal_plate_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Metal047B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal047B",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 162
+   "uses": 117
   },
   {
    "kind": "texture",
@@ -34,6 +34,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 79
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_metal_plate_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_plate_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 45
   },
   {
    "kind": "texture",
@@ -197,10 +207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_pavement_02",
+   "name": "pbr_concrete_tiles_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavement_02",
+   "url": "https://polyhaven.com/a/concrete_tiles_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
@@ -257,13 +267,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxfluorotray",
+   "name": "lib/fxconcretepipe",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 60
+   "uses": 66
   },
   {
    "kind": "model",
@@ -294,16 +304,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 27
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_modular_airduct_circular_01",
-   "author": "Riley Queen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "model",

@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Ground002",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground002",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -27,21 +27,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground023",
+   "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground023",
+   "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -77,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_layers",
-   "author": "Amal Kumar",
+   "name": "pbr_Concrete044D",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_layers",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -154,6 +144,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rocks_ground_01",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rocks_ground_01",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",

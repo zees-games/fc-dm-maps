@@ -1,6 +1,6 @@
 # Map tier for seine-crossing: a cobbled street was drawn as a climbing wall, stone walls as checker tile, peeling plaster, herringbone or marble, a shutter door as wood.
 stone/stonefloor011a	pbr_PavingStones025	
-de_aztec/stonework05	pbr_Bricks084	
+de_aztec/stonework05	pbr_stone_wall	0.91,0.95,0.96
 building_template/building_template002a	pbr_Bricks024	
 building_template/building_template002g	pbr_Bricks024	
 concrete/concretewall001a	pbr_Concrete034	

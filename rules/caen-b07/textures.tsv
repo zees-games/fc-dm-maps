@@ -1,5 +1,5 @@
 # Map tier for caen-b07: stone floors took a wall set and wood shingles took painted planks; pin the kinds the names say.
-stone/stonefloor001	pbr_cobblestone_pavement	
+stone/stonefloor001	pbr_cobblestone_floor_03	0.87,0.86,0.86
 wood/woodshingles002a	pbr_RoofingTiles009	
 # Ground, rubble and masonry: grey rubble drew painted plaster or wallpaper, dark grass-dirt drew red flower dirt, red brick drew black, coursed rubble stone drew paving (map-refill, sheet-picked).
 # The four nature/ and *_blend* displacement rows are not drawn yet: blends ignore map pins in gs-map-convert (see map-conversion-routine).
@@ -12,7 +12,7 @@ rubble/blend_donner_rubble1_rubble001	pbr_rocks_ground_01
 rubble/rubble001	pbr_concrete_debris	
 rubble/rubble002	pbr_concrete	
 stone/stonewall002a	pbr_rock_wall_06	
-stone/stonewall002	pbr_rock_wall_06	
+stone/stonewall002	pbr_cobblestone_floor_08	1,1,1
 plaster/stuccowall01	pbr_dirty_concrete	
 spineroyal/tudor/tudora3_spi	pbr_plastered_wall	
 spineroyal/destruction/destruct_wallpr1_spi	pbr_plastered_wall	

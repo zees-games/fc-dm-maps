@@ -1,10 +1,10 @@
 # Map tier for aim-forts, picked against the originals.
 stone/stonefloor011a	pbr_cobblestone_pavement
-de_tides/tides_floor_stone_1	pbr_Bricks075A
+de_tides/tides_floor_stone_1	pbr_cobblestone_floor_08	0.79,0.83,0.82
 stone/stonewall006a	pbr_stone_wall_04
 de_dust/stonewall02a	pbr_white_sandstone_blocks_02
 de_dust/stonewall02b	pbr_white_sandstone_blocks_02
-cs_havana/ground01grass	pbr_Grass001
+cs_havana/ground01grass	pbr_Ground023	0.71,0.86,0.48
 de_dust/sitebwall10a	pbr_plastered_wall_02
 de_dust/sitebwall10b	pbr_white_sandstone_blocks_02
 de_dust/sitebwall12a	pbr_grey_plaster_02

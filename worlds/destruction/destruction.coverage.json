@@ -17,10 +17,14 @@
    "default": 4
   },
   "nearest_photo": [
+   "brick/morwllg",
    "cs_italy/tileroof01trim",
+   "de_chateau/brickiend01a",
+   "de_train/train_brick_wall_trim",
    "destruction/door_001",
    "metal/offroofa",
    "realworldtextures/new/woodfloor_a03",
+   "realworldtextures/newer/0/bricks_0_07",
    "realworldtextures/newer/1/grass_1_11",
    "wood/infflra",
    "wood/milbeams001",

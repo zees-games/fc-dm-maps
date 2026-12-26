@@ -5,14 +5,14 @@
  "sha256": "e7c030b42aa09353d1815c0b4d3e732720d66fa8f09552dbcd81d326532edd83",
  "textures": {
   "looked_up": 92,
-  "drawn": 96,
+  "drawn": 97,
   "by_tier": {
-   "addon": 33,
-   "default": 44,
+   "addon": 42,
+   "default": 35,
    "map": 15
   },
   "free_by_tier": {
-   "addon": 92,
+   "addon": 93,
    "default": 2,
    "nearest": 1
   },
@@ -31,35 +31,27 @@
    "plaster/plaster004wall30",
    "plaster/wallpaper004",
    "plaster/wallpaper005",
-   "props/tarpaperroof002a",
    "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt001a_avalanche",
    "stone/cobble_donner001",
-   "stone/stonefloor002",
    "stone/stonestair001a",
    "stone/stonetrim001",
    "stone/stonewall001a",
-   "stone/stonewall002",
    "stone/stonewall002b",
    "stone/stonewall003a",
    "stone/stonewall010a",
    "stone/stonewall010b",
-   "stone/stonewall017",
    "stone/stonewall029b",
    "wood/pwtrim1",
    "wood/pwtrim2",
-   "wood/shingles001",
    "wood/shingles001a",
    "wood/shingles003",
    "wood/shingles003a",
    "wood/shingles004a",
    "wood/wood_fence001a",
    "wood/wood_ladder001",
-   "wood/woodbeam001",
    "wood/woodceiling002a",
-   "wood/woodfloor002",
-   "wood/woodwall004b",
-   "wood/woodwall028a"
+   "wood/woodfloor002"
   ]
  },
  "models": {

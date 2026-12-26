@@ -12,7 +12,7 @@ dart/marketwall05b	pbr_concrete_pavers
 dart/it_wall04b	pbr_plaster_stone_wall_01	
 nature/hay001	pbr_ThatchedRoof002A	
 wood/wooddoor014b	pbr_weathered_planks	
-ground/flash_ground_blend	pbr_Grass001	
+ground/flash_ground_blend	pbr_Ground023	0.58,0.73,0.62
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.
 # Plain walls: the pitted, honeycomb and grid sets read as a stamped pattern on big faces (roam, against the originals).
 plaster/plasterwall010	pbr_yellow_plaster	

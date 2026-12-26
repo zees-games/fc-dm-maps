@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_brown_planks_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks004",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/brown_planks_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 5
   },

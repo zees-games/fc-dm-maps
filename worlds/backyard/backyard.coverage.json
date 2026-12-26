@@ -7,8 +7,8 @@
   "looked_up": 45,
   "drawn": 50,
   "by_tier": {
-   "addon": 26,
-   "default": 16,
+   "addon": 27,
+   "default": 15,
    "map": 3
   },
   "free_by_tier": {
@@ -23,7 +23,6 @@
    "de_chateau/floor01",
    "nature/blendmilground008_2_plants",
    "nature/blendmilground011_2",
-   "nature/blendmilground019_rock002",
    "nature/blendproddirtgrass",
    "nature/blendsandrock004c",
    "stone/blendstonefloor003asphalt",

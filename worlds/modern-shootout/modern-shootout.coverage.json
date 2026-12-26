@@ -7,8 +7,8 @@
   "looked_up": 162,
   "drawn": 165,
   "by_tier": {
-   "addon": 107,
-   "default": 33,
+   "addon": 109,
+   "default": 31,
    "fallback": 1,
    "map": 21
   },
@@ -17,7 +17,6 @@
    "default": 10
   },
   "nearest_photo": [
-   "brick/brickwall040b",
    "concrete/concretewall007d",
    "concrete/concretewall061a",
    "concrete/concretewall071f",
@@ -30,9 +29,9 @@
    "de_dust/groundsand_blend",
    "de_dust/picrate2",
    "de_train/blendgrassdirt001a",
+   "metal/metalroof005a",
    "nature/blendcliffgrass001a",
    "nature/blendgrassdirt001a",
-   "nature/grassfloor002a",
    "plaster/milwall001",
    "props/signwarning001c",
    "shadertest/sphericalenvmap",

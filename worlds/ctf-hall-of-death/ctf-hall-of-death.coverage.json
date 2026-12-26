@@ -7,8 +7,8 @@
   "looked_up": 32,
   "drawn": 32,
   "by_tier": {
-   "addon": 1,
-   "default": 22,
+   "addon": 2,
+   "default": 21,
    "map": 9
   },
   "free_by_tier": {
@@ -31,7 +31,6 @@
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tileblue01",
-   "wood/grain_elevator_silo_10d",
    "wood/wood_wall002",
    "wood/wood_wall003",
    "wood/wood_wall006"

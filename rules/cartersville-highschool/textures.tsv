@@ -1,11 +1,11 @@
 # Map tier for cartersville-highschool: red brick, grey ashlar, ceiling tile, plain concrete and painted metal took sets that lost the pattern or colour.
-brick/brickwall056a	pbr_Bricks082B	
+brick/brickwall056a	pbr_Bricks061	0.95,0.76,0.7
 cs_italy/castflt	pbr_stone_tile_wall	
 tile/ceilingtilea	pbr_Tiles039	
 concrete/concretefloor026a	pbr_Concrete023	
 concrete/concretewall039a	pbr_Concrete044D	
 cs_italy/marketwall01e	pbr_Concrete012	
-de_piranesi/marblefloor06	pbr_granite_tile	
+de_piranesi/marblefloor06	pbr_Rocks008	0.95,0.92,0.95
 models/props_pipes/pipemetal004b	pbr_rusty_metal_04	
 models/props_junk/trashdumpster01a	pbr_green_metal_rust	
 ground/blendsnow_conc	pbr_Snow007C	

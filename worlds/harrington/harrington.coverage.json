@@ -7,8 +7,8 @@
   "looked_up": 153,
   "drawn": 155,
   "by_tier": {
-   "addon": 49,
-   "default": 83,
+   "addon": 60,
+   "default": 72,
    "map": 21
   },
   "free_by_tier": {
@@ -49,16 +49,12 @@
    "stone/pi_htrim32",
    "stone/stairoutdoor02",
    "stone/stone_trimv",
-   "stone/stonefloor001",
-   "stone/stonefloor002",
-   "stone/stonefloor002b",
    "stone/stonetrim002",
    "stone/stonewall005",
    "stone/stonewall005b",
    "stone/stonewall010b",
    "stone/stonewall013",
    "stone/stonewall014",
-   "stone/stonewall017",
    "stone/stonewall017a",
    "stone/stonewall053a",
    "stone/stonewall055a",
@@ -67,24 +63,19 @@
    "tile/walltrim01",
    "wood/pi_wood3",
    "wood/pwtrim2",
-   "wood/shingles001",
    "wood/shingles001a",
    "wood/shingles003",
    "wood/shingles003a",
-   "wood/shingles004",
    "wood/shingles004a",
-   "wood/shingles005",
    "wood/shingles005a",
    "wood/wallpaper02",
    "wood/wood_fence001a",
-   "wood/woodbeam001",
    "wood/wooddoor026a",
    "wood/woodfloor002",
    "wood/woodfloor03",
    "wood/woodstair002a_cheap",
    "wood/woodstair02",
-   "wood/woodtrim001",
-   "wood/woodwall004b"
+   "wood/woodtrim001"
   ]
  },
  "models": {

@@ -1,14 +1,14 @@
 # Map tier for modern-shootout: bare rock cliffs were drawn as cobblestone, paving stones and brick.
 nature/rockwall009b	pbr_aerial_ground_rock	
-nature/rockwall010b	pbr_Rock050	
-nature/portcliff001	pbr_aerial_ground_rock	
+nature/rockwall010b	pbr_Rock026	0.73,0.73,0.76
+nature/portcliff001	pbr_Rock026	0.65,0.57,0.52
 # Havana boarded concrete ceiling was drawn as peeling brick plaster; the weathered stone moulding as rusty metal.
 cs_havana/ceiling02	pbr_Concrete035	
 cs_havana/offtrima	pbr_Concrete019	
 nature/blendgrassdirt001a	pbr_Ground059	
 # Pass 2: the grey cliff was drawn as cobblestone, stonework as checker tiles, the grey block wall as boards, the windowed backdrop
 # buildings as blotched plaster, the concrete roof as clay plaster and the log posts as flat dark boards.
-nature/blendcliffgrass001a	pbr_gray_rocks	
+nature/blendcliffgrass001a	pbr_Rock026	0.87,0.83,0.78
 de_aztec/stonework05	pbr_rough_block_wall	
 concrete/concretewall071d	pbr_concrete_wall_008	
 buildings/gen12	pbr_Facade018A	

@@ -6,7 +6,7 @@ stone/stonewall002a	pbr_stone_wall
 stone/stonewall025a	pbr_stone_wall_04	
 stone/stonewall014	pbr_Bricks075A	
 wood/shingles004	pbr_patterned_slate_tiles	
-wood/woodfence001	pbr_wood_planks_grey	
+wood/woodfence001	pbr_worn_planks	0.7,0.84,0.92
 wood/woodfloor005a	pbr_old_planks_02	
 wood/woodfloor006b	pbr_old_planks_02	
 wood/roof_broken2	pbr_weathered_planks	

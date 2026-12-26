@@ -5,15 +5,15 @@
  "sha256": "37c6186be70df1e9bde12a665d8d53ada230fe92be7ee67ce6bec0a518f2c61a",
  "textures": {
   "looked_up": 203,
-  "drawn": 206,
+  "drawn": 207,
   "by_tier": {
-   "addon": 55,
-   "default": 73,
+   "addon": 60,
+   "default": 68,
    "fallback": 44,
    "map": 31
   },
   "free_by_tier": {
-   "addon": 191,
+   "addon": 192,
    "default": 15
   },
   "nearest_photo": [
@@ -22,7 +22,6 @@
    "brick/brickwall002b",
    "brick/brickwall014b",
    "brick/brickwall031d",
-   "brick/brickwall040b",
    "building_template/building_template028b",
    "building_template/building_template028d",
    "building_template/building_template028i",
@@ -63,6 +62,7 @@
    "dod_dijon/services/moulins",
    "dod_dijon/shops/cordonnier",
    "ground/cellarfloor01",
+   "ground/flash_ground_blend",
    "ground/pi_groundw",
    "lostcoast/models/props_monastery/altar",
    "lostcoast/models/props_monastery/candlestick",
@@ -109,7 +109,6 @@
    "stone/castle01d",
    "stone/pi_curbb",
    "stone/stairoutdoor01",
-   "stone/stonefloor001",
    "stone/stonewall001",
    "stone/stonewall010a",
    "stone/stonewall010b",
@@ -125,11 +124,9 @@
    "wood/pwtrim2",
    "wood/shingles006",
    "wood/wood_fence001a",
-   "wood/woodbeam001",
    "wood/woodfloor002",
    "wood/woodfloor03",
-   "wood/woodstair02",
-   "wood/woodwall004b"
+   "wood/woodstair02"
   ]
  },
  "models": {

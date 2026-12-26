@@ -7,7 +7,8 @@
   "looked_up": 37,
   "drawn": 36,
   "by_tier": {
-   "default": 25,
+   "addon": 2,
+   "default": 23,
    "map": 12
   },
   "free_by_tier": {
@@ -30,11 +31,9 @@
    "wood/wood_floor001",
    "wood/wood_floor002",
    "wood/wood_wall002",
-   "wood/wood_wall002b",
    "wood/wood_wall004",
    "wood/wood_wall005a",
    "wood/wood_wall005b",
-   "wood/wood_wall005d",
    "wood/wood_wall006"
   ]
  },

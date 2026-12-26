@@ -7,8 +7,8 @@
   "looked_up": 87,
   "drawn": 88,
   "by_tier": {
-   "addon": 4,
-   "default": 65,
+   "addon": 8,
+   "default": 61,
    "map": 18
   },
   "free_by_tier": {
@@ -27,7 +27,6 @@
    "concrete/concretewall002e",
    "concrete/concretewall003c",
    "concrete/concretewall005",
-   "concrete/concretewall009",
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall013",
@@ -67,18 +66,15 @@
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14b",
-   "wood/grain_elevator_facade_14c",
    "wood/grain_elevator_silo_10a",
    "wood/grain_elevator_silo_10b",
    "wood/wood_bridge001",
    "wood/wood_bridge002",
    "wood/wood_floor001",
    "wood/wood_wall002",
-   "wood/wood_wall002b",
    "wood/wood_wall003",
    "wood/wood_wall005a",
    "wood/wood_wall005b",
-   "wood/wood_wall005d",
    "wood/wood_wall006"
   ]
  },

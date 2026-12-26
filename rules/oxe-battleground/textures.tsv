@@ -5,7 +5,7 @@ metal/metalhull003a	pbr_Metal028
 metal/metalwall061f	pbr_Metal028	
 # pass 2: the arena floor drew tan gravel patches and lime turf, the concrete walls repeating brown blotches, the perimeter walls spotless, the ladder as blue brick.
 nature/blendgrassgravel003a	pbr_Grass004	#a8a3d0
-de_chateau/rockf_blend	pbr_aerial_ground_rock	#9caaa2
+de_chateau/rockf_blend	pbr_Rock008	1,0.92,0.68
 concrete/concretewall034a	pbr_Concrete036	
 concrete/concretewall044a	pbr_Concrete034	#c3c3b8
 metal/metalladder001a	pbr_painted_metal_shutter	#6b6663

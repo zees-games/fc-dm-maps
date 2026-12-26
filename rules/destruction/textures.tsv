@@ -1,9 +1,9 @@
 # Map tier for destruction: walls and roofs drew as diamond-patterned brick, marble, floor tiles, concrete blocks and parquet.
-de_tides/tides_brick_wall_d	pbr_Bricks076B	
+de_tides/tides_brick_wall_d	pbr_Bricks040	0.92,0.92,0.87
 cs_havana/stonework01	pbr_white_sandstone_blocks_02	
 tile/tileroof002a	pbr_RoofingTiles007	
 de_cbble/cobbleroad01	pbr_cobblestone_floor_03	
-brick/brickwall020a	pbr_whitewashed_brick	
+brick/brickwall020a	pbr_Bricks061	1,1,0.96
 cs_havana/tunnelplaster02d	pbr_plaster_grey_04	
 wood/woodfloor007a	pbr_old_planks_02	
 wood/woodfloor007a_c17	pbr_old_planks_02	

@@ -7,8 +7,8 @@
   "looked_up": 45,
   "drawn": 45,
   "by_tier": {
-   "addon": 19,
-   "default": 15,
+   "addon": 20,
+   "default": 14,
    "fallback": 2,
    "map": 9
   },
@@ -17,7 +17,6 @@
    "default": 6
   },
   "nearest_photo": [
-   "concrete/concretefloor020b",
    "models/mapmodels/barbed_wire/wood1",
    "models/mapmodels/flags/axisflag",
    "models/props_c17/paper01",

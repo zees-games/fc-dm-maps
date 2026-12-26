@@ -5,14 +5,14 @@
  "sha256": "10fd38aefc4d5911c950804908c3bb63b10ab233b78616f75b6f509ad0c95bfb",
  "textures": {
   "looked_up": 62,
-  "drawn": 61,
+  "drawn": 62,
   "by_tier": {
-   "addon": 3,
-   "default": 46,
+   "addon": 5,
+   "default": 44,
    "map": 13
   },
   "free_by_tier": {
-   "addon": 56,
+   "addon": 57,
    "default": 5
   },
   "nearest_photo": [
@@ -42,8 +42,8 @@
    "metal/wall021",
    "metal/wall029",
    "metal/wall029b",
+   "nature/blendgroundtogravel001",
    "nature/dirtground002",
-   "nature/dirtground004",
    "nature/dirtground_canyon4",
    "props/metaldoor01_192",
    "props/metaldoor01_96",
@@ -56,7 +56,6 @@
    "wood/wood_bridge001",
    "wood/wood_wall001",
    "wood/wood_wall002",
-   "wood/wood_wall002b",
    "wood/wood_wall006"
   ]
  },

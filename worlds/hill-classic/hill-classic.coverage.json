@@ -7,8 +7,8 @@
   "looked_up": 58,
   "drawn": 71,
   "by_tier": {
-   "addon": 18,
-   "default": 23,
+   "addon": 21,
+   "default": 20,
    "fallback": 2,
    "map": 15
   },
@@ -42,15 +42,12 @@
    "plaster/marketwall06c",
    "stone/pi_archt32b",
    "stone/stairoutdoor02",
-   "stone/stonefloor002",
-   "stone/stonefloor002b",
    "stone/stonetrim001a",
    "stone/stonetrim002",
    "wicked_custom/blend_grassdirt",
    "wicked_custom/blend_grassdirt2",
    "wicked_custom/blend_grassrock2",
    "wood/shingles006a",
-   "wood/woodbeam001",
    "wood/woodfloor002",
    "wood/woodstair02"
   ]

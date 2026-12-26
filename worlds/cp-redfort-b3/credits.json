@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 56
+   "uses": 52
   },
   {
    "kind": "texture",
@@ -73,7 +73,17 @@
    "url": "https://ambientcg.com/view?id=Wood085B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 21
+   "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Planks016",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Planks016",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -124,6 +134,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/worn_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",

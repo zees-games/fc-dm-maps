@@ -5,15 +5,15 @@
  "sha256": "fdb4c46ba3e0ee5cafa8420d0bd1de61cebd9ca8621f0acc14df94004b3b112e",
  "textures": {
   "looked_up": 201,
-  "drawn": 236,
+  "drawn": 237,
   "by_tier": {
-   "addon": 46,
-   "default": 114,
+   "addon": 56,
+   "default": 104,
    "fallback": 6,
    "map": 35
   },
   "free_by_tier": {
-   "addon": 220,
+   "addon": 221,
    "default": 13,
    "nearest": 2
   },
@@ -101,11 +101,8 @@
    "stone/pi_intrimt2",
    "stone/stairoutdoor02",
    "stone/stone_trimv",
-   "stone/stonefloor001",
-   "stone/stonefloor002b",
    "stone/stonefloor003a",
    "stone/stonefloor003b",
-   "stone/stonewall002",
    "stone/stonewall002b",
    "stone/stonewall003a",
    "stone/stonewall004",
@@ -146,16 +143,12 @@
    "wood/pi_wood3",
    "wood/shingles002a",
    "wood/shingles003",
-   "wood/shingles004",
    "wood/wood_fence001a",
    "wood/wood_ladder001",
-   "wood/woodbeam001",
    "wood/woodfloor001a",
    "wood/woodfloor002",
    "wood/woodfloor03",
-   "wood/woodshingles002a",
    "wood/woodstair02",
-   "wood/woodwall004b",
    "wood/woodwall032e"
   ]
  },

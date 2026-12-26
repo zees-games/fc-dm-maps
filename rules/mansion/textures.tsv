@@ -6,11 +6,11 @@ source_studios/wallplaster01c	pbr_PaintedPlaster017
 building_template/building_template002e	pbr_stone_tile_wall	0.95,0.95,0.94
 building_template/building_template002l	pbr_stone_tile_wall	0.95,0.95,0.94
 building_template/building_template002o	pbr_stone_tile_wall	0.95,0.95,0.94
-building_template/building_template003b	pbr_Bricks008	0.9,0.9,0.9
+building_template/building_template003b	pbr_Facade018A	1,1,1
 de_chateau/interiortile03	pbr_Tiles141	0.9,0.92,0.95
 de_chateau/stairmarble01	pbr_Marble018	0.78,0.77,0.72
-de_tides/tides_grass_a	pbr_Grass004	
-cs_havana/ground01grass	pbr_Grass004	
+de_tides/tides_grass_a	pbr_Ground023	0.75,0.94,0.67
+cs_havana/ground01grass	pbr_Ground023	0.71,0.86,0.48
 de_piranesi/castle02	pbr_stone_wall_05	1.2,1.05,0.95
 de_piranesi/castle02a	pbr_stone_wall_05	1.2,1.05,0.95
 de_piranesi/castle02d	pbr_stone_wall_05	1.2,1.05,0.95

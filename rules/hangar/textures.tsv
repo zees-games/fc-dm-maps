@@ -30,7 +30,7 @@ de_train/train_cement_floor_01	pbr_Concrete012
 de_train/train_cement_floor_02	pbr_Concrete030	
 de_train/train_cement_floor_03	pbr_Concrete032	
 concrete/concretefloor039a	pbr_Concrete012	
-de_nuke/nukroof01	pbr_Concrete032	
+de_nuke/nukroof01	pbr_Metal047B	0.67,0.8,0.82
 de_nuke/nukmetwallp	pbr_Bricks035	
 de_train/train_brick_wall_02	pbr_whitewashed_brick	
 de_train/train_brick_wall_04	pbr_whitewashed_brick	

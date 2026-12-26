@@ -1,5 +1,5 @@
 # omaha-v2 texture pins (previewed with tools/texture_sheet.py --try)
-nature/cliffface001a	pbr_Rock060	
+nature/cliffface001a	pbr_Rock026	0.6,0.57,0.5
 metal/metalgrate011a	pbr_MetalWalkway006	
 metal/metalgrate002a	pbr_MetalWalkway009	
 # plain grey-brown steel: every metal set is heavy rust or bright

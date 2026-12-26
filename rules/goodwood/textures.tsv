@@ -1,7 +1,7 @@
 # Map tier for goodwood: stone floors took a wall set and wood shingles took painted planks; pin the kinds the names say.
-stone/stonefloor001	pbr_cobblestone_pavement	
+stone/stonefloor001	pbr_cobblestone_floor_03	0.87,0.86,0.86
 wood/woodshingles002a	pbr_RoofingTiles009	
-rubble/donner_rubble1	pbr_Rocks003	
+rubble/donner_rubble1	pbr_rocks_ground_01	0.88,0.94,0.91
 # Half-timber, rubble and damaged walls the map packs itself, plus colour mismatches; nearest free set by eye.
 rubble/blend_donner_rubble1_dirtfloor013a	pbr_rocks_ground_01	
 rubble/blend_donner_rubble1_rubble001	pbr_rocks_ground_01	

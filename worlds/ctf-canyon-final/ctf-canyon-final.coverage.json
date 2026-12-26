@@ -7,8 +7,8 @@
   "looked_up": 76,
   "drawn": 77,
   "by_tier": {
-   "addon": 4,
-   "default": 52,
+   "addon": 5,
+   "default": 51,
    "map": 20
   },
   "free_by_tier": {
@@ -52,7 +52,6 @@
    "models/props_farm/wood_beam03",
    "models/props_skybox/concretefloor007",
    "nature/blendgroundtograss002",
-   "nature/dirtground004",
    "nature/rockwall003",
    "nature/rockwall006",
    "props/plasticwall002a",

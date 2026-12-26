@@ -7,8 +7,8 @@
   "looked_up": 32,
   "drawn": 35,
   "by_tier": {
-   "addon": 4,
-   "default": 26,
+   "addon": 7,
+   "default": 23,
    "fallback": 2
   },
   "free_by_tier": {
@@ -21,8 +21,6 @@
    "concrete/concretefloor003",
    "medieval/cobblestone001_trim",
    "medieval/stonetrim001a",
-   "medieval/stonewall001a",
-   "medieval/wood_shingles02",
    "medieval/woodbeamwall001a",
    "medieval/woodbeamwall001b",
    "medieval/woodbeamwall002a",
