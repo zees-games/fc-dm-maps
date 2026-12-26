@@ -14,7 +14,7 @@
    "team": "",
    "respawn_sec": 30,
    "abandon_sec": 60,
-   "enabled": true
+   "enabled": false
   },
   {
    "id": "pad-2",
@@ -28,7 +28,7 @@
    "team": "",
    "respawn_sec": 30,
    "abandon_sec": 60,
-   "enabled": true
+   "enabled": false
   },
   {
    "id": "pad-3",
@@ -42,7 +42,7 @@
    "team": "",
    "respawn_sec": 30,
    "abandon_sec": 60,
-   "enabled": true
+   "enabled": false
   },
   {
    "id": "pad-4",
@@ -56,7 +56,7 @@
    "team": "",
    "respawn_sec": 30,
    "abandon_sec": 60,
-   "enabled": true
+   "enabled": false
   }
  ]
 }

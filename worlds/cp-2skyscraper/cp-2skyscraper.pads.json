@@ -28,7 +28,7 @@
    "team": "",
    "respawn_sec": 30,
    "abandon_sec": 60,
-   "enabled": true
+   "enabled": false
   }
  ]
 }
