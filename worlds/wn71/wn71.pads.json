@@ -1,0 +1,10 @@
+{
+	"format": "gs-vehicle-pads",
+	"version": 1,
+	"vehicle_pads": [
+		{"id":"gunboat-1","vehicle":"gunboat","pos":[-0.02,0.0,37.5],"yaw":225,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"gunboat-2","vehicle":"gunboat","pos":[-42.02,0.0,55.5],"yaw":270,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":16,"max_players":0,"category":""},
+		{"id":"gunboat-3","vehicle":"gunboat","pos":[41.98,0.0,55.5],"yaw":0,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"gunboat-4","vehicle":"gunboat","pos":[-54.02,0.0,31.5],"yaw":180,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":16,"max_players":0,"category":""}
+	]
+}

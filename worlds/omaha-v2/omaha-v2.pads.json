@@ -1,0 +1,13 @@
+{
+	"format": "gs-vehicle-pads",
+	"version": 1,
+	"vehicle_pads": [
+		{"id":"gunboat-1","vehicle":"gunboat","pos":[51.6,4.88,-183.71],"yaw":270,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"gunboat-2","vehicle":"gunboat","pos":[144.44,4.88,-54.89],"yaw":90,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"gunboat-3","vehicle":"gunboat","pos":[66.98,4.88,-186.71],"yaw":270,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":16,"max_players":0,"category":""},
+		{"id":"gunboat-4","vehicle":"gunboat","pos":[144.44,4.88,-45.89],"yaw":90,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":16,"max_players":0,"category":""},
+		{"id":"random-1","vehicle":"random","pos":[129.0,5.62,-120.0],"yaw":180,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":12,"max_players":0,"category":""},
+		{"id":"random-2","vehicle":"random","pos":[138.0,4.96,-108.0],"yaw":45,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":14,"max_players":0,"category":""},
+		{"id":"random-3","vehicle":"random","pos":[129.0,7.78,-84.0],"yaw":270,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":18,"max_players":0,"category":""}
+	]
+}

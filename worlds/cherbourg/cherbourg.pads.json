@@ -1,62 +1,10 @@
 {
- "format": "gs-vehicle-pads",
- "version": 1,
- "vehicle_pads": [
-  {
-   "id": "tank-1",
-   "vehicle": "tank",
-   "pos": [
-    57.5,
-    -2.44,
-    44.9
-   ],
-   "yaw": 90.0,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": false
-  },
-  {
-   "id": "tank-2",
-   "vehicle": "tank",
-   "pos": [
-    -42.5,
-    -5.49,
-    -43.1
-   ],
-   "yaw": 270.0,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": false
-  },
-  {
-   "id": "humvee-1",
-   "vehicle": "humvee",
-   "pos": [
-    -14.5,
-    -5.49,
-    -47.1
-   ],
-   "yaw": 90.0,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": false
-  },
-  {
-   "id": "motorcycle-1",
-   "vehicle": "motorcycle",
-   "pos": [
-    33.5,
-    -2.44,
-    44.9
-   ],
-   "yaw": 270.0,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": false
-  }
- ]
+	"format": "gs-vehicle-pads",
+	"version": 1,
+	"vehicle_pads": [
+		{"id":"motorcycle-1","vehicle":"motorcycle","pos":[-33.0,-5.13,18.0],"yaw":180,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-2","vehicle":"motorcycle","pos":[69.0,-5.33,21.0],"yaw":0,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-3","vehicle":"motorcycle","pos":[-21.0,-5.0,33.0],"yaw":90,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":10,"max_players":0,"category":""},
+		{"id":"motorcycle-4","vehicle":"motorcycle","pos":[21.0,-8.84,21.0],"yaw":135,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":10,"max_players":0,"category":""}
+	]
 }

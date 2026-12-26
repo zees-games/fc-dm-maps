@@ -1,0 +1,17 @@
+{
+	"format": "gs-vehicle-pads",
+	"version": 1,
+	"vehicle_pads": [
+		{"id":"humvee-1","vehicle":"humvee","pos":[6.0,-3.64,9.0],"yaw":180,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"humvee-2","vehicle":"humvee","pos":[-6.0,-4.98,15.0],"yaw":135,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-1","vehicle":"motorcycle","pos":[6.0,1.64,-60.0],"yaw":270,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-2","vehicle":"motorcycle","pos":[-12.0,-5.88,42.0],"yaw":90,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-3","vehicle":"motorcycle","pos":[15.0,1.53,-57.0],"yaw":45,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":6,"max_players":0,"category":""},
+		{"id":"motorcycle-4","vehicle":"motorcycle","pos":[-21.0,-5.75,42.0],"yaw":0,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":6,"max_players":0,"category":""},
+		{"id":"motorcycle-5","vehicle":"motorcycle","pos":[-3.0,-3.77,6.0],"yaw":180,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":10,"max_players":0,"category":""},
+		{"id":"motorcycle-6","vehicle":"motorcycle","pos":[0.0,-4.22,12.0],"yaw":270,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":10,"max_players":0,"category":""},
+		{"id":"random-1","vehicle":"random","pos":[-36.0,-3.65,12.0],"yaw":225,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":12,"max_players":0,"category":""},
+		{"id":"random-2","vehicle":"random","pos":[21.0,-3.75,12.0],"yaw":135,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":14,"max_players":0,"category":""},
+		{"id":"random-3","vehicle":"random","pos":[-24.0,-3.78,9.0],"yaw":135,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":18,"max_players":0,"category":""}
+	]
+}

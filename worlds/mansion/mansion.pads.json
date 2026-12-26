@@ -1,0 +1,19 @@
+{
+	"format": "gs-vehicle-pads",
+	"version": 1,
+	"vehicle_pads": [
+		{"id":"humvee-1","vehicle":"humvee","pos":[33.0,1.52,54.0],"yaw":90,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"humvee-2","vehicle":"humvee","pos":[42.0,1.52,-24.0],"yaw":90,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":14,"max_players":0,"category":""},
+		{"id":"motorcycle-1","vehicle":"motorcycle","pos":[-36.0,1.52,-24.0],"yaw":225,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-2","vehicle":"motorcycle","pos":[-36.0,1.52,54.0],"yaw":315,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":6,"max_players":0,"category":""},
+		{"id":"motorcycle-3","vehicle":"motorcycle","pos":[42.0,1.52,15.0],"yaw":135,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":10,"max_players":0,"category":""},
+		{"id":"random-1","vehicle":"random","pos":[-3.0,1.52,51.0],"yaw":90,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":12,"max_players":0,"category":""},
+		{"id":"random-2","vehicle":"random","pos":[6.0,1.52,-24.0],"yaw":270,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":14,"max_players":0,"category":""},
+		{"id":"random-3","vehicle":"random","pos":[-36.0,1.52,18.0],"yaw":0,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":18,"max_players":0,"category":""},
+		{"id":"humvee-3","vehicle":"humvee","pos":[21.0,1.52,33.0],"yaw":0,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"humvee-4","vehicle":"humvee","pos":[-21.0,1.52,-6.0],"yaw":270,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":14,"max_players":0,"category":""},
+		{"id":"motorcycle-4","vehicle":"motorcycle","pos":[27.0,1.52,-6.0],"yaw":135,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"motorcycle-5","vehicle":"motorcycle","pos":[-21.0,1.52,39.0],"yaw":0,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":6,"max_players":0,"category":""},
+		{"id":"motorcycle-6","vehicle":"motorcycle","pos":[42.0,1.52,36.0],"yaw":45,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":10,"max_players":0,"category":""}
+	]
+}

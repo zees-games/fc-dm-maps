@@ -75,6 +75,10 @@ Capture the flag needs room: each base needs its own spawns and a flag home, and
 
 `cp-orange-x3` is a Team Fortress 2 control point map. Every Valve texture and model is replaced by a free one (CC0), and none of the original art ships. Its team spawns become `red` and `blue` spawns, and `zones/cp-orange-x3.json` places a flag marker at each side's last control point.
 
+## Vehicle pads
+
+`worlds/<id>/<id>.pads.json` holds a map's default vehicle spawns (gs-vehicle's pads format; vehicles stay off unless the server or start menu turns them on). Write them with game-fatal-contact's `tools/place_pads.tscn` and `tools/pads_from_log.py`, never by hand: every pad is probed for floor, clearance and a way out. Maps that get none are listed with the reason in [tools/vehicle_pads_none.tsv](tools/vehicle_pads_none.tsv).
+
 ## Quality and ongoing improvement
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.

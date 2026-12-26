@@ -1,48 +1,13 @@
 {
- "format": "gs-vehicle-pads",
- "version": 1,
- "vehicle_pads": [
-  {
-   "id": "pad-1",
-   "vehicle": "tank",
-   "pos": [
-    -122.0,
-    0.0,
-    102.1
-   ],
-   "yaw": 270,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": true
-  },
-  {
-   "id": "pad-2",
-   "vehicle": "humvee",
-   "pos": [
-    -90.0,
-    0.0,
-    146.1
-   ],
-   "yaw": 270,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": true
-  },
-  {
-   "id": "pad-3",
-   "vehicle": "motorcycle",
-   "pos": [
-    -134.0,
-    0.0,
-    86.1
-   ],
-   "yaw": 270,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": true
-  }
- ]
+	"format": "gs-vehicle-pads",
+	"version": 1,
+	"vehicle_pads": [
+		{"id":"gunboat-1","vehicle":"gunboat","pos":[-38.65,-0.06,108.41],"yaw":0,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"gunboat-2","vehicle":"gunboat","pos":[-23.65,-0.06,132.41],"yaw":45,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":0,"max_players":0,"category":""},
+		{"id":"gunboat-3","vehicle":"gunboat","pos":[-41.65,-0.06,87.41],"yaw":225,"team":"1","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":16,"max_players":0,"category":""},
+		{"id":"gunboat-4","vehicle":"gunboat","pos":[-14.65,-0.06,141.41],"yaw":45,"team":"2","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":16,"max_players":0,"category":""},
+		{"id":"random-1","vehicle":"random","pos":[81.0,2.18,90.0],"yaw":90,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":12,"max_players":0,"category":""},
+		{"id":"random-2","vehicle":"random","pos":[57.0,2.25,81.0],"yaw":0,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":14,"max_players":0,"category":""},
+		{"id":"random-3","vehicle":"random","pos":[81.0,2.83,63.0],"yaw":90,"team":"","respawn_sec":30,"abandon_sec":60,"enabled":true,"min_players":18,"max_players":0,"category":""}
+	]
 }

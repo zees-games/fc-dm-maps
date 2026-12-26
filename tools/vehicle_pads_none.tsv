@@ -1,0 +1,59 @@
+# Maps with no default vehicle pads, and why (game-fatal-contact tools/place_pads.tscn).
+map	reason
+abandoned-house	tight: 0 m2 of connected open-air ground
+aim-forts	tight: 1271 m2 of connected open-air ground
+aimz-pool-stalker	tight: 81 m2 of connected open-air ground
+alley	tight: 432 m2 of connected open-air ground
+anvil	tight: 859 m2 of connected open-air ground
+backyard	tight: 1032 m2 of connected open-air ground
+cloud-factory	tight: 56 m2 of connected open-air ground
+coire-rc3	tight: 1271 m2 of connected open-air ground
+cp-frantic-factory	tight: 1014 m2 of connected open-air ground
+cp-gallery-b1	tight: 1318 m2 of connected open-air ground
+cp-lost	tight: 0 m2 of connected open-air ground
+cp-towerbridge	tight: 36 m2 of connected open-air ground
+crackhouse	tight: 589 m2 of connected open-air ground
+ctf-100-yards	no spot passed the probe (0 m2 of open-air ground)
+ctf-aerospace-b4	tight: 0 m2 of connected open-air ground
+ctf-atrophy	no spot passed the probe (155 m2 of open-air ground)
+ctf-bank-job	tight: 0 m2 of connected open-air ground
+ctf-barn	no spot passed the probe (0 m2 of open-air ground)
+ctf-dark-tower	tight: 132 m2 of connected open-air ground
+ctf-freezers-v2	tight: 0 m2 of connected open-air ground
+ctf-hall-of-death	tight: 0 m2 of connected open-air ground
+ctf-installation-v2	tight: 443 m2 of connected open-air ground
+ctf-magnetic	tight: 589 m2 of connected open-air ground
+ctf-operative	tight: 1021 m2 of connected open-air ground
+ctf-royal-b3	tight: 1244 m2 of connected open-air ground
+ctf-well2	no spot passed the probe (0 m2 of open-air ground)
+dawnville	tight: 488 m2 of connected open-air ground
+daybreak	tight: 591 m2 of connected open-air ground
+devtown	tight: 402 m2 of connected open-air ground
+dm-hot-cn-v1	tight: 191 m2 of connected open-air ground
+dm-industrial-gamma	tight: 769 m2 of connected open-air ground
+dm-moron	tight: 1104 m2 of connected open-air ground
+dm-morpheus	tight: 1068 m2 of connected open-air ground
+dm-overwatch	tight: 1251 m2 of connected open-air ground
+factory-secrets	tight: 983 m2 of connected open-air ground
+gg-canyon	no spot passed the probe (942 m2 of open-air ground)
+gg-fy-snow	tight: 625 m2 of connected open-air ground
+gg-garage	tight: 0 m2 of connected open-air ground
+gg-krusty-krab	tight: 0 m2 of connected open-air ground
+gg-lego-arena	tight: 207 m2 of connected open-air ground
+gg-punishment	tight: 499 m2 of connected open-air ground
+gg-simpsons-x	tight: 1226 m2 of connected open-air ground
+hangar	no spot passed the probe (1257 m2 of open-air ground)
+harrington	tight: 735 m2 of connected open-air ground
+industrial-beta	tight: 789 m2 of connected open-air ground
+kolsch	no spot passed the probe (963 m2 of open-air ground)
+lennon	tight: 940 m2 of connected open-air ground
+marseilles	no spot passed the probe (0 m2 of open-air ground)
+mendrion	tight: 0 m2 of connected open-air ground
+operation-925	tight: 0 m2 of connected open-air ground
+oxe-battleground	tight: 1059 m2 of connected open-air ground
+poolhouse	tight: 245 m2 of connected open-air ground
+salerno	no spot passed the probe (1557 m2 of open-air ground)
+steamlab-fix	tight: 0 m2 of connected open-air ground
+texture-crazy-run	tight: 315 m2 of connected open-air ground
+ware	tight: 510 m2 of connected open-air ground
+warehouse-atx	tight: 0 m2 of connected open-air ground
