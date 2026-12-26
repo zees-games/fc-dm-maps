@@ -24,21 +24,7 @@
     -0.6,
     -18.9
    ],
-   "yaw": 270,
-   "team": "",
-   "respawn_sec": 30,
-   "abandon_sec": 60,
-   "enabled": true
-  },
-  {
-   "id": "pad-3",
-   "vehicle": "motorcycle",
-   "pos": [
-    22.9,
-    -0.61,
-    49.1
-   ],
-   "yaw": 0,
+   "yaw": 90,
    "team": "",
    "respawn_sec": 30,
    "abandon_sec": 60,
