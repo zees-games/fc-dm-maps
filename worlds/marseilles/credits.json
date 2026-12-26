@@ -257,13 +257,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
+   "name": "pbr_Grass003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
+   "url": "https://ambientcg.com/view?id=Grass003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -274,6 +274,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 12
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Grass001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -503,7 +513,7 @@
    "url": "https://polyhaven.com/a/concrete_layers",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 16
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -877,13 +887,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brick_wall_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_whitewashed_brick",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brick_wall_02",
+   "url": "https://polyhaven.com/a/whitewashed_brick",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -917,16 +927,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_whitewashed_brick",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/whitewashed_brick",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rocks023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -957,11 +957,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones039",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_mossy_plasterwall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones039",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_mossy_plasterwall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
@@ -1384,6 +1384,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete044D",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",

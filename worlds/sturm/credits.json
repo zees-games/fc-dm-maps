@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -257,23 +257,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 30
-  },
-  {
-   "kind": "texture",
    "name": "pbr_concrete_layers_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/concrete_layers_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 36
+   "uses": 63
   },
   {
    "kind": "texture",
@@ -457,6 +447,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
    "name": "pbr_worn_plaster_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -527,11 +527,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_brick_plaster_patch_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks011",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks011",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 8
   },
@@ -577,13 +577,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_concrete_wall_004",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_03",
+   "url": "https://polyhaven.com/a/concrete_wall_004",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -813,7 +813,7 @@
    "url": "https://polyhaven.com/a/granite_tile_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 19
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -877,11 +877,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones039",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_mossy_plasterwall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones039",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_mossy_plasterwall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -957,16 +957,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1027,6 +1017,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_clay_roof_tiles_03",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/clay_roof_tiles_03",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Bricks030",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1042,6 +1042,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/red_brick_pavers",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Grass003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -1197,10 +1207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_brick_wall_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_rough_plaster_brick_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_brick_wall_03",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -1493,7 +1503,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 403
+   "uses": 405
   },
   {
    "kind": "model",
@@ -1513,7 +1523,7 @@
    "url": "https://kenney.nl/assets/building-kit",
    "source": "Kenney Building Kit",
    "attribution": false,
-   "uses": 38
+   "uses": 36
   },
   {
    "kind": "model",

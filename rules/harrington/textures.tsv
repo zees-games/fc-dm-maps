@@ -1,5 +1,5 @@
 # Map tier for harrington: town ground is dark grass, stone/castle01 took a ground set, a brick wall named plaster took plaster; pinned from the texture sheet.
-ground/flash_ground_skyboxtrees	pbr_Grass001	
+ground/flash_ground_skyboxtrees	pbr_Grass001	0.89,0.72,1
 stone/castle01	pbr_rough_block_wall	
 stone/stonewall036	pbr_stone_tile_wall	
 plaster/plasterwall006c	pbr_Bricks073C	

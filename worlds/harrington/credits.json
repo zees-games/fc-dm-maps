@@ -237,13 +237,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_brick_plaster_patch_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks011",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks011",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 39
+   "uses": 38
   },
   {
    "kind": "texture",
@@ -454,6 +454,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 28
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_red_brick_plaster_patch_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/red_brick_plaster_patch_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -1163,7 +1173,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 35
+   "uses": 33
   },
   {
    "kind": "model",
@@ -1371,6 +1381,16 @@
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/painted_wooden_bench",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2

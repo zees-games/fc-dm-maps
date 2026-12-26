@@ -775,9 +775,9 @@
 			"id": "gamemann/harrington",
 			"into": "maps/harrington",
 			"kind": "store",
-			"manifest_sha256": "712a0cbabe65092b75755651d21638e9eae50789b4b3d688d18f9ea9f5dd234b",
+			"manifest_sha256": "70f9bd50017eec65ab0200cd7ecff6c9a2efd5e0385316a099b19e20ab902b93",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/hill-classic",
@@ -831,9 +831,9 @@
 			"id": "gamemann/marseilles",
 			"into": "maps/marseilles",
 			"kind": "store",
-			"manifest_sha256": "41ea54e66c1e0bed2c7c95c96cf2770cfb276d1fc9685344d185784576f16706",
+			"manifest_sha256": "bdae956362e5b99c585d622bf185cd3eafe1a5208358fe8c2838a6b956126f58",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/mendrion",
@@ -895,9 +895,9 @@
 			"id": "gamemann/pacific-b1",
 			"into": "maps/pacific-b1",
 			"kind": "store",
-			"manifest_sha256": "e8c44e6f4d585ee15e223935d5b1ec6b987b80441bd9bd18f60f0231d5ac8c91",
+			"manifest_sha256": "df5484caeeebff2110f1c972af8217ae2024a794497cac05b2768e23cac353c3",
 			"optional": true,
-			"version": "1.0.27-dev.4"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/poolhouse",
@@ -919,9 +919,9 @@
 			"id": "gamemann/salerno",
 			"into": "maps/salerno",
 			"kind": "store",
-			"manifest_sha256": "e7f3baa298c7608d7e8eb989cb9331990bff1acf3184f8f5452d1df6e5a40d35",
+			"manifest_sha256": "ef0356a290e62dbd6d1ea8471df8118ca4efbc908bc8c8d3ce6468c985476a1d",
 			"optional": true,
-			"version": "1.0.27-dev.7"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/seine-crossing",
@@ -959,9 +959,9 @@
 			"id": "gamemann/sturm",
 			"into": "maps/sturm",
 			"kind": "store",
-			"manifest_sha256": "a64d0aa00d5e34556792dba3604aea2e2dd7aed4dc1b43303007a80e6a573708",
+			"manifest_sha256": "2f452b417033a9bd6f1d9bfde97c9c56fb512ccb61668f7830e886277745006e",
 			"optional": true,
-			"version": "1.0.27-dev.8"
+			"version": "1.0.27-dev.9"
 		},
 		{
 			"id": "gamemann/stuttgart",
