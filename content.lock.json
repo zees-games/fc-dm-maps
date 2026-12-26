@@ -343,9 +343,9 @@
 			"id": "gamemann/cp-train",
 			"into": "maps/cp-train",
 			"kind": "store",
-			"manifest_sha256": "30d2087e4f2555795a91211ccf5867bace973027595a3b16a9bc745b840c9845",
+			"manifest_sha256": "514c8d0e84a5242269875ae8348682b71be9dfa7be2635ba1ce4da577e7b2ce9",
 			"optional": true,
-			"version": "1.0.25"
+			"version": "1.0.27-dev.4"
 		},
 		{
 			"id": "gamemann/cp-treehouse",
