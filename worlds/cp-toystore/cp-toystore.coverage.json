@@ -7,9 +7,9 @@
   "looked_up": 77,
   "drawn": 188,
   "by_tier": {
-   "addon": 1,
+   "addon": 2,
    "default": 37,
-   "map": 39
+   "map": 38
   },
   "free_by_tier": {
    "addon": 183,
@@ -200,7 +200,7 @@
   "findings": {
    "class_unknown": 3,
    "class_unsupported": 6,
-   "input_unimplemented": 5,
+   "input_unimplemented": 3,
    "target_dangling": 5,
    "volume_follows": 1
   },
@@ -266,8 +266,6 @@
    "team_round_timer.OnRoundStart->tf_gamerules"
   ],
   "inputs_unimplemented": [
-   "point_spotlight.LightOff",
-   "point_spotlight.LightOn",
    "team_control_point.SetOwner",
    "team_control_point_master.SetWinner",
    "team_round_timer.AddTime"
@@ -283,8 +281,6 @@
    "class_unsupported:team_control_point (approximated)",
    "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "input_unimplemented:point_spotlight.LightOff",
-   "input_unimplemented:point_spotlight.LightOn",
    "input_unimplemented:team_control_point.SetOwner",
    "input_unimplemented:team_control_point_master.SetWinner",
    "input_unimplemented:team_round_timer.AddTime"
@@ -298,9 +294,9 @@
   "classes_unmapped": 4,
   "keys_unmapped": 3,
   "links_unresolved": 2,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 14
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 379,

@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 55
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -53,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=Ground002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 43
+   "uses": 66
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://polyhaven.com/a/grey_roof_tiles",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -83,7 +83,7 @@
    "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -103,7 +103,7 @@
    "url": "https://polyhaven.com/a/concrete_wall_004",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 63
+   "uses": 64
   },
   {
    "kind": "texture",
@@ -163,7 +163,7 @@
    "url": "https://polyhaven.com/a/white_rough_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 49
+   "uses": 50
   },
   {
    "kind": "texture",
@@ -193,7 +193,7 @@
    "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -293,7 +293,7 @@
    "url": "https://polyhaven.com/a/wood_plank_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -303,7 +303,7 @@
    "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 25
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -357,6 +357,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Fabric054",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric054",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -372,6 +382,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal035",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal035",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

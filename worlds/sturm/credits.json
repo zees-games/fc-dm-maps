@@ -1207,10 +1207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_patterned_brick_wall_03",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "url": "https://polyhaven.com/a/patterned_brick_wall_03",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2

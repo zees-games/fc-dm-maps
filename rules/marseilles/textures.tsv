@@ -10,8 +10,8 @@ stone/stonewall004a	pbr_white_sandstone_blocks_02
 stone/base_wall003	pbr_stone_wall_05	
 rubble/blend_donner_rubble1_dirtfloor013a	pbr_rocks_ground_01	
 wood/wooddoor014b	pbr_wooden_garage_door	
-my_textures/wall2	pbr_yellow_plaster	
-my_textures/wall3	pbr_plastered_wall	
+my_textures/wall2	pbr_yellow_plaster	1.51,1.60,1.77
+my_textures/wall3	pbr_CorrugatedSteel003	0.09,0.26,0.07
 rubble/ava_edge1	pbr_rocks_ground_01	
 ranson/flak18	pbr_green_metal_rust	
 # Re-pinned: surface colours now come from the texture pixels (gs-map-convert b6bc7a0); each set is within the texture gate of them.

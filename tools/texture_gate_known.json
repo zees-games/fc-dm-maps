@@ -1,27 +1,21 @@
 {
+ "3houses": {},
+ "abandoned-house": {},
+ "adanti": {},
+ "aim-forts": {},
+ "aimz-pool-stalker": {},
  "alley": {
   "opaque": [
    "shadertest/unlitalphatestedtexturedetail"
   ]
  },
- "backyard": {
-  "wrong": [
-   "dev/dev_measuregeneric01",
-   "nature/blendproddirtgrass"
-  ]
- },
+ "anvil": {},
+ "backyard": {},
+ "blackhawkdown": {},
  "caen-b07": {
-  "opaque": [
-   "rain"
-  ],
   "unmapped": [
    "ninja/made",
    "rain",
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
-   "rubble/debrisedge001",
-   "rubble/k_rubble1",
    "spineroyal/bunkerz/bunkerzcamo1_spi",
    "spineroyal/destruction/destruct_brokend1_spi",
    "spineroyal/destruction/destruct_brokend2_spi",
@@ -43,92 +37,34 @@
    "spineroyal/tudor/tudord1_spi",
    "spineroyal/tudor/tudord2_spi",
    "spineroyal/tudor/tudore1_spi"
-  ],
-  "wrong": [
-   "brick/brickwall004a",
-   "dev/dev_measuregeneric01",
-   "nature/argentan_blendrubbledirt",
-   "nature/blenddirtgrass001a",
-   "nature/blenddirtgrass006a",
-   "plaster/stuccowall_italy01",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
-   "spineroyal/wallpaper/wallpaper05_spi",
-   "spineroyal/wallpaper/wallpaper09_spi",
-   "spineroyal/wallpaper/wallpaper11_spi",
-   "spineroyal/wallpaper/wallpaper13_spi",
-   "spineroyal/wallpaper/wallpaper15_spi",
-   "spineroyal/wallpaper/wallpaper16_spi",
-   "wood/wooddoor014b"
   ]
  },
  "cartersville-highschool": {
-  "flat": [
-   "models/weapons/rifle_shell/black",
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "models/weapons/rifle_shell/black"
   ]
  },
  "cherbourg": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "wood/roof_broken2"
-  ],
   "unmapped": [
-   "rubble/ava_edge1",
-   "rubble/ava_edge3",
-   "rubble/ava_edge4",
    "spineroyal/bunkerz/bunkerzcamo1_spi",
    "spineroyal/destruction/destruct_brokend1_spi",
    "surgeon/alliedbanner",
    "surgeon/axisbanner",
    "surgeon/hedge2",
    "surgeon/logos"
-  ],
-  "wrong": [
-   "wood/roof_broken2"
   ]
  },
  "chupong-mountain": {},
- "churchyard": {
-  "opaque": [
-   "wood/roof_broken2"
-  ],
-  "wrong": [
-   "wood/roof_broken2"
-  ]
- },
+ "churchyard": {},
+ "cloud-factory": {},
  "coire-rc3": {
-  "opaque": [
-   "rain",
-   "wood/roof_broken2"
-  ],
   "unmapped": [
    "models/props_debris/ava_edge1",
    "rain"
-  ],
-  "wrong": [
-   "wood/roof_broken2"
   ]
  },
- "cp-2skyscraper": {
-  "wrong": [
-   "concrete/computerwall003",
-   "concrete/computerwall003b"
-  ]
- },
+ "cp-2skyscraper": {},
  "cp-artpass-ym": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "props/cobweb001",
-   "props/cobweb002",
-   "props/cobweb004"
-  ],
   "unmapped": [
    "halloween/ash_01",
    "props/cobweb001",
@@ -136,27 +72,16 @@
    "props/cobweb004"
   ]
  },
- "cp-balloon-race": {
-  "wrong": [
-   "test/color_blue",
-   "test/color_red"
-  ]
- },
+ "cp-balloon-race": {},
+ "cp-beach-invasion": {},
+ "cp-box-killer": {},
+ "cp-corporation-b3": {},
  "cp-degrootkeep-v2": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "overlays/black_gradient"
   ]
  },
  "cp-frantic-factory": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "franticfactory/portal_dk"
-  ],
   "unmapped": [
    "franticfactory/106486a",
    "franticfactory/24eed320",
@@ -168,72 +93,31 @@
    "franticfactory/light_volume"
   ]
  },
- "cp-gallery-b1": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "wrong": [
-   "concrete/computerwall003"
-  ]
- },
+ "cp-gallery-b1": {},
  "cp-glacier-rc6": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "winter/icicles"
-  ],
-  "wrong": [
-   "concrete/concretewall006",
-   "nature/blendgrassground001",
-   "winter/blendsmsnowtogravel002",
-   "winter/blendsmsnowtomud",
-   "winter/blendsmsnowtomud_wvt_patch",
-   "winter/blendsnowtorock001"
   ]
  },
  "cp-gold-rush": {
-  "opaque": [
-   "props/cobweb001"
-  ],
   "unmapped": [
    "props/cobweb001",
    "props/monitor_world_red"
   ]
  },
- "cp-orange-final": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "wrong": [
-   "concretewall_orange2",
-   "nature/blenddirtmud003a",
-   "test/color_blue",
-   "test/color_red"
-  ]
- },
- "cp-orange-horizon": {
-  "wrong": [
-   "concrete/computerwall003"
-  ]
- },
+ "cp-lost": {},
+ "cp-orange-final": {},
+ "cp-orange-horizon": {},
+ "cp-orange-superfort-tbr": {},
+ "cp-orange-vertical": {},
+ "cp-orange-x3": {},
  "cp-orange-z7": {
   "unmapped": [
    "props/combine_display01b",
    "props/combine_display01c"
-  ],
-  "wrong": [
-   "composite/citymap001d",
-   "test/color_green"
   ]
  },
  "cp-overflow-v4": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "shadertest/translucentspecularsphericalenvmapwithmaskedbase"
-  ],
   "unmapped": [
    "cp_floodway_b1/bsod",
    "cp_overflow/river01",
@@ -242,70 +126,25 @@
    "shadertest/translucentspecularsphericalenvmapwithmaskedbase"
   ],
   "wrong": [
-   "concrete/computerwall003",
-   "nature/blendgrassground001",
-   "nature/blendgrassground002",
-   "skybox/card001",
    "skybox/foliage_card01"
   ]
  },
- "cp-redfort-b3": {
-  "flat": [
-   "tools/toolsblack"
-  ]
- },
- "cp-science2": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "wrong": [
-   "concrete/concretefloor002b"
-  ]
- },
+ "cp-process": {},
+ "cp-redfort-b3": {},
+ "cp-science2": {},
  "cp-shock": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "props/cobweb001"
-  ],
   "unmapped": [
    "props/cobweb001",
    "props/computer_panel_002b"
-  ],
-  "wrong": [
-   "concrete/concretewall008b",
-   "tile/tile_ceiling_001a",
-   "wood/wall001"
   ]
  },
- "cp-toystore": {
-  "opaque": [
-   "toystore_materials/fringe"
-  ],
-  "wrong": [
-   "concrete/concretewall006",
-   "toystore_materials/office_building_5"
-  ]
- },
- "cp-treehouse": {
-  "flat": [
-   "tools/toolsblack"
-  ]
- },
- "cp-warpath2": {
-  "flat": [
-   "tools/toolsblack"
-  ]
- },
+ "cp-station": {},
+ "cp-towerbridge": {},
+ "cp-toystore": {},
+ "cp-train": {},
+ "cp-treehouse": {},
+ "cp-warpath2": {},
  "cp-whitebase-v1": {
-  "flat": [
-   "effects/tp_eyefx/tp_black",
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "models/props_spytech/computer_radar"
-  ],
   "unmapped": [
    "models/props_lab/eyescanner_disp",
    "props/combine_display01a",
@@ -313,28 +152,15 @@
    "props/combine_display01c"
   ]
  },
- "cp-wolf": {
-  "wrong": [
-   "concrete/computerwall003",
-   "dev/dev_measuregeneric01"
-  ]
- },
+ "cp-wolf": {},
  "crackhouse": {},
+ "ctf-100-yards": {},
  "ctf-aerospace-b4": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "signs/world_map001a",
    "signs/world_map002a",
    "vines/vines",
    "vines/vines2"
-  ],
-  "wrong": [
-   "boards/aerospace_bluboard",
-   "concrete/computerwall003",
-   "concrete/floor_carpet001",
-   "metal/ibeam002"
   ]
  },
  "ctf-atrophy": {
@@ -343,122 +169,55 @@
   ]
  },
  "ctf-bank-job": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "signs/world_map001",
-   "signs/world_map002"
-  ],
   "unmapped": [
    "custom_textures/blueclothlogo",
    "custom_textures/redclothlogo"
   ]
  },
- "ctf-barn": {
-  "flat": [
-   "tools/toolsblack"
-  ]
- },
- "ctf-cruise-b3a": {
-  "wrong": [
-   "dev/dev_measuregeneric01"
-  ]
- },
+ "ctf-barn": {},
+ "ctf-canyon-final": {},
+ "ctf-convoy": {},
+ "ctf-convoy-v2": {},
+ "ctf-cruise-b3a": {},
  "ctf-dark-tower": {
   "unmapped": [
    "blacknwhite/black",
    "blacknwhite/circle"
   ]
  },
- "ctf-hall-of-death": {
-  "wrong": [
-   "concrete/concretewall006"
-  ]
- },
- "ctf-installation-v2": {
-  "flat": [],
-  "unmapped": [],
-  "wrong": [
-   "nature/blendrockgroundwall002"
-  ]
- },
- "ctf-outset": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "wrong": [
-   "concrete/computerwall003b",
-   "linktexts/thatch1",
-   "wood/wall001"
-  ]
- },
- "ctf-pirate-ship": {
-  "wrong": [
-   "test/color_blue",
-   "test/color_red"
-  ]
- },
+ "ctf-freezers-v2": {},
+ "ctf-hall-of-death": {},
+ "ctf-installation-v2": {},
+ "ctf-magnetic": {},
+ "ctf-operative": {},
+ "ctf-outset": {},
+ "ctf-pirate-ship": {},
  "ctf-powerhouse-final": {
-  "opaque": [
-   "overlays/drain001"
-  ],
   "unmapped": [
    "ctf_powerhouse/blue_shield",
    "ctf_powerhouse/red_shield",
    "ctf_powerhouse/yellow_gradient"
   ]
  },
- "ctf-skating-rink": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "wrong": [
-   "beetle/beetle_red_2",
-   "beetle/beetle_red_5",
-   "beetle/lapsremaining",
-   "test/color_blue",
-   "test/color_red"
-  ]
- },
+ "ctf-royal-b3": {},
+ "ctf-skating-rink": {},
  "ctf-well2": {},
  "dawnville": {},
  "daybreak": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "overlays/donner_rubble01",
-   "overlays/gravelpath01b",
-   "wood/roof_broken2"
-  ],
   "unmapped": [
    "mcjewels/falaisepainting",
    "mcjewels/falaisepainting2",
    "mcjewels/narrowred"
-  ],
-  "wrong": [
-   "brick/brickwall004a",
-   "nature/argentan_blendrubbledirt",
-   "rubble/blend_donner_rubble1_dirtfloor013a",
-   "wood/roof_broken2"
   ]
  },
  "deserted": {},
  "destruction": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "destruction/barb_001"
   ]
  },
  "devtown": {},
  "dijon": {
-  "opaque": [
-   "models/effects/vol_light001",
-   "wood/woodwall042a"
-  ],
   "unmapped": [
    "dod_dijon/general/books",
    "dod_dijon/general/station1",
@@ -503,28 +262,19 @@
    "lostcoast/monastery/monastery_floor001c",
    "lostcoast/monastery/monastery_fresco001h",
    "lostcoast/monastery/monastery_fresco001o",
-   "lostcoast/monastery/monastery_wall004a",
-   "rubble/ava_edge4"
+   "lostcoast/monastery/monastery_wall004a"
   ]
  },
- "dm-industrial-gamma": {
-  "flat": [
-   "tools/toolsblack"
-  ]
- },
+ "dm-hot-cn-v1": {},
+ "dm-industrial-gamma": {},
  "dm-moron": {},
  "dm-morpheus": {},
  "dm-overwatch": {},
- "dm-scarletdevilmansion": {
-  "wrong": [
-   "sdm/batiments/slateroof"
-  ]
- },
+ "dm-scarletdevilmansion": {},
+ "dust-factory": {},
+ "factory-secrets": {},
  "farmers": {},
  "frostfire": {
-  "opaque": [
-   "metal/metalladder001a"
-  ],
   "unmapped": [
    "frostfire/offdesktop"
   ]
@@ -532,111 +282,41 @@
  "gg-canyon": {},
  "gg-fy-snow": {},
  "gg-garage": {},
- "gg-krusty-krab": {
-  "wrong": [
-   "cs_havana/white"
-  ]
- },
- "gg-simpsons-x": {
-  "wrong": [
-   "simpsons/car",
-   "simpsons/car_front",
-   "simpsons/door",
-   "simpsons/flanderroof",
-   "simpsons/flandersgarage",
-   "simpsons/flanderswindow2",
-   "simpsons/kwikimartside2",
-   "simpsons/moesw",
-   "simpsons/nucwall",
-   "simpsons/nukecan",
-   "simpsons/plexband",
-   "simpsons/plexband2",
-   "simpsons/sodaside",
-   "simpsons/window",
-   "simpsons/window1"
-  ]
- },
+ "gg-krusty-krab": {},
+ "gg-lego-arena": {},
+ "gg-punishment": {},
+ "gg-simpsons-x": {},
  "gg-woods": {},
  "goodwood": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "wood/roof_broken2"
-  ],
   "unmapped": [
    "fachwerk1/gb6"
-  ],
-  "wrong": [
-   "brick/brickwall004a",
-   "wood/roof_broken2"
   ]
  },
- "hangar": {
-  "flat": [
-   "tools/toolsblack"
-  ],
-  "opaque": [
-   "de_nuke/nukskylighta"
-  ],
-  "unmapped": [
-   "mapspeciality/cs_seizure/cargo_silhouette"
-  ],
-  "wrong": [
-   "cs_italy/white",
-   "de_train/train_roofgreebles_02",
-   "de_train/train_roofgreebles_03"
-  ]
- },
- "hill-classic": {
-  "unmapped": [
-   "nature/cloud002",
-   "nature/mountain001"
-  ]
- },
+ "hangar": {},
+ "hangumhigh": {},
+ "harrington": {},
+ "hill-classic": {},
+ "industrial-beta": {},
  "karnak": {},
- "kolsch": {
-  "opaque": [
-   "dod_kolsch/credits"
-  ]
- },
- "marseilles": {
-  "opaque": [
-   "wood/roof_broken2"
-  ],
-  "wrong": [
-   "brick/brickwall004a",
-   "my_textures/wall2",
-   "my_textures/wall3",
-   "wood/roof_broken2"
-  ]
- },
+ "kolsch": {},
+ "lennon": {},
+ "mansion": {},
+ "marseilles": {},
  "mendrion": {},
+ "militia-anticover": {},
  "modern-shootout": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
    "shadertest/sphericalenvmap"
   ]
  },
+ "nature-survival": {},
  "omaha-v2": {
-  "opaque": [
-   "decals/decalmetalspeaker002a"
-  ],
   "unmapped": [
    "models/mapmodels/flags/axisflag",
    "pharaon"
-  ],
-  "wrong": [
-   "nature/blenddirtgrass008b"
   ]
  },
- "operation-925": {
-  "wrong": [
-   "realworldtextures/new/wall_b04"
-  ]
- },
+ "operation-925": {},
  "oxe-battleground": {},
  "pacific-b1": {
   "unmapped": [
@@ -646,62 +326,28 @@
  },
  "poolhouse": {},
  "radiactivno": {},
- "salerno": {
-  "opaque": [
-   "wood/roof_broken2"
-  ],
-  "wrong": [
-   "metal/ironmetal01",
-   "wood/roof_broken2"
-  ]
- },
+ "salerno": {},
  "seine-crossing": {},
  "snowbridge-explode": {},
+ "steamlab-fix": {},
  "strand": {
-  "flat": [
-   "tools/toolsblack"
-  ],
   "unmapped": [
-   "nature/cloud001d",
    "strand/strand_camo_ltbrown2",
    "strand/strand_hedge"
   ]
  },
- "sturm": {
-  "opaque": [
-   "dev/dev_measureladder01"
-  ],
-  "wrong": [
-   "wwii/roof/rooftile_02_diffuse"
-  ]
- },
+ "sturm": {},
  "stuttgart": {
-  "opaque": [
-   "wood/roof_broken2"
-  ],
   "unmapped": [
    "fachwerk1/clk1a"
-  ],
-  "wrong": [
-   "wood/roof_broken2"
   ]
  },
  "tension": {},
- "tropic-wars": {
-  "flat": [
-   "tools/toolsblack"
-  ]
- },
+ "texture-crazy-run": {},
+ "tropic-wars": {},
  "tunisia": {
-  "opaque": [
-   "models/effects/vol_light001"
-  ],
   "unmapped": [
    "jake/tunis_inlay"
-  ],
-  "wrong": [
-   "jake/mysandblendgrass",
-   "nature/argentan_blendrubbledirt"
   ]
  },
  "tunnel-rats": {},
@@ -711,34 +357,19 @@
   ]
  },
  "ware": {},
- "warehouse-atx": {
-  "wrong": [
-   "dev/dev_measuregeneric01"
-  ]
- },
+ "warehouse-atx": {},
+ "welcometomexicov6": {},
  "whitehouse": {
   "unmapped": [
    "models/props/de_train/barrel0008"
   ]
  },
+ "wild-west": {},
  "wn71": {
-  "opaque": [
-   "spineroyal/bunkerz/bunkerzhatch2_spi"
-  ],
   "unmapped": [
-   "nature/cloud001d_slow",
-   "rubble/debrisedge001",
-   "wicked_custom/facade/blimp_facade_1",
-   "wicked_custom/facade/hedgehog_facade_1",
-   "wicked_custom/facade/lcvp_facade_1",
    "wicked_custom/facade/lcvp_facade_3",
-   "wicked_custom/facade/sherman_facade_1",
    "wicked_custom/facade/ship_facade_1",
    "wicked_custom/facade/tanktrap_facade_1"
-  ],
-  "wrong": [
-   "wicked_custom/facade/sherman_facade_1",
-   "wicked_custom/terrain/blend_dirtgrass_5"
   ]
  }
 }

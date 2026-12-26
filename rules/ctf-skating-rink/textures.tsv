@@ -6,6 +6,6 @@ metal/ibeam001	pbr_Metal038
 beetle/beetle_blu_2	pbr_PaintedWood001	
 beetle/beetle_blu_5	pbr_PaintedWood001	
 beetle/lapsremaining2	pbr_PaintedWood001	
-beetle/beetle_red_2	pbr_PaintedPlaster001	
-beetle/beetle_red_5	pbr_PaintedPlaster001	
+beetle/beetle_red_2	pbr_Paint001	1.15,0.52,1.28
+beetle/beetle_red_5	pbr_Paint001	1.15,0.56,1.39
 beetle/lapsremaining	pbr_PaintedPlaster001	

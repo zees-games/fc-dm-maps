@@ -7,8 +7,8 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 9,
-   "default": 49,
+   "addon": 10,
+   "default": 48,
    "fallback": 5,
    "map": 24
   },
@@ -24,7 +24,6 @@
    "concrete/concretefloor003",
    "concrete/concretefloor007",
    "concrete/concretewall001b",
-   "concrete/concretewall001c",
    "concrete/concretewall001d",
    "concrete/concretewall011",
    "concrete/concretewall011a",

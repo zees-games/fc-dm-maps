@@ -104,7 +104,6 @@
    "class_unknown": 2,
    "class_unsupported": 1,
    "filter_class_unsupported": 1,
-   "input_unimplemented": 2,
    "player_input": 1,
    "target_dangling": 1
   },
@@ -112,7 +111,6 @@
    "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
    "player_input": "unsupported",
    "target_dangling": "source"
   },
@@ -153,18 +151,13 @@
   "links_unresolved": [
    "logic_timer.OnTimer->bluespot"
   ],
-  "inputs_unimplemented": [
-   "point_spotlight.LightOff",
-   "point_spotlight.LightOn"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unknown:func_respawnroom",
    "class_unknown:func_respawnroomvisualizer",
    "class_unsupported:trigger_capture_area (approximated)",
    "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:point_spotlight.LightOff",
-   "input_unimplemented:point_spotlight.LightOn",
    "player_input:setdamagefilter x4"
   ]
  },
@@ -176,9 +169,9 @@
   "classes_unmapped": 3,
   "keys_unmapped": 6,
   "links_unresolved": 1,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 5
  },
  "prop_fit": {
   "rescaled": 268,

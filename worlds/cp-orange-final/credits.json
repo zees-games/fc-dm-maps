@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_shard_plates_dark",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates001",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 20
   },
@@ -167,13 +167,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Grass003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 21
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 42
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -197,13 +207,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood001",
+   "name": "pbr_Plaster003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood001",
+   "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -354,16 +364,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

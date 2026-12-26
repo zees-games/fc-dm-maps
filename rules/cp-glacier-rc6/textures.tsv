@@ -1,8 +1,4 @@
-# Map tier for cp-glacier-rc6: blends drew a muddy patch snow and the unmapped walls took name-blind sets; pin clean snow and the kinds the originals' colours say.
-winter/blendsmsnowtomud_wvt_patch	pbr_Snow006	
-winter/blendsmsnowtomud	pbr_Snow006	
-winter/blendsmsnowtogravel002	pbr_Snow006	
-winter/blendsnowtorock001	pbr_Snow014	
+# Map tier for cp-glacier-rc6: the ice takes clean snow and the walls the kinds the originals' colours say. The snow-to-mud blends take the automatic pick: in Source their drawn layer is the mud.
 winter/icewall001_expensive	pbr_Snow013	
 winter/icewall001	pbr_Snow013	
 winter/icewall002	pbr_Snow013	
@@ -11,7 +7,6 @@ winter/wall031	pbr_concrete_wall_004
 winter/wall031a	pbr_concrete_wall_004	
 concrete/concretewall008b	pbr_worn_plaster_wall	
 concrete/concretewall015	pbr_Plaster002	
-concrete/concretewall006	pbr_yellow_plaster	
 wood/wall020b	pbr_WoodSiding004	
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
@@ -28,3 +23,5 @@ winter/wood_wall002_cold	pbr_brown_planks_04
 winter/wood_wall002_snow	pbr_brown_planks_04	
 concrete/concretewall013a	pbr_Bricks024	
 concrete/concretewall013b	pbr_whitewashed_brick	
+# The flat faces of the snow-to-mud blend draw the first layer only, which is mud.
+winter/blendsmsnowtomud_wvt_patch	pbr_aerial_mud_1	

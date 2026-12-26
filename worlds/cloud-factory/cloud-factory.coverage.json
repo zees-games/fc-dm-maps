@@ -5,20 +5,20 @@
  "sha256": "7d88fafa2ac7287e8ac8afe36a36cef71f2187b165ffdab42a51efb933effae5",
  "textures": {
   "looked_up": 144,
-  "drawn": 142,
+  "drawn": 144,
   "by_tier": {
    "addon": 94,
    "default": 25,
    "map": 25
   },
   "free_by_tier": {
-   "addon": 124,
-   "default": 17,
-   "nearest": 1
+   "addon": 127,
+   "default": 17
   },
   "nearest_photo": [
    "concrete/concretewall013d",
    "concrete/prodflrb",
+   "de_chateau/rockf_blend",
    "de_piranesi/walltrim01",
    "de_train/blendgraveldirt001a",
    "metal/metalwall061h",

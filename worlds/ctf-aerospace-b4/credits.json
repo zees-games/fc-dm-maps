@@ -347,11 +347,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_painted_planks",
-   "author": "Rob Tuytel",
+   "name": "pbr_Plaster003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_painted_planks",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Plaster003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

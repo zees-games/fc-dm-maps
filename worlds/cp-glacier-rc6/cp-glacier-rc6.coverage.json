@@ -5,16 +5,17 @@
  "sha256": "ad8ac80a6829f109a39ca80e453d601f978028878af7dbd7c0e96a3ac816e1dc",
  "textures": {
   "looked_up": 127,
-  "drawn": 130,
+  "drawn": 132,
   "by_tier": {
-   "addon": 5,
-   "default": 93,
+   "addon": 6,
+   "default": 96,
    "fallback": 1,
-   "map": 28
+   "map": 24
   },
   "free_by_tier": {
-   "addon": 120,
-   "default": 9
+   "addon": 121,
+   "default": 9,
+   "nearest": 1
   },
   "nearest_photo": [
    "brick/cobblewall001_snow",
@@ -74,11 +75,15 @@
    "tile/floor_tileblue01",
    "winter/blendgraveltogravel001",
    "winter/blendgraveltomud001",
+   "winter/blendsmsnowtogravel002",
    "winter/blendsmsnowtogravel002_wvt_patch",
+   "winter/blendsmsnowtomud",
+   "winter/blendsnowtorock001",
    "winter/blendsnowtorock001_wvt_patch",
    "winter/cobblewall002",
    "winter/rockwall014",
    "winter/rockwall015",
+   "winter/snowground002",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_facade_14b",

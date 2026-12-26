@@ -4,7 +4,7 @@ toystore_materials/office_building	pbr_clay_plaster
 toystore_materials/office_building_2	pbr_hangar_concrete_floor	
 toystore_materials/office_building_3	pbr_concrete_wall_005	
 toystore_materials/office_building_4	pbr_red_brick_pavers	
-toystore_materials/office_building_5	pbr_Fabric041	
+toystore_materials/office_building_5	pbr_Facade002	1.14,0.39,1.20
 toystore_materials/kitchen_counter	pbr_white_stucco_02	
 toystore_materials/brewster_bedroom_wavy	pbr_Wallpaper001A	
 toystore_materials/muskatli_living_floor	pbr_Wood029	
@@ -20,7 +20,6 @@ toystore_materials/pin_up_december	pbr_PaintedWood009C
 toystore_materials/road_mat	pbr_Carpet001	
 toystore_materials/muskatli_bedroom_carpet	pbr_Fabric081C	
 toystore_materials/shawfloors_living_carpet	pbr_Fabric025	
-concrete/concretewall006	pbr_PaintedPlaster004	
 concrete/computerwall001	pbr_PaintedPlaster001	
 concrete/floor_carpet001	pbr_Fabric049	
 concrete/floor_carpet002	pbr_Fabric009	

@@ -8,8 +8,8 @@
   "drawn": 100,
   "by_tier": {
    "addon": 2,
-   "default": 82,
-   "map": 16
+   "default": 73,
+   "map": 25
   },
   "free_by_tier": {
    "addon": 61,
@@ -19,8 +19,6 @@
    "simpsons/66store",
    "simpsons/bowlside",
    "simpsons/burnsdoor",
-   "simpsons/car",
-   "simpsons/car_front",
    "simpsons/cement",
    "simpsons/comicstore",
    "simpsons/computerside",
@@ -39,27 +37,20 @@
    "simpsons/kwikimartroof",
    "simpsons/moes2",
    "simpsons/moesside",
-   "simpsons/nucwall",
-   "simpsons/nukecan",
    "simpsons/nukehalls",
    "simpsons/nukeoutside",
    "simpsons/pipes",
    "simpsons/plex",
-   "simpsons/plexband",
-   "simpsons/plexband2",
    "simpsons/plexbooth",
    "simpsons/plexbothside",
    "simpsons/redblazer",
    "simpsons/sidewalk",
    "simpsons/smallwindow",
    "simpsons/sodamachine",
-   "simpsons/sodaside",
    "simpsons/street",
    "simpsons/tires",
    "simpsons/trailer",
    "simpsons/treebark",
-   "simpsons/window",
-   "simpsons/window1",
    "simpsons/wood"
   ]
  },

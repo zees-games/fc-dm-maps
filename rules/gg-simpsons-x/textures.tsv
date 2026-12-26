@@ -1,19 +1,29 @@
 # Map tier for gg-simpsons-x. The original is flat cartoon colour and the game draws a library set in its own
 # colour (a rule tint is ignored), so each pin is the free set nearest that colour.
 simpsons/rug	pbr_PaintedWood003	
-simpsons/door	pbr_PaintedPlaster004	
+simpsons/door	pbr_Plaster003	0.85,0.65,0.12
 simpsons/bus	pbr_Paint006	
 simpsons/garage	pbr_Paint006	
-simpsons/flanderroof	pbr_Fabric046	
-simpsons/flandersgarage	pbr_Fabric046	
+simpsons/flanderroof	pbr_Bricks024	0.68,0.24,1.12
+simpsons/flandersgarage	pbr_Plaster003	0.66,0.22,1.15
 simpsons/kwikimartside	pbr_Metal042A	
 simpsons/stucco	pbr_Metal042A	
-simpsons/kwikimartside2	pbr_Wood091B	
+simpsons/kwikimartside2	pbr_Planks028	0.98,0.95,0.86
 simpsons/bowlroof	pbr_quatrefoil_jacquard_fabric	
 simpsons/duffmachineside	pbr_quatrefoil_jacquard_fabric	
 simpsons/pipes	pbr_blue_plaster_wall	
-simpsons/flanderswindow2	pbr_WoodFloor029	
+simpsons/flanderswindow2	pbr_Plaster003	0.95,0.96,0.24
 simpsons/aztec	pbr_WoodFloor029	
 # 2026-12-24: a newer library drew these as rusty paint and bare brick
 simpsons/duff	pbr_Metal008	
-simpsons/moesw	pbr_PaintedPlaster007	
+simpsons/moesw	pbr_Plaster003	0.61,0.58,0.07
+# Cartoon art in flat colours: smooth plaster in the colour of the original.
+simpsons/plexband2	pbr_Plaster003	0.00,0.75,0.00
+simpsons/plexband	pbr_Plaster003	0.00,0.75,0.00
+simpsons/nucwall	pbr_Plaster003	0.34,0.67,0.37
+simpsons/window	pbr_Plaster003	0.00,1.05,1.07
+simpsons/window1	pbr_Plaster003	0.12,0.85,0.84
+simpsons/car	pbr_Plaster003	0.95,0.46,0.73
+simpsons/car_front	pbr_Plaster003	1.01,0.47,0.68
+simpsons/nukecan	pbr_Plaster003	0.08,0.58,0.00
+simpsons/sodaside	pbr_Plaster003	0.02,0.05,0.47

@@ -147,23 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint003",
+   "name": "pbr_Plaster003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint003",
+   "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete015",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete015",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
+   "uses": 51
   },
   {
    "kind": "texture",
@@ -171,16 +161,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=DiamondPlate008A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway013",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -207,16 +187,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal053C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal053C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
    "name": "pbr_white_stucco",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -237,10 +207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood091B",
+   "name": "pbr_Planks028",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood091B",
+   "url": "https://ambientcg.com/view?id=Planks028",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -287,16 +257,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood085A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -327,16 +287,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint002",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint002",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
    "name": "pbr_wood_shutter",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -347,23 +297,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric046",
+   "name": "pbr_Bricks024",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric046",
+   "url": "https://ambientcg.com/view?id=Bricks024",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor029",
+   "name": "pbr_Paint002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor029",
+   "url": "https://ambientcg.com/view?id=Paint002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -397,6 +347,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_WoodFloor029",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=WoodFloor029",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Paint001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -417,16 +377,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_CorrugatedSteel006A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel006A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_concrete_block_wall_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -444,16 +394,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedPlaster007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
   }
  ]
 }

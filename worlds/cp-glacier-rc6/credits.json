@@ -7,23 +7,33 @@
  "works": [
   {
    "kind": "texture",
+   "name": "pbr_aerial_mud_1",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_mud_1",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 55
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Snow006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Snow006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 249
+   "uses": 171
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow014",
+   "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow014",
+   "url": "https://ambientcg.com/view?id=Rock038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 72
+   "uses": 113
   },
   {
    "kind": "texture",
@@ -117,6 +127,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Gravel024",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Gravel024",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 23
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Snow007C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -194,16 +214,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 22
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 41
   },
   {
    "kind": "texture",
@@ -373,7 +383,7 @@
    "url": "https://polyhaven.com/a/yellow_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 11
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -751,6 +761,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Concrete044D",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Plaster003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

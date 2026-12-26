@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric041",
+   "name": "pbr_Facade002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric041",
+   "url": "https://ambientcg.com/view?id=Facade002",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -107,13 +107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster004",
+   "name": "pbr_Plaster003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster004",
+   "url": "https://ambientcg.com/view?id=Plaster003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 51
+   "uses": 62
   },
   {
    "kind": "texture",
@@ -357,16 +357,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
    "name": "pbr_painted_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -407,13 +397,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Tiles038",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Tiles038",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -454,6 +444,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Travertine009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Travertine009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",

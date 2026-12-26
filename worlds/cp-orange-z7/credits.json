@@ -53,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 42
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -97,13 +97,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_shard_strips",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates001",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 43
+   "uses": 83
   },
   {
    "kind": "texture",
@@ -187,10 +187,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_block_wall_02",
+   "name": "pbr_pebble_embedded_concrete_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_block_wall_02",
+   "url": "https://polyhaven.com/a/pebble_embedded_concrete_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
@@ -263,7 +263,7 @@
    "url": "https://ambientcg.com/view?id=MetalWalkway011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 32
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -307,10 +307,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_hangar_concrete_floor",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "url": "https://polyhaven.com/a/hangar_concrete_floor",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2

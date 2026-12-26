@@ -7,6 +7,5 @@ tile/tile_ceiling_001a	pbr_Tiles010
 concrete/floor_carpet001	pbr_Fabric049	
 concrete/floor_carpet002	pbr_Fabric009	
 wood/wall020	pbr_Planks012	
-concrete/concretewall006	pbr_painted_plaster_wall	#ffd274
 # computerwall005e is a plain tan concrete wall (169,151,131): the shared row drew a grass paver
 concrete/computerwall005e	pbr_preconcrete_wall_001	
