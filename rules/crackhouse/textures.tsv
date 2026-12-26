@@ -1,5 +1,5 @@
-# Map tier for crackhouse: the stock art is orange weathered plaster indoors and in the courtyard (the gate colour of plasterwall008a is cream, hence the tint), smooth cream plaster on 022c, pale stone blocks and clean white plaster on the rest (map-refill, sheet-picked). The stock facades' painted windows are not reproduced by any set.
-plaster/plasterwall008a	pbr_red_plaster_weathered	1,0.98,0.8
+# Map tier for crackhouse: the stock art is worn cream plaster indoors and in the courtyard, smooth cream plaster on 022c, pale stone blocks and clean white plaster on the rest (map-refill, sheet-picked). The stock facades' painted windows are not reproduced by any set.
+plaster/plasterwall008a	pbr_plaster_grey_04	
 building_template/courtyard_template005c	pbr_Facade018A	1,0.92,0.74
 building_template/building_template002b	pbr_white_sandstone_blocks_02	
 building_template/building_template002p	pbr_white_sandstone_blocks_02	

@@ -27,10 +27,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground059",
+   "name": "pbr_Ground037",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground059",
+   "url": "https://ambientcg.com/view?id=Ground037",
    "source": "ambientCG",
    "attribution": false,
    "uses": 95
@@ -107,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete040",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete040",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_pavement",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },

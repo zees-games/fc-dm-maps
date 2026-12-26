@@ -5,25 +5,22 @@
  "sha256": "88be970ef1e5d8f81306fc74b4d5a07a30118c4916c330638248b7022d0fb533",
  "textures": {
   "looked_up": 36,
-  "drawn": 96,
+  "drawn": 97,
   "by_tier": {
    "addon": 4,
    "default": 32
   },
   "free_by_tier": {
-   "addon": 92,
+   "addon": 90,
    "default": 3
   },
   "nearest_photo": [
-   "concrete/computerwall002",
    "concrete/computerwall003c",
    "concrete/computerwall005a",
    "concrete/computerwall005c",
-   "concrete/computerwall007",
    "concrete/computerwall010",
    "concrete/concretefloor002",
    "concrete/concretefloor005",
-   "concrete/concretefloor009",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
    "concrete/concretewall005",

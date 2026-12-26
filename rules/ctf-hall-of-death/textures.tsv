@@ -1,6 +1,6 @@
 # Map tier for ctf-hall-of-death: red carpet on dark grey floors, brick-like stone on the ceiling tile, peeling plaster on a wood wall. Pin the kind and colour of the original.
-concrete/concretewall008c	pbr_concrete_wall_005	
-concrete/concretewall002b	pbr_wood_textured_concrete	
+concrete/concretewall008c	pbr_Concrete034	1.06,1.02,0.98
+concrete/concretewall002b	pbr_Bricks024	0.9,0.91,0.91
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
 tile/tile_ceiling_001a	pbr_Tiles010	

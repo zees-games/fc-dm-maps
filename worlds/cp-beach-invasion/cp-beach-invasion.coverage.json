@@ -12,16 +12,15 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 42,
    "default": 10
   },
   "nearest_photo": [
    "brick/brickwall002",
    "brick/brickwall002b",
-   "concrete/computerwall002",
-   "concrete/computerwall003a",
    "concrete/computerwall005a",
    "concrete/concretefloor006",
+   "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall003c",
    "concrete/concretewall011a",

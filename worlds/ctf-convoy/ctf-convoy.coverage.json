@@ -12,13 +12,12 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 15,
+   "addon": 14,
    "default": 3
   },
   "nearest_photo": [
    "metal/imetal001",
    "metal/imetal001b",
-   "metal/imetal002",
    "metal/imetal005",
    "metal/wall011b",
    "metal/wall014d",

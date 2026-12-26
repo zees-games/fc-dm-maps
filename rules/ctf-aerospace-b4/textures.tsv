@@ -1,5 +1,5 @@
 # Map tier for ctf-aerospace-b4: no originals for these, the name-blind sets clashed with their average colours; pin the kind each name and colour say.
-metal/wall016d	pbr_CorrugatedSteel005	
+metal/wall016d	pbr_Metal024	0.97,1.03,1.06
 wood/wood_beam02	pbr_Wood049	
 wood/grain_elevator_facade_10	pbr_Planks037A	
 stonecave/stonecave_rock_musgo1	pbr_Rock050	
@@ -17,6 +17,6 @@ metal/officedoor002	pbr_Metal063
 models/aerospace/hangarceiling/ceilingpart1shadowsmap	pbr_CorrugatedSteel005	
 tile/tile_ceiling_001a	pbr_Tiles010	
 concrete/concretewall015	pbr_Plaster002	
-concrete/concretefloor002b	pbr_Concrete017	
+concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
 boards/aerospace_redboard	pbr_Planks024A	
 metal/chicken_wire001	pbr_MetalWalkway006	

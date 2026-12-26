@@ -7,8 +7,8 @@
   "looked_up": 42,
   "drawn": 50,
   "by_tier": {
-   "addon": 2,
-   "default": 30,
+   "addon": 4,
+   "default": 28,
    "map": 10
   },
   "free_by_tier": {
@@ -35,10 +35,8 @@
    "models/plantspiketronco",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_14a",
-   "wood/grain_elevator_facade_14c",
    "wood/grain_elevator_silo_04",
    "wood/grain_elevator_silo_10a",
-   "wood/grain_elevator_silo_10d",
    "wood/wood_beam01",
    "wood/wood_floor001",
    "wood/wood_wall001",

@@ -117,16 +117,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 25
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal028",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

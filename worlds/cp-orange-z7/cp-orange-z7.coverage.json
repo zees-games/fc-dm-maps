@@ -8,29 +8,25 @@
   "drawn": 95,
   "by_tier": {
    "addon": 27,
-   "default": 42,
+   "default": 41,
    "fallback": 2,
-   "map": 27
+   "map": 28
   },
   "free_by_tier": {
-   "addon": 74,
+   "addon": 70,
    "default": 20
   },
   "nearest_photo": [
    "composite/citymap001d",
    "composite/citymap002c",
-   "concrete/computerwall003a",
    "concrete/computerwall003e",
-   "concrete/computerwall007",
    "concrete/concretefloor005",
    "concrete/concretefloor008",
    "concrete/concretewall005",
    "cp_manor/wood_floor01",
-   "lights/blue001",
    "medieval/woodtrim001",
    "metal/floorplate01",
    "metal/imetal001",
-   "metal/imetal002",
    "metal/metalpipe006a",
    "metal/metaltrim01",
    "plaster/plasterwall043d",

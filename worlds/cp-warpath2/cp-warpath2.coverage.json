@@ -5,14 +5,14 @@
  "sha256": "e3a50da5205e550bf1ecfcbd25387b9e30957cddb451b5782a0d2b0fb901905b",
  "textures": {
   "looked_up": 85,
-  "drawn": 85,
+  "drawn": 87,
   "by_tier": {
-   "addon": 11,
-   "default": 62,
+   "addon": 12,
+   "default": 61,
    "map": 12
   },
   "free_by_tier": {
-   "addon": 82,
+   "addon": 79,
    "default": 2
   },
   "nearest_photo": [
@@ -24,13 +24,10 @@
    "concrete/computerwall005",
    "concrete/computerwall005b",
    "concrete/computerwall006b",
-   "concrete/computerwall007",
-   "concrete/computerwall008",
    "concrete/computerwall009",
    "concrete/computerwall011",
    "concrete/concretefloor002",
    "concrete/concretefloor003",
-   "concrete/concretefloor004",
    "concrete/concretefloor007b",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
@@ -50,7 +47,6 @@
    "metal/ibeam001b",
    "metal/imetal001",
    "metal/imetal001b",
-   "metal/imetal002",
    "metal/metaldoor001",
    "metal/metaltrim01",
    "metal/steeldoor001",
@@ -61,6 +57,7 @@
    "metal/wall026",
    "nature/blendgroundtogravel001",
    "nature/blendgroundtogravel001_wvt_patch",
+   "nature/blendrockground007",
    "nature/rockwall001",
    "nature/rockwall008",
    "nature/rockwall012",
@@ -69,7 +66,6 @@
    "props/metaldoor01_96",
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_14a",
-   "wood/grain_elevator_silo_05",
    "wood/grain_elevator_silo_10a",
    "wood/wood_beam03",
    "wood/wood_bridge001",

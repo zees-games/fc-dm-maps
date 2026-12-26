@@ -12,7 +12,7 @@
    "map": 10
   },
   "free_by_tier": {
-   "addon": 54,
+   "addon": 53,
    "default": 4
   },
   "nearest_photo": [
@@ -47,7 +47,6 @@
    "metal/bridgebeam001",
    "metal/floorplate01",
    "metal/imetal005",
-   "metal/metalchrome001",
    "metal/officedoor001b",
    "tile/floor_tile_006a",
    "wood/wall009",

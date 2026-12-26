@@ -277,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_plaster_weathered",
-   "author": "Amal Kumar",
+   "name": "pbr_plaster_grey_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_plaster_weathered",
+   "url": "https://polyhaven.com/a/plaster_grey_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -364,16 +364,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_plaster_grey_04",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_grey_04",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "texture",

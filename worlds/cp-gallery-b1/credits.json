@@ -23,7 +23,17 @@
    "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground077",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground077",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -43,15 +53,15 @@
    "url": "https://polyhaven.com/a/grass_concrete_pavement",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 10
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_009",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_009",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 5
   },
@@ -64,16 +74,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 121
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete043A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete043A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
@@ -97,20 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete015",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_debris",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete015",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 54
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_gravel_embedded_concrete",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/gravel_embedded_concrete",
+   "url": "https://polyhaven.com/a/concrete_debris",
    "source": "polyhaven",
    "attribution": false,
    "uses": 16
@@ -123,14 +113,14 @@
    "url": "https://polyhaven.com/a/concrete_wall_003",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 118
+   "uses": 103
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates010",
+   "name": "pbr_Metal015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates010",
+   "url": "https://ambientcg.com/view?id=Metal015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -177,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal053B",
+   "name": "pbr_Metal059C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal053B",
+   "url": "https://ambientcg.com/view?id=Metal059C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -254,16 +244,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",

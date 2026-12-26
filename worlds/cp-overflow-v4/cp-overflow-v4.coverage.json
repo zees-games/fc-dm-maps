@@ -7,19 +7,17 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 10,
-   "default": 48,
+   "addon": 11,
+   "default": 47,
    "fallback": 5,
    "map": 24
   },
   "free_by_tier": {
-   "addon": 79,
+   "addon": 75,
    "default": 9
   },
   "nearest_photo": [
    "concrete/computerwall003e",
-   "concrete/computerwall004",
-   "concrete/computerwall007",
    "concrete/computerwall011",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
@@ -27,12 +25,9 @@
    "concrete/concretewall001d",
    "concrete/concretewall011",
    "concrete/concretewall011a",
-   "concrete/prodwlla",
    "concrete/wall025",
    "cp_floodway_b1/bsod",
    "metal/imetal001",
-   "metal/imetal002",
-   "metal/imetal004",
    "metal/imetal005",
    "metal/metaldoor001",
    "metal/metaltrim01",
@@ -60,8 +55,7 @@
    "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",
-   "wood/wood_wall002",
-   "wood/wood_wall002b"
+   "wood/wood_wall002"
   ]
  },
  "models": {

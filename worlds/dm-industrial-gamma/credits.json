@@ -87,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
-   "author": "Amal Kumar",
+   "name": "pbr_concrete_wall_001",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
+   "url": "https://polyhaven.com/a/concrete_wall_001",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -113,7 +113,7 @@
    "url": "https://ambientcg.com/view?id=Snow007C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 30
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -547,16 +547,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -634,16 +624,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_001",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

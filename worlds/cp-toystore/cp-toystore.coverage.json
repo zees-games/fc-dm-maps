@@ -12,16 +12,13 @@
    "map": 38
   },
   "free_by_tier": {
-   "addon": 183,
+   "addon": 180,
    "default": 5
   },
   "nearest_photo": [
    "brick/brickwall002",
-   "concrete/ceiling_01",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
-   "metal/metalchrome001",
-   "metal/metalchrome002",
    "metal/wall019b",
    "metal/wall030",
    "nature/dirtground003",

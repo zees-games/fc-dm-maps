@@ -12,14 +12,13 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 15,
+   "addon": 14,
    "default": 4
   },
   "nearest_photo": [
    "metal/ibeam001b",
    "metal/imetal001",
    "metal/imetal001b",
-   "metal/imetal002",
    "metal/imetal005",
    "rockwallmoving"
   ]

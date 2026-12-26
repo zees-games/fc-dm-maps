@@ -4,17 +4,17 @@
  "map": "ctf-powerhouse-final",
  "sha256": "829e247f9e3a93eaa67d54f42b2f9f8fbbc26159c323c1104c7e27a5d3eb9e43",
  "textures": {
-  "looked_up": 119,
+  "looked_up": 120,
   "drawn": 119,
   "by_tier": {
-   "addon": 19,
-   "default": 60,
+   "addon": 20,
+   "default": 59,
    "fallback": 3,
-   "map": 37
+   "map": 38
   },
   "free_by_tier": {
-   "addon": 99,
-   "default": 18
+   "addon": 95,
+   "default": 17
   },
   "nearest_photo": [
    "brick/brickwall001c",
@@ -24,16 +24,12 @@
    "brick/wall028",
    "building_template/building_template011h",
    "building_template/building_template012l",
-   "concrete/computerwall004",
-   "concrete/computerwall007",
    "concrete/computerwall011",
    "concrete/concretefloor003",
-   "concrete/concretefloor004",
    "concrete/concretefloor006",
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall002",
-   "concrete/concretewall003",
    "concrete/concretewall011a",
    "concrete/concretewall012b",
    "concrete/concretewall014",
@@ -47,7 +43,6 @@
    "ctf_powerhouse/grass_03_mix",
    "ctf_powerhouse/stonefloor006a",
    "lights/fluorescentcool001b",
-   "metal/metalchrome001",
    "metal/metaldoor001",
    "metal/officedoor002",
    "metal/steeldoor001",
@@ -61,7 +56,6 @@
    "tile/floor_tile_005b",
    "tile/floor_tile_006a",
    "wood/redwood_badlands_01",
-   "wood/wood_wall002b",
    "wood/wood_wall003"
   ]
  },

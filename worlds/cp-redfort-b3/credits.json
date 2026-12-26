@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
+   "name": "pbr_Grass003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
+   "url": "https://ambientcg.com/view?id=Grass003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 32
@@ -33,14 +33,14 @@
    "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 52
+   "uses": 53
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_Rock050",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Rock050",
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
@@ -117,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete040",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_pavement",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete040",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_pavement",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 15
   },
@@ -153,7 +153,7 @@
    "url": "https://ambientcg.com/view?id=Wood045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -187,11 +187,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_Wood042",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wood042",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

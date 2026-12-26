@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=MetalPlates014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 50
+   "uses": 49
   },
   {
    "kind": "texture",
@@ -117,16 +117,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_concrete_debris",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -137,6 +127,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_black_painted_planks",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/black_painted_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
    "name": "pbr_grass_concrete_pavement",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -144,6 +144,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Bricks025",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks025",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -203,7 +213,7 @@
    "url": "https://polyhaven.com/a/corrugated_iron_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 198
+   "uses": 197
   },
   {
    "kind": "texture",
@@ -547,16 +557,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks025",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks025",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Planks028",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -647,6 +647,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_PavingStones025",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PavingStones025",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
    "name": "pbr_worn_plaster_wall",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -707,6 +717,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_MetalPlates008",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates008",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PavingStones012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -714,16 +734,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_black_painted_planks",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/black_painted_planks",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -764,16 +774,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones025",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones025",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "model",

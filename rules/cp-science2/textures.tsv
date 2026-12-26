@@ -4,7 +4,7 @@ metal/ibeam002	pbr_Metal038
 concrete/concretewall015	pbr_Plaster002	
 tile/tile_ceiling_001a	pbr_Tiles010	
 concrete/computerwall003	pbr_rusty_painted_metal	
-concrete/concretewall002c	pbr_concrete_layers	
+concrete/concretewall002c	pbr_Bricks024	0.9,0.91,0.91
 signs/hazard_yellow001	pbr_Metal035	
 props/plasticwall003a	pbr_Metal033	
 props/plasticwall002a	pbr_Plaster004	
@@ -12,3 +12,4 @@ shmitz/lab/lab_map_blu	pbr_PaintedPlaster017
 shmitz/lab/lab_map_red	pbr_PaintedPlaster017	
 shmitz/lab/laser_top	pbr_Metal024	
 shmitz/lab/strut_horizontal	pbr_Metal038	
+concrete/concretefloor002b	pbr_Concrete008	

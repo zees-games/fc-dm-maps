@@ -3,7 +3,7 @@ models/props_farm/toolsblack	pbr_Fabric029
 tile/tile_ceiling_001a	pbr_Tiles010	
 concrete/computerwall001	pbr_PaintedPlaster001	
 concrete/computerwall005d	pbr_Concrete036	
-concrete/concretefloor002b	pbr_Concrete028	
+concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
 concrete/concretewall006	pbr_PaintedWood004	
 concrete/floor_carpet001	pbr_Fabric049	
 concrete/floor_carpet002	pbr_Fabric009	
@@ -25,10 +25,11 @@ signs/poster_founder_red	pbr_patterned_plaster_wall
 signs/poster_futility	pbr_Fabric039	
 signs/poster_motivation_blue	pbr_Fabric039	
 signs/hazard_yellow001	pbr_PaintedPlaster007	
-props/screen001a	pbr_painted_metal_shutter	
+props/screen001a	pbr_Metal038	
 props/screen001b	pbr_Metal043B	
 props/screen001c	pbr_Metal032	
 props/screen002a	pbr_Metal024	
 props/screen002b	pbr_Metal063	
 props/screen002c	pbr_MetalPlates017A	
-concrete/computerwall003d	pbr_painted_plaster_wall	
+concrete/computerwall003d	pbr_concrete_wall_009	1.08,1,0.9
+brick/brickwall001b	pbr_red_brick_plaster_patch_02	

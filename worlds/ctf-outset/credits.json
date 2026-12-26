@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood045",
+   "name": "pbr_Wood016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood045",
+   "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 31
+   "uses": 29
   },
   {
    "kind": "texture",
@@ -117,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_wood_floor",
+   "author": "Guillaume Monsergent",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/old_wood_floor",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },
@@ -157,6 +157,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Wood045",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wood045",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_painted_plaster_wall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -167,13 +177,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
+   "name": "pbr_brown_planks_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
+   "url": "https://polyhaven.com/a/brown_planks_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 5
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -207,31 +217,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks004",
+   "name": "pbr_Wood046",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wood096",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood096",
+   "url": "https://ambientcg.com/view?id=Wood046",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_Wood042",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wood042",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   },
@@ -247,6 +247,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_clay_plaster",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/clay_plaster",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Concrete011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -257,11 +267,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flamed_black_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_PaintedWood007B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flamed_black_veneer",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedWood007B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

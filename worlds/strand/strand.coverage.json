@@ -7,8 +7,8 @@
   "looked_up": 99,
   "drawn": 124,
   "by_tier": {
-   "addon": 43,
-   "default": 32,
+   "addon": 48,
+   "default": 27,
    "fallback": 3,
    "map": 21
   },
@@ -26,7 +26,6 @@
    "cow_brown_low",
    "cow_grey",
    "cow_grey_low",
-   "ground/flash_ground_skybox",
    "hedgehog",
    "models/diamond/logramp01a",
    "models/diamond/tellermine_small_v2",
@@ -41,9 +40,7 @@
    "models/surgeon/mortarcase",
    "models/surgeon/mortarshell",
    "nature/cloud001d",
-   "nature/gravelfloor002a",
    "nature/gravelfloor002a_lowfriction",
-   "nature/mudfloor001a",
    "ranson/flak18b",
    "ranson/flak18c",
    "ranson/flakbox",
@@ -51,7 +48,6 @@
    "stone/base_wall001",
    "stone/base_wall003",
    "stone/pi_curbb",
-   "stone/stonefloor002",
    "stone/stonetrim002",
    "stone/stonewall036",
    "strand/strand_blendcliffgrass",
@@ -66,8 +62,6 @@
    "tellermine_small",
    "tellermine_small_v3",
    "tnt_dump",
-   "wood/woodbeam001",
-   "wood/woodfence001",
    "wood/woodfloor03"
   ]
  },

@@ -4,7 +4,7 @@ concrete/computerwall002	pbr_plastered_wall
 concrete/computerwall003	pbr_Clay001	
 concrete/computerwall005	pbr_blue_plaster_wall	
 props/carpetfloor003a	pbr_Grass001	
-metal/officedoor001b	pbr_Metal009	
+metal/officedoor001b	pbr_Metal019	
 # Playing cards, dice and chips drew as corrugated steel, paving stones, carpet and gravel; smooth linen (cards) and smooth plastic (dice, chips) in the source colour.
 mytextures/back_blu_01	pbr_Fabric036	0.261,0.436,0.657
 mytextures/back_red_01	pbr_Fabric036	0.716,0.277,0.280

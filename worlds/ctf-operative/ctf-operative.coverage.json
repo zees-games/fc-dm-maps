@@ -12,8 +12,8 @@
    "map": 33
   },
   "free_by_tier": {
-   "addon": 50,
-   "default": 9,
+   "addon": 46,
+   "default": 8,
    "nearest": 2
   },
   "nearest_photo": [
@@ -21,12 +21,8 @@
    "concrete/computerwall005a",
    "concrete/computerwall005c",
    "concrete/concretewall011",
-   "concrete/concretewall011a",
    "metal/floorplate01",
    "metal/imetal001",
-   "metal/imetal002",
-   "metal/metalchrome001",
-   "metal/metalchrome002",
    "metal/officedoor001",
    "models/operativemodels/operative_tube_bodyb",
    "models/operativemodels/operative_tube_bodyr",
@@ -35,11 +31,9 @@
    "models/operativemodels/operativebeam03",
    "nature/blendrockgroundwallforest002",
    "rintel/concretewall011",
-   "rintel/electronicsbkgb",
    "rintel/metaldoor01",
    "rintel/spawntile01",
-   "tile/floor_tile_004b",
-   "tile/floor_tile_004d"
+   "tile/floor_tile_004b"
   ]
  },
  "models": {

@@ -7,19 +7,18 @@
   "looked_up": 68,
   "drawn": 68,
   "by_tier": {
-   "addon": 6,
-   "default": 51,
-   "map": 11
+   "addon": 7,
+   "default": 49,
+   "map": 12
   },
   "free_by_tier": {
-   "addon": 64,
+   "addon": 56,
    "default": 3
   },
   "nearest_photo": [
    "brick/brickwall002",
    "brick/brickwall003",
    "cable/cable_back",
-   "concrete/computerwall003a",
    "concrete/computerwall005a",
    "concrete/computerwall009",
    "concrete/computerwall010",
@@ -32,14 +31,10 @@
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001b",
-   "metal/imetal002",
    "metal/imetal005",
-   "metal/metalchrome001",
-   "metal/metalchrome002",
    "metal/officedoor001",
    "metal/officedoor002",
    "metal/steeldoor001",
-   "metal/vent001",
    "metal/wall012",
    "metal/wall016d",
    "metal/wall017",
@@ -51,18 +46,13 @@
    "nature/rockwall004",
    "props/metaldoor01_192",
    "props/metaldoor01_192_noentry",
-   "tile/floor_tile_004a",
    "tile/floor_tile_004b",
-   "tile/floor_tile_005a",
    "tile/floor_tile_005b",
-   "tile/floor_tile_007a",
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_12",
    "wood/grain_elevator_silo_08",
-   "wood/grain_elevator_silo_09",
    "wood/wood_beam02",
-   "wood/wood_wall002",
-   "wood/wood_wall002b"
+   "wood/wood_wall002"
   ]
  },
  "models": {

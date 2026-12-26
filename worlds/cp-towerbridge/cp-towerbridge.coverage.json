@@ -12,18 +12,16 @@
    "map": 16
   },
   "free_by_tier": {
-   "addon": 39,
+   "addon": 36,
    "default": 4
   },
   "nearest_photo": [
    "building_template/building_template007m",
-   "concrete/computerwall003a",
    "concrete/computerwall003c",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretefloor008",
-   "concrete/concretewall003",
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall013b",

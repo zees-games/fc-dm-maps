@@ -5,21 +5,20 @@
  "sha256": "65695f7b207bd23a74e16bb90490ac68c50e19e8b5117012155d07d5b4bc123b",
  "textures": {
   "looked_up": 87,
-  "drawn": 88,
+  "drawn": 89,
   "by_tier": {
    "addon": 8,
    "default": 61,
    "map": 18
   },
   "free_by_tier": {
-   "addon": 81,
+   "addon": 79,
    "default": 7
   },
   "nearest_photo": [
    "brick/brickwall002",
    "brick/brickwall002c",
    "brick/wall029",
-   "concrete/computerwall002",
    "concrete/concretefloor003",
    "concrete/concretefloor007b",
    "concrete/concretewall001a",
@@ -30,7 +29,6 @@
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "concrete/concretewall013",
-   "concrete/concretewall013a",
    "concrete/concretewall013b",
    "concrete/concretewall014",
    "concrete/concretewall014a",
@@ -50,7 +48,6 @@
    "metal/wall026",
    "metal/wall028",
    "models/props_skybox/concretefloor007",
-   "models/props_skybox/concretewall003",
    "models/props_skybox/concretewall007",
    "nature/blendgrassground001",
    "nature/blendgroundtograss001_wvt_patch",
@@ -61,7 +58,6 @@
    "tile/floor_tile_001a",
    "tile/floor_tile_002a",
    "tile/floor_tile_006a",
-   "tile/floor_tile_007a",
    "tile/floor_tileblue01",
    "wood/grain_elevator_facade_09",
    "wood/grain_elevator_facade_14a",

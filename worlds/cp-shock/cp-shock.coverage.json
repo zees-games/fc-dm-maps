@@ -13,7 +13,7 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 51,
+   "addon": 49,
    "default": 6
   },
   "nearest_photo": [
@@ -24,6 +24,7 @@
    "concrete/computerwall011",
    "concrete/concretefloor003",
    "concrete/concretewall008",
+   "concrete/concretewall008b",
    "concrete/concretewall011",
    "concrete/concretewall011a",
    "metal/ibeam001b",
@@ -45,8 +46,6 @@
    "nature/ground_04",
    "nature/rockwall004",
    "props/computer_panel_002b",
-   "tile/floor_tile_005a",
-   "tile/floor_tile_007a",
    "wood/wood_beam02",
    "wood/wood_beam03",
    "wood/wood_bridge001",

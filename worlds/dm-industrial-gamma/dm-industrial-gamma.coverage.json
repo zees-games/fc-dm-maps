@@ -8,8 +8,8 @@
   "drawn": 144,
   "by_tier": {
    "addon": 88,
-   "default": 45,
-   "map": 9
+   "default": 44,
+   "map": 10
   },
   "free_by_tier": {
    "addon": 122,
@@ -45,7 +45,6 @@
    "metal/stairsafrnt",
    "plaster/offwllf",
    "props/metalcrate002a",
-   "stone/stonetrim001a",
    "stone/stonetrim003a",
    "stone/stonetrim004a"
   ]

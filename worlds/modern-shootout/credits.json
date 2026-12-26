@@ -893,7 +893,7 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -982,16 +982,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=DiamondPlate007C",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },

@@ -5,7 +5,7 @@ winter/icewall002	pbr_Snow013
 winter/ice_002	pbr_Snow013	
 winter/wall031	pbr_concrete_wall_004	
 winter/wall031a	pbr_concrete_wall_004	
-concrete/concretewall008b	pbr_worn_plaster_wall	
+concrete/concretewall008b	pbr_Concrete034	1.06,1.02,0.98
 concrete/concretewall015	pbr_Plaster002	
 wood/wall020b	pbr_WoodSiding004	
 metal/ibeam001	pbr_Metal038	
@@ -21,7 +21,7 @@ metal/wall027b	pbr_rusty_painted_metal
 metal/wall021	pbr_Metal021	
 winter/wood_wall002_cold	pbr_brown_planks_04	
 winter/wood_wall002_snow	pbr_brown_planks_04	
-concrete/concretewall013a	pbr_Bricks024	
+concrete/concretewall013a	pbr_Concrete023	
 concrete/concretewall013b	pbr_whitewashed_brick	
 # The flat faces of the snow-to-mud blend draw the first layer only, which is mud.
 winter/blendsmsnowtomud_wvt_patch	pbr_aerial_mud_1	

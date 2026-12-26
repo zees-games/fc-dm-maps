@@ -13,17 +13,12 @@
    "map": 28
   },
   "free_by_tier": {
-   "addon": 78,
+   "addon": 69,
    "default": 9
   },
   "nearest_photo": [
-   "concrete/computerwall003a",
    "concrete/computerwall003c",
-   "concrete/computerwall004",
-   "concrete/computerwall007",
-   "concrete/concretefloor009",
    "concrete/concretewall002",
-   "concrete/concretewall003",
    "concrete/concretewall003b",
    "concrete/concretewall011",
    "concrete/concretewall011a",
@@ -34,12 +29,7 @@
    "metal/ibeam003",
    "metal/ibeam003b",
    "metal/imetal001",
-   "metal/imetal001b",
-   "metal/imetal002",
-   "metal/imetal003",
    "metal/imetal005",
-   "metal/metalchrome001",
-   "metal/metalchrome002",
    "metal/metaldoor001",
    "metal/metaldoor018a",
    "metal/metalwall090a",

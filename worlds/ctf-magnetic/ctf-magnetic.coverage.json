@@ -12,26 +12,22 @@
    "map": 12
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 40,
    "default": 3
   },
   "nearest_photo": [
    "brick/wall028",
-   "concrete/computerwall003a",
    "concrete/computerwall003c",
    "concrete/computerwall003e",
    "concrete/computerwall005",
    "concrete/computerwall005a",
    "concrete/computerwall005c",
-   "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor007b",
    "concrete/concretewall011a",
    "metal/floorplate01",
    "metal/imetal001",
    "metal/imetal001b",
-   "metal/imetal002",
-   "metal/metalchrome001",
    "metal/metaldoor001",
    "metal/metalpanel01",
    "metal/metaltrim01",
@@ -89,7 +85,7 @@
   "findings": {
    "class_unknown": 4,
    "class_unsupported": 1,
-   "input_unimplemented": 4,
+   "input_unimplemented": 2,
    "target_dangling": 48,
    "volume_parented": 2
   },
@@ -155,8 +151,6 @@
   ],
   "inputs_unimplemented": [
    "game_text_tf.Display",
-   "point_spotlight.LightOff",
-   "point_spotlight.LightOn",
    "team_round_timer.SetTime"
   ],
   "surfaces_opaque": [],
@@ -167,8 +161,6 @@
    "class_unknown:team_round_timer",
    "class_unsupported:item_teamflag (approximated)",
    "input_unimplemented:game_text_tf.Display",
-   "input_unimplemented:point_spotlight.LightOff",
-   "input_unimplemented:point_spotlight.LightOn",
    "input_unimplemented:team_round_timer.SetTime",
    "volume_parented:trigger_hurt#189 -> blu_train",
    "volume_parented:trigger_hurt#192 -> red_train"
@@ -182,9 +174,9 @@
   "classes_unmapped": 6,
   "keys_unmapped": 2,
   "links_unresolved": 23,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 11
+  "gameplay_lost": 9
  },
  "prop_fit": {
   "rescaled": 71,

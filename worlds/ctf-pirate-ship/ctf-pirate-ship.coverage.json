@@ -12,13 +12,12 @@
    "map": 18
   },
   "free_by_tier": {
-   "addon": 52,
+   "addon": 51,
    "default": 1
   },
   "nearest_photo": [
    "bg_sea/ropeladder",
    "halflife/c3a2b_reac",
-   "metal/metalchrome002",
    "metal/metaldoor001",
    "models/pirate_ship/cannonball",
    "models/weapons/archersword",
@@ -26,6 +25,8 @@
    "models/weapons/blunderbus_skin",
    "models/weapons/parrotskin",
    "models/weapons/xeal_cutlass2_512",
+   "pirate_ship/napoleon_book",
+   "pirate_ship/napoleon_picture1",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_08",
    "wood/grain_elevator_facade_12",
@@ -40,7 +41,8 @@
    "wood/wood_wall001",
    "wood/wood_wall002",
    "wood/wood_wall003",
-   "wood/wood_wall006"
+   "wood/wood_wall006",
+   "wood/woodstair002b"
   ]
  },
  "models": {

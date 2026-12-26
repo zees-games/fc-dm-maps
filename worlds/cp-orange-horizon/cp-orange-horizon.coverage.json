@@ -12,18 +12,14 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 41,
+   "addon": 38,
    "default": 11
   },
   "nearest_photo": [
    "coalmines/rockwall012",
-   "concrete/computerwall003a",
    "concrete/computerwall003c",
-   "concrete/computerwall004",
    "concrete/computerwall005",
    "concrete/computerwall005a",
-   "concrete/computerwall005c",
-   "concrete/computerwall007",
    "concrete/computerwall009",
    "concrete/computerwall010",
    "concrete/computerwall_blue_stained",

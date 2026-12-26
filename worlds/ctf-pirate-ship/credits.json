@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood035",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_old_wood_floor",
+   "author": "Guillaume Monsergent",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood035",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/old_wood_floor",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 38
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -93,7 +93,7 @@
    "url": "https://ambientcg.com/view?id=Wood016",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 26
   },
   {
    "kind": "texture",
@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal027",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal027",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 68
-  },
-  {
-   "kind": "texture",
    "name": "pbr_WoodFloor035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -127,13 +117,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood096",
+   "name": "pbr_Wood046",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood096",
+   "url": "https://ambientcg.com/view?id=Wood046",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -143,7 +133,7 @@
    "url": "https://ambientcg.com/view?id=Wood045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 25
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -177,13 +167,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood042",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood042",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_planks",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 32
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -217,6 +207,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Wood042",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wood042",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 20
+  },
+  {
+   "kind": "texture",
    "name": "pbr_weathered_planks",
    "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -227,16 +227,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_old_wood_floor",
-   "author": "Guillaume Monsergent",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_wood_floor",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Planks002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -244,16 +234,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wood046",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood046",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

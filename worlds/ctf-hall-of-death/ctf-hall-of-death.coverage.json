@@ -12,7 +12,7 @@
    "map": 9
   },
   "free_by_tier": {
-   "addon": 29,
+   "addon": 28,
    "default": 3
   },
   "nearest_photo": [
@@ -22,7 +22,6 @@
    "concrete/concretewall001e",
    "metal/ibeam001b",
    "metal/imetal005",
-   "metal/metalchrome002",
    "metal/metaldoor001",
    "metal/officedoor002",
    "metal/steeldoor001",

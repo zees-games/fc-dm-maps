@@ -5,23 +5,21 @@
  "sha256": "ea422ac5847316d92f55dc991e6167a42fc804b4b0ce3d4a2da16bcbbd0a9b03",
  "textures": {
   "looked_up": 58,
-  "drawn": 61,
+  "drawn": 60,
   "by_tier": {
    "addon": 8,
    "default": 42,
    "map": 8
   },
   "free_by_tier": {
-   "addon": 55,
+   "addon": 50,
    "default": 5
   },
   "nearest_photo": [
    "balloon_race_v2/blendgravelrockwall001",
    "brick/brickwall004e",
-   "concrete/computerwall003a",
    "concrete/computerwall005",
    "concrete/computerwall005a",
-   "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor006",
    "concrete/concretewall011",
@@ -44,8 +42,6 @@
    "wood/fake_wood001",
    "wood/grain_elevator_facade_14a",
    "wood/grain_elevator_silo_04",
-   "wood/grain_elevator_silo_05",
-   "wood/grain_elevator_silo_09",
    "wood/redwood_badlands_01",
    "wood/wall007a",
    "wood/wood_beam03",

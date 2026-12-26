@@ -1,12 +1,12 @@
 # Map tier for cp-station: picks against the original source textures (texture_sheet); flat-colour originals picked by their reflectivity colour.
 nature/dirtground001	pbr_Ground094A	
-concrete/concretefloor002b	pbr_Concrete022	
+concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
 wood/wall015	pbr_PaintedWood009C	
 wood/wall023	pbr_Wood085B	
 concrete/computerwall005d	pbr_Concrete023	
-concrete/concretewall002b	pbr_concrete_layers	
-concrete/concretewall002c	pbr_concrete_layers	
-concrete/concretewall004c	pbr_dirty_concrete	
+concrete/concretewall002b	pbr_Bricks024	0.9,0.91,0.91
+concrete/concretewall002c	pbr_Bricks024	0.9,0.91,0.91
+concrete/concretewall004c	pbr_Concrete017	0.85,1.05,1.12
 metal/ibeam002	pbr_metal_plate_02	
 brick/brickwall001	pbr_red_brick_plaster_patch_02	
 brick/brickwall001d	pbr_red_brick_plaster_patch_02	
@@ -14,3 +14,4 @@ metal/wall026	pbr_CorrugatedSteel002
 metal/wall027	pbr_rusty_painted_metal	
 metal/wall013	pbr_corrugated_iron	
 nature/rockground002	pbr_sand_01	
+concrete/concretewall001c	pbr_concrete_wall_009	1.1,1.04,1

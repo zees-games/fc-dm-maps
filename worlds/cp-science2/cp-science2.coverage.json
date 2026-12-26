@@ -7,12 +7,12 @@
   "looked_up": 115,
   "drawn": 117,
   "by_tier": {
-   "addon": 16,
+   "addon": 15,
    "default": 86,
-   "map": 13
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 106,
+   "addon": 98,
    "default": 10
   },
   "nearest_photo": [
@@ -23,21 +23,17 @@
    "concrete/computerwall005",
    "concrete/computerwall005c",
    "concrete/computerwall005e",
-   "concrete/computerwall007",
    "concrete/computerwall009",
    "concrete/computerwall010",
    "concrete/concretefloor002",
    "concrete/concretefloor003",
-   "concrete/concretefloor004",
    "concrete/concretefloor005",
    "concrete/concretefloor006",
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
-   "concrete/concretefloor008a",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
    "concrete/concretewall002",
-   "concrete/concretewall003",
    "concrete/concretewall007",
    "concrete/concretewall011",
    "concrete/concretewall011a",
@@ -49,8 +45,6 @@
    "concrete/concretewall015a",
    "concrete/wall022",
    "concrete/wall025",
-   "dev/dev_interiorlight02b",
-   "lights/blue001",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/ibeam003",
@@ -58,8 +52,6 @@
    "metal/imetal001",
    "metal/imetal001b",
    "metal/imetal005",
-   "metal/metalchrome001",
-   "metal/metalchrome002",
    "metal/metaldoor001",
    "metal/metalpanel01",
    "metal/metalpanel02",
@@ -94,9 +86,7 @@
    "shmitz/lab/laser_top_red",
    "shmitz/lab/strut_horizontal_red",
    "shmitz/lab/strut_vertical",
-   "shmitz/lab/strut_vertical_red",
-   "tile/floor_tile_007a",
-   "vehicle/metaltrain001d"
+   "shmitz/lab/strut_vertical_red"
   ]
  },
  "models": {

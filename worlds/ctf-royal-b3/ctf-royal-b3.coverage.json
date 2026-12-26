@@ -11,15 +11,13 @@
    "map": 67
   },
   "free_by_tier": {
-   "addon": 76
+   "addon": 74
   },
   "nearest_photo": [
-   "concrete/computerwall003a",
    "concrete/concretewall001b",
    "concrete/concretewall001e",
    "metal/ibeam001b",
    "nature/blendgroundtograss003_nodetail_wvt_patch",
-   "wood/grain_elevator_silo_09",
    "wood/wood_beam02",
    "wood/wood_bridge001",
    "wood/wood_wall006"

@@ -12,18 +12,16 @@
    "map": 2
   },
   "free_by_tier": {
-   "addon": 20,
+   "addon": 18,
    "default": 1
   },
   "nearest_photo": [
    "chainsaw",
-   "concrete/computerwall007",
    "concrete/concretefloor007b",
    "metal/ibeam001b",
    "models/props_swamp/chainsaw",
    "models/props_swamp/railing",
    "railing",
-   "tile/floor_tile_003a",
    "wood/wall007b",
    "wood/wood_bridge001",
    "woodtextures/blendtreebarktoleaf002",

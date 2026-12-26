@@ -12,16 +12,14 @@
    "map": 9
   },
   "free_by_tier": {
-   "addon": 95,
+   "addon": 91,
    "default": 10
   },
   "nearest_photo": [
    "brick/brickwall003",
    "brick/brickwall004c",
    "brick/cobblewall001",
-   "concrete/computerwall003a",
    "concrete/concretewall014",
-   "cp_manor/plaster_white01",
    "cp_manor/wood_beam03b_burnt",
    "decals/sdm/newh",
    "egypt/bumpy_wall_01",
@@ -80,12 +78,10 @@
    "swamp/brick/blendswampcobble001",
    "swamp/brick/blendswampcobble001_wvt_patch",
    "swamp/concrete/swampcrete001",
-   "tile/floor_tile_007a",
    "winter/blendgrasstograss002_wvt_patch",
    "winter/rockwall014",
    "wood/fake_wood001",
    "wood/grain_elevator_facade_08",
-   "wood/grain_elevator_silo_09",
    "wood/redwood_badlands_01",
    "wood/wood_beam02",
    "wood/wood_floor001"

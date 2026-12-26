@@ -2,9 +2,9 @@
 metal/ibeam001	pbr_Metal038	
 metal/ibeam001b	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	
-concrete/concretewall013a	pbr_Concrete034	
-concrete/concretewall008b	pbr_Concrete044D	
-concrete/concretefloor002b	pbr_Concrete028	
+concrete/concretewall013a	pbr_Concrete023	
+concrete/concretewall008b	pbr_Concrete034	1.06,1.02,0.98
+concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
 concrete/floor_carpet001	pbr_Fabric049	
 concrete/floor_carpet002	pbr_Fabric009	
 concrete/computerwall003	pbr_rusty_painted_metal	

@@ -39,7 +39,9 @@ props/screen002c	pbr_Metal037
 props/monitor_world_red	pbr_Metal030	
 props/monitor_world_blue	pbr_Metal030	
 signs/hazard_yellow001	pbr_PaintedPlaster007	
-signs/world_map001	pbr_PaintedPlaster006	
-signs/world_map002	pbr_PaintedPlaster006	
-concrete/concretewall013a	pbr_Concrete034	
+signs/world_map001	pbr_patterned_plaster_wall	1.05,0.89,0.84
+signs/world_map002	pbr_Plaster004	0.95,1.0,0.93
+concrete/concretewall013a	pbr_Concrete023	
 signs/hazard_yellow001_decal	pbr_gs_hazard_yellow
+concrete/concretewall001c	pbr_concrete_wall_009	1.1,1.04,1
+brick/brickwall001b	pbr_red_brick_plaster_patch_02	

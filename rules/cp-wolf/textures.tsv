@@ -7,6 +7,8 @@ props/plasticwall003a	pbr_Concrete017
 props/plasticwall003b	pbr_Concrete017	
 nature/rockground007	pbr_aerial_ground_rock	
 props/hazardstrip001a	pbr_PaintedMetal009	
-concrete/concretewall008b	pbr_concrete_wall_005	
-concrete/concretefloor002b	pbr_Concrete030	
-concrete/concretewall013a	pbr_PaintedPlaster017	
+concrete/concretewall008b	pbr_Concrete034	1.06,1.02,0.98
+concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
+concrete/concretewall013a	pbr_Concrete023	
+concrete/concretewall008c	pbr_Concrete034	1.06,1.02,0.98
+concrete/concretewall004c	pbr_Concrete017	0.85,1.05,1.12

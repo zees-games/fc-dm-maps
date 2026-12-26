@@ -13,11 +13,10 @@
    "map": 7
   },
   "free_by_tier": {
-   "addon": 87,
+   "addon": 85,
    "default": 4
   },
   "nearest_photo": [
-   "concrete/computerwall004",
    "concrete/computerwall004trim",
    "concrete/computerwall007trim",
    "concrete/computerwall_blue_stained",
@@ -32,7 +31,6 @@
    "harvest/tree/tree_lighting",
    "metal/floorplate01",
    "metal/ibeam001b",
-   "metal/metalchrome002",
    "metal/metaltrim01",
    "metal/officedoor002",
    "metal/steeldoor001",

@@ -12,11 +12,11 @@
    "map": 141
   },
   "free_by_tier": {
-   "addon": 143,
+   "addon": 142,
    "default": 9
   },
   "nearest_photo": [
-   "lights/white_fill"
+   "metal/floorplate01"
   ]
  },
  "models": {

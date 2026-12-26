@@ -7,8 +7,8 @@ concrete/wall010	pbr_Plaster002
 concrete/computerwall005d	pbr_concrete_wall_001	
 concrete/computerwall003	pbr_rusty_painted_metal	
 concrete/computerwall003b	pbr_rusty_painted_metal	
-concrete/concretewall002b	pbr_Concrete028	
-concrete/concretefloor002b	pbr_Concrete028	
+concrete/concretewall002b	pbr_Bricks024	0.9,0.91,0.91
+concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
 wood/wall003	pbr_Planks028	
 metal/ibeam001	pbr_Metal038	
 metal/ibeam002	pbr_Metal038	

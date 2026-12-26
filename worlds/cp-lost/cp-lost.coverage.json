@@ -12,12 +12,11 @@
    "map": 7
   },
   "free_by_tier": {
-   "addon": 11
+   "addon": 10
   },
   "nearest_photo": [
    "metal/ibeam001b",
-   "tile/floor_tile_001a",
-   "tile/floor_tile_005a"
+   "tile/floor_tile_001a"
   ]
  },
  "models": {

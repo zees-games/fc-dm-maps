@@ -7,13 +7,13 @@
   "looked_up": 84,
   "drawn": 169,
   "by_tier": {
-   "addon": 2,
-   "default": 63,
+   "addon": 3,
+   "default": 62,
    "fallback": 4,
    "map": 15
   },
   "free_by_tier": {
-   "addon": 158,
+   "addon": 157,
    "default": 9
   },
   "nearest_photo": [
@@ -27,7 +27,6 @@
    "concrete/concretefloor007b",
    "concrete/concretewall005",
    "concrete/concretewall007",
-   "concrete/concretewall009",
    "custom_models/tractor/tractor_red",
    "deadtree01",
    "halloween/ash_01",
@@ -138,7 +137,6 @@
    "tractor_neutral",
    "winter/rockwall014",
    "wood/fake_wood001",
-   "wood/grain_elevator_silo_09",
    "wood/grain_elevator_silo_10a",
    "wood/wall007a",
    "wood/wall008",
@@ -146,7 +144,6 @@
    "wood/wood_bridge002",
    "wood/wood_floor002",
    "wood/wood_wall001",
-   "wood/wood_wall002",
    "wood/wood_wall003",
    "wood/wood_wall006"
   ]

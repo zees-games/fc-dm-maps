@@ -1,8 +1,8 @@
 # Map tier for cp-warpath2: plain grey poured concrete took slab, tan or mossy plaster sets; team red wood took stone plaster.
-concrete/concretewall011b	pbr_concrete_layers_02	
-concrete/concretewall011c	pbr_concrete_layers_02	
+concrete/concretewall011b	pbr_concrete_wall_009	
+concrete/concretewall011c	pbr_concrete_wall_009	
 concrete/concretewall004c	pbr_concrete_layers_02	
-concrete/concretewall013a	pbr_PaintedPlaster017	
+concrete/concretewall013a	pbr_Concrete023	
 metal/ibeam002	pbr_Metal038	
 wood/wall003	pbr_Planks028	
 signs/hazard_yellow001	pbr_PaintedMetal009	
