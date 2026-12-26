@@ -927,9 +927,9 @@
 			"id": "gamemann/seine-crossing",
 			"into": "maps/seine-crossing",
 			"kind": "store",
-			"manifest_sha256": "2f5b6e1504370030abd687bd0f390451e1f2a58505b115916cdedffeed29e01a",
+			"manifest_sha256": "ce943c5cdeffb263a89130063ee2fde5c6676c323ff276c16eca10ea61192424",
 			"optional": true,
-			"version": "1.0.24"
+			"version": "1.0.27-dev.7"
 		},
 		{
 			"id": "gamemann/snowbridge-explode",
@@ -967,9 +967,9 @@
 			"id": "gamemann/stuttgart",
 			"into": "maps/stuttgart",
 			"kind": "store",
-			"manifest_sha256": "614ad1fff2dc7977c0d79bedc9dac5b0163432a55facb6df4aac8020fb534082",
+			"manifest_sha256": "6a7d2265c9c62acfb1d557d5c585e79c091ee62704b436a6dc4d8a78e76cd742",
 			"optional": true,
-			"version": "1.0.26"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/tension",
