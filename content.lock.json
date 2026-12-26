@@ -47,25 +47,25 @@
 			"id": "gamemann/alley",
 			"into": "maps/alley",
 			"kind": "store",
-			"manifest_sha256": "2c09888f294dd63512e8f96e4b59aef83f398d5b2c699587b282f0ca2b32e97d",
+			"manifest_sha256": "e9d100ab0cd956117384bfe1cbffca51c9abbffee637b89472fa78d68b09c053",
 			"optional": true,
-			"version": "1.0.21"
+			"version": "1.0.27-dev.3"
 		},
 		{
 			"id": "gamemann/anvil",
 			"into": "maps/anvil",
 			"kind": "store",
-			"manifest_sha256": "1f53c8c14e666dede8d6a8c3fe590cc05db509ee23002cc285d6c99602626883",
+			"manifest_sha256": "8acf30f74c62ec09394039aaa2eae5090e2c62c117815646e82d260722e9a342",
 			"optional": true,
-			"version": "1.0.24"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/backyard",
 			"into": "maps/backyard",
 			"kind": "store",
-			"manifest_sha256": "20cf2bb2ea7ad229af2733340301a64e73aeb6251d93f332e20218ea2d67b8bb",
+			"manifest_sha256": "7ba1c02f8af11dd47f2403d5cb6919b28e44bb591facf596fb0c3aad0938a164",
 			"optional": true,
-			"version": "1.0.29-dev.1"
+			"version": "1.0.29-dev.2"
 		},
 		{
 			"id": "gamemann/blackhawkdown",
@@ -615,9 +615,9 @@
 			"id": "gamemann/dm-industrial-gamma",
 			"into": "maps/dm-industrial-gamma",
 			"kind": "store",
-			"manifest_sha256": "a31bf20028b73ff72586962696ea6bf15b409fd29809f6cdd482ec5356cd95c7",
+			"manifest_sha256": "5b266bf8491309de41eb7b352ab651800d268bc7f719ad281bc2d046f1d5ad72",
 			"optional": true,
-			"version": "1.0.29-dev.1"
+			"version": "1.0.29-dev.2"
 		},
 		{
 			"id": "gamemann/dm-moron",
@@ -775,9 +775,9 @@
 			"id": "gamemann/harrington",
 			"into": "maps/harrington",
 			"kind": "store",
-			"manifest_sha256": "70f9bd50017eec65ab0200cd7ecff6c9a2efd5e0385316a099b19e20ab902b93",
+			"manifest_sha256": "79b1949972621a790a301e13075c6281a68bec0a9e29c0bb15a96b01bd48ffb6",
 			"optional": true,
-			"version": "1.0.27-dev.8"
+			"version": "1.0.27-dev.9"
 		},
 		{
 			"id": "gamemann/hill-classic",
@@ -887,9 +887,9 @@
 			"id": "gamemann/oxe-battleground",
 			"into": "maps/oxe-battleground",
 			"kind": "store",
-			"manifest_sha256": "391ed203ac72a5bfb32fed3c7c705fcd5f2a8d21eb34337c55d541dc19111348",
+			"manifest_sha256": "469b2cd4a1475321cbf029be4942adf1e429f6850b7bc353cf7b939f424ec905",
 			"optional": true,
-			"version": "1.0.27-dev.7"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/pacific-b1",
@@ -959,9 +959,9 @@
 			"id": "gamemann/sturm",
 			"into": "maps/sturm",
 			"kind": "store",
-			"manifest_sha256": "71fc70b559a31f06d7538c77db5c55968952f3e76e2e5fd49baaed0bbd1630c7",
+			"manifest_sha256": "8f1ddf5226fa31197fa4b962d1d198cf70b9f3d4edf026c9be6fe2aaea8bb948",
 			"optional": true,
-			"version": "1.0.27-dev.10"
+			"version": "1.0.27-dev.11"
 		},
 		{
 			"id": "gamemann/stuttgart",
