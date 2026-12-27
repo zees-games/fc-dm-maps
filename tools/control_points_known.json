@@ -39,7 +39,7 @@
  },
  "cp-orange-vertical": {
   "fails": {
-   "no_floor": 4
+   "no_floor": 2
   },
   "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
  },
