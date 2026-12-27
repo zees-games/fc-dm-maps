@@ -215,9 +215,9 @@
 			"id": "gamemann/cp-gold-rush",
 			"into": "maps/cp-gold-rush",
 			"kind": "store",
-			"manifest_sha256": "f19ee0f13d6717d73e7b1b76507a7b2a2edf7b09dfb2a9a39d410511345a5cd2",
+			"manifest_sha256": "147b3aa5ee43c4b7be39f62e0671060dc826041a449c8dabba16bc376fcd9d16",
 			"optional": true,
-			"version": "1.0.29-dev.2"
+			"version": "1.0.29-dev.3"
 		},
 		{
 			"id": "gamemann/cp-lost",
@@ -599,9 +599,9 @@
 			"id": "gamemann/dijon",
 			"into": "maps/dijon",
 			"kind": "store",
-			"manifest_sha256": "067e8a56ef54e566341c2162e1fa495b8a43dc1aa85c6b824f84eb5c8422300c",
+			"manifest_sha256": "c59da0063e1e95252ab0d50d702769c3219f95682f22242cdd25037849a6ed1d",
 			"optional": true,
-			"version": "1.0.27-dev.7"
+			"version": "1.0.27-dev.8"
 		},
 		{
 			"id": "gamemann/dm-hot-cn-v1",
