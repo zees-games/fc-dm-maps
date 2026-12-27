@@ -431,9 +431,9 @@
 			"id": "gamemann/ctf-canyon-final",
 			"into": "maps/ctf-canyon-final",
 			"kind": "store",
-			"manifest_sha256": "9fabc75b7693fc923c1e1bf29c3abdaca95af1b351f8423f8069b35cddccf4e1",
+			"manifest_sha256": "e23041fef20ba55754a1d5b24fc058b29e2a302fbbf6fef03d33bf9036cca591",
 			"optional": true,
-			"version": "1.0.29-dev.3"
+			"version": "1.0.29-dev.4"
 		},
 		{
 			"id": "gamemann/ctf-convoy",
@@ -999,9 +999,9 @@
 			"id": "gamemann/tunisia",
 			"into": "maps/tunisia",
 			"kind": "store",
-			"manifest_sha256": "7d69dafbc963a5f544e9cb61b92948282188c074ad3fc8b647b68b02169455d8",
+			"manifest_sha256": "4d02e8fa34b250b2fe75e831effedb7f9e4a10f428cfa03e9aea0cef9634d01e",
 			"optional": true,
-			"version": "1.0.27-dev.5"
+			"version": "1.0.27-dev.6"
 		},
 		{
 			"id": "gamemann/tunnel-rats",
