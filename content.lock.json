@@ -55,9 +55,9 @@
 			"id": "gamemann/anvil",
 			"into": "maps/anvil",
 			"kind": "store",
-			"manifest_sha256": "8acf30f74c62ec09394039aaa2eae5090e2c62c117815646e82d260722e9a342",
+			"manifest_sha256": "b8ce2dfa9d6c1b2aff771be6b46e88e368eb4ff19b526160b57b3f76d9e81f4f",
 			"optional": true,
-			"version": "1.0.27-dev.8"
+			"version": "1.0.27-dev.9"
 		},
 		{
 			"id": "gamemann/backyard",
