@@ -631,9 +631,9 @@
 			"id": "gamemann/dm-morpheus",
 			"into": "maps/dm-morpheus",
 			"kind": "store",
-			"manifest_sha256": "80d5c2e738114a130a3238ffea498701da69ac0e6178ad131b786ce0b2417067",
+			"manifest_sha256": "a35cfaf64405f2eeb4f34369c63122f3b22592cab5714027198fc83fe1660c2b",
 			"optional": true,
-			"version": "1.0.27-dev.4"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/dm-overwatch",
