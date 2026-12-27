@@ -943,9 +943,9 @@
 			"id": "gamemann/steamlab-fix",
 			"into": "maps/steamlab-fix",
 			"kind": "store",
-			"manifest_sha256": "14ba7d92c37fefa16e709898576b0e69e8b5eb5a859d0dd1cdc541e36b5cfe33",
+			"manifest_sha256": "33e0767ee9f80b0a5034c3a5acf22c00b353437ef0ab4c1f3534073705b8f168",
 			"optional": true,
-			"version": "1.0.27-dev.4"
+			"version": "1.0.27-dev.5"
 		},
 		{
 			"id": "gamemann/strand",
