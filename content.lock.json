@@ -423,9 +423,9 @@
 			"id": "gamemann/ctf-barn",
 			"into": "maps/ctf-barn",
 			"kind": "store",
-			"manifest_sha256": "a81158ce2a79b7b71079cb6c4d819ae992a787f64d2fe05d02662ffb0bf50805",
+			"manifest_sha256": "aacbbe5d23f56cdb54383c029b1cdf2e27969f3738e4a2d5406a02930cd76151",
 			"optional": true,
-			"version": "1.0.27-dev.5"
+			"version": "1.0.27-dev.6"
 		},
 		{
 			"id": "gamemann/ctf-canyon-final",
@@ -471,9 +471,9 @@
 			"id": "gamemann/ctf-freezers-v2",
 			"into": "maps/ctf-freezers-v2",
 			"kind": "store",
-			"manifest_sha256": "23dd2e1228797be95c99c22b52c99caa94b0ceec40fca8fce642e791578185b2",
+			"manifest_sha256": "4cdd45eea2abb5f9d764556a1104cfa30b80605f37d783ee5c85611009b41a4c",
 			"optional": true,
-			"version": "1.0.29-dev.3"
+			"version": "1.0.29-dev.4"
 		},
 		{
 			"id": "gamemann/ctf-hall-of-death",
@@ -607,9 +607,9 @@
 			"id": "gamemann/dm-hot-cn-v1",
 			"into": "maps/dm-hot-cn-v1",
 			"kind": "store",
-			"manifest_sha256": "dc900f074b71136fccf04c2121c3b61d74ce274b4b29e3c62df75f4282fdc513",
+			"manifest_sha256": "d2543edd2d45c25417b01fb2ead609fb735a002fa4dd2f2fc9f4d91c086f2ae1",
 			"optional": true,
-			"version": "1.0.24"
+			"version": "1.0.25-dev.1"
 		},
 		{
 			"id": "gamemann/dm-industrial-gamma",
@@ -791,9 +791,9 @@
 			"id": "gamemann/industrial-beta",
 			"into": "maps/industrial-beta",
 			"kind": "store",
-			"manifest_sha256": "13fdb8093b87bbbc3d507d0c2e5247d5d577248879d847e0219b5188f25aff4b",
+			"manifest_sha256": "d82c6f6a7e73634944006e96beb9584d4b0b3de45df68b57a09e794ca4cdd30b",
 			"optional": true,
-			"version": "1.0.27-dev.9"
+			"version": "1.0.27-dev.10"
 		},
 		{
 			"id": "gamemann/karnak",
@@ -895,9 +895,9 @@
 			"id": "gamemann/pacific-b1",
 			"into": "maps/pacific-b1",
 			"kind": "store",
-			"manifest_sha256": "98accb51566ad5a3cb56d2555d38548b0daa5de7137c29f1295cf2f0c7c8f352",
+			"manifest_sha256": "d8a3c2cced1015f85175a325fac0c8ae664d3b7af64327c55491c4a8e181483e",
 			"optional": true,
-			"version": "1.0.27-dev.6"
+			"version": "1.0.27-dev.7"
 		},
 		{
 			"id": "gamemann/poolhouse",
