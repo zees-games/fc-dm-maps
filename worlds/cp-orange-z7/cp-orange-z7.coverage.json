@@ -175,5 +175,9 @@
   "fitted_in": 50,
   "fits": 271,
   "unmeasured": 81
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

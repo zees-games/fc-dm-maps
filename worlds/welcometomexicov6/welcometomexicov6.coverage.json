@@ -120,5 +120,9 @@
   "fitted_in": 36,
   "boxed": 74,
   "unmeasured": 85
+ },
+ "collision": {
+  "props_without_collision": 4,
+  "undrawn_collision": 0
  }
 }

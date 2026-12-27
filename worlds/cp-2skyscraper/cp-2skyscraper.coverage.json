@@ -173,5 +173,9 @@
   "rescaled": 301,
   "boxed": 149,
   "fitted_in": 3
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 5
  }
 }

@@ -85,5 +85,9 @@
   "fits": 175,
   "rescaled": 21,
   "unmeasured": 36
+ },
+ "collision": {
+  "props_without_collision": 7,
+  "undrawn_collision": 0
  }
 }

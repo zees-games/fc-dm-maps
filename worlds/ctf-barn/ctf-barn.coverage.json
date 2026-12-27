@@ -158,5 +158,9 @@
   "rescaled_upright": 4,
   "fitted_in": 12,
   "unmeasured": 215
+ },
+ "collision": {
+  "props_without_collision": 4,
+  "undrawn_collision": 0
  }
 }

@@ -222,5 +222,9 @@
   "unmeasured": 488,
   "rescaled_upright": 7,
   "boxed": 28
+ },
+ "collision": {
+  "props_without_collision": 2,
+  "undrawn_collision": 0
  }
 }

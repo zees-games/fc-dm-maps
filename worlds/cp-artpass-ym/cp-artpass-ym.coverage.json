@@ -293,5 +293,9 @@
   "boxed": 48,
   "fits": 906,
   "fitted_in": 27
+ },
+ "collision": {
+  "props_without_collision": 4,
+  "undrawn_collision": 0
  }
 }

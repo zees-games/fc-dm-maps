@@ -140,5 +140,9 @@
   "fits": 221,
   "boxed": 10,
   "unmeasured": 73
+ },
+ "collision": {
+  "props_without_collision": 8,
+  "undrawn_collision": 0
  }
 }

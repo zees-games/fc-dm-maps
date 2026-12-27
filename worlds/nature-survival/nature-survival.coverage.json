@@ -111,5 +111,9 @@
   "rescaled": 97,
   "boxed": 2,
   "unmeasured": 5
+ },
+ "collision": {
+  "props_without_collision": 1,
+  "undrawn_collision": 0
  }
 }
