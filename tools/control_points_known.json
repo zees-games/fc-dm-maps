@@ -1,16 +1,9 @@
 {
- "cp-2skyscraper": {
-  "fails": {
-   "wrong_side": 2
-  },
-  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
- },
  "cp-balloon-race": {
   "fails": {
-   "ends": 1,
    "no_floor": 1
   },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient; no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
+  "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
  },
  "cp-corporation-b3": {
   "fails": {
@@ -25,12 +18,6 @@
   },
   "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
- "cp-orange-final": {
-  "fails": {
-   "ends": 1
-  },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
- },
  "cp-orange-horizon": {
   "fails": {
    "no_floor": 4
@@ -43,36 +30,17 @@
   },
   "reason": "no standable floor within the snap radius (384 units) of the point: floating or pit marker the converter cannot move"
  },
- "cp-orange-x3": {
-  "fails": {
-   "ends": 1
-  },
-  "reason": "both teams' spawns are nearest the middle point 3 by straight distance (red spawns sit between points 1 and 3, blue between 3 and 5); the layout is the mapper's, a nav-distance check would settle it"
- },
- "cp-orange-z7": {
-  "fails": {
-   "ends": 1
-  },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
- },
  "cp-toystore": {
   "fails": {
    "wrong_side": 1
   },
   "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
- "cp-warpath2": {
-  "fails": {
-   "ends": 1
-  },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient"
- },
  "cp-whitebase-v1": {
   "fails": {
-   "ends": 1,
    "wrong_side": 1
   },
-  "reason": "both teams spawn nearest the same point; the source has no spawn-ordered chain the converter can orient; an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
+  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  },
  "cp-wolf": {
   "fails": {
