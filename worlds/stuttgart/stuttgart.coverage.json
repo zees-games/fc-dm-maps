@@ -7,10 +7,10 @@
   "looked_up": 137,
   "drawn": 136,
   "by_tier": {
-   "addon": 47,
+   "addon": 46,
    "default": 46,
    "fallback": 1,
-   "map": 43
+   "map": 44
   },
   "free_by_tier": {
    "addon": 125,
@@ -24,10 +24,12 @@
    "building_template/building_template028d",
    "building_template/building_template028f",
    "plaster/it_marketwall03",
+   "plaster/plaster005wall30",
    "plaster/plasterceiling007a",
    "plaster/plasterwall012b",
    "plaster/plasterwall013d",
    "plaster/plasterwall048a",
+   "plaster/plasterwall04a",
    "plaster/plasterwall04b",
    "rubble/blend_muddyrubble001",
    "spineroyal/destruction/destruct_stonetiles1_spi",

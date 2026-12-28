@@ -10,5 +10,5 @@ models/props_pipes/pipemetal004b	pbr_rusty_metal_04
 models/props_junk/trashdumpster01a	pbr_green_metal_rust	
 ground/blendsnow_conc	pbr_Snow007C	
 cs_havana/elev1	pbr_Metal032	
-cs_havana/stonework01a	pbr_white_sandstone_blocks_02	
+cs_havana/stonework01a	pbr_gs_stone_ivy_top	1.00,1.00,1.00
 cs_havana/stonework01	pbr_white_sandstone_blocks_02	

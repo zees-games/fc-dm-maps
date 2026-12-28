@@ -7,10 +7,10 @@
   "looked_up": 328,
   "drawn": 338,
   "by_tier": {
-   "addon": 136,
-   "default": 144,
+   "addon": 135,
+   "default": 142,
    "fallback": 1,
-   "map": 47
+   "map": 50
   },
   "free_by_tier": {
    "addon": 321,
@@ -96,7 +96,6 @@
    "plaster/wallpaper003",
    "plaster/wallpaper003a",
    "plaster/wallpaper003b",
-   "plaster/wallpaper004",
    "plaster/wallpaper005",
    "plaster/wallpaper005a",
    "rubble/blend_muddyrubble001",
@@ -120,7 +119,6 @@
    "stone/pi_curbb",
    "stone/stairoutdoor01",
    "stone/stone_trimv",
-   "stone/stonefloor002b_snow",
    "stone/stonefloor003b",
    "stone/stonetrim001",
    "stone/stonetrim002",

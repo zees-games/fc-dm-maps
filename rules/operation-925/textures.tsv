@@ -18,5 +18,5 @@ cs_office/cs_whiteboard_01	pbr_white_stucco
 realworldtextures/newer/1/building_1_03	pbr_Plaster005	
 realworldtextures/newer/1/building_1_04	pbr_white_stucco_02	
 buildings/composite005	pbr_plastered_wall	#e8ecde
-buildings/gen22	pbr_white_stucco_02	#dce2e2
+buildings/gen22	pbr_gs_facade_many_windows	1.00,1.00,1.00
 buildings/gen14	pbr_Bricks032	#d4c4a8

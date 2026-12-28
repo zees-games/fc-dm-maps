@@ -3,9 +3,9 @@ source_studios/wallplaster01a	pbr_Plaster002
 source_studios/wallplaster01b	pbr_PaintedPlaster017	
 source_studios/wallplaster01c	pbr_PaintedPlaster017	
 # Pass 2: the surrounding buildings are pale masonry (window Facade sets cannot be pinned), the tiled ceiling, checker floor and stairs, green grass (one was oak bark), stone cellar walls.
-building_template/building_template002e	pbr_stone_tile_wall	0.95,0.95,0.94
-building_template/building_template002l	pbr_stone_tile_wall	0.95,0.95,0.94
-building_template/building_template002o	pbr_stone_tile_wall	0.95,0.95,0.94
+building_template/building_template002e	pbr_gs_facade_door	1.00,1.00,1.00
+building_template/building_template002l	pbr_gs_facade_windows_dark	1.00,1.00,1.00
+building_template/building_template002o	pbr_gs_facade_windows_tall	1.00,1.00,1.00
 building_template/building_template003b	pbr_Facade018A	1,1,1
 de_chateau/interiortile03	pbr_Tiles141	0.9,0.92,0.95
 de_chateau/stairmarble01	pbr_Marble018	0.78,0.77,0.72

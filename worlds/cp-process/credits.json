@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 188
+   "uses": 167
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 119
+   "uses": 210
   },
   {
    "kind": "texture",
@@ -217,16 +217,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete025",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete025",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 49
-  },
-  {
-   "kind": "texture",
    "name": "pbr_grass_concrete_pavement",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -254,16 +244,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 34
   },
   {
    "kind": "texture",
@@ -364,6 +344,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 13
   },
   {
    "kind": "texture",

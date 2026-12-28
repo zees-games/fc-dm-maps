@@ -47,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_beam_courses",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 97
+   "uses": 52
   },
   {
    "kind": "texture",
@@ -64,6 +64,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 62
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal046B",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal046B",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 49
   },
   {
    "kind": "texture",
@@ -134,16 +144,6 @@
    "source": "GameSpice",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_gs_wall_band_red_high",
-   "author": "TMC (generated for gs-map-convert)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
-   "source": "GameSpice",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",

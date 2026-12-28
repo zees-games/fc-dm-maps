@@ -48,3 +48,6 @@ wood/wood_halftimber006	pbr_gs_halftimber_braced	1.05,1.20,1.45
 wood/wood_halftimber006b	pbr_gs_halftimber_braced	1.05,1.20,1.45
 wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40
 wood/woodhalftimber007a	pbr_gs_halftimber_braced	1.05,1.20,1.45
+brick/brickwall031a	pbr_Bricks035	0.58,0.47,0.44
+plaster/wallpaper004	pbr_gs_metal_ribbed_cap	0.65,0.67,0.59
+stone/stonefloor002b_snow	pbr_Rock026	1.00,0.98,0.93

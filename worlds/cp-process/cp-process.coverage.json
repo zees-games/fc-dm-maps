@@ -7,9 +7,9 @@
   "looked_up": 86,
   "drawn": 88,
   "by_tier": {
-   "addon": 15,
-   "default": 57,
-   "map": 14
+   "addon": 14,
+   "default": 56,
+   "map": 16
   },
   "free_by_tier": {
    "addon": 74,
@@ -26,7 +26,6 @@
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall002d",
-   "concrete/concretewall014a",
    "metal/floorplate01",
    "metal/ibeam001b",
    "metal/ibeam003",

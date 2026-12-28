@@ -333,17 +333,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 29
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_009",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_009",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 26
+   "uses": 55
   },
   {
    "kind": "texture",

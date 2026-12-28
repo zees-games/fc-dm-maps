@@ -73,7 +73,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 22
+   "uses": 62
   },
   {
    "kind": "texture",
@@ -237,10 +237,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones126A",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones126A",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
    "uses": 13
@@ -353,7 +353,7 @@
    "url": "https://polyhaven.com/a/decrepit_wallpaper",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 44
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -507,13 +507,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks082B",
+   "name": "pbr_Bricks035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks082B",
+   "url": "https://ambientcg.com/view?id=Bricks035",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 24
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -874,6 +874,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Bricks082B",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks082B",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "texture",

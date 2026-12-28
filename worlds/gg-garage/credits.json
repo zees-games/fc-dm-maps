@@ -43,7 +43,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 18
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -84,16 +84,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_001",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",

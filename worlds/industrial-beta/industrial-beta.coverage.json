@@ -7,9 +7,9 @@
   "looked_up": 120,
   "drawn": 121,
   "by_tier": {
-   "addon": 74,
+   "addon": 69,
    "default": 27,
-   "map": 19
+   "map": 24
   },
   "free_by_tier": {
    "addon": 102,
@@ -19,10 +19,13 @@
    "brick/offwllb",
    "brick/offwllbedge",
    "brick/offwlld",
+   "concrete/concretewall021b",
+   "concrete/concretewall041b",
    "cs_assault/assault_brick1",
    "de_train/train_blinds_01",
    "de_train/train_blinds_03",
    "de_train/train_metal_door_01",
+   "ground/blendsnow_conc",
    "metal/metalwall045a_nobump",
    "metal/stairsafrnt",
    "props/metalcrate002a"

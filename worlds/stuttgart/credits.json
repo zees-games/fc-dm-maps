@@ -77,13 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_grey_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_gs_plaster_stone_foot",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_grey_04",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 14
+   "uses": 96
   },
   {
    "kind": "texture",
@@ -104,16 +104,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_dark_wooden_planks",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/dark_wooden_planks",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 24
   },
   {
    "kind": "texture",
@@ -264,16 +254,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 20
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 69
   },
   {
    "kind": "texture",
@@ -457,6 +437,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_dark_wooden_planks",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dark_wooden_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_block_wall",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -467,13 +457,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete043A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_mossy_plasterwall",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete043A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_mossy_plasterwall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 19
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -707,16 +697,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_mossy_plasterwall",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_mossy_plasterwall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_decrepit_wallpaper",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -764,6 +744,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_plaster_grey_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_grey_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",

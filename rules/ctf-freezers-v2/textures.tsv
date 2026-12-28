@@ -3,10 +3,10 @@ concrete/concretewall002b	pbr_Bricks024	0.9,0.91,0.91
 concrete/concretewall002c	pbr_Bricks024	0.9,0.91,0.91
 concrete/concretewall004c	pbr_Concrete017	0.85,1.05,1.12
 concrete/concretefloor002b	pbr_concrete_wall_009	1.1,1.04,1
-concrete/concretewall013a	pbr_Concrete023	
+concrete/concretewall013a	pbr_gs_wall_cornice	0.81,0.80,0.80
 concrete/wall010	pbr_Plaster003	#f0eee2
 concrete/wall011	pbr_Plaster003	#e0dac8
-concrete/wall024	pbr_Plaster003	#d8e2dc
+concrete/wall024	pbr_gs_plaster_top_stain	1.00,1.00,1.00
 wood/wall015a	pbr_plastered_wall_02	#dcc79c
 metal/wall013	pbr_Plaster003	#c0c9d2
 wood/wall020	pbr_Wood042	
@@ -18,3 +18,6 @@ concrete/concretewall001a	pbr_Concrete034
 metal/wall027	pbr_wood_plank_wall	
 nature/blendgroundtograss001b	pbr_gravel_floor	
 nature/blendgrassground001	pbr_gravel_floor	#b78344
+concrete/concretewall014a	pbr_gs_wall_band_grey	0.97,0.97,0.93
+concrete/wall025	pbr_gs_wall_panel_band_dark	1.00,0.92,0.84
+metal/wall025	pbr_gs_shard_plates_pale	1.00,0.90,0.82

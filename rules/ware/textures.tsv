@@ -1,10 +1,17 @@
 # ware: red brick drew as rubble plaster, ribbed sheet metal as rusty plate, white block as a mosaic, floors as the wrong tiling.
 brick/brickwall056a	pbr_Bricks061	0.95,0.76,0.7
 metal/metalwall001a	pbr_CorrugatedSteel005	
-metal/metalwall001b	pbr_CorrugatedSteel005	
+metal/metalwall001b	pbr_gs_metal_ribbed_cap	0.79,0.80,0.81
 concrete/concretefloor016a	pbr_concrete_pavement_02	
-de_train/train_brick_wall_06	pbr_whitewashed_brick	
+de_train/train_brick_wall_06	pbr_gs_block_top_stain	1.00,1.00,1.00
 cs_assault/assault_brick1	pbr_Bricks061	1,1,1
 concrete/concretefloor002b	pbr_Concrete008	0.67,0.65,0.63
 concrete/concretewall002b	pbr_Concrete034	0.59,0.58,0.53
 dev/valuesand20	pbr_sand_01	0.86,0.75,0.74
+cs_assault/metalwall001	pbr_gs_metal_ribbed_foot	0.95,0.90,0.78
+cs_havana/concrete02b	pbr_gs_ashlar_cornice	0.80,0.79,0.73
+cs_havana/curb04	pbr_concrete_slab_wall_02	0.92,0.93,0.89
+cs_italy/ironmetal01	pbr_gs_shard_plates_dark	0.88,0.61,0.36
+de_train/train_brick_wall_04	pbr_gs_block_top_stain	0.96,0.97,0.97
+metal/metaltruss017b	pbr_gs_steel_ribbed	1.00,0.96,0.73
+metal/metalwall004c	pbr_gs_metal_ribbed_foot	0.89,0.77,0.49

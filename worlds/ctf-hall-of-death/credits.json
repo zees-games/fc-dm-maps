@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_slats_wide",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks012",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 1
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -167,16 +167,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_preconcrete_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/preconcrete_wall_001",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_concrete_debris",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -204,26 +194,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks024",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks024",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete034",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",

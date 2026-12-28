@@ -1,6 +1,6 @@
 # Map tier for ctf-skating-rink: the rink floor took wood, the red plank wall and ceiling took stone, the red team panels orange wood; pin sets near the original colours.
 agent/woodfloor	pbr_Wood091B	
-wood/wall003	pbr_Planks028	
+wood/wall003	pbr_gs_wash_fade	1.00,0.53,0.46
 tile/tile_ceiling_001a	pbr_PaintedPlaster006	
 metal/ibeam001	pbr_Metal038	
 beetle/beetle_blu_2	pbr_PaintedWood001	
@@ -9,3 +9,6 @@ beetle/lapsremaining2	pbr_PaintedWood001
 beetle/beetle_red_2	pbr_Paint001	1.15,0.52,1.28
 beetle/beetle_red_5	pbr_Paint001	1.15,0.56,1.39
 beetle/lapsremaining	pbr_PaintedPlaster001	
+cp_manor/wood_baseboard01	pbr_worn_planks	0.79,0.74,0.83
+medieval/woodbeamwall001a	pbr_gs_halftimber_braced	1.00,1.00,1.00
+wood/wall009	pbr_gs_wash_fade	0.56,0.64,0.90

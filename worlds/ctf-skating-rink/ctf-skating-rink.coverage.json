@@ -8,8 +8,8 @@
   "drawn": 59,
   "by_tier": {
    "addon": 7,
-   "default": 24,
-   "map": 10
+   "default": 21,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 53,
@@ -41,14 +41,11 @@
    "concrete/concretefloor002",
    "concrete/concretefloor005",
    "concrete/concretewall001e",
-   "cp_manor/wood_baseboard01",
-   "medieval/woodbeamwall001a",
    "metal/bridgebeam001",
    "metal/floorplate01",
    "metal/imetal005",
    "metal/officedoor001b",
    "tile/floor_tile_006a",
-   "wood/wall009",
    "wood/wood_beam03",
    "wood/wood_bridge001",
    "wood/wood_floor001",

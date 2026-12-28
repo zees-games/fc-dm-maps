@@ -26,7 +26,7 @@ concrete/computerwall005d	pbr_Plaster004
 metal/wall026	pbr_red_plaster_weathered	
 # bare dirt was strewn with purple flowers
 ctf_powerhouse/blendgroundtograss000_wvt_patch	pbr_Ground100	
-nature/dirtground002	pbr_Ground100	
+nature/dirtground002	pbr_aerial_ground_rock	0.71,0.72,0.62
 # steel beams were drawn as tread plate
 metal/ibeam001	pbr_Metal038	
 metal/ibeam001b	pbr_Metal038	

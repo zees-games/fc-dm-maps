@@ -37,13 +37,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_shard_plates_dark",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 8
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -153,7 +153,17 @@
    "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 68
+   "uses": 47
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_metal_ribbed_cap",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 49
   },
   {
    "kind": "texture",
@@ -207,13 +217,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 17
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -267,16 +277,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete005",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_granite_tile",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -284,26 +284,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_whitewashed_brick",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/whitewashed_brick",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -357,16 +337,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gs_wall_band_steel",
-   "author": "TMC (generated for gs-map-convert)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
-   "source": "GameSpice",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal053B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -383,7 +353,7 @@
    "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -507,6 +477,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
    "name": "pbr_corrugated_iron",
    "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -547,16 +527,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_RoofingTiles014B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -587,10 +557,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_wall_004",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_02",
+   "url": "https://polyhaven.com/a/concrete_wall_004",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1

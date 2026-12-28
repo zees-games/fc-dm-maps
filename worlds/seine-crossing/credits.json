@@ -53,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=Bricks024",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 107
+   "uses": 76
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 68
+   "uses": 99
   },
   {
    "kind": "texture",

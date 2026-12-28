@@ -16,4 +16,4 @@ metal/ibeam001b	pbr_Metal019
 concrete/concretefloor010a	pbr_Concrete035	0.72,0.66,0.63
 concrete/computerwall004	pbr_clay_plaster	
 building_template/building_template006b	pbr_Facade006	0.67,0.62,0.6
-building_template/building_template021e	pbr_Metal027	
+building_template/building_template021e	pbr_gs_facade_plaster_window	0.41,0.43,0.48

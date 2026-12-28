@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_snow_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_gs_snow_patchy",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/snow_02",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 1
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -222,16 +222,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/exterior_wall_cladding",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_gs_wainscot_lattice",
-   "author": "TMC (generated for gs-map-convert)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
-   "source": "GameSpice",
    "attribution": false,
    "uses": 3
   },

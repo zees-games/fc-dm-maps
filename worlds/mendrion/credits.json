@@ -77,11 +77,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_old_planks_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_gs_crate_frame",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_planks_02",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 4
   },

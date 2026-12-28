@@ -15,14 +15,14 @@ wood/wood_halftimber006d	pbr_gs_halftimber_post	1.02,1.15,1.40
 wood/wood_halftimber006e	pbr_plastered_wall	
 plaster/plasterwall006c	pbr_Bricks003	
 plaster/wallpaper002a	pbr_blue_painted_planks	
-plaster/wallpaper003b	pbr_beige_wall_001	
-plaster/plasterwall004a	pbr_plastered_wall	
+plaster/wallpaper003b	pbr_gs_wall_cornice	0.92,0.89,0.67
+plaster/plasterwall004a	pbr_gs_plaster_top_stain	0.86,0.79,0.67
 wood/shingles004	pbr_RoofingTiles009	
 wood/shingles001	pbr_grey_roof_tiles	
 wood/shingles003	pbr_patterned_slate_tiles	
 wood/woodbeam001	pbr_wood_planks_grey	
 wood/woodwall006a	pbr_brown_planks_03	
-wood/woodfloor005a	pbr_old_planks_02	
+wood/woodfloor005a	pbr_gs_shard_plates_pale	0.72,0.64,0.53
 wood/woodfloor008a	pbr_dark_wooden_planks	
 ground/pi_ground_blend	pbr_Ground023	0.66,0.73,0.49
 rubble/blendrubblegrass001b_avalanche	pbr_Ground045	
@@ -31,3 +31,5 @@ stone/castle01e	pbr_rough_block_wall
 stone/stonewall_kalt02	pbr_grey_plaster_02	
 wood/shingles004a	pbr_RoofingTiles003	
 brick/brickwall004a	pbr_Bricks001	
+brick/brickwall048a	pbr_Bricks035	0.65,0.52,0.43
+plaster/plasterwall010b	pbr_rough_plaster_brick_04	1.00,1.00,1.00

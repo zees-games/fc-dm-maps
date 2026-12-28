@@ -23,7 +23,7 @@ rintel/bluescroll	pbr_Fabric036	0.47,0.68,0.71
 props/monitor_world_red	pbr_Clay001	
 metal/metalgrate011a	pbr_MetalWalkway006	
 metal/metaldoor001	pbr_Metal038	
-concrete/concretewall011a	pbr_concrete_wall_009	
+concrete/concretewall011a	pbr_gs_wall_panel_band_dark	1.00,1.00,1.00
 tile/floor_tile_005a	pbr_granite_tile	
 nature/blendrockgroundwallforest002	pbr_Rock062	
 rintel/electronicsbkgr	pbr_metal_plate	1.0,0.4,0.4

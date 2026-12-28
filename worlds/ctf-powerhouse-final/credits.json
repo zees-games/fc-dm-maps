@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=Ground100",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 33
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -364,6 +364,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 13
   },
   {
    "kind": "texture",

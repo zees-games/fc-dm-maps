@@ -53,17 +53,17 @@
    "url": "https://polyhaven.com/a/dark_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 2
+   "uses": 7
   },
   {
    "kind": "texture",
-   "name": "pbr_corrugated_iron",
-   "author": "Jenelle van Heerden, Dimitrios Savva",
+   "name": "pbr_gs_metal_ribbed_cap",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 12
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -97,23 +97,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_corrugated_iron",
+   "name": "pbr_corrugated_iron",
    "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_corrugated_iron",
+   "url": "https://polyhaven.com/a/corrugated_iron",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_wood_plank_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_plank_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
+   "uses": 10
   },
   {
    "kind": "texture",

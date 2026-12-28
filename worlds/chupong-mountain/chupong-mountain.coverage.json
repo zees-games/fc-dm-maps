@@ -8,15 +8,15 @@
   "drawn": 4,
   "by_tier": {
    "addon": 1,
-   "default": 3
+   "default": 2,
+   "map": 1
   },
   "free_by_tier": {
    "addon": 3,
    "default": 1
   },
   "nearest_photo": [
-   "nature/blendmilground005_16_wvt_patch",
-   "skybox/assaultup"
+   "nature/blendmilground005_16_wvt_patch"
   ]
  },
  "models": {

@@ -2,7 +2,7 @@
 stone/stonefloor011a	pbr_PavingStones025	
 de_aztec/stonework05	pbr_stone_wall	0.91,0.95,0.96
 building_template/building_template002a	pbr_Bricks024	
-building_template/building_template002g	pbr_Bricks024	
+building_template/building_template002g	pbr_gs_ashlar_plinth	0.98,0.97,0.97
 concrete/concretewall001a	pbr_Concrete034	
 cs_italy/stonewall02	pbr_PavingStones087	
 de_train/train_largemetal_door_01	pbr_CorrugatedSteel009	

@@ -7,9 +7,9 @@
   "looked_up": 84,
   "drawn": 85,
   "by_tier": {
-   "addon": 63,
-   "default": 12,
-   "map": 9
+   "addon": 57,
+   "default": 11,
+   "map": 16
   },
   "free_by_tier": {
    "addon": 78,
@@ -18,19 +18,21 @@
   "nearest_photo": [
    "brick/brickwall055a",
    "concrete/concretefloor006a",
-   "concrete/concretefloor031a",
    "concrete/prodflrb",
-   "cs_havana/curb04",
+   "cs_assault/assault_metalcrate001b_red",
    "cs_havana/offroofa",
    "de_tides/blend_concrete_dirt",
    "metal/metaldoor010a",
+   "metal/metalpipe003a",
+   "metal/metalpipe005a",
    "metal/metalpipe006a",
    "metal/metalpipe007a",
    "metal/metaltruss027b",
    "metal/metalwall001d",
    "metal/offroofa",
    "metal/prodventa",
-   "metal/stairsafrnt"
+   "metal/stairsafrnt",
+   "props/metallockers004a"
   ]
  },
  "models": {

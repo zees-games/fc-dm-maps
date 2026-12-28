@@ -7,8 +7,8 @@
   "looked_up": 71,
   "drawn": 92,
   "by_tier": {
-   "addon": 24,
-   "default": 18,
+   "addon": 26,
+   "default": 16,
    "fallback": 1,
    "map": 28
   },
@@ -50,9 +50,7 @@
    "wood/pwtrim2",
    "wood/shingles003",
    "wood/wood_ladder001",
-   "wood/woodfence001",
-   "wood/woodfloor002",
-   "wood/woodwall004b"
+   "wood/woodfloor002"
   ]
  },
  "models": {

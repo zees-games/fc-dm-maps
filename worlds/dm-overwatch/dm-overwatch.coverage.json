@@ -7,9 +7,9 @@
   "looked_up": 77,
   "drawn": 77,
   "by_tier": {
-   "addon": 47,
-   "default": 24,
-   "map": 6
+   "addon": 43,
+   "default": 21,
+   "map": 13
   },
   "free_by_tier": {
    "addon": 75,
@@ -22,19 +22,18 @@
    "building_template/building_template003d",
    "building_template/building_template003j",
    "building_template/building_template003k",
+   "building_template/building_template004f",
    "building_template/building_template010i",
    "building_template/building_template012g",
    "building_template/building_template013g",
    "building_template/building_template013n",
-   "building_template/building_template015c",
    "building_template/building_template015f",
    "building_template/building_template015i",
    "building_template/building_template019c",
    "building_template/building_template019h",
    "building_template/building_template024a",
-   "metal/metalwall012b",
    "plaster/plasterwall030a",
-   "stone/stonefloor006f"
+   "plaster/plasterwallpaper005a"
   ]
  },
  "models": {

@@ -1,8 +1,15 @@
 # Map tier for dm-overwatch: glass wall drawn as octagon plates, dark roof as floor tiles, plain plaster as block stone,
 # and dark window walls as peeling wood or a climbing wall (holds and all).
-metal/metalwall012a	pbr_corrugated_iron_02	
+metal/metalwall012a	pbr_gs_panel_grid_green	0.79,0.80,0.79
 tile/tileroof002a	pbr_roof_tiles_14	
 building_template/building_template019a	pbr_yellow_plaster	
 building_template/building_template021a	pbr_Concrete044C	
-building_template/building_template021b	pbr_concrete_layers_02	
-building_template/building_template021c	pbr_Concrete044C	0.64,0.65,0.66
+building_template/building_template021b	pbr_gs_facade_shopfront	0.66,0.65,0.61
+building_template/building_template021c	pbr_gs_facade_plaster_window	0.43,0.45,0.51
+brick/brickwall017a	pbr_Bricks035	0.78,0.75,0.74
+building_template/building_template002h	pbr_gs_wall_clapboard	1.00,1.00,1.00
+building_template/building_template015c	pbr_gs_facade_small_window	0.86,0.83,0.69
+concrete/concretefloor020a	pbr_gs_debris_timber	0.98,0.99,0.99
+metal/metalwall012b	pbr_gs_panel_grid_dark	0.94,0.91,0.91
+stone/stonefloor006f	pbr_PavingStones070	0.68,0.64,0.64
+storefront_template/storefront_template001g	pbr_gs_wall_skirt_grey	0.90,0.93,0.97

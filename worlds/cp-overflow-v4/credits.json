@@ -197,13 +197,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal043B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_wall_band_red_high",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal043B",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 32
+   "uses": 43
   },
   {
    "kind": "texture",
@@ -257,16 +257,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gs_wall_panel_concrete",
-   "author": "TMC (generated for gs-map-convert)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
-   "source": "GameSpice",
-   "attribution": false,
-   "uses": 13
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal020",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -311,6 +301,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Metal027",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal043B",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal043B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
