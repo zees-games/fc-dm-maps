@@ -147,6 +147,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxconcretepipethin",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 169
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_building-kit_stairs-center-short",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -204,16 +214,6 @@
    "source": "Kenney Train Kit",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_103x134x77_6a6c6c",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 169
   },
   {
    "kind": "model",

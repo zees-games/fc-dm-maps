@@ -114,8 +114,7 @@
   "distinct": 43,
   "entities": 1330,
   "by_tier": {
-   "default": 38,
-   "fallback": 5
+   "default": 43
   }
  },
  "keys": {
@@ -180,9 +179,8 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 35,
-   "unknown": 5
+   "ignored": 3,
+   "implemented": 38
   }
  },
  "lists": {
@@ -194,13 +192,7 @@
   "sounds_unmapped": [
    "ambient.flag"
   ],
-  "classes_unmapped": [
-   "dod_capture_area",
-   "dod_control_point",
-   "dod_control_point_master",
-   "func_team_wall",
-   "info_doddetect"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_capture_area.StartDisabled",
    "dod_capture_area.area_allies_cancap",
@@ -252,7 +244,7 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 1,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 32,
   "links_unresolved": 0,
   "inputs_unimplemented": 2,

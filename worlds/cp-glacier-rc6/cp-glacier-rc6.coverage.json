@@ -115,8 +115,7 @@
   "distinct": 60,
   "entities": 2183,
   "by_tier": {
-   "default": 53,
-   "fallback": 7
+   "default": 60
   }
  },
  "keys": {
@@ -149,22 +148,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 6,
    "class_unsupported": 3,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 8
+   "input_unimplemented": 5
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
    "approximated": 3,
    "ignored": 4,
-   "implemented": 45,
-   "unknown": 7
+   "implemented": 52
   }
  },
  "lists": {
@@ -188,15 +182,7 @@
    "announcer.roundbegins4seconds",
    "announcer.roundbegins5seconds"
   ],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_intro_viewpoint",
-   "game_round_win",
-   "team_round_timer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum",
    "game_intro_viewpoint.event_data_int",
@@ -212,9 +198,6 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "game_round_win.RoundWin",
-   "team_round_timer.AddTeamTime",
-   "team_round_timer.Resume",
    "tf_gamerules.AddRedTeamRespawnWaveTime",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetBlueTeamRole",
@@ -223,19 +206,9 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_intro_viewpoint",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
-   "class_unknown:tf_gamerules",
    "class_unsupported:info_observer_point (approximated)",
-   "class_unsupported:info_player_teamspawn (approximated)",
+   "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:team_round_timer.AddTeamTime",
-   "input_unimplemented:team_round_timer.Resume",
    "input_unimplemented:tf_gamerules.AddRedTeamRespawnWaveTime",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRole",
@@ -248,12 +221,12 @@
   "textures_flat": 0,
   "models_unmapped": 4,
   "sounds_unmapped": 8,
-  "classes_unmapped": 7,
+  "classes_unmapped": 0,
   "keys_unmapped": 11,
   "links_unresolved": 0,
-  "inputs_unimplemented": 8,
+  "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 18
+  "gameplay_lost": 8
  },
  "prop_fit": {
   "rescaled": 721,

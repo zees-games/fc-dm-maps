@@ -7,8 +7,8 @@
   "looked_up": 96,
   "drawn": 100,
   "by_tier": {
-   "addon": 6,
-   "default": 55,
+   "addon": 8,
+   "default": 53,
    "fallback": 2,
    "map": 33
   },
@@ -19,12 +19,10 @@
   "nearest_photo": [
    "brick/wall028",
    "brick/wall029",
-   "concrete/computerwall003c",
    "concrete/concrete_track001",
    "concrete/concretefloor003",
    "concrete/concretewall008",
    "concrete/concretewall008b",
-   "concrete/concretewall011a",
    "concrete/concretewall013b",
    "concrete/concretewall014a",
    "metal/floorplate01",
@@ -90,8 +88,7 @@
   "distinct": 51,
   "entities": 3094,
   "by_tier": {
-   "default": 43,
-   "fallback": 8
+   "default": 51
   }
  },
  "keys": {
@@ -109,24 +106,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 6,
    "class_unsupported": 5,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 18,
+   "input_unimplemented": 11,
    "player_input": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 5,
-   "ignored": 2,
-   "implemented": 35,
-   "unknown": 8
+   "approximated": 4,
+   "ignored": 3,
+   "implemented": 43
   }
  },
  "lists": {
@@ -152,16 +144,7 @@
    "cart.trigger",
    "hud.endroundscored"
   ],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_round_win",
-   "path_corner",
-   "team_control_point_round",
-   "team_round_timer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "game_round_win.force_map_reset",
    "game_round_win.switch_teams"
@@ -170,14 +153,7 @@
   "inputs_unimplemented": [
    "func_occluder.Activate",
    "func_occluder.Deactivate",
-   "func_respawnroom.SetTeam",
-   "game_round_win.RoundWin",
-   "prop_dynamic.EnableCollision",
    "team_control_point.HideModel",
-   "team_control_point.SetOwner",
-   "team_round_timer.AddTeamTime",
-   "team_round_timer.Pause",
-   "team_round_timer.Resume",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetBlueTeamRole",
    "tf_gamerules.SetRedTeamGoalString",
@@ -189,28 +165,14 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_round_win",
-   "class_unknown:path_corner",
-   "class_unknown:team_round_timer",
-   "class_unknown:tf_gamerules",
    "class_unsupported:func_occluder (approximated)",
    "class_unsupported:info_observer_point (approximated)",
-   "class_unsupported:info_player_teamspawn (approximated)",
-   "class_unsupported:team_control_point (approximated)",
+   "class_unsupported:path_corner (ignored)",
+   "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:func_occluder.Activate",
    "input_unimplemented:func_occluder.Deactivate",
-   "input_unimplemented:func_respawnroom.SetTeam",
-   "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:prop_dynamic.EnableCollision",
    "input_unimplemented:team_control_point.HideModel",
-   "input_unimplemented:team_control_point.SetOwner",
-   "input_unimplemented:team_round_timer.AddTeamTime",
-   "input_unimplemented:team_round_timer.Pause",
-   "input_unimplemented:team_round_timer.Resume",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRole",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
@@ -227,19 +189,19 @@
   "textures_flat": 0,
   "models_unmapped": 8,
   "sounds_unmapped": 5,
-  "classes_unmapped": 8,
+  "classes_unmapped": 0,
   "keys_unmapped": 2,
   "links_unresolved": 0,
-  "inputs_unimplemented": 18,
+  "inputs_unimplemented": 11,
   "surfaces_opaque": 0,
-  "gameplay_lost": 31
+  "gameplay_lost": 17
  },
  "prop_fit": {
   "rescaled": 1299,
   "fitted_in": 143,
-  "fits": 956,
+  "fits": 957,
   "boxed": 108,
-  "unmeasured": 724
+  "unmeasured": 723
  },
  "collision": {
   "props_without_collision": 3,

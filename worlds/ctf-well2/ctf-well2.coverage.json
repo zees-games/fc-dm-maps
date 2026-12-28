@@ -74,8 +74,7 @@
   "distinct": 32,
   "entities": 1119,
   "by_tier": {
-   "default": 28,
-   "fallback": 4
+   "default": 32
   }
  },
  "keys": {
@@ -104,20 +103,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 2,
-   "class_unsupported": 3,
-   "filter_class_unsupported": 1
+   "class_unsupported": 3
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
    "approximated": 2,
-   "ignored": 1,
-   "implemented": 24,
-   "unknown": 4
+   "ignored": 3,
+   "implemented": 26
   }
  },
  "lists": {
@@ -135,12 +129,7 @@
    "ambient.computerworking",
    "ambient/bird1.wav"
   ],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_areaportal.",
    "func_areaportal.FadeDist",
@@ -156,12 +145,9 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
    "class_unsupported:func_areaportal (approximated)",
    "class_unsupported:item_teamflag (approximated)",
-   "class_unsupported:path_track (ignored)",
-   "filter_class_unsupported:filter_activator_tfteam"
+   "class_unsupported:path_track (ignored)"
   ]
  },
  "counts": {
@@ -169,19 +155,19 @@
   "textures_flat": 0,
   "models_unmapped": 5,
   "sounds_unmapped": 3,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 9,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 6
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "rescaled": 331,
   "boxed": 79,
-  "fits": 239,
+  "fits": 242,
   "fitted_in": 7,
-  "unmeasured": 236
+  "unmeasured": 233
  },
  "collision": {
   "props_without_collision": 9,

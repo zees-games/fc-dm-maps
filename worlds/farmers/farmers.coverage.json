@@ -59,8 +59,7 @@
   "distinct": 18,
   "entities": 1303,
   "by_tier": {
-   "default": 13,
-   "fallback": 5
+   "default": 18
   }
  },
  "keys": {
@@ -119,8 +118,8 @@
   "findings": {},
   "severity": {},
   "classes": {
-   "implemented": 12,
-   "unknown": 5
+   "ignored": 2,
+   "implemented": 15
   }
  },
  "lists": {
@@ -128,13 +127,7 @@
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "dod_capture_area",
-   "dod_control_point",
-   "dod_control_point_master",
-   "func_team_wall",
-   "info_doddetect"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_capture_area.area_allies_cancap",
    "dod_capture_area.area_allies_numcap",
@@ -180,7 +173,7 @@
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 33,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,

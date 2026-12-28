@@ -45,7 +45,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "target_dangling": 4
   },
   "severity": {
@@ -53,8 +53,8 @@
    "target_dangling": "source"
   },
   "classes": {
-   "approximated": 2,
-   "implemented": 20
+   "approximated": 1,
+   "implemented": 21
   }
  },
  "lists": {
@@ -68,7 +68,6 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)"
   ],
   "links_dangling": [
@@ -88,7 +87,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 2,
+  "gameplay_lost": 1,
   "links_dangling": 4
  },
  "prop_fit": {

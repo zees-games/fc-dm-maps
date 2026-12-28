@@ -62,8 +62,7 @@
   "distinct": 54,
   "entities": 1567,
   "by_tier": {
-   "default": 45,
-   "fallback": 9
+   "default": 54
   }
  },
  "keys": {
@@ -141,22 +140,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 4,
-   "class_unsupported": 1,
-   "input_unimplemented": 3,
+   "class_unsupported": 2,
+   "input_unimplemented": 2,
    "volume_parented": 2
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 3,
-   "ignored": 2,
-   "implemented": 39,
-   "unknown": 9
+   "approximated": 4,
+   "ignored": 6,
+   "implemented": 43
   }
  },
  "lists": {
@@ -177,17 +173,7 @@
    "wicked_custom/emitters/higgins_gate_1.wav",
    "wicked_custom/emitters/higgins_whistle_1.wav"
   ],
-  "classes_unmapped": [
-   "dod_bomb_dispenser",
-   "dod_bomb_target",
-   "dod_capture_area",
-   "dod_control_point",
-   "dod_control_point_master",
-   "dod_scoring",
-   "func_team_wall",
-   "func_teamblocker",
-   "info_doddetect"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_bomb_dispenser.StartDisabled",
    "dod_bomb_dispenser.dispense_team",
@@ -239,19 +225,14 @@
   "links_unresolved": [],
   "inputs_unimplemented": [
    "dod_control_point_master.AddTimerSeconds",
-   "env_physexplosion.Explode",
-   "prop_dynamic.DisableCollision"
+   "env_physexplosion.Explode"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:dod_bomb_target",
-   "class_unknown:dod_control_point",
-   "class_unknown:dod_control_point_master",
-   "class_unknown:func_teamblocker",
+   "class_unsupported:dod_bomb_target (approximated)",
    "class_unsupported:path_track (approximated)",
    "input_unimplemented:dod_control_point_master.AddTimerSeconds",
    "input_unimplemented:env_physexplosion.Explode",
-   "input_unimplemented:prop_dynamic.DisableCollision",
    "volume_parented:trigger_once#154 -> lcvp_2",
    "volume_parented:trigger_once#165 -> lcvp_3"
   ]
@@ -261,17 +242,17 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 5,
-  "classes_unmapped": 9,
+  "classes_unmapped": 0,
   "keys_unmapped": 46,
   "links_unresolved": 0,
-  "inputs_unimplemented": 3,
+  "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 6
  },
  "prop_fit": {
-  "rescaled": 241,
+  "rescaled": 239,
   "boxed": 16,
-  "fits": 194,
+  "fits": 196,
   "unmeasured": 301,
   "fitted_in": 5
  },

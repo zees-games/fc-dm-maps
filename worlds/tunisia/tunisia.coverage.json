@@ -74,8 +74,7 @@
   "distinct": 48,
   "entities": 1429,
   "by_tier": {
-   "default": 41,
-   "fallback": 7
+   "default": 48
   }
  },
  "keys": {
@@ -146,22 +145,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 3,
-   "class_unsupported": 3,
-   "input_unimplemented": 5,
+   "class_unsupported": 5,
+   "input_unimplemented": 4,
    "target_dangling": 3
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "approximated": 2,
-   "ignored": 3,
-   "implemented": 35,
-   "unknown": 7
+   "approximated": 4,
+   "ignored": 5,
+   "implemented": 38
   }
  },
  "lists": {
@@ -175,15 +171,7 @@
   "sounds_unmapped": [
    "ambient/charge1.wav"
   ],
-  "classes_unmapped": [
-   "dod_bomb_dispenser",
-   "dod_bomb_target",
-   "dod_control_point",
-   "dod_control_point_master",
-   "dod_scoring",
-   "func_team_wall",
-   "info_doddetect"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_bomb_dispenser.StartDisabled",
    "dod_bomb_dispenser.dispense_team",
@@ -236,22 +224,19 @@
    "dod_control_point.HideModel",
    "dod_scoring.GiveTickPoints",
    "func_areaportal.Open",
-   "move_rope.Break",
-   "prop_dynamic_override.Break"
+   "move_rope.Break"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:dod_bomb_target",
-   "class_unknown:dod_control_point",
-   "class_unknown:dod_scoring",
+   "class_unsupported:dod_bomb_target (approximated)",
+   "class_unsupported:dod_scoring (approximated)",
    "class_unsupported:env_firesource (ignored)",
    "class_unsupported:func_areaportal (approximated)",
    "class_unsupported:move_rope (approximated)",
    "input_unimplemented:dod_control_point.HideModel",
    "input_unimplemented:dod_scoring.GiveTickPoints",
    "input_unimplemented:func_areaportal.Open",
-   "input_unimplemented:move_rope.Break",
-   "input_unimplemented:prop_dynamic_override.Break"
+   "input_unimplemented:move_rope.Break"
   ]
  },
  "counts": {
@@ -259,12 +244,12 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 1,
-  "classes_unmapped": 7,
+  "classes_unmapped": 0,
   "keys_unmapped": 41,
   "links_unresolved": 3,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 11
+  "gameplay_lost": 9
  },
  "prop_fit": {
   "rescaled": 650,

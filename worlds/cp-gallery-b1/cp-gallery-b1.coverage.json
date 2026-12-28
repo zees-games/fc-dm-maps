@@ -119,8 +119,7 @@
   "distinct": 41,
   "entities": 1457,
   "by_tier": {
-   "default": 36,
-   "fallback": 5
+   "default": 41
   }
  },
  "keys": {
@@ -133,24 +132,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 4,
-   "class_unsupported": 4,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 5,
+   "class_unsupported": 3,
+   "input_unimplemented": 3,
    "volume_parented": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 4,
-   "ignored": 1,
-   "implemented": 30,
-   "unknown": 5
+   "approximated": 3,
+   "ignored": 2,
+   "implemented": 35
   }
  },
  "lists": {
@@ -164,35 +158,19 @@
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "team_round_timer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "team_control_point_master.SetWinner",
-   "team_round_timer.SetTime",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetRedTeamGoalString",
    "tf_gamerules.SetStalemateOnTimelimit"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:team_round_timer",
-   "class_unknown:tf_gamerules",
    "class_unsupported:info_observer_point (approximated)",
-   "class_unsupported:team_control_point (approximated)",
-   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:team_control_point_master.SetWinner",
-   "input_unimplemented:team_round_timer.SetTime",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
@@ -204,12 +182,12 @@
   "textures_flat": 0,
   "models_unmapped": 5,
   "sounds_unmapped": 0,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 15
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 421,

@@ -45,8 +45,7 @@
   "distinct": 35,
   "entities": 1502,
   "by_tier": {
-   "default": 29,
-   "fallback": 6
+   "default": 35
   }
  },
  "keys": {
@@ -66,23 +65,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 5,
-   "class_unsupported": 1,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 2,
+   "class_unsupported": 2,
    "target_dangling": 6
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "ignored": 1,
-   "implemented": 27,
-   "unknown": 6
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 31
   }
  },
  "lists": {
@@ -93,14 +86,7 @@
    "convoy1.wav",
    "convoycap1.wav"
   ],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_round_win",
-   "team_round_timer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum",
    "game_round_win.force_map_reset"
@@ -110,21 +96,11 @@
    "logic_auto.OnMultiNewMap->tf_gamerules",
    "logic_auto.OnMultiNewRound->tf_gamerules"
   ],
-  "inputs_unimplemented": [
-   "game_round_win.RoundWin",
-   "team_round_timer.AddTime"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_capturezone",
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
-   "class_unsupported:path_track (ignored)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:team_round_timer.AddTime"
+   "class_unsupported:func_capturezone (approximated)",
+   "class_unsupported:path_track (ignored)"
   ]
  },
  "counts": {
@@ -132,12 +108,12 @@
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 2,
-  "classes_unmapped": 6,
+  "classes_unmapped": 0,
   "keys_unmapped": 2,
   "links_unresolved": 3,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 9
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 823,

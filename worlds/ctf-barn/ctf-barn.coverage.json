@@ -85,8 +85,7 @@
   "distinct": 45,
   "entities": 1157,
   "by_tier": {
-   "default": 42,
-   "fallback": 3
+   "default": 45
   }
  },
  "keys": {
@@ -98,18 +97,11 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unknown": 2,
-   "filter_class_unsupported": 1
-  },
-  "severity": {
-   "class_unknown": "unsupported",
-   "filter_class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 4,
-   "implemented": 37,
-   "unknown": 3
+   "ignored": 5,
+   "implemented": 39
   }
  },
  "lists": {
@@ -122,40 +114,32 @@
    "props_farm/padlock.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_respawnroom",
-   "func_respawnroomvisualizer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "filter_class_unsupported:filter_activator_tfteam"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 4,
   "sounds_unmapped": 0,
-  "classes_unmapped": 3,
+  "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "rescaled": 457,
-  "fits": 421,
+  "fits": 424,
   "boxed": 83,
   "rescaled_upright": 4,
   "fitted_in": 12,
-  "unmeasured": 215
+  "unmeasured": 212
  },
  "collision": {
   "props_without_collision": 4,

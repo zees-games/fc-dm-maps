@@ -39,8 +39,7 @@
   "distinct": 29,
   "entities": 173,
   "by_tier": {
-   "default": 23,
-   "fallback": 6
+   "default": 29
   }
  },
  "keys": {
@@ -57,21 +56,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 5,
-   "class_unsupported": 1,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 2
+   "class_unsupported": 2
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
    "approximated": 1,
-   "implemented": 21,
-   "unknown": 6
+   "ignored": 2,
+   "implemented": 25
   }
  },
  "lists": {
@@ -79,33 +72,16 @@
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_end",
-   "game_round_win",
-   "team_round_timer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "game_round_win.force_map_reset"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "game_round_win.RoundWin",
-   "team_round_timer.AddTime"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_end",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
-   "class_unsupported:item_teamflag (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:team_round_timer.AddTime"
+   "class_unsupported:game_end (ignored)",
+   "class_unsupported:item_teamflag (approximated)"
   ]
  },
  "counts": {
@@ -113,12 +89,12 @@
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
-  "classes_unmapped": 6,
+  "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 9
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 28,
