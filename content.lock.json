@@ -175,9 +175,9 @@
 			"id": "gamemann/cp-corporation-b3",
 			"into": "maps/cp-corporation-b3",
 			"kind": "store",
-			"manifest_sha256": "62c0925c7d7dc6e724a110afebf982ade88fe883f9250e09623b0d19bb2f6fd4",
+			"manifest_sha256": "b5a44f0f810b46b4357b032e4c7d88c5d836ea9a1565f57df0015471dd6f45f1",
 			"optional": true,
-			"version": "1.0.30-dev.2"
+			"version": "1.0.30-dev.3"
 		},
 		{
 			"id": "gamemann/cp-degrootkeep-v2",
@@ -215,9 +215,9 @@
 			"id": "gamemann/cp-gold-rush",
 			"into": "maps/cp-gold-rush",
 			"kind": "store",
-			"manifest_sha256": "fb6a222d882860319ee3b6825dd77ea83fd63240993503a0f213ecf49f5ab6bd",
+			"manifest_sha256": "9a8e36d0dfad7a8e41030d01d3ad59b5e63a4b01dfe030f7b9494b83e6e450c3",
 			"optional": true,
-			"version": "1.0.30-dev.2"
+			"version": "1.0.30-dev.3"
 		},
 		{
 			"id": "gamemann/cp-lost",
