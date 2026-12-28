@@ -73,8 +73,7 @@
   "distinct": 29,
   "entities": 1238,
   "by_tier": {
-   "default": 24,
-   "fallback": 5
+   "default": 29
   }
  },
  "keys": {
@@ -90,17 +89,11 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unknown": 2,
-   "filter_class_unsupported": 1
-  },
-  "severity": {
-   "class_unknown": "unsupported",
-   "filter_class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "implemented": 23,
-   "unknown": 5
+   "ignored": 2,
+   "implemented": 26
   }
  },
  "lists": {
@@ -113,36 +106,26 @@
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "team_round_timer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum"
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "filter_class_unsupported:filter_activator_tfteam"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 4,
   "sounds_unmapped": 0,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "fits": 608,
@@ -150,5 +133,9 @@
   "boxed": 24,
   "fitted_in": 166,
   "unmeasured": 158
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 3
  }
 }

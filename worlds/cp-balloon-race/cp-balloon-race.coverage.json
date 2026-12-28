@@ -70,8 +70,7 @@
   "distinct": 51,
   "entities": 873,
   "by_tier": {
-   "default": 43,
-   "fallback": 8
+   "default": 51
   }
  },
  "keys": {
@@ -92,24 +91,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 5,
-   "class_unsupported": 2,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 6,
+   "class_unsupported": 3,
+   "input_unimplemented": 4,
    "volume_follows": 16
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 2,
-   "ignored": 2,
-   "implemented": 38,
-   "unknown": 8
+   "approximated": 3,
+   "ignored": 4,
+   "implemented": 43
   }
  },
  "lists": {
@@ -122,16 +116,7 @@
    "props_spytech/fire_bell02.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "dispenser_touch_trigger",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_round_win",
-   "mapobj_cart_dispenser",
-   "team_round_timer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum",
    "game_round_win.force_map_reset",
@@ -140,26 +125,17 @@
   "links_unresolved": [],
   "inputs_unimplemented": [
    "func_door.Alpha",
-   "game_round_win.RoundWin",
    "path_track.EnableAlternatePath",
-   "team_round_timer.AddTime",
    "tf_gamerules.SetBlueTeamRespawnWaveTime",
    "tf_gamerules.SetRedTeamRespawnWaveTime"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
-   "class_unknown:tf_gamerules",
    "class_unsupported:path_track (approximated)",
+   "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:func_door.Alpha",
-   "input_unimplemented:game_round_win.RoundWin",
    "input_unimplemented:path_track.EnableAlternatePath",
-   "input_unimplemented:team_round_timer.AddTime",
    "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
    "input_unimplemented:tf_gamerules.SetRedTeamRespawnWaveTime"
   ]
@@ -169,12 +145,12 @@
   "textures_flat": 0,
   "models_unmapped": 4,
   "sounds_unmapped": 0,
-  "classes_unmapped": 8,
+  "classes_unmapped": 0,
   "keys_unmapped": 3,
   "links_unresolved": 0,
-  "inputs_unimplemented": 6,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 14
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 189,
@@ -183,5 +159,9 @@
   "fits": 189,
   "unmeasured": 118,
   "fitted_in": 23
+ },
+ "collision": {
+  "props_without_collision": 1,
+  "undrawn_collision": 0
  }
 }

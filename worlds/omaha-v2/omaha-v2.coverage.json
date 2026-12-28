@@ -55,8 +55,7 @@
   "distinct": 33,
   "entities": 495,
   "by_tier": {
-   "default": 29,
-   "fallback": 4
+   "default": 33
   }
  },
  "keys": {
@@ -127,8 +126,8 @@
   },
   "classes": {
    "approximated": 2,
-   "implemented": 26,
-   "unknown": 4
+   "ignored": 2,
+   "implemented": 28
   }
  },
  "lists": {
@@ -146,12 +145,7 @@
    "omaha/battle_loop2.wav",
    "weapons/mortar/mortar_shell_incomming1.wav"
   ],
-  "classes_unmapped": [
-   "dod_capture_area",
-   "dod_control_point",
-   "dod_control_point_master",
-   "info_doddetect"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_capture_area.area_allies_cancap",
    "dod_capture_area.area_allies_numcap",
@@ -207,7 +201,7 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 4,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 38,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
@@ -221,5 +215,9 @@
   "fitted_in": 1,
   "rescaled_upright": 3,
   "unmeasured": 313
+ },
+ "collision": {
+  "props_without_collision": 1,
+  "undrawn_collision": 0
  }
 }

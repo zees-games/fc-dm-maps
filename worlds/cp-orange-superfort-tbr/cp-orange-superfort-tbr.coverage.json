@@ -35,8 +35,7 @@
   "distinct": 29,
   "entities": 335,
   "by_tier": {
-   "default": 25,
-   "fallback": 4
+   "default": 29
   }
  },
  "keys": {
@@ -53,24 +52,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 3,
-   "class_unsupported": 1,
-   "filter_class_unsupported": 1,
+   "class_unsupported": 2,
    "filter_dangling": 4,
    "input_unimplemented": 5
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "filter_dangling": "source",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 1,
+   "approximated": 2,
    "ignored": 2,
-   "implemented": 21,
-   "unknown": 4
+   "implemented": 24
   }
  },
  "lists": {
@@ -81,12 +75,7 @@
    "props_gameplay/weight_scale.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum"
   ],
@@ -100,11 +89,8 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:tf_gamerules",
+   "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
@@ -117,12 +103,12 @@
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 0,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 0,
   "inputs_unimplemented": 5,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 7
  },
  "prop_fit": {
   "rescaled": 87,
@@ -130,5 +116,9 @@
   "boxed": 10,
   "unmeasured": 28,
   "fits": 131
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

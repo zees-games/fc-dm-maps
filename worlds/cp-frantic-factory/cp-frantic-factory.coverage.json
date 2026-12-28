@@ -37,8 +37,7 @@
   "distinct": 47,
   "entities": 422,
   "by_tier": {
-   "default": 41,
-   "fallback": 6
+   "default": 47
   }
  },
  "keys": {
@@ -76,26 +75,21 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 4,
    "class_unsupported": 3,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 9,
+   "input_unimplemented": 7,
    "player_input": 2,
    "volume_follows": 2
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "player_input": "unsupported",
    "volume_follows": "handled"
   },
   "classes": {
    "approximated": 4,
-   "ignored": 2,
-   "implemented": 35,
-   "unknown": 6
+   "ignored": 4,
+   "implemented": 39
   }
  },
  "lists": {
@@ -114,14 +108,7 @@
   "sounds_unmapped": [
    "ui/tv_static.wav"
   ],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "obj_teleporter",
-   "team_round_timer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_rot_button.StartDisabled",
    "item_ammopack_full.AutoMaterialize",
@@ -138,28 +125,19 @@
    "momentary_rot_button.SetPosition",
    "momentary_rot_button.SetPositionImmediately",
    "momentary_rot_button.Unlock",
-   "team_control_point_master.SetWinner",
-   "team_round_timer.SetTime",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetRedTeamGoalString",
    "tf_gamerules.SetStalemateOnTimelimit"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:team_round_timer",
-   "class_unknown:tf_gamerules",
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:team_control_point_master (approximated)",
+   "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:momentary_rot_button.Lock",
    "input_unimplemented:momentary_rot_button.SetPosition",
    "input_unimplemented:momentary_rot_button.SetPositionImmediately",
    "input_unimplemented:momentary_rot_button.Unlock",
-   "input_unimplemented:team_control_point_master.SetWinner",
-   "input_unimplemented:team_round_timer.SetTime",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit",
@@ -172,16 +150,20 @@
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 1,
-  "classes_unmapped": 6,
+  "classes_unmapped": 0,
   "keys_unmapped": 8,
   "links_unresolved": 0,
-  "inputs_unimplemented": 9,
+  "inputs_unimplemented": 7,
   "surfaces_opaque": 0,
-  "gameplay_lost": 19
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 3,
   "unmeasured": 5,
   "fits": 3
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

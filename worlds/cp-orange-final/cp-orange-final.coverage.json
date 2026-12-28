@@ -67,8 +67,7 @@
   "distinct": 31,
   "entities": 824,
   "by_tier": {
-   "default": 27,
-   "fallback": 4
+   "default": 31
   }
  },
  "keys": {
@@ -81,21 +80,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 2,
-   "class_unsupported": 2,
-   "filter_class_unsupported": 1,
+   "class_unsupported": 1,
    "input_unimplemented": 2
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 2,
-   "implemented": 24,
-   "unknown": 4
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 27
   }
  },
  "lists": {
@@ -111,12 +106,7 @@
    "props_spytech/time_card_machine.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "entity_spawn_manager",
-   "entity_spawn_point",
-   "func_respawnroom",
-   "func_respawnroomvisualizer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
@@ -125,11 +115,7 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unsupported:team_control_point_master (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
    "input_unimplemented:func_brush.DisableCollision",
    "input_unimplemented:trigger_hurt.DisableCollision"
   ]
@@ -139,12 +125,12 @@
   "textures_flat": 0,
   "models_unmapped": 7,
   "sounds_unmapped": 0,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 3
  },
  "prop_fit": {
   "rescaled": 456,
@@ -153,5 +139,9 @@
   "fitted_in": 89,
   "unmeasured": 203,
   "rescaled_upright": 1
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

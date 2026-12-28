@@ -77,8 +77,7 @@
   "distinct": 31,
   "entities": 502,
   "by_tier": {
-   "default": 29,
-   "fallback": 2
+   "default": 31
   }
  },
  "keys": {
@@ -96,21 +95,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 2,
-   "class_unsupported": 2,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 2
+   "class_unsupported": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
-   "approximated": 2,
-   "implemented": 27,
-   "unknown": 2
+   "approximated": 1,
+   "implemented": 30
   }
  },
  "lists": {
@@ -124,28 +116,16 @@
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_respawnroom",
-   "team_round_timer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "team_control_point.team_overlay_2",
    "team_control_point.team_overlay_3"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "team_control_point_master.SetWinner",
-   "team_round_timer.Restart"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:team_round_timer",
-   "class_unsupported:team_control_point_master (approximated)",
-   "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:team_control_point_master.SetWinner",
-   "input_unimplemented:team_round_timer.Restart"
+   "class_unsupported:trigger_capture_area (approximated)"
   ]
  },
  "counts": {
@@ -153,12 +133,12 @@
   "textures_flat": 0,
   "models_unmapped": 5,
   "sounds_unmapped": 0,
-  "classes_unmapped": 2,
+  "classes_unmapped": 0,
   "keys_unmapped": 2,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "rescaled": 202,
@@ -166,5 +146,9 @@
   "fitted_in": 22,
   "fits": 182,
   "unmeasured": 55
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

@@ -63,8 +63,7 @@
   "distinct": 57,
   "entities": 1293,
   "by_tier": {
-   "default": 54,
-   "fallback": 3
+   "default": 57
   }
  },
  "keys": {
@@ -96,24 +95,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 2,
    "class_unsupported": 1,
-   "filter_class_unsupported": 1,
    "player_input": 1,
    "target_dangling": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "player_input": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
    "approximated": 2,
    "ignored": 4,
-   "implemented": 47,
-   "unknown": 3
+   "implemented": 50
   }
  },
  "lists": {
@@ -130,11 +124,7 @@
    "ambient.cliff",
    "ambient.computerworking"
   ],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum",
    "item_ammopack_full.AutoMaterialize",
@@ -149,10 +139,7 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
    "player_input:setdamagefilter x4"
   ]
  },
@@ -161,12 +148,12 @@
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 2,
-  "classes_unmapped": 3,
+  "classes_unmapped": 0,
   "keys_unmapped": 6,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 5
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 268,
@@ -174,5 +161,9 @@
   "fitted_in": 50,
   "fits": 271,
   "unmeasured": 81
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

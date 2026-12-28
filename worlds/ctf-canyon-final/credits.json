@@ -557,7 +557,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxfloorlight",
+   "name": "lib/fxconcretepipethin",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

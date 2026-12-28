@@ -88,8 +88,7 @@
   "distinct": 30,
   "entities": 724,
   "by_tier": {
-   "default": 26,
-   "fallback": 4
+   "default": 30
   }
  },
  "keys": {
@@ -108,17 +107,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 3,
    "target_dangling": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "ignored": 1,
-   "implemented": 24,
-   "unknown": 4
+   "ignored": 2,
+   "implemented": 27
   }
  },
  "lists": {
@@ -131,12 +127,7 @@
    "props_spytech/time_card_machine.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_intro_viewpoint"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "game_intro_viewpoint.event_delay",
    "game_intro_viewpoint.step_number",
@@ -147,29 +138,29 @@
   ],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_intro_viewpoint"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 4,
   "sounds_unmapped": 0,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 3,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "rescaled": 239,
-  "fits": 260,
+  "fits": 262,
   "boxed": 6,
   "fitted_in": 23,
-  "unmeasured": 118
+  "unmeasured": 116
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 1
  }
 }

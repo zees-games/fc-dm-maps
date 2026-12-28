@@ -103,8 +103,7 @@
   "distinct": 44,
   "entities": 1166,
   "by_tier": {
-   "default": 39,
-   "fallback": 5
+   "default": 44
   }
  },
  "keys": {
@@ -117,27 +116,23 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 4,
-   "class_unsupported": 2,
-   "filter_class_unsupported": 1,
+   "class_unsupported": 4,
    "input_unimplemented": 7,
    "parent_dangling": 4,
    "target_dangling": 4,
    "volume_follows": 2
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "parent_dangling": "source",
    "target_dangling": "source",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 2,
-   "implemented": 36,
-   "unknown": 5
+   "approximated": 4,
+   "ignored": 1,
+   "implemented": 38
   }
  },
  "lists": {
@@ -149,13 +144,7 @@
    "props_spytech/fire_bell01.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "team_train_watcher",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [
    "func_capturezone.OnCapture->blu_cart_hurt",
@@ -174,13 +163,10 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_capturezone",
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:tf_gamerules",
+   "class_unsupported:func_capturezone (approximated)",
    "class_unsupported:item_teamflag (approximated)",
    "class_unsupported:path_track (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
+   "class_unsupported:tf_gamerules (approximated)",
    "input_unimplemented:func_tracktrain.SetSpeedDir",
    "input_unimplemented:func_tracktrain.SetSpeedDirAccel",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
@@ -195,12 +181,12 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 0,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 4,
   "inputs_unimplemented": 7,
   "surfaces_opaque": 0,
-  "gameplay_lost": 14
+  "gameplay_lost": 11
  },
  "prop_fit": {
   "rescaled": 440,
@@ -208,5 +194,9 @@
   "boxed": 95,
   "fitted_in": 28,
   "unmeasured": 320
+ },
+ "collision": {
+  "props_without_collision": 8,
+  "undrawn_collision": 2
  }
 }

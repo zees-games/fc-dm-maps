@@ -5,19 +5,20 @@
  "sha256": "5d535612f374d64ae649bb96a33c02f114555e1db63935f534978417b311965b",
  "textures": {
   "looked_up": 102,
-  "drawn": 104,
+  "drawn": 106,
   "by_tier": {
-   "addon": 25,
-   "default": 47,
+   "addon": 31,
+   "default": 41,
    "map": 30
   },
   "free_by_tier": {
-   "addon": 98,
+   "addon": 100,
    "default": 6
   },
   "nearest_photo": [
    "adanti/shingles1",
    "ground/blendcobblesnow01",
+   "ground/flash_ground_blend",
    "nature/blendcobblegrass002",
    "nature/blendsandrock005b",
    "plaster/it_marketwall03b",
@@ -31,8 +32,8 @@
    "ranson/flak18b",
    "ranson/flak18c",
    "stone/base_wall001",
-   "stone/blendcobbledirt001a_argentan",
    "stone/blendcobbledirt002a",
+   "stone/blendcobblegrass002a",
    "stone/castle01",
    "stone/castle01e",
    "stone/cellarfloor01",
@@ -40,8 +41,6 @@
    "stone/cobble_donner001",
    "stone/pi_archt32b",
    "stone/pi_htrim32",
-   "stone/stonefloor001",
-   "stone/stonefloor002",
    "stone/stonefloor003a",
    "stone/stonewall005",
    "stone/stonewall01",
@@ -49,7 +48,6 @@
    "wood/pwtrim2",
    "wood/wood_halftimber006e",
    "wood/wood_ladder001",
-   "wood/woodfence001",
    "wood/woodfloor002",
    "wood/woodtrim001"
   ]
@@ -73,8 +71,7 @@
   "distinct": 36,
   "entities": 2087,
   "by_tier": {
-   "default": 32,
-   "fallback": 4
+   "default": 36
   }
  },
  "keys": {
@@ -140,8 +137,8 @@
   },
   "classes": {
    "approximated": 2,
-   "implemented": 29,
-   "unknown": 4
+   "ignored": 1,
+   "implemented": 32
   }
  },
  "lists": {
@@ -151,12 +148,7 @@
    "props_italian/ava_stained_glass.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "dod_capture_area",
-   "dod_control_point",
-   "dod_control_point_master",
-   "func_team_wall"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_capture_area.StartDisabled",
    "dod_capture_area.area_allies_cancap",
@@ -208,7 +200,7 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 0,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 37,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
@@ -222,5 +214,9 @@
   "unmeasured": 488,
   "rescaled_upright": 7,
   "boxed": 28
+ },
+ "collision": {
+  "props_without_collision": 2,
+  "undrawn_collision": 0
  }
 }

@@ -407,13 +407,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxhedgetall",
+   "name": "lib/fxhedge",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 59
+   "uses": 61
   },
   {
    "kind": "model",
@@ -573,7 +573,7 @@
    "url": "https://polyhaven.com/a/shrub_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 5
+   "uses": 3
   },
   {
    "kind": "model",

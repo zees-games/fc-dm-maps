@@ -67,8 +67,7 @@
   "distinct": 46,
   "entities": 1232,
   "by_tier": {
-   "default": 39,
-   "fallback": 7
+   "default": 46
   }
  },
  "keys": {
@@ -94,26 +93,21 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 4,
    "class_unsupported": 1,
-   "filter_class_unsupported": 1,
    "filter_dangling": 1,
-   "input_unimplemented": 6,
+   "input_unimplemented": 4,
    "target_dangling": 9
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "filter_dangling": "source",
    "input_unimplemented": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
    "approximated": 1,
-   "ignored": 1,
-   "implemented": 36,
-   "unknown": 7
+   "ignored": 3,
+   "implemented": 41
   }
  },
  "lists": {
@@ -131,15 +125,7 @@
    "ambient.computerworking",
    "whitebase/keikoku.wav"
   ],
-  "classes_unmapped": [
-   "dispenser_touch_trigger",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_round_win",
-   "mapobj_cart_dispenser",
-   "team_round_timer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum",
    "game_round_win.force_map_reset",
@@ -159,27 +145,18 @@
    "trigger_capture_area.OnCapTeam2->blu_core_P_exp_5"
   ],
   "inputs_unimplemented": [
-   "game_round_win.RoundWin",
    "point_servercommand.SetBlueTeamRole",
    "point_servercommand.SetRedTeamRole",
    "point_servercommand.addblueteamrespawnwavetime",
-   "point_servercommand.addredteamrespawnwavetime",
-   "team_round_timer.AddTeamTime"
+   "point_servercommand.addredteamrespawnwavetime"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
    "class_unsupported:trigger_capture_area (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:game_round_win.RoundWin",
    "input_unimplemented:point_servercommand.SetBlueTeamRole",
    "input_unimplemented:point_servercommand.SetRedTeamRole",
    "input_unimplemented:point_servercommand.addblueteamrespawnwavetime",
-   "input_unimplemented:point_servercommand.addredteamrespawnwavetime",
-   "input_unimplemented:team_round_timer.AddTeamTime"
+   "input_unimplemented:point_servercommand.addredteamrespawnwavetime"
   ]
  },
  "counts": {
@@ -187,12 +164,12 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 2,
-  "classes_unmapped": 7,
+  "classes_unmapped": 0,
   "keys_unmapped": 6,
   "links_unresolved": 8,
-  "inputs_unimplemented": 6,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 5
  },
  "prop_fit": {
   "rescaled": 483,
@@ -200,5 +177,9 @@
   "fitted_in": 71,
   "fits": 277,
   "unmeasured": 333
+ },
+ "collision": {
+  "props_without_collision": 2,
+  "undrawn_collision": 0
  }
 }

@@ -91,11 +91,5 @@
    "wrong_side": 1
   },
   "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
- },
- "tunisia": {
-  "fails": {
-   "wrong_side": 2
-  },
-  "reason": "an owned point is over 1.25x as far from its owner's spawns as from the other team's by straight distance; needs a nav-distance check, the layout is the mapper's"
  }
 }

@@ -189,8 +189,7 @@
   "distinct": 45,
   "entities": 1827,
   "by_tier": {
-   "default": 38,
-   "fallback": 7
+   "default": 45
   }
  },
  "keys": {
@@ -260,15 +259,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 1
+   "class_unsupported": 1
   },
   "severity": {
-   "class_unknown": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
-   "ignored": 3,
-   "implemented": 34,
-   "unknown": 7
+   "approximated": 1,
+   "ignored": 6,
+   "implemented": 37
   }
  },
  "lists": {
@@ -285,15 +284,7 @@
   "sounds_unmapped": [
    "ambient.flag"
   ],
-  "classes_unmapped": [
-   "dod_bomb_dispenser",
-   "dod_bomb_target",
-   "dod_capture_area",
-   "dod_control_point",
-   "dod_control_point_master",
-   "func_team_wall",
-   "info_doddetect"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "dod_bomb_dispenser.StartDisabled",
    "dod_bomb_dispenser.dispense_team",
@@ -342,7 +333,7 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:dod_bomb_target"
+   "class_unsupported:dod_bomb_target (approximated)"
   ]
  },
  "counts": {
@@ -350,7 +341,7 @@
   "textures_flat": 0,
   "models_unmapped": 4,
   "sounds_unmapped": 1,
-  "classes_unmapped": 7,
+  "classes_unmapped": 0,
   "keys_unmapped": 42,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
@@ -363,5 +354,9 @@
   "boxed": 77,
   "fitted_in": 9,
   "unmeasured": 271
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

@@ -73,8 +73,7 @@
   "distinct": 48,
   "entities": 1244,
   "by_tier": {
-   "default": 38,
-   "fallback": 10
+   "default": 48
   }
  },
  "keys": {
@@ -99,24 +98,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 7,
-   "class_unsupported": 2,
-   "filter_class_unsupported": 1,
-   "input_unimplemented": 5,
+   "class_unsupported": 4,
+   "input_unimplemented": 4,
    "volume_follows": 2
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 1,
-   "ignored": 2,
-   "implemented": 34,
-   "unknown": 10
+   "approximated": 3,
+   "ignored": 5,
+   "implemented": 39
   }
  },
  "lists": {
@@ -142,18 +136,7 @@
    "halloween.headlessbossspawn",
    "halloween.headlessbossspawnrumble"
   ],
-  "classes_unmapped": [
-   "func_flag_alert",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_intro_viewpoint",
-   "game_round_win",
-   "headless_hatman",
-   "team_round_timer",
-   "tf_gamerules",
-   "tf_logic_hybrid_ctf_cp"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "game_intro_viewpoint.event_data_int",
    "game_intro_viewpoint.event_delay",
@@ -165,7 +148,6 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "game_round_win.RoundWin",
    "tf_gamerules.SetBlueTeamGoalString",
    "tf_gamerules.SetBlueTeamRespawnWaveTime",
    "tf_gamerules.SetRedTeamGoalString",
@@ -173,17 +155,10 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_flag_alert",
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_intro_viewpoint",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
-   "class_unknown:tf_gamerules",
+   "class_unsupported:func_flag_alert (approximated)",
    "class_unsupported:item_teamflag (approximated)",
    "class_unsupported:path_track (ignored)",
-   "filter_class_unsupported:filter_activator_tfteam",
-   "input_unimplemented:game_round_win.RoundWin",
+   "class_unsupported:tf_gamerules (approximated)",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetBlueTeamRespawnWaveTime",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
@@ -195,12 +170,12 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 15,
-  "classes_unmapped": 10,
+  "classes_unmapped": 0,
   "keys_unmapped": 7,
   "links_unresolved": 0,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 15
+  "gameplay_lost": 8
  },
  "prop_fit": {
   "rescaled": 214,
@@ -208,5 +183,9 @@
   "fitted_in": 10,
   "fits": 137,
   "unmeasured": 114
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

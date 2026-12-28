@@ -97,8 +97,7 @@
   "distinct": 46,
   "entities": 1995,
   "by_tier": {
-   "default": 42,
-   "fallback": 4
+   "default": 46
   }
  },
  "keys": {
@@ -115,22 +114,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 2,
    "class_unsupported": 2,
-   "filter_class_unsupported": 1,
    "target_dangling": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
    "class_unsupported": "unsupported",
-   "filter_class_unsupported": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
    "approximated": 2,
-   "ignored": 3,
-   "implemented": 36,
-   "unknown": 4
+   "ignored": 5,
+   "implemented": 38
   }
  },
  "lists": {
@@ -154,12 +148,7 @@
    "props_spytech/watercooler.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum"
   ],
@@ -170,11 +159,8 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
    "class_unsupported:item_teamflag (approximated)",
-   "class_unsupported:point_proximity_sensor (approximated)",
-   "filter_class_unsupported:filter_activator_tfteam"
+   "class_unsupported:point_proximity_sensor (approximated)"
   ]
  },
  "counts": {
@@ -182,12 +168,12 @@
   "textures_flat": 0,
   "models_unmapped": 10,
   "sounds_unmapped": 0,
-  "classes_unmapped": 4,
+  "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 2,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 5
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 692,
@@ -196,5 +182,9 @@
   "fitted_in": 20,
   "unmeasured": 500,
   "rescaled_upright": 34
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

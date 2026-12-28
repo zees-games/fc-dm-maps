@@ -73,8 +73,7 @@
   "distinct": 38,
   "entities": 921,
   "by_tier": {
-   "default": 33,
-   "fallback": 5
+   "default": 38
   }
  },
  "keys": {
@@ -100,20 +99,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 4,
-   "class_unsupported": 1,
-   "input_unimplemented": 2
+   "class_unsupported": 1
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
    "approximated": 1,
    "ignored": 1,
-   "implemented": 30,
-   "unknown": 5
+   "implemented": 35
   }
  },
  "lists": {
@@ -134,13 +128,7 @@
    "ambient.computertape",
    "announcer.roundends5minutes"
   ],
-  "classes_unmapped": [
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "game_round_win",
-   "team_round_timer"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum",
    "game_round_win.force_map_reset",
@@ -150,19 +138,10 @@
    "team_control_point.team_overlay_3"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "game_round_win.RoundWin",
-   "team_round_timer.AddTeamTime"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:game_round_win",
-   "class_unknown:team_round_timer",
-   "class_unsupported:trigger_capture_area (approximated)",
-   "input_unimplemented:game_round_win.RoundWin",
-   "input_unimplemented:team_round_timer.AddTeamTime"
+   "class_unsupported:trigger_capture_area (approximated)"
   ]
  },
  "counts": {
@@ -170,12 +149,12 @@
   "textures_flat": 0,
   "models_unmapped": 6,
   "sounds_unmapped": 2,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 6,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "rescaled": 430,
@@ -183,5 +162,9 @@
   "fits": 389,
   "fitted_in": 40,
   "unmeasured": 219
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

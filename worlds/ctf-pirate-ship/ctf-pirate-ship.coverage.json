@@ -63,8 +63,7 @@
   "distinct": 27,
   "entities": 474,
   "by_tier": {
-   "default": 26,
-   "fallback": 1
+   "default": 27
   }
  },
  "keys": {
@@ -88,9 +87,8 @@
   },
   "classes": {
    "approximated": 2,
-   "ignored": 1,
-   "implemented": 22,
-   "unknown": 1
+   "ignored": 2,
+   "implemented": 22
   }
  },
  "lists": {
@@ -100,9 +98,7 @@
    "props_2fort/bullskull001.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
@@ -128,7 +124,7 @@
   "textures_flat": 0,
   "models_unmapped": 1,
   "sounds_unmapped": 0,
-  "classes_unmapped": 1,
+  "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
@@ -140,5 +136,9 @@
   "fits": 221,
   "boxed": 10,
   "unmeasured": 73
+ },
+ "collision": {
+  "props_without_collision": 8,
+  "undrawn_collision": 0
  }
 }

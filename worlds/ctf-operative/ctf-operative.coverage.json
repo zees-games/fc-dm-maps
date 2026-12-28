@@ -52,8 +52,7 @@
   "distinct": 40,
   "entities": 1841,
   "by_tier": {
-   "default": 35,
-   "fallback": 5
+   "default": 40
   }
  },
  "keys": {
@@ -70,19 +69,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unknown": 3,
-   "filter_class_unsupported": 1,
+   "class_unsupported": 1,
    "input_unimplemented": 3
   },
   "severity": {
-   "class_unknown": "unsupported",
-   "filter_class_unsupported": "unsupported",
+   "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "ignored": 1,
-   "implemented": 33,
-   "unknown": 5
+   "approximated": 1,
+   "ignored": 3,
+   "implemented": 35
   }
  },
  "lists": {
@@ -94,13 +91,7 @@
    "props_hydro/cap_point_arrow_small.mdl"
   ],
   "sounds_unmapped": [],
-  "classes_unmapped": [
-   "func_capturezone",
-   "func_nobuild",
-   "func_respawnroom",
-   "func_respawnroomvisualizer",
-   "tf_gamerules"
-  ],
+  "classes_unmapped": [],
   "keys_unmapped": [
    "func_nobuild.TeamNum"
   ],
@@ -112,10 +103,7 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unknown:func_respawnroom",
-   "class_unknown:func_respawnroomvisualizer",
-   "class_unknown:tf_gamerules",
-   "filter_class_unsupported:filter_activator_tfteam",
+   "class_unsupported:tf_gamerules (approximated)",
    "input_unimplemented:tf_gamerules.SetBlueTeamGoalString",
    "input_unimplemented:tf_gamerules.SetRedTeamGoalString",
    "input_unimplemented:tf_gamerules.SetStalemateOnTimelimit"
@@ -126,12 +114,12 @@
   "textures_flat": 0,
   "models_unmapped": 3,
   "sounds_unmapped": 0,
-  "classes_unmapped": 5,
+  "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 0,
   "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 4
  },
  "prop_fit": {
   "rescaled": 369,
@@ -139,5 +127,9 @@
   "boxed": 6,
   "unmeasured": 734,
   "fits": 223
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }
