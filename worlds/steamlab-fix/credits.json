@@ -7,23 +7,23 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Bricks093",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks093",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 11
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_brick_pattern",
-   "author": "Amal Kumar",
+   "name": "pbr_gs_brick_band_green",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_brick_pattern",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 15
+   "uses": 27
   },
   {
    "kind": "texture",
@@ -97,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Metal059C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Metal059C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -247,20 +247,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal038",
+   "name": "pbr_Metal020",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal063",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal063",
+   "url": "https://ambientcg.com/view?id=Metal020",
    "source": "ambientCG",
    "attribution": false,
    "uses": 16
@@ -567,11 +557,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gs_shard_strips",
-   "author": "TMC (generated for gs-map-convert)",
+   "name": "pbr_patterned_slate_tiles",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
-   "source": "GameSpice",
+   "url": "https://polyhaven.com/a/patterned_slate_tiles",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 4
   },

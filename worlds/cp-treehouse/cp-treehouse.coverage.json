@@ -169,7 +169,7 @@
   "unmeasured": 994
  },
  "collision": {
-  "props_without_collision": 2,
+  "props_without_collision": 0,
   "undrawn_collision": 0
  }
 }

@@ -87,11 +87,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones067",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_ashlar_cornice",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones067",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 6
   },
@@ -313,7 +313,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 87
+   "uses": 84
   },
   {
    "kind": "model",
@@ -324,6 +324,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_05",
+   "author": "Jenelle van Heerden, Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_05",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",

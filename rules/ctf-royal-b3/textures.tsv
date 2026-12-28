@@ -1,5 +1,5 @@
 # ctf-royal-b3: flat walls drew as mouldy concrete, a green carpet as dark tiles (wood/wood_beam02 stays unpinned: it is stone blocks with a carved band, as the inlaid stone set draws it); each set matched to the source average colour.
-concrete/computerwall003e	pbr_plastered_wall_02	
+concrete/computerwall003e	pbr_gs_wall_skirt_cream	1.00,1.00,1.00
 concrete/computerwall002	pbr_plastered_wall	
 concrete/computerwall003	pbr_Clay001	
 concrete/computerwall005	pbr_blue_plaster_wall	

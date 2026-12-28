@@ -7,8 +7,8 @@
   "looked_up": 70,
   "drawn": 93,
   "by_tier": {
-   "addon": 6,
-   "default": 56,
+   "addon": 8,
+   "default": 54,
    "fallback": 1,
    "map": 7
   },
@@ -23,8 +23,6 @@
    "concrete/computerwall_red_stained",
    "concrete/concretefloor007",
    "concrete/concretewall012",
-   "concrete/concretewall012c",
-   "concrete/concretewall012d",
    "cp_atrophy/stonewall01",
    "egypt/ground_brick_01",
    "egypt/stone_floor_01",
@@ -212,7 +210,7 @@
   "unmeasured": 320
  },
  "collision": {
-  "props_without_collision": 11,
-  "undrawn_collision": 1
+  "props_without_collision": 8,
+  "undrawn_collision": 2
  }
 }

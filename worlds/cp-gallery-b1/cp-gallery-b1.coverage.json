@@ -7,17 +7,15 @@
   "looked_up": 36,
   "drawn": 97,
   "by_tier": {
-   "addon": 4,
-   "default": 32
+   "addon": 6,
+   "default": 30
   },
   "free_by_tier": {
    "addon": 90,
    "default": 3
   },
   "nearest_photo": [
-   "concrete/computerwall003c",
    "concrete/computerwall005a",
-   "concrete/computerwall005c",
    "concrete/computerwall010",
    "concrete/concretefloor002",
    "concrete/concretefloor005",

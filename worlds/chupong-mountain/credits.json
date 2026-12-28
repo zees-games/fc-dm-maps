@@ -27,11 +27,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood008A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_sky_clouds",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood008A",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 80
   },

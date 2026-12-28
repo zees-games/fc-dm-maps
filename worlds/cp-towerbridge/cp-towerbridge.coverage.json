@@ -7,8 +7,8 @@
   "looked_up": 46,
   "drawn": 43,
   "by_tier": {
-   "addon": 8,
-   "default": 22,
+   "addon": 12,
+   "default": 18,
    "map": 16
   },
   "free_by_tier": {
@@ -16,14 +16,10 @@
    "default": 4
   },
   "nearest_photo": [
-   "building_template/building_template007m",
-   "concrete/computerwall003c",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretefloor008",
-   "concrete/concretewall011",
-   "concrete/concretewall011a",
    "concrete/concretewall013b",
    "metal/floorplate01",
    "metal/ibeam003b",

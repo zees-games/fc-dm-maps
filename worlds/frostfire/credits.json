@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_snow_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_gs_snow_patchy",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/snow_02",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 1
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -227,16 +227,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_exterior_wall_cladding_03",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_blue_floor_tiles_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -267,11 +257,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Gravel029",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel029",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },

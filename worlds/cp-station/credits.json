@@ -297,13 +297,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete013",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_wall_panel_concrete",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete013",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 34
+   "uses": 70
   },
   {
    "kind": "texture",
@@ -477,16 +477,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 30
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -527,6 +517,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PaintedMetal014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -564,16 +564,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_008",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_008",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 10
   },
   {
    "kind": "texture",

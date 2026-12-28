@@ -3,7 +3,7 @@ cs_havana/building010	pbr_Facade018A	1,1,1
 cs_havana/building06	pbr_Facade018A	0.99,1,1
 composite/buildingset041a	pbr_Facade018A	1,1,1
 concrete/concretefloor008a	pbr_brown_mud	
-cs_havana/building011	pbr_red_plaster_weathered	
+cs_havana/building011	pbr_Facade006	0.94,0.78,0.69
 brick/brickwall014a	pbr_Bricks003	
 brick/infwlle	pbr_rough_plaster_brick_02	
 nature/blendproddirtgrass	pbr_sand_01+pbr_sand_01	
@@ -21,3 +21,5 @@ brick/infwndwb_off	pbr_Bricks003
 building_template/courtyard_template005c	pbr_red_plaster_weathered	
 wood/milroof005	pbr_roof_tiles_14	
 concrete/concretewall042b	pbr_concrete_slab_wall_02	
+concrete/concretewall008c	pbr_worn_mossy_plasterwall	0.74,0.71,0.70
+cs_havana/building09	pbr_gs_facade_windows_tall	0.84,0.77,0.74

@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_leaf_scattered_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/leaf_scattered_gravel",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 84
   },
@@ -107,13 +107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_damp_beach_sand_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_broken_wall",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/damp_beach_sand_02",
+   "url": "https://polyhaven.com/a/broken_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 12
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -127,13 +127,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_gs_wall_band_grey",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 19
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Concrete002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Concrete002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 30
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -224,6 +234,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_damp_beach_sand_02",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/damp_beach_sand_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",

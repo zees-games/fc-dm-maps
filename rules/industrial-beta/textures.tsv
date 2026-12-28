@@ -1,21 +1,26 @@
 # industrial-beta: pins chosen from a texture_sheet comparison with the originals.
 metal/metalroof008a_cheap	pbr_green_metal_rust	
 metal/metalroof008a_c17	pbr_green_metal_rust	
-metal/metalwall018b_cheap	pbr_CorrugatedSteel005	
-metal/metalwall018f_cheap	pbr_CorrugatedSteel005	
-cs_assault/metalwall001a	pbr_CorrugatedSteel005	
+metal/metalwall018b_cheap	pbr_gs_metal_ribbed_cap	0.76,0.83,0.87
+metal/metalwall018f_cheap	pbr_gs_metal_ribbed_foot	0.85,0.92,0.99
+cs_assault/metalwall001a	pbr_gs_metal_ribbed_cap	0.99,0.92,0.77
 metal/metalpipe003a_cheap	pbr_rusty_metal_04	
 cs_assault/assault_brick1	pbr_Bricks061	1,1,1
 brick/offwlld	pbr_Bricks061	
 brick/offwllbedge	pbr_Bricks061	
-concrete/offflrasnow	pbr_snow_02	
+concrete/offflrasnow	pbr_gs_snow_patchy	0.92,0.93,0.93
 black_hawk_maps/dwarf	pbr_Plaster002	
 black_hawk_maps/map_stamp	pbr_Concrete041A	
 
-de_cbble/trim05	pbr_Concrete041A	
+de_cbble/trim05	pbr_gs_stone_dark_ledge	1.00,1.00,1.00
 concrete/concretewall002b	pbr_concrete_layers	
-brick/offwllc	pbr_Bricks001	
+brick/offwllc	pbr_gs_brick_cornice	0.80,0.84,0.86
 concrete/concretewall021b	pbr_Concrete013	
-concrete/offwlla	pbr_Concrete013	
+concrete/offwlla	pbr_gs_wall_cornice	0.92,0.98,1.00
 concrete/offceilingb	pbr_Concrete043A	
 plaster/offwllf	pbr_PaintedPlaster015	
+concrete/base01	pbr_concrete_slab_wall_02	0.98,1.00,1.00
+concrete/concretewall038d	pbr_dirty_concrete	0.88,0.92,1.00
+concrete/concretewall041d	pbr_gs_ashlar_plinth	0.88,0.90,0.91
+concrete/offflra	pbr_worn_mossy_plasterwall	0.71,0.75,0.80
+metal/prodibeama	pbr_gs_steel_ribbed	0.62,0.64,0.54

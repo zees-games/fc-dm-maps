@@ -9,8 +9,12 @@ concrete/concretewall037c	pbr_concrete_wall_004
 cs_italy/boxsides_t01	pbr_old_planks_02	
 metal/metalpipe009b	pbr_MetalPlates010	
 # pass 2: white painted walls drew as clapboard siding and a grey tile grid, riveted plate as a grey blur.
-concrete/concretewall013m	pbr_Concrete034	
+concrete/concretewall013m	pbr_gs_plaster_over_brick	0.99,0.99,0.99
 concrete/concretewall013a	pbr_Concrete034	
-concrete/concretewall007f	pbr_concrete_wall_009	
+concrete/concretewall007f	pbr_gs_wall_boards_cornice	0.99,0.99,0.99
 metal/metalpipe009a	pbr_MetalPlates001	
-cs_italy/picrate2	pbr_brown_planks_03	
+cs_italy/picrate2	pbr_gs_crate_brace	0.82,0.88,0.94
+concrete/concretewall013d	pbr_gs_wall_band_grey	0.92,0.96,0.99
+concrete/concretewall038d	pbr_dirty_concrete	0.88,0.92,1.00
+de_prodigy/tunnelplaster01b	pbr_gs_wall_band_steel	0.92,0.81,0.68
+de_prodigy/tunnelplaster02f	pbr_gs_plaster_peeled_top	1.00,1.00,1.00

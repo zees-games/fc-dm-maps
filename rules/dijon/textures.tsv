@@ -13,7 +13,7 @@ stone/stonefloor006a	pbr_cobblestone_pavement
 stone/stonefloor002b	pbr_cobblestone_floor_08	0.88,0.87,0.85
 stone/stonewall036	pbr_stone_tile_wall	
 building_template/building_template028a	pbr_Bricks076B	
-wood/woodwall006a	pbr_old_planks_02	
+wood/woodwall006a	pbr_gs_slats_batten	0.84,0.86,0.86
 wood/shingles004	pbr_RoofingTiles007	0.44,0.73,1
 wood/shingles001	pbr_RoofingTiles003	
 wood/shingles003	pbr_RoofingTiles003	

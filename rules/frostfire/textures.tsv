@@ -1,5 +1,5 @@
 # Map tier for frostfire: snow ground drew plain concrete, corrugated walls drew plates and rusty metal, brick drew cladding and paving.
-concrete/offflrasnow	pbr_snow_02
+concrete/offflrasnow	pbr_gs_snow_patchy	0.92,0.93,0.93
 de_train/trainyard_metalwall04	pbr_CorrugatedSteel005
 concrete/metalwall001b_cheap	pbr_CorrugatedSteel005
 brick/brickwall045f	pbr_Bricks030

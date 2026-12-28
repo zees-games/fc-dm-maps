@@ -8,8 +8,9 @@
   "drawn": 35,
   "by_tier": {
    "addon": 7,
-   "default": 23,
-   "fallback": 2
+   "default": 21,
+   "fallback": 2,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 28,
@@ -21,8 +22,6 @@
    "concrete/concretefloor003",
    "medieval/cobblestone001_trim",
    "medieval/stonetrim001a",
-   "medieval/woodbeamwall001a",
-   "medieval/woodbeamwall001b",
    "medieval/woodbeamwall002a",
    "medieval/woodbeamwall002b",
    "medieval/woodtrim001",

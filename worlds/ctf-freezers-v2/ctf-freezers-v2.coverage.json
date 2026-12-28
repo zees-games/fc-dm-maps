@@ -7,9 +7,9 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 8,
-   "default": 61,
-   "map": 18
+   "addon": 10,
+   "default": 56,
+   "map": 21
   },
   "free_by_tier": {
    "addon": 79,
@@ -26,15 +26,11 @@
    "concrete/concretewall002e",
    "concrete/concretewall003c",
    "concrete/concretewall005",
-   "concrete/concretewall011",
-   "concrete/concretewall011a",
    "concrete/concretewall013",
    "concrete/concretewall013b",
    "concrete/concretewall014",
-   "concrete/concretewall014a",
    "concrete/concretewall014c",
    "concrete/concretewall015a",
-   "concrete/wall025",
    "metal/ibeam003b",
    "metal/metaltrim01",
    "metal/wall014b",
@@ -44,7 +40,6 @@
    "metal/wall016a",
    "metal/wall016d",
    "metal/wall017",
-   "metal/wall025",
    "metal/wall026",
    "metal/wall028",
    "models/props_skybox/concretefloor007",
@@ -178,7 +173,7 @@
   "unmeasured": 118
  },
  "collision": {
-  "props_without_collision": 1,
+  "props_without_collision": 0,
   "undrawn_collision": 1
  }
 }

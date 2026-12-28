@@ -7,8 +7,8 @@
   "looked_up": 268,
   "drawn": 278,
   "by_tier": {
-   "addon": 103,
-   "default": 138,
+   "addon": 106,
+   "default": 135,
    "map": 27
   },
   "free_by_tier": {
@@ -45,7 +45,6 @@
    "nature/blendsandsand007a",
    "nature/cobblegrass001",
    "nature/dirtfloor013a",
-   "plaster/cellarwall01b",
    "plaster/it_marketwall03a",
    "plaster/marketwall01e",
    "plaster/plaster004wall30",
@@ -118,8 +117,6 @@
    "stone/stonewall010a",
    "stone/stonewall010b",
    "stone/stonewall013",
-   "stone/stonewall014",
-   "stone/stonewall014b",
    "stone/stonewall015b",
    "stone/stonewall017",
    "stone/stonewall017a",

@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
+   "name": "pbr_Grass003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
+   "url": "https://ambientcg.com/view?id=Grass003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 131
@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock049",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_broken_wall",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock049",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/broken_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 52
   },
@@ -157,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_005",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_Bricks043",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_005",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks043",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

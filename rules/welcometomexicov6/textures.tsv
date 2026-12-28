@@ -9,3 +9,5 @@ nature/blenddirtgrass001b_wvt_patch	pbr_Ground001
 metal/metalwall070f	pbr_Planks004	
 brick/brickwall027a	pbr_rough_plaster_brick	
 building_template/building_template001a	pbr_WoodSiding004	
+brick/brickwall003d	pbr_gs_brick_cornice	0.84,0.84,0.83
+concrete/concretewall004c	pbr_dirty_concrete	0.96,0.95,0.91

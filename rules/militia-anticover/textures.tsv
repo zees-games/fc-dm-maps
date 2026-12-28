@@ -1,10 +1,10 @@
 # pass 2: the cliffs were loose pebbles (layered rock in the original), the autumn leaf litter was bare gravel
 nature/blendmilrock001_2	pbr_Rock026	0.77,0.74,0.68
 nature/blendmilground011_rock2b	pbr_Rock026	0.73,0.72,0.66
-nature/blendmilground008_2	pbr_leaf_scattered_gravel	
-nature/blendmilground008_2_plants	pbr_leaf_scattered_gravel	
-nature/blendmilground008_4	pbr_leaf_scattered_gravel	
-nature/blendmilground008_8b	pbr_leaf_scattered_gravel	
+nature/blendmilground008_2	pbr_Rock046L	0.63,0.54,0.49
+nature/blendmilground008_2_plants	pbr_Rock046L	0.63,0.54,0.49
+nature/blendmilground008_4	pbr_Rock046L	0.63,0.54,0.49
+nature/blendmilground008_8b	pbr_Rock046L	0.63,0.54,0.49
 nature/blendmilground008b_2	pbr_rocks_ground_01	0.39,0.4,0.42
 # the converter update read the dark backdrop colour as brick and plaster walls, and the plank wall as wood chips
 nature/milmountains001	pbr_mossy_sandstone	
@@ -12,3 +12,5 @@ nature/milmountains002	pbr_mossy_sandstone
 nature/milmountains003	pbr_mossy_sandstone	
 nature/milmountains004	pbr_mossy_sandstone	
 wood/milwall010	pbr_brown_planks_09	
+concrete/milwall001	pbr_gs_wall_band_grey	0.71,0.74,0.77
+nature/milground012	pbr_broken_wall	0.61,0.58,0.50

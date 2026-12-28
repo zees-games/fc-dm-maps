@@ -238,7 +238,7 @@
   "boxed": 33
  },
  "collision": {
-  "props_without_collision": 4,
+  "props_without_collision": 1,
   "undrawn_collision": 1
  }
 }

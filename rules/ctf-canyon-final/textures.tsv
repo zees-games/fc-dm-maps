@@ -4,7 +4,7 @@ concrete/floor_carpet001	pbr_Fabric049
 concrete/floor_carpet002	pbr_Fabric053	
 concrete/wall011	pbr_Plaster003	
 concrete/wall010	pbr_Plaster002	
-concrete/computerwall005d	pbr_concrete_wall_001	
+concrete/computerwall005d	pbr_gs_wall_band_blue_high	1.00,1.00,1.00
 concrete/computerwall003	pbr_rusty_painted_metal	
 concrete/computerwall003b	pbr_rusty_painted_metal	
 concrete/concretewall002b	pbr_Bricks024	0.9,0.91,0.91
@@ -14,8 +14,12 @@ metal/ibeam001	pbr_Metal038
 metal/ibeam002	pbr_Metal038	
 props/plasticwall002a	pbr_PaintedMetal013	
 concrete/computerwall004	pbr_concrete_floor_painted
-concrete/computerwall005e	pbr_Plaster004
+concrete/computerwall005e	pbr_gs_wall_skirt_tan	1.00,1.00,1.00
 concrete/computerwall005b	pbr_blue_plaster_wall
 concrete/computerwall006b	pbr_plastered_wall_04
-concrete/computerwall003d	pbr_Plaster004
+concrete/computerwall003d	pbr_gs_wall_band_red_high	
 brick/wall028	pbr_white_plaster_02
+concrete/computerwall003c	pbr_gs_wall_band_red_low	
+concrete/computerwall005c	pbr_gs_wall_band_blue_low	1.00,1.00,1.00
+concrete/concretewall011a	pbr_gs_wall_panel_band_dark	1.00,1.00,1.00
+metal/metalpanel02	pbr_gs_wall_band_grey	0.80,0.81,0.76

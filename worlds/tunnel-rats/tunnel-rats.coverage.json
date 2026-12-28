@@ -7,9 +7,9 @@
   "looked_up": 38,
   "drawn": 37,
   "by_tier": {
-   "addon": 15,
-   "default": 9,
-   "map": 14
+   "addon": 14,
+   "default": 6,
+   "map": 18
   },
   "free_by_tier": {
    "addon": 35,
@@ -18,8 +18,6 @@
   "nearest_photo": [
    "cs_assault/assault_vent_decal01",
    "de_prodigy/tunnelplaster01",
-   "de_prodigy/tunnelplaster01b",
-   "de_prodigy/tunnelplaster02f",
    "stone/stonestair001a"
   ]
  },

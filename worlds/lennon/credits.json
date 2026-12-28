@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/plastered_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 26
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -57,6 +57,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_gs_plaster_top_stain",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Bricks003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -77,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grey_plaster_02",
+   "name": "pbr_rough_plaster_brick_04",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 42
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -197,6 +207,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_grey_plaster_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grey_plaster_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 30
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rough_block_wall",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -303,7 +323,7 @@
    "url": "https://ambientcg.com/view?id=Bricks011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -337,23 +357,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_beige_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/beige_wall_001",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_old_planks_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/old_planks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 18
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -407,6 +417,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_gs_shard_plates_pale",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Ground045",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -427,13 +447,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_grey_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_PaintedPlaster016",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_grey_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 19
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -487,6 +507,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_plaster_grey_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_grey_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Plaster003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -534,6 +564,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Bricks035",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks035",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 10
   },
   {
    "kind": "texture",

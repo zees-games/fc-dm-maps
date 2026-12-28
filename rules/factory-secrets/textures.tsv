@@ -1,5 +1,5 @@
 # factory-secrets: the dark grey metal roof drew as a blue rusted shutter.
-metal/metalroof006a	pbr_worn_shutter	
+metal/metalroof006a	pbr_gs_steel_ribbed	0.61,0.64,0.61
 # Flat tar paper, drawn as scalloped tiles.
 props/tarpaperroof002a	pbr_tarred_gravel	
 # Bare yard dirt.
@@ -7,7 +7,7 @@ nature/dirtfloor013a	pbr_brown_mud
 # Painted white block wall, drawn as smooth plain.
 concrete/concretewall041a	pbr_Bricks019	
 concrete/concretewall041b	pbr_Bricks019	
-concrete/concretewall041c	pbr_Bricks019	
+concrete/concretewall041c	pbr_gs_ashlar_plinth	0.91,0.94,0.97
 # Grey mottled roof, drawn as tan clay plaster.
 de_nuke/nukroofa	pbr_dirty_concrete	
 # Brown brick, drawn as yellow-green stone.
@@ -32,3 +32,11 @@ nature/blenddirtdirt001a	pbr_Gravel013
 concrete/prodroofa	pbr_tarred_gravel	
 # Grey-green riveted truss with rust patches, drawn brown rust.
 metal/metaltruss016a	pbr_PaintedMetal014	
+brick/brickwall048a	pbr_Bricks035	0.65,0.52,0.43
+brick/brickwall048d	pbr_gs_brick_stone_foot	0.74,0.72,0.67
+brick/brickwall048i	pbr_gs_brick_stone_foot	0.82,0.78,0.73
+brick/brickwall053e	pbr_gs_brick_cornice	0.64,0.67,0.66
+concrete/concretewall032d_c17	pbr_gs_wall_cornice	0.81,0.78,0.72
+concrete/concretewall061a	pbr_gs_concrete_steel_grid	1.00,1.00,1.00
+concrete/concretewall064d	pbr_gs_wall_panel_band_dark	0.91,0.94,0.93
+metal/metalwall070b	pbr_gs_metal_ribbed_cap	1.00,0.87,0.66

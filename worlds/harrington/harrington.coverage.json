@@ -7,8 +7,8 @@
   "looked_up": 153,
   "drawn": 155,
   "by_tier": {
-   "addon": 60,
-   "default": 72,
+   "addon": 61,
+   "default": 71,
    "map": 21
   },
   "free_by_tier": {
@@ -35,7 +35,6 @@
    "plaster/plasterwall008",
    "plaster/plasterwall008b",
    "plaster/plasterwall010a",
-   "plaster/plasterwall021a",
    "plaster/plasterwall11b",
    "plaster/wallpaper004",
    "props/woodcrate005a",
@@ -54,7 +53,6 @@
    "stone/stonewall005b",
    "stone/stonewall010b",
    "stone/stonewall013",
-   "stone/stonewall014",
    "stone/stonewall017a",
    "stone/stonewall053a",
    "stone/stonewall055a",

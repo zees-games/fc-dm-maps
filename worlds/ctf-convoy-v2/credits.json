@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 103
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -114,6 +114,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 31
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_steel_ribbed",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 62
   },
   {
    "kind": "texture",

@@ -1,7 +1,7 @@
 # mendrion: plank floor drew as parquet, painted block wall as diamond plate, wooden crate brush as slate tiles, worn whitewashed brick as grey new brick.
 wood/woodfloor007a_c17	pbr_weathered_planks	
 de_nuke/nukmetwallp	pbr_white_sandstone_blocks_02	0.99,1.07,1.14
-de_dust/picrate1	pbr_old_planks_02	
+de_dust/picrate1	pbr_gs_crate_frame	0.76,0.82,0.92
 brick/brickwall019a	pbr_Bricks061	1,0.98,0.98
 # Corrugated walls drew as rusty stone and flat painted concrete, the panel ceiling as old wallpaper, the floor as concrete with bare rebar.
 de_nuke/nukmetwalll	pbr_corrugated_iron_02	1.54,1.82,2.09

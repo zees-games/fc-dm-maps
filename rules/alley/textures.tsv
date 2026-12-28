@@ -1,7 +1,7 @@
 # alley: whitewashed weathered wall drew as banded blocks, rough stone as red brick, a wire fence as a road; crates drew as plain veneer and grain.
 de_chateau/brickfcrk02	pbr_grey_plaster_02	
 shadertest/unlitalphatestedtexturedetail	pbr_MetalWalkway009	
-models/de_dust/crates/crate_128x128b	pbr_plywood	
+models/de_dust/crates/crate_128x128b	pbr_gs_crate_frame	1.00,1.00,1.00
 de_cbble/cratebig01c	pbr_weathered_planks	
 # roam compare: the whitewashed brick walls were drawn as blank speckled plaster.
 brick/brickwall020a	pbr_Bricks061	1,1,0.96

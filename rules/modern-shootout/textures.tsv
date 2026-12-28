@@ -24,3 +24,5 @@ wood/milroof005	pbr_clay_roof_tiles_03	#8a7468
 concrete/concreteceiling004a	pbr_Concrete030	0.50,0.50,0.46
 tile/tilewall009b	pbr_long_white_tiles	0.80,0.78,0.73
 metal/metalwall013d	pbr_Metal011	0.95,0.80,0.78
+concrete/concretewall011b	pbr_concrete_layers_02	0.99,0.97,0.92
+concrete/concretewall011c	pbr_Concrete012	0.95,0.98,1.00

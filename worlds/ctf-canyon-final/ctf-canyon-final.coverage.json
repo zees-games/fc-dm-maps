@@ -7,9 +7,9 @@
   "looked_up": 76,
   "drawn": 77,
   "by_tier": {
-   "addon": 5,
-   "default": 51,
-   "map": 20
+   "addon": 6,
+   "default": 46,
+   "map": 24
   },
   "free_by_tier": {
    "addon": 61,
@@ -17,8 +17,6 @@
   },
   "nearest_photo": [
    "brick/wall029",
-   "concrete/computerwall003c",
-   "concrete/computerwall005c",
    "concrete/computerwall010",
    "concrete/concretefloor003",
    "concrete/concretefloor005",
@@ -28,8 +26,6 @@
    "concrete/concretewall001e",
    "concrete/concretewall002d",
    "concrete/concretewall002e",
-   "concrete/concretewall011",
-   "concrete/concretewall011a",
    "concrete/concretewall012b",
    "metal/floorplate01",
    "metal/ibeam001b",
@@ -38,7 +34,6 @@
    "metal/imetal005",
    "metal/metaldoor001",
    "metal/metalpanel01",
-   "metal/metalpanel02",
    "metal/metaltrim01",
    "metal/officedoor001",
    "metal/officedoor002",

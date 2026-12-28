@@ -7,8 +7,8 @@
   "looked_up": 81,
   "drawn": 79,
   "by_tier": {
-   "addon": 7,
-   "default": 61,
+   "addon": 11,
+   "default": 57,
    "map": 13
   },
   "free_by_tier": {
@@ -20,9 +20,7 @@
    "brick/brickwall004",
    "brick/brickwall004c",
    "brick/wall029",
-   "concrete/computerwall003e",
    "concrete/computerwall006b",
-   "concrete/computerwall011",
    "concrete/concretefloor002",
    "concrete/concretefloor003",
    "concrete/concretefloor006",
@@ -32,8 +30,6 @@
    "concrete/concretewall002e",
    "concrete/concretewall003b",
    "concrete/concretewall003c",
-   "concrete/concretewall011",
-   "concrete/concretewall011a",
    "concrete/concretewall013",
    "concrete/concretewall013b",
    "concrete/wall025",

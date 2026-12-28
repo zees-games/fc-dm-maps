@@ -7,10 +7,10 @@
   "looked_up": 136,
   "drawn": 146,
   "by_tier": {
-   "addon": 57,
+   "addon": 56,
    "default": 48,
    "fallback": 1,
-   "map": 30
+   "map": 31
   },
   "free_by_tier": {
    "addon": 141,
@@ -35,6 +35,7 @@
    "models/surgeon/citroen_int",
    "nature/argentan_blendrubbledirt",
    "nature/blendsandweed005a",
+   "plaster/marketwall06a",
    "plaster/plasterceiling006a",
    "plaster/plasterwall010b",
    "plaster/plasterwall011a",
