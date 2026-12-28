@@ -7,8 +7,8 @@
   "looked_up": 127,
   "drawn": 132,
   "by_tier": {
-   "addon": 8,
-   "default": 94,
+   "addon": 10,
+   "default": 92,
    "fallback": 1,
    "map": 24
   },
@@ -22,7 +22,6 @@
    "brick/wall028",
    "brick/wall029",
    "concrete/computerwall005a",
-   "concrete/computerwall005c",
    "concrete/computerwall006b",
    "concrete/computerwall_red_stained",
    "concrete/concrete_track002",
@@ -34,7 +33,6 @@
    "concrete/concretewall002d",
    "concrete/concretewall003b",
    "concrete/concretewall003c",
-   "concrete/concretewall011a",
    "concrete/wall011b",
    "cp_glacier/bathroomdoor_male",
    "cp_glacier/bathroomdoor_pyro",

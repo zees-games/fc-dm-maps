@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -87,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_wall_band_steel",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal001",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 1
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -813,7 +813,7 @@
    "url": "https://polyhaven.com/a/stone_tiles_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 19
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -964,16 +964,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones037",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones037",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

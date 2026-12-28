@@ -7,8 +7,8 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 11,
-   "default": 47,
+   "addon": 15,
+   "default": 43,
    "fallback": 5,
    "map": 24
   },
@@ -17,14 +17,10 @@
    "default": 9
   },
   "nearest_photo": [
-   "concrete/computerwall003e",
-   "concrete/computerwall011",
    "concrete/concretefloor003",
    "concrete/concretefloor007",
    "concrete/concretewall001b",
    "concrete/concretewall001d",
-   "concrete/concretewall011",
-   "concrete/concretewall011a",
    "concrete/wall025",
    "cp_floodway_b1/bsod",
    "metal/imetal001",

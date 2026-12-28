@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_clay_plaster",
+   "name": "pbr_plaster_brick_pattern",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_clay_plaster",
+   "url": "https://polyhaven.com/a/plaster_brick_pattern",
    "source": "polyhaven",
    "attribution": false,
    "uses": 7
@@ -237,10 +237,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plank_flooring",
-   "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plank_flooring",
+   "url": "https://polyhaven.com/a/worn_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3

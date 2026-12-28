@@ -717,11 +717,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_wall_band_steel",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal001",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 3
   },

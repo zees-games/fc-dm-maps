@@ -7,8 +7,8 @@
   "looked_up": 16,
   "drawn": 36,
   "by_tier": {
-   "addon": 5,
-   "default": 7,
+   "addon": 6,
+   "default": 6,
    "map": 4
   },
   "free_by_tier": {
@@ -35,7 +35,6 @@
    "models/surgeon/citroen_int",
    "nature/plateau_blendgrassdirt",
    "stone/stonewall008",
-   "stone/stonewall014b",
    "wood/blend_shingles004_snow",
    "wood/shingles003",
    "wood/shingles003a",

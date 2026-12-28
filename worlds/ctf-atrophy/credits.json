@@ -157,13 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete025",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_wall_dado_tile_grey",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete025",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 19
+   "uses": 47
   },
   {
    "kind": "texture",
@@ -247,16 +247,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal038",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal038",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -284,16 +274,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 34
   },
   {
    "kind": "texture",
@@ -384,6 +364,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_grass_concrete_pavement",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",

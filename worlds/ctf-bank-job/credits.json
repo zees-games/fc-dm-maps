@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Concrete036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 45
+   "uses": 43
   },
   {
    "kind": "texture",
@@ -103,7 +103,7 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -117,13 +117,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_008",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_gs_wall_band_red_high",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_008",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 44
+   "uses": 56
   },
   {
    "kind": "texture",
@@ -657,16 +657,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -723,7 +713,7 @@
    "url": "https://polyhaven.com/a/grass_concrete_pavement",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 10
   },
   {
    "kind": "texture",

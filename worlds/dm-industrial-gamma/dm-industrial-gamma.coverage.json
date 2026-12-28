@@ -7,8 +7,8 @@
   "looked_up": 142,
   "drawn": 144,
   "by_tier": {
-   "addon": 88,
-   "default": 44,
+   "addon": 89,
+   "default": 43,
    "map": 10
   },
   "free_by_tier": {
@@ -29,7 +29,6 @@
    "concrete/concretewall021c",
    "concrete/concretewall041b",
    "concrete/concretewall041d",
-   "concrete/offceilingb",
    "concrete/offwlla",
    "cs_assault/assault_brick1",
    "de_train/train_blinds_01",

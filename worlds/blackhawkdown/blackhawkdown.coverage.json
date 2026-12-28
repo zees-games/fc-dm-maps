@@ -7,9 +7,9 @@
   "looked_up": 81,
   "drawn": 80,
   "by_tier": {
-   "addon": 41,
-   "default": 18,
-   "map": 22
+   "addon": 40,
+   "default": 17,
+   "map": 24
   },
   "free_by_tier": {
    "addon": 78,
@@ -27,7 +27,6 @@
    "building_template/building_template021h",
    "building_template/courtyard_template006b",
    "building_template/courtyard_template006h",
-   "cs_havana/building09",
    "cs_italy/cxcrptb",
    "cs_italy/tileroof01trim",
    "wood/milflr004"

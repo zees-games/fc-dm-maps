@@ -7,8 +7,8 @@
   "looked_up": 93,
   "drawn": 94,
   "by_tier": {
-   "addon": 20,
-   "default": 41,
+   "addon": 23,
+   "default": 38,
    "fallback": 4,
    "map": 28
   },
@@ -17,11 +17,8 @@
    "default": 9
   },
   "nearest_photo": [
-   "concrete/computerwall003c",
    "concrete/concretewall002",
    "concrete/concretewall003b",
-   "concrete/concretewall011",
-   "concrete/concretewall011a",
    "concrete/concretewall012",
    "halflife/c1a1_w1",
    "halflife/c3a2b_reac2e4",

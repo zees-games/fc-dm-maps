@@ -97,33 +97,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_plate_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_slab_wall_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 21
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway002",
+   "name": "pbr_Metal047B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway002",
+   "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 40
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -147,10 +137,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_pavement_02",
+   "name": "pbr_concrete_tiles_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavement_02",
+   "url": "https://polyhaven.com/a/concrete_tiles_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
@@ -177,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete030",
+   "name": "pbr_Bricks061",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
+   "url": "https://ambientcg.com/view?id=Bricks061",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
@@ -257,16 +247,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal047B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal047B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
    "name": "pbr_worn_shutter",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -283,7 +263,7 @@
    "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -357,16 +337,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_layers",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_layers",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks093",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -416,16 +386,6 @@
    "uses": 4
   },
   {
-   "kind": "texture",
-   "name": "pbr_concrete_layers_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_layers_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
    "kind": "model",
    "name": "lib/dm_appliancebox",
    "author": "Gamespice (modelled for map)",
@@ -443,7 +403,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 8
+   "uses": 7
   },
   {
    "kind": "model",
@@ -637,13 +597,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxtubestrip",
+   "name": "lib/fxconcretepipe",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 46
+   "uses": 49
   },
   {
    "kind": "model",
@@ -787,16 +747,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_modular_airduct_circular_01",
-   "author": "Riley Queen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/modular_airduct_circular_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_multi_cleaner_bottle",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -933,6 +883,16 @@
    "url": "https://polyhaven.com/a/wooden_ladder_02",
    "source": "Poly Haven",
    "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
+   "author": "Libau Media",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
    "uses": 1
   },
   {

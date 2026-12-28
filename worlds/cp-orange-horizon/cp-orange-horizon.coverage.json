@@ -7,8 +7,8 @@
   "looked_up": 51,
   "drawn": 52,
   "by_tier": {
-   "addon": 7,
-   "default": 40,
+   "addon": 9,
+   "default": 38,
    "map": 4
   },
   "free_by_tier": {
@@ -17,7 +17,6 @@
   },
   "nearest_photo": [
    "coalmines/rockwall012",
-   "concrete/computerwall003c",
    "concrete/computerwall005",
    "concrete/computerwall005a",
    "concrete/computerwall009",

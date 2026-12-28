@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 46
+   "uses": 40
   },
   {
    "kind": "texture",
@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster011",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_plaster_stone_foot",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster011",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 10
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -123,7 +123,7 @@
    "url": "https://polyhaven.com/a/stone_tiles_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 47
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -483,7 +483,7 @@
    "url": "https://polyhaven.com/a/plaster_grey_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 29
+   "uses": 21
   },
   {
    "kind": "texture",
@@ -1184,6 +1184,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster016",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "texture",

@@ -127,13 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_grey_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_PaintedPlaster016",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_grey_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 35
+   "uses": 38
   },
   {
    "kind": "texture",
@@ -187,13 +187,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_facade_windows_dark",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster004",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 6
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -203,7 +203,17 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 24
+   "uses": 11
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_plaster_grey_04",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_grey_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -244,16 +254,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedPlaster016",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster016",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 19
   },
   {
    "kind": "texture",
@@ -413,7 +413,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 7
   },
   {
    "kind": "texture",

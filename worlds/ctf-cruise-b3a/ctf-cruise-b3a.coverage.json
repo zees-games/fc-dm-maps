@@ -7,8 +7,8 @@
   "looked_up": 64,
   "drawn": 62,
   "by_tier": {
-   "addon": 8,
-   "default": 45,
+   "addon": 9,
+   "default": 44,
    "map": 11
   },
   "free_by_tier": {
@@ -18,7 +18,6 @@
   "nearest_photo": [
    "brick/wall029",
    "concrete/computerwall005b",
-   "concrete/computerwall011",
    "concrete/concretewall004",
    "metal/ibeam001b",
    "metal/ibeam003",

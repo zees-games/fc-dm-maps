@@ -7,8 +7,8 @@
   "looked_up": 53,
   "drawn": 54,
   "by_tier": {
-   "addon": 20,
-   "default": 29,
+   "addon": 22,
+   "default": 27,
    "map": 4
   },
   "free_by_tier": {
@@ -23,7 +23,6 @@
    "concrete/concretefloor007",
    "concrete/concretefloor007b",
    "concrete/concretewall003c",
-   "concrete/concretewall011a",
    "metal/imetal005",
    "nature/blendgroundtograss001_wvt_patch",
    "nature/blendgroundtograss003",

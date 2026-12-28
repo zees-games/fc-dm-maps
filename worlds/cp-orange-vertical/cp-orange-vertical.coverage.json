@@ -7,8 +7,8 @@
   "looked_up": 26,
   "drawn": 26,
   "by_tier": {
-   "addon": 3,
-   "default": 15,
+   "addon": 4,
+   "default": 14,
    "map": 8
   },
   "free_by_tier": {
@@ -16,7 +16,6 @@
    "default": 8
   },
   "nearest_photo": [
-   "concrete/computerwall003c",
    "concrete/computerwall005",
    "concrete/wall025",
    "egypt/sand_floor_blend_03_wvt_patch",

@@ -393,7 +393,7 @@
    "url": "https://ambientcg.com/view?id=Metal001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -632,6 +632,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/metal_plate_02",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_wall_band_steel",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 3
   },

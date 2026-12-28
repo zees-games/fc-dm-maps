@@ -7,8 +7,8 @@
   "looked_up": 132,
   "drawn": 138,
   "by_tier": {
-   "addon": 34,
-   "default": 81,
+   "addon": 36,
+   "default": 79,
    "map": 17
   },
   "free_by_tier": {
@@ -75,8 +75,6 @@
    "stone/stonewall006",
    "stone/stonewall010a",
    "stone/stonewall013",
-   "stone/stonewall014",
-   "stone/stonewall014b",
    "wood/pwtrim1",
    "wood/shingles001a",
    "wood/shingles002a",

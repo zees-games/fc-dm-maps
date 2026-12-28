@@ -7,8 +7,8 @@
   "looked_up": 58,
   "drawn": 60,
   "by_tier": {
-   "addon": 8,
-   "default": 42,
+   "addon": 9,
+   "default": 41,
    "map": 8
   },
   "free_by_tier": {
@@ -22,7 +22,6 @@
    "concrete/computerwall005a",
    "concrete/concretefloor005",
    "concrete/concretefloor006",
-   "concrete/concretewall011",
    "metal/ibeam003",
    "metal/metaldoor001",
    "metal/metaltrim01",

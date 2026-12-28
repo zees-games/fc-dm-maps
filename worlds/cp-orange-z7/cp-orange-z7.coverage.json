@@ -7,8 +7,8 @@
   "looked_up": 98,
   "drawn": 95,
   "by_tier": {
-   "addon": 27,
-   "default": 41,
+   "addon": 28,
+   "default": 40,
    "fallback": 2,
    "map": 28
   },
@@ -19,7 +19,6 @@
   "nearest_photo": [
    "composite/citymap001d",
    "composite/citymap002c",
-   "concrete/computerwall003e",
    "concrete/concretefloor005",
    "concrete/concretefloor008",
    "concrete/concretewall005",

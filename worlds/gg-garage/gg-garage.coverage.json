@@ -7,15 +7,14 @@
   "looked_up": 15,
   "drawn": 15,
   "by_tier": {
-   "addon": 10,
-   "default": 2,
+   "addon": 11,
+   "default": 1,
    "map": 3
   },
   "free_by_tier": {
    "addon": 15
   },
   "nearest_photo": [
-   "concrete/offceilingb",
    "metal/stairsafrnt"
   ]
  },
