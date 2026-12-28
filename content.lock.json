@@ -527,9 +527,9 @@
 			"id": "gamemann/ctf-powerhouse-final",
 			"into": "maps/ctf-powerhouse-final",
 			"kind": "store",
-			"manifest_sha256": "1ab6e44f5a8d0fb97314e9ec2b885335fb0634121c1be8048c3c92a86e639466",
+			"manifest_sha256": "0515f029a9be6067a8deaa970552dd32f4b353ef2c4dc79680c5bfbed119be77",
 			"optional": true,
-			"version": "1.0.30-dev.1"
+			"version": "1.0.30-dev.2"
 		},
 		{
 			"id": "gamemann/ctf-royal-b3",
