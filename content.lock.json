@@ -175,9 +175,9 @@
 			"id": "gamemann/cp-corporation-b3",
 			"into": "maps/cp-corporation-b3",
 			"kind": "store",
-			"manifest_sha256": "b5a44f0f810b46b4357b032e4c7d88c5d836ea9a1565f57df0015471dd6f45f1",
+			"manifest_sha256": "c4754713b91c48610b1a6fbdf0dc7eef3e582ab789365ca110f85d74ee6ba5c0",
 			"optional": true,
-			"version": "1.0.30-dev.3"
+			"version": "1.0.30-dev.4"
 		},
 		{
 			"id": "gamemann/cp-degrootkeep-v2",
@@ -199,9 +199,9 @@
 			"id": "gamemann/cp-gallery-b1",
 			"into": "maps/cp-gallery-b1",
 			"kind": "store",
-			"manifest_sha256": "bf4eed753f73132c2c6cfb7a69e261517e368f4fa5189d7d0ae9d162ad894d18",
+			"manifest_sha256": "47e2f82dcc36d419f53b576be6c17b8b0240f05132545adb92f9ce15b60526ff",
 			"optional": true,
-			"version": "1.0.30-dev.1"
+			"version": "1.0.30-dev.2"
 		},
 		{
 			"id": "gamemann/cp-glacier-rc6",
@@ -215,9 +215,9 @@
 			"id": "gamemann/cp-gold-rush",
 			"into": "maps/cp-gold-rush",
 			"kind": "store",
-			"manifest_sha256": "9a8e36d0dfad7a8e41030d01d3ad59b5e63a4b01dfe030f7b9494b83e6e450c3",
+			"manifest_sha256": "a9d7ede73bfb68d9f196c224be3ffe351b455b560b610930ae146cb433f8d169",
 			"optional": true,
-			"version": "1.0.30-dev.3"
+			"version": "1.0.30-dev.4"
 		},
 		{
 			"id": "gamemann/cp-lost",
@@ -407,9 +407,9 @@
 			"id": "gamemann/ctf-atrophy",
 			"into": "maps/ctf-atrophy",
 			"kind": "store",
-			"manifest_sha256": "a5903040d2627dc7fcd4fabcba7a995ffd698ae0bec4f8b8618ba1129eea413a",
+			"manifest_sha256": "13f7c13bfa5db2cc80019e5fd9d1b1c55546c74480372866f0e12737c1ebabeb",
 			"optional": true,
-			"version": "1.0.30-dev.2"
+			"version": "1.0.30-dev.3"
 		},
 		{
 			"id": "gamemann/ctf-bank-job",
@@ -423,9 +423,9 @@
 			"id": "gamemann/ctf-barn",
 			"into": "maps/ctf-barn",
 			"kind": "store",
-			"manifest_sha256": "f20d60a1465b8f19f83fc9addb66c7a73ca4fb093704f2cb40f7edaaf8e50796",
+			"manifest_sha256": "8d82395a33c28133883463a08836086d98cdf0bb7f8c7057d5df3331f84672a7",
 			"optional": true,
-			"version": "1.0.30-dev.1"
+			"version": "1.0.30-dev.2"
 		},
 		{
 			"id": "gamemann/ctf-canyon-final",

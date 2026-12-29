@@ -198,7 +198,7 @@
   "fitted_in": 19
  },
  "collision": {
-  "props_without_collision": 10,
+  "props_without_collision": 1,
   "undrawn_collision": 0
  }
 }
