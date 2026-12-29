@@ -4,17 +4,17 @@
  "map": "cp-gold-rush",
  "sha256": "d949610ba21d5331ca3cc147a1ace67045cda3276c9e990b199735e1d2f79ad8",
  "textures": {
-  "looked_up": 96,
+  "looked_up": 97,
   "drawn": 100,
   "by_tier": {
    "addon": 8,
    "default": 53,
-   "fallback": 2,
+   "fallback": 3,
    "map": 33
   },
   "free_by_tier": {
-   "addon": 89,
-   "default": 5
+   "addon": 90,
+   "default": 4
   },
   "nearest_photo": [
    "brick/wall028",
@@ -49,6 +49,7 @@
    "nature/rockwall011",
    "nature/rockwall012",
    "nature/rockwall013",
+   "props/cobweb001",
    "props/metaldoor01_96",
    "props/metaldoor01_96_noentry",
    "props/monitor_world_red",
@@ -124,7 +125,8 @@
  "lists": {
   "textures_unmapped": [
    "PROPS/COBWEB001",
-   "PROPS/MONITOR_WORLD_RED"
+   "PROPS/MONITOR_WORLD_RED",
+   "props/cobweb001"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -185,7 +187,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 3,
   "textures_flat": 0,
   "models_unmapped": 8,
   "sounds_unmapped": 5,

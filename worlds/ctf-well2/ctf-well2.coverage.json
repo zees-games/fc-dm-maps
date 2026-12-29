@@ -103,15 +103,15 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3
+   "class_unsupported": 2
   },
   "severity": {
    "class_unsupported": "unsupported"
   },
   "classes": {
    "approximated": 2,
-   "ignored": 3,
-   "implemented": 26
+   "ignored": 2,
+   "implemented": 27
   }
  },
  "lists": {
@@ -146,8 +146,7 @@
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_areaportal (approximated)",
-   "class_unsupported:item_teamflag (approximated)",
-   "class_unsupported:path_track (ignored)"
+   "class_unsupported:item_teamflag (approximated)"
   ]
  },
  "counts": {
@@ -160,7 +159,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 331,
@@ -170,7 +169,7 @@
   "unmeasured": 233
  },
  "collision": {
-  "props_without_collision": 9,
+  "props_without_collision": 3,
   "undrawn_collision": 0
  }
 }

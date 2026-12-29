@@ -4,17 +4,17 @@
  "map": "cp-shock",
  "sha256": "a83a20dbdc7301546e562ef67caa4e1d62f763fccae4417caac571ff5e44835a",
  "textures": {
-  "looked_up": 59,
+  "looked_up": 60,
   "drawn": 60,
   "by_tier": {
    "addon": 10,
    "default": 41,
-   "fallback": 2,
+   "fallback": 3,
    "map": 6
   },
   "free_by_tier": {
-   "addon": 49,
-   "default": 6
+   "addon": 50,
+   "default": 5
   },
   "nearest_photo": [
    "brick/wall028",
@@ -41,6 +41,7 @@
    "nature/ground_01",
    "nature/ground_04",
    "nature/rockwall004",
+   "props/cobweb001",
    "props/computer_panel_002b",
    "wood/wood_beam02",
    "wood/wood_beam03",
@@ -113,7 +114,8 @@
  "lists": {
   "textures_unmapped": [
    "PROPS/COBWEB001",
-   "PROPS/COMPUTER_PANEL_002B"
+   "PROPS/COMPUTER_PANEL_002B",
+   "props/cobweb001"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -145,7 +147,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 3,
   "textures_flat": 0,
   "models_unmapped": 6,
   "sounds_unmapped": 2,

@@ -157,6 +157,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Tiles011",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Tiles011",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "texture",
    "name": "pbr_weathered_planks",
    "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -467,10 +477,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/grass_path_3",
    "source": "polyhaven",
    "attribution": false,
    "uses": 0

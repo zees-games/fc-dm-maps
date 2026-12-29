@@ -157,10 +157,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
+   "name": "pbr_concrete_wall_009",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/concrete_wall_009",
    "source": "polyhaven",
    "attribution": false,
    "uses": 20

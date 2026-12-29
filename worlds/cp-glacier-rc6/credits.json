@@ -377,10 +377,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
+   "name": "pbr_concrete_wall_009",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/concrete_wall_009",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
@@ -734,6 +734,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete008",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete008",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "model",

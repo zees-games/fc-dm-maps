@@ -91,7 +91,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "input_unimplemented": 4,
    "volume_follows": 16
   },
@@ -101,9 +101,9 @@
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 3,
+   "approximated": 2,
    "ignored": 4,
-   "implemented": 43
+   "implemented": 44
   }
  },
  "lists": {
@@ -131,7 +131,6 @@
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:path_track (approximated)",
    "class_unsupported:tf_gamerules (approximated)",
    "class_unsupported:trigger_capture_area (approximated)",
    "input_unimplemented:func_door.Alpha",
@@ -150,7 +149,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 6
  },
  "prop_fit": {
   "rescaled": 189,

@@ -81,16 +81,11 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "approximated": 1,
    "ignored": 3,
-   "implemented": 36
+   "implemented": 37
   }
  },
  "lists": {
@@ -110,9 +105,7 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:path_track (approximated)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
@@ -124,7 +117,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "rescaled": 364,

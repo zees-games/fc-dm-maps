@@ -4,17 +4,17 @@
  "map": "cp-artpass-ym",
  "sha256": "4459439a6743a182deb900be99d6c9c0bd3d95bd4074b103a75510bcf8b202d4",
  "textures": {
-  "looked_up": 84,
+  "looked_up": 87,
   "drawn": 169,
   "by_tier": {
    "addon": 3,
    "default": 62,
-   "fallback": 4,
+   "fallback": 7,
    "map": 15
   },
   "free_by_tier": {
-   "addon": 157,
-   "default": 9
+   "addon": 160,
+   "default": 6
   },
   "nearest_photo": [
    "brick/brickwall001",
@@ -132,6 +132,9 @@
    "models/props_halloween/wall_candelabra_01",
    "models/props_halloween/wall_candelabra_02",
    "nature/blendgroundtomud001",
+   "props/cobweb001",
+   "props/cobweb002",
+   "props/cobweb004",
    "tile/floor_tile_001a",
    "tractor_blue",
    "tractor_neutral",
@@ -216,7 +219,10 @@
    "HALLOWEEN/ASH_01",
    "PROPS/COBWEB001",
    "PROPS/COBWEB002",
-   "PROPS/COBWEB004"
+   "PROPS/COBWEB004",
+   "props/cobweb001",
+   "props/cobweb002",
+   "props/cobweb004"
   ],
   "textures_flat": [],
   "models_unmapped": [
@@ -252,7 +258,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 7,
   "textures_flat": 0,
   "models_unmapped": 7,
   "sounds_unmapped": 0,
