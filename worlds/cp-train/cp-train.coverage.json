@@ -51,21 +51,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_dangling": 12,
-   "input_unimplemented": 1,
    "volume_follows": 14
   },
   "severity": {
    "class_unsupported": "unsupported",
    "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 2,
-   "implemented": 27
+   "implemented": 28
   }
  },
  "lists": {
@@ -76,14 +74,10 @@
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "path_track.EnablePath"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:path_track (approximated)",
-   "class_unsupported:trigger_capture_area (approximated)",
-   "input_unimplemented:path_track.EnablePath"
+   "class_unsupported:trigger_capture_area (approximated)"
   ]
  },
  "counts": {
@@ -94,9 +88,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 1
  },
  "prop_fit": {
   "rescaled": 181,
@@ -106,7 +100,7 @@
   "unmeasured": 168
  },
  "collision": {
-  "props_without_collision": 5,
+  "props_without_collision": 1,
   "undrawn_collision": 0
  }
 }
