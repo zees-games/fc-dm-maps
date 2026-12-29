@@ -143,9 +143,9 @@
 			"id": "gamemann/cp-artpass-ym",
 			"into": "maps/cp-artpass-ym",
 			"kind": "store",
-			"manifest_sha256": "588f990316390016fca9a26647db9618a5adf601a84fe89be6102b15b64428c2",
+			"manifest_sha256": "5b410b30abb5fabb8509586f0016f12c7fafc86c87392459ca9d6a9e13b11184",
 			"optional": true,
-			"version": "1.0.30-dev.4"
+			"version": "1.0.30-dev.5"
 		},
 		{
 			"id": "gamemann/cp-balloon-race",
@@ -175,9 +175,9 @@
 			"id": "gamemann/cp-corporation-b3",
 			"into": "maps/cp-corporation-b3",
 			"kind": "store",
-			"manifest_sha256": "a79337a7677ebc254ae6df562e4edd4a96bc3c8d3aabb4eac2d058628e5308ed",
+			"manifest_sha256": "00ce940bc4d6edb56e132372319218f1868a262ff188502f4d7580a698af2ab3",
 			"optional": true,
-			"version": "1.0.30-dev.6"
+			"version": "1.0.30-dev.7"
 		},
 		{
 			"id": "gamemann/cp-degrootkeep-v2",
@@ -295,9 +295,9 @@
 			"id": "gamemann/cp-redfort-b3",
 			"into": "maps/cp-redfort-b3",
 			"kind": "store",
-			"manifest_sha256": "e5334b687806e5c6fd97effe025c72ad8ca58a14eff3923b141ff8696ccd3613",
+			"manifest_sha256": "aeaa050ebce51fb3c34cedeaa342e1ca4191fdffdeb5781bf47556f285c78275",
 			"optional": true,
-			"version": "1.0.30-dev.4"
+			"version": "1.0.30-dev.5"
 		},
 		{
 			"id": "gamemann/cp-science2",
@@ -319,9 +319,9 @@
 			"id": "gamemann/cp-station",
 			"into": "maps/cp-station",
 			"kind": "store",
-			"manifest_sha256": "7db6e9187db1bca35d8c2bba2062064b6acf82c1744da50859399b4fe55a2fdb",
+			"manifest_sha256": "5a4ff80747a86ecd4bb8b0041fdc3bbb2cc5b506940e9a201acaf02bc47c00bf",
 			"optional": true,
-			"version": "1.0.30-dev.4"
+			"version": "1.0.30-dev.5"
 		},
 		{
 			"id": "gamemann/cp-towerbridge",
@@ -351,9 +351,9 @@
 			"id": "gamemann/cp-treehouse",
 			"into": "maps/cp-treehouse",
 			"kind": "store",
-			"manifest_sha256": "6af5cea8440c350bb60c09fe3609f245262d92f651be32d6a9ef489f1581bc35",
+			"manifest_sha256": "69bf10a9425bb4f0e2376aa2cf6e89c37dc73596116f726217d083661188d7b4",
 			"optional": true,
-			"version": "1.0.30-dev.3"
+			"version": "1.0.30-dev.4"
 		},
 		{
 			"id": "gamemann/cp-warpath2",
@@ -455,9 +455,9 @@
 			"id": "gamemann/ctf-cruise-b3a",
 			"into": "maps/ctf-cruise-b3a",
 			"kind": "store",
-			"manifest_sha256": "dbf3706d8fad1fb1ff8b4f336b88b4f1100f411d9e9f156ca980227f5ec7a58b",
+			"manifest_sha256": "266637932d2b70585899065f201a3759d274c42846bcadb1cb698e2267048214",
 			"optional": true,
-			"version": "1.0.30-dev.3"
+			"version": "1.0.30-dev.4"
 		},
 		{
 			"id": "gamemann/ctf-dark-tower",
@@ -551,9 +551,9 @@
 			"id": "gamemann/ctf-well2",
 			"into": "maps/ctf-well2",
 			"kind": "store",
-			"manifest_sha256": "56d73e044103638b3b35ffc40d00459c96bfb68b015e5361ba99a930db2d6cd5",
+			"manifest_sha256": "bb2f2bfa79942cbfcca562a80f30feb0aa2090521391d7b1a15e81aab795fabc",
 			"optional": true,
-			"version": "1.0.30-dev.5"
+			"version": "1.0.30-dev.6"
 		},
 		{
 			"id": "gamemann/dawnville",
