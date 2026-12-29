@@ -343,9 +343,9 @@
 			"id": "gamemann/cp-train",
 			"into": "maps/cp-train",
 			"kind": "store",
-			"manifest_sha256": "5771181dd6c1214a9f6c2c47cb19e1ed31d20bd3bb4cca78b0e6c4ce214ba01b",
+			"manifest_sha256": "79d4d6c520265648bd3b8f970b5b23b324269abc46b7f3ce6e54d1c3cf7add72",
 			"optional": true,
-			"version": "1.0.30-dev.1"
+			"version": "1.0.30-dev.2"
 		},
 		{
 			"id": "gamemann/cp-treehouse",
@@ -519,9 +519,9 @@
 			"id": "gamemann/ctf-pirate-ship",
 			"into": "maps/ctf-pirate-ship",
 			"kind": "store",
-			"manifest_sha256": "ea2bf22a1af7aa73ec9c4e113b40794cc0139dd80d1b1150bde0c856eb56f6e1",
+			"manifest_sha256": "ef3f7f929905e358f3d5a25328bb0bf3c8ee407cb474f0fb9fd4b9815341cf99",
 			"optional": true,
-			"version": "1.0.30-dev.1"
+			"version": "1.0.30-dev.2"
 		},
 		{
 			"id": "gamemann/ctf-powerhouse-final",
@@ -551,9 +551,9 @@
 			"id": "gamemann/ctf-well2",
 			"into": "maps/ctf-well2",
 			"kind": "store",
-			"manifest_sha256": "0e3e1504016127739a3b0df560d538b896ce9bef4f805e1a68a16225227aa4e9",
+			"manifest_sha256": "77a2fd0c48faabf2b6d54ee849b2bbe4ffe14e0d442147be2764c00581f2500e",
 			"optional": true,
-			"version": "1.0.30-dev.2"
+			"version": "1.0.30-dev.3"
 		},
 		{
 			"id": "gamemann/dawnville",
