@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # GameBanana conversion status
 
 Generated from `zones/`, `worlds/` and `licence.json` by the batch conversion (branch `maps-cp-1`). Counts are what the converter recorded; Screenshots use dot-map `tools/screenshot.sh --view=overview`: 6 of 30 (2skyscraper, artpass-ym, balloon-race, beach-invasion, box-killer, corporation-b3) were rendered and look sane; the other 24 are not reviewed yet.
